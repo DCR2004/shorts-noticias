@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-13T19:11:53.624104+00:00",
-  "manchete": "Lula negocia ministérios com o Centrão",
-  "titulo": "Lula negocia ampliação de ministérios com o Centrão para governo a partir de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/lula-negocia-ministerios-com-o-centrao-para-equilibrar-forca-da-direita-no-congresso/",
-   "https://www.gazetadopovo.com.br/republica/congresso-mais-a-direita-pressiona-lula-a-entregar-mais-espaco-ao-centrao/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/centrao-exige-mais-ministerios-no-governo-lula-4-em-troca-de-cobranca-por-mais-fidelidade-no-congresso.shtml"
-  ],
-  "tokens": [
-   "4",
-   "centra",
-   "cobran",
-   "congre",
-   "direit",
-   "entreg",
-   "equili",
-   "espaco",
-   "exige",
-   "fideli",
-   "forca",
-   "govern",
-   "lula",
-   "minist",
-   "negoci",
-   "pressi",
-   "troca"
-  ],
-  "video_id": "uI82QtaiBmU",
-  "fotos": [
-   "File:Ministro Edinho Silva diz que senadores poderão corrigir erro de deputados.webm",
-   "File:Prefeito de Araraquara Edinho Silva (52812787149).jpg",
-   "File:Prefeito de Araraquara Edinho Silva (52812787234).jpg"
-  ]
- },
- {
   "data": "2026-11-13T19:40:28.930573+00:00",
   "manchete": "TSE dá três dias para contas de Lula e Alckmin",
   "titulo": "TSE cobra esclarecimentos da campanha de Lula e Alckmin sobre contas",
@@ -12818,5 +12782,27 @@
   "fotos": [
    "File:Dep. Valdemar Costa Neto.jpg"
   ]
+ },
+ {
+  "data": "2026-11-28T22:39:03.426958+00:00",
+  "manchete": "Governo e Congresso articulam mudança em lei",
+  "titulo": "Governo e Congresso articulam mudanças na Lei das Estatais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.shtml"
+  ],
+  "tokens": [
+   "acomod",
+   "articu",
+   "congre",
+   "derrot",
+   "drible",
+   "estata",
+   "govern",
+   "lei",
+   "urnas"
+  ],
+  "video_id": "VUHqNw4_afM",
+  "fotos": []
  }
 ]
