@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-13T20:09:32.663719+00:00",
-  "manchete": "Câmara pede ao STF revisão em regras de Dino",
-  "titulo": "Câmara pede ao STF para derrubar trechos de decisão de Dino sobre escala 6x1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/camara-pede-que-stf-suspenda-parte-das-decisoes-de-dino-sobre-a-6-x-1/",
-   "https://www.cnnbrasil.com.br/politica/camara-pede-ao-stf-que-barre-ajustes-de-dino-ao-fim-da-escala-6x1/",
-   "https://g1.globo.com/politica/noticia/2026/11/13/camara-pede-que-stf-derrube-parte-das-regras-fixadas-por-dino-para-escala-5x2.ghtml"
-  ],
-  "tokens": [
-   "1",
-   "5x2",
-   "6",
-   "ajuste",
-   "barre",
-   "camara",
-   "deciso",
-   "derrub",
-   "dino",
-   "escala",
-   "fim",
-   "fixada",
-   "parte",
-   "pede",
-   "regras",
-   "stf",
-   "suspen"
-  ],
-  "video_id": "DKaGbTxRL-I",
-  "fotos": [
-   "File:Governador do Maranhão fala sobre processo de impedimento.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792278).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803802).jpg"
-  ]
- },
- {
   "data": "2026-11-13T20:39:48.372438+00:00",
   "manchete": "Fachin defende mulher negra no STF",
   "titulo": "Fachin defende indicação de mulher negra para vaga aberta no STF",
@@ -12809,6 +12773,34 @@
    "File:Visit of Manuel Augusto Lima Amante da Rosa, Cape Verdean Minister for Foreign Affairs, Communities and National Defence, to the EC (P-070636-00-03).jpg",
    "File:Protestos contra o Banco Master 2.png",
    "File:Revelando - Infográfico de conexões políticas e empresariais.png"
+  ]
+ },
+ {
+  "data": "2026-11-28T23:39:40.940505+00:00",
+  "manchete": "Trabuco e Durigan se reúnem na terça",
+  "titulo": "Trabuco e Durigan se reúnem na terça para transição na Fazenda",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml"
+  ],
+  "tokens": [
+   "ainda",
+   "defini",
+   "duriga",
+   "equipe",
+   "futuro",
+   "minist",
+   "nao",
+   "nomes",
+   "reunem",
+   "terca",
+   "trabuc",
+   "transi"
+  ],
+  "video_id": "UsmTekqV0OU",
+  "fotos": [
+   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg"
   ]
  }
 ]
