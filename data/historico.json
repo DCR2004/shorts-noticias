@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-13T18:39:20.225176+00:00",
-  "manchete": "Senado aprova ajuste fiscal do governo Lula",
-  "titulo": "Senado aprova ajuste fiscal do governo Lula em votação marcada por críticas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/governo-lula-deu-nova-pedalada-fiscal-diz-rogerio-marinho-sobre-ajuste-aprovado-no-senado/",
-   "https://www.cnnbrasil.com.br/politica/flavio-bolsonaro-vota-contra-ajuste-fiscal-do-governo-lula/"
-  ],
-  "tokens": [
-   "ajuste",
-   "aprova",
-   "bolson",
-   "deu",
-   "fiscal",
-   "flavio",
-   "govern",
-   "lula",
-   "marinh",
-   "nova",
-   "pedala",
-   "rogeri",
-   "senado",
-   "vota"
-  ],
-  "video_id": "QKGeA__PlKY",
-  "fotos": [
-   "File:Rogério Sottili no entrevistaFPA.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (2).jpg"
-  ]
- },
- {
   "data": "2026-11-13T19:11:53.624104+00:00",
   "manchete": "Lula negocia ministérios com o Centrão",
   "titulo": "Lula negocia ampliação de ministérios com o Centrão para governo a partir de 2027",
@@ -12827,6 +12794,29 @@
    "File:2023 - Reunião com o Ministro Waldez Góes - MDR.jpg",
    "File:11.03.2026 – Governador Eduardo Leite participa de audiência no Ministério da Integração e do Desenvolvimento Regional - 55141885246.jpg",
    "File:11.03.2026 – Governador Eduardo Leite participa de audiência no Ministério da Integração e do Desenvolvimento Regional - 55140991222.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-28T22:09:03.444936+00:00",
+  "manchete": "Valdemar e Lula se reúnem na terça-feira",
+  "titulo": "Valdemar Costa Neto anuncia reunião com Lula no Palácio do Planalto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/28/valdemar-diz-que-falara-terca-com-lula-sobre-anistia-aos-condenados-no-81.ghtm"
+  ],
+  "tokens": [
+   "1",
+   "8",
+   "conden",
+   "falara",
+   "indult",
+   "lula",
+   "terca",
+   "valdem"
+  ],
+  "video_id": "rRgwM2T_3Q8",
+  "fotos": [
+   "File:Dep. Valdemar Costa Neto.jpg"
   ]
  }
 ]
