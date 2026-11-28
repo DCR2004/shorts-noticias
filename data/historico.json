@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-13T19:40:28.930573+00:00",
-  "manchete": "TSE dá três dias para contas de Lula e Alckmin",
-  "titulo": "TSE cobra esclarecimentos da campanha de Lula e Alckmin sobre contas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/13/toffoli-da-tres-dias-para-campanha-de-lula-explicar-falhas-nas-contas-ao-tse.ghtm",
-   "https://www.metropoles.com/colunas/manoela-alcantara/toffoli-da-3-dias-para-lula-explicar-inconsistencias-em-gastos-eleitorais",
-   "https://g1.globo.com/politica/noticia/2026/11/13/toffoli-da-3-dias-para-campanha-de-lula-esclarecer-inconsistencias-nas-contas-apontadas-pelo-tse.ghtml"
-  ],
-  "tokens": [
-   "3",
-   "aponta",
-   "campan",
-   "contas",
-   "eleito",
-   "esclar",
-   "explic",
-   "gastos",
-   "incons",
-   "lula",
-   "toffol",
-   "tse"
-  ],
-  "video_id": "aMvutx-jo3Q",
-  "fotos": [
-   "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
-   "File:Hamilton Mourão e Dias Toffoli.jpg",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Antonio Dias Toffoli.jpg",
-   "File:Mr. Luiz Inacio Lula da Silva in Itamaraty 2004.jpg",
-   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg"
-  ]
- },
- {
   "data": "2026-11-13T20:09:32.663719+00:00",
   "manchete": "Câmara pede ao STF revisão em regras de Dino",
   "titulo": "Câmara pede ao STF para derrubar trechos de decisão de Dino sobre escala 6x1",
@@ -12804,5 +12771,44 @@
   ],
   "video_id": "VUHqNw4_afM",
   "fotos": []
+ },
+ {
+  "data": "2026-11-28T23:09:16.092976+00:00",
+  "manchete": "PF prende Augusto Lima, ex-sócio do Banco Master",
+  "titulo": "Policial Federal prende Augusto Lima ex-sócio do Banco Master",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+   "https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
+   "https://revistaoeste.com/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
+   "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/pf-prende-ex-socio-de-vorcaro-em-nova-fase-da-compliance-zero",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml"
+  ],
+  "tokens": [
+   "11a",
+   "august",
+   "banco",
+   "caso",
+   "compli",
+   "daniel",
+   "fase",
+   "lima",
+   "master",
+   "prende",
+   "preso",
+   "socio",
+   "vorcar",
+   "zero"
+  ],
+  "video_id": "wH_5jsX7BDw",
+  "fotos": [
+   "File:Entrevista 2 bien chevere.webm",
+   "File:Visit of Manuel Augusto Lima Amante da Rosa, Cape Verdean Minister for Foreign Affairs, Communities and National Defence, to the EC (P-070636-00-06).jpg",
+   "File:Polícia Federal envia equipe para conflito agrário no Maranhão.webm",
+   "File:Visit of Manuel Augusto Lima Amante da Rosa, Cape Verdean Minister for Foreign Affairs, Communities and National Defence, to the EC (P-070636-00-03).jpg",
+   "File:Protestos contra o Banco Master 2.png",
+   "File:Revelando - Infográfico de conexões políticas e empresariais.png"
+  ]
  }
 ]
