@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-14T21:11:26.831873+00:00",
-  "manchete": "Aliados cobram Alcolumbre sobre STF",
-  "titulo": "Aliados pressionam Alcolumbre a defender fim de superinquéritos do STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/aliados-pedem-que-alcolumbre-defenda-fim-de-superinqueritos-do-stf.shtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "aliado",
-   "defend",
-   "fim",
-   "pedem",
-   "stf",
-   "superi"
-  ],
-  "video_id": "4awhHh3XEiM",
-  "fotos": [
-   "File:\"Dino 7 Cordas é a referência máxima\", diz Rogério Caetano.webm",
-   "File:Reunião com a Ministra Tereza Cristina (50955828058).jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg"
-  ]
- },
- {
   "data": "2026-11-14T21:39:16.725132+00:00",
   "manchete": "Lula visita as Filipinas e defende parceria",
   "titulo": "Lula se encontra com presidente das Filipinas e trata de minerais críticos",
@@ -12840,6 +12816,33 @@
    "File:Serpro-entrance.jpg",
    "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
    "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T15:09:28.115378+00:00",
+  "manchete": "TSE julga deputado acusado de ligação com o PCC",
+  "titulo": "TSE julga candidatura de Ney Santos e debate punição a partidos",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/a-hora/2026/11/29/tse-discute-se-pune-so-deputado-acusado-de-ligacao-com-pcc-ou-sigla-tambem.htm"
+  ],
+  "tokens": [
+   "acusad",
+   "deputa",
+   "discut",
+   "ligaca",
+   "pcc",
+   "pune",
+   "sigla",
+   "tambem",
+   "tse"
+  ],
+  "video_id": "7Q2yFomOlMs",
+  "fotos": [
+   "File:Tribunal Superior Eleitoral in 04-09-2025 27.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
+   "File:Thales Tkzin vs Ney Matogrosso no FORMEMUS Mostra de Videoclipes 2024.jpg",
+   "File:Ney Aranha - Valdinei Ferreira dos Santos.jpg"
   ]
  }
 ]
