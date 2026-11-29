@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-15T21:10:01.782256+00:00",
-  "manchete": "Zeca Dirceu pede cassação de Guilherme Kilter",
-  "titulo": "Zeca Dirceu pede cassação de Guilherme Kilter no Paraná",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/grande-angular/zeca-dirceu-pede-cassacao-de-deputado-eleito-que-sugeriu-demitir-petistas"
-  ],
-  "tokens": [
-   "cassac",
-   "demiti",
-   "deputa",
-   "dirceu",
-   "eleito",
-   "pede",
-   "petist",
-   "sugeri",
-   "zeca"
-  ],
-  "video_id": "DYLJv0-ktoE",
-  "fotos": [
-   "File:-blogdasaude - Deputado Federal Zeca Dirceu apoia o Mais Médicos.webm",
-   "File:Zeca Dirceu 03 04 2019.jpg",
-   "File:Kite flown in Curitiba.webm",
-   "File:Zeca Dirceu em setembro de 2015.jpg",
-   "File:Guilherme Kilter (Novo) - 54201021302.png",
-   "File:Guilherme Kilter (Novo).png"
-  ]
- },
- {
   "data": "2026-11-15T21:41:07.860757+00:00",
   "manchete": "Cleitinho cobra ex-prefeito por show",
   "titulo": "Senador Cleitinho cobra ex-prefeito por show de Claudia Leitte",
@@ -12852,6 +12823,32 @@
    "File:Michelle Bolsonaro - 49985188067 (cropped).jpg",
    "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 7.jpg",
    "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 4.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T20:09:49.254808+00:00",
+  "manchete": "Ministério da Segurança Pública é debatido",
+  "titulo": "Especialista avalia criação do Ministério da Segurança Pública",
+  "categoria": "SEGURANÇA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-enfrentar-crime-diz-especialista"
+  ],
+  "tokens": [
+   "chance",
+   "crime",
+   "enfren",
+   "especi",
+   "minist",
+   "segura"
+  ],
+  "video_id": "Sp-8Hi-_UCI",
+  "fotos": [
+   "File:Justiça e Polícia Federal reafirmam compromisso com a modernização e capacitação de profissionais.webm",
+   "File:Congresso Nacional.jpg",
+   "File:Congresso celebra os 200 anos da Independência do Brasil.webm",
+   "File:Congresso Nacional Brasil.jpg",
+   "File:PalaciodoplanaltoFR.jpg",
+   "File:Palácio do Planalto em 2020.jpg"
   ]
  }
 ]
