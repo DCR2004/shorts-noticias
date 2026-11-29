@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-13T20:39:48.372438+00:00",
-  "manchete": "Fachin defende mulher negra no STF",
-  "titulo": "Fachin defende indicação de mulher negra para vaga aberta no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.infomoney.com.br/politica/fachin-defende-indicacao-de-mulher-negra-para-vaga-no-stf-aberta-ha-mais-de-um-ano/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/fachin-vaga-stf-juizas-negras",
-   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/13/fachin-defende-indicacao-de-uma-mulher-negra-para-o-stf.ghtml",
-   "https://www.cnnbrasil.com.br/politica/fachin-diz-que-brasil-tem-juizas-negras-a-altura-de-assumir-vaga-no-stf/"
-  ],
-  "tokens": [
-   "aberta",
-   "altura",
-   "assumi",
-   "brasil",
-   "defend",
-   "estao",
-   "fachin",
-   "indica",
-   "juizas",
-   "mulher",
-   "negra",
-   "negras",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "gvXvUM8WMS0",
-  "fotos": [
-   "File:Praia Grumari Plage de Grumari Rio de Janeiro Brésil Mavic 2 Pro 4k.webm",
-   "File:Ipanema and Leblon as seen from Morro Dois Irmãos, with Lagoa and Cantagalo in the background, Rio de Janeiro, Brazil.jpg",
-   "File:Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-11-13T21:12:43.603216+00:00",
   "manchete": "Relatório da PF cita Moraes e Daniel Vorcaro",
   "titulo": "Relatório da PF aponta que Alexandre de Moraes teria antecipado voto a banqueiro",
@@ -12801,6 +12767,33 @@
   "fotos": [
    "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
    "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T00:09:34.346643+00:00",
+  "manchete": "Alcolumbre sugere Salomão para o STF",
+  "titulo": "Alcolumbre sugere Luis Felipe Salomão para vaga no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/"
+  ],
+  "tokens": [
+   "alcolu",
+   "indica",
+   "lula",
+   "meio",
+   "saloma",
+   "stf",
+   "termo"
+  ],
+  "video_id": "5NOVLrOeNU8",
+  "fotos": [
+   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
+   "File:STJ envia ao STF recurso que discute estupro de vulnerável.webm",
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg",
+   "File:Luis Felipe Salomão em coletiva de imprensa durante as eleições (2020).jpg",
+   "File:Ministro Luis Felipe Salomão (23071457381).jpg"
   ]
  }
 ]
