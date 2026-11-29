@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-11-16T18:39:44.183227+00:00",
-  "manchete": "Moraes proíbe visitas a Bolsonaro",
-  "titulo": "Moraes proíbe Jair Bolsonaro de receber Tereza Cristina e Rogério Marinho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/tereza-cristina-critica-moraes-por-barrar-visita-a-bolsonaro-absurdo",
-   "https://www.gazetadopovo.com.br/republica/moraes-barra-visita-de-rogerio-marinho-e-tereza-cristina-a-bolsonaro/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/moraes-nega-visitas-de-tereza-cristina-rogerio-marinho-e-valdemar-a-bolsonaro.shtml",
-   "https://www.cartacapital.com.br/politica/moraes-barra-visitas-de-marinho-tereza-e-valdemar-a-bolsonaro/",
-   "https://g1.globo.com/politica/noticia/2026/11/16/moraes-nega-pedido-de-bolsonaro-para-receber-valdemar-e-os-pre-candidatos-a-presidencia-do-senado-marinho-e-tereza.ghtml"
-  ],
-  "tokens": [
-   "absurd",
-   "barra",
-   "barrar",
-   "bolson",
-   "candid",
-   "cristi",
-   "critic",
-   "marinh",
-   "moraes",
-   "nega",
-   "pedido",
-   "pre",
-   "presid",
-   "recebe",
-   "rogeri",
-   "senado",
-   "tereza",
-   "valdem",
-   "visita"
-  ],
-  "video_id": "WvB3Xk_SDcU",
-  "fotos": [
-   "File:Ministério da Justiça e Cidadania vistoria segurança em aeroportos.webm",
-   "File:20250731 091348 pagenumber-1.png",
-   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
-   "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
-   "File:Presidente Jair Messias Bolsonaro.jpg"
-  ]
- },
- {
   "data": "2026-11-16T19:10:01.614360+00:00",
   "manchete": "Lula e Sánchez se encontram em Madri",
   "titulo": "Lula e Pedro Sánchez se encontram em Madri e discutem extrema-direita",
@@ -12840,6 +12797,30 @@
    "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746500).jpg",
    "File:Museu de Zoologia da Universidade de São Paulo.jpg",
    "File:Cidade universitária da Universidade de São Paulo (USP).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T22:38:59.791315+00:00",
+  "manchete": "Valdemar cancela reunião com Lula e afasta PL",
+  "titulo": "Valdemar cancela reuniao com Lula e diz que PL sera oposicao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml"
+  ],
+  "tokens": [
+   "base",
+   "cancel",
+   "fara",
+   "govern",
+   "lula",
+   "nao",
+   "parte",
+   "reunia",
+   "valdem"
+  ],
+  "video_id": "8R2aNBIEGNQ",
+  "fotos": [
+   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
   ]
  }
 ]
