@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-14T17:09:30.942052+00:00",
-  "manchete": "Moraes cobra GSI sobre segurança de Bolsonaro",
-  "titulo": "Moraes cobra GSI sobre seguranca de Bolsonaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/moraes-cobra-do-gsi-detalhes-sobre-seguranca-de-bolsonaro/"
-  ],
-  "tokens": [
-   "bolson",
-   "cobra",
-   "detalh",
-   "gsi",
-   "moraes",
-   "segura"
-  ],
-  "video_id": "pXKOqKNKvaw",
-  "fotos": [
-   "File:Esquema de segurança dos Jogos Rio 2016 não será alterado após ataque à Força Nacional.webm",
-   "File:20250731 091348 pagenumber-3.png",
-   "File:Conheça Jair Bolsonaro, candidato à reeleição no Brasil.webm",
-   "File:20250731 091348 pagenumber-2.png",
-   "File:Michelle Bolsonaro e Jair Bolsonaro.jpg",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg"
-  ]
- },
- {
   "data": "2026-11-14T17:39:21.593234+00:00",
   "manchete": "Planalto avalia recriar secretaria de reforma",
   "titulo": "Governo Lula estuda recriar secretaria de reforma do Judiciario",
@@ -12788,5 +12762,59 @@
    "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg",
    "File:Reunião com a Ministra Tereza Cristina (50955826868).jpg"
   ]
+ },
+ {
+  "data": "2026-11-29T01:39:26.252477+00:00",
+  "manchete": "Lula defende escolha de Trabuco para a Fazenda",
+  "titulo": "Lula defende escolha de Trabuco para a Fazenda e minimiza criticas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml",
+   "https://revistaoeste.com/politica/lula-defende-a-escolha-de-trabuco-para-a-fazenda-e-um-agente-de-confianca-e-de-muito-carater/",
+   "https://www.gazetadopovo.com.br/republica/lula-minimiza-criticas-aliados-escolheu-trabuco-gerar-confianca-mercado/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/por-que-lula-escolheu-trabuco.shtml",
+   "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/veja-quem-sao-os-ministros-escolhidos-por-lula-para-o-novo-governo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-contem-turbulencia-do-mercado-com-indicacao-de-trabuco-e-reduz-pressao-sobre-formacao-de-governo.shtml",
+   "https://www.cartacapital.com.br/entrevistas/lula-e-quem-ditara-a-politica-economica-diz-vice-lider-do-governo-sobre-trabuco-na-fazenda/"
+  ],
+  "tokens": [
+   "agente",
+   "aliado",
+   "carate",
+   "confia",
+   "contem",
+   "critic",
+   "defend",
+   "ditara",
+   "econom",
+   "escolh",
+   "experi",
+   "fazend",
+   "financ",
+   "formac",
+   "gerar",
+   "govern",
+   "indica",
+   "lider",
+   "lula",
+   "mercad",
+   "minimi",
+   "minist",
+   "novo",
+   "politi",
+   "precis",
+   "pressa",
+   "reduz",
+   "relaca",
+   "sao",
+   "top",
+   "trabuc",
+   "trazer",
+   "turbul",
+   "vice"
+  ],
+  "video_id": "fUd9zYDpkdo",
+  "fotos": []
  }
 ]
