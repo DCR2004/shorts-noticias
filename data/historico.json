@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-11-14T20:41:29.045570+00:00",
-  "manchete": "Fux envia escala 6x1 para plenário físico",
-  "titulo": "STF leva julgamento da escala 6x1 para plenario fisico",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/14/fux-interrompe-julgamento-do-fim-da-6x1-para-levar-caso-ao-plenario.ghtm",
-   "https://www1.folha.uol.com.br/mercado/2026/11/fux-interrompe-julgamento-virtual-da-escala-6x1-e-manda-caso-para-plenario-do-stf.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/fux-interrompe-julgamento-virtual-da-escala-6x1-e-manda-caso-para-plenario-do-stf.shtml",
-   "https://g1.globo.com/politica/politico/noticia/2026/11/14/fux-suspende-julgamento-sobre-escala-5x2-e-leva-caso-para-plenario-fisico-do-stf.ghtml"
-  ],
-  "tokens": [
-   "5x2",
-   "6x1",
-   "caso",
-   "escala",
-   "fim",
-   "fisico",
-   "fux",
-   "interr",
-   "julgam",
-   "leva",
-   "manda",
-   "plenar",
-   "stf",
-   "suspen",
-   "virtua"
-  ],
-  "video_id": "X26c7yWuswA",
-  "fotos": [
-   "File:Novo Código de Processo Civil pode reduzir tempo de processos em 50%, diz Fux.webm",
-   "File:Luiz Fux-2012-edit.jpg",
-   "File:Governador do Maranhão afirma que impedimento vai atrapalhar retomada do crescimento do país.webm",
-   "File:Luiz Fux.jpg",
-   "File:Flavio dino.jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792053).jpg"
-  ]
- },
- {
   "data": "2026-11-14T21:11:26.831873+00:00",
   "manchete": "Aliados cobram Alcolumbre sobre STF",
   "titulo": "Aliados pressionam Alcolumbre a defender fim de superinquéritos do STF",
@@ -12841,6 +12803,43 @@
    "File:Edinho Silva prefeito de Araraquara é Jorge Roque.webm",
    "File:Edinho Silva-2015 05 06.jpg",
    "File:Prefeito de Araraquara Edinho Silva (52813046673).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T14:41:25.601548+00:00",
+  "manchete": "Governo investe 3 bi em data centers",
+  "titulo": "Governo vai gastar 3 bilhões de reais em data centers para a reforma tributária",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml",
+   "https://www.gazetadopovo.com.br/economia/governo-preve-gastar-3-bilhoes-data-centers-reforma-tributaria/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml"
+  ],
+  "tokens": [
+   "3",
+   "bilhoe",
+   "center",
+   "constr",
+   "data",
+   "dois",
+   "gastar",
+   "govern",
+   "inform",
+   "presid",
+   "preve",
+   "proces",
+   "reform",
+   "serpro",
+   "tribut"
+  ],
+  "video_id": "HDgRe42uMUI",
+  "fotos": [
+   "File:Mazoni explica por que software livre é mais seguro que software proprietário.webm",
+   "File:Serpro-POA.jpg",
+   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
+   "File:Serpro-entrance.jpg",
+   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
+   "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
   ]
  }
 ]
