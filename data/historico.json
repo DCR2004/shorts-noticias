@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-11-15T17:10:08.965799+00:00",
-  "manchete": "Alckmin defende ajuste fiscal",
-  "titulo": "Alckmin defende ajuste fiscal e prevê votação na Câmara nesta semana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/projeto-de-ajuste-fiscal-vai-na-direcao-correta-e-deve-chegar-a-camara-nesta-semana-diz-alckmin.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/projeto-de-ajuste-fiscal-vai-na-direcao-correta-e-deve-chegar-a-camara-nesta-semana-diz-alckmin.shtml",
-   "https://www.metropoles.com/brasil/alckmin-defende-ajuste-fiscal-e-espera-votacao-na-camara-nesta-semana",
-   "https://g1.globo.com/politica/noticia/2026/11/15/ajuste-fiscal-alckmin-afirma-que-projeto-do-governo-vai-na-direcao-correta-e-diz-esperar-votacao-na-camara-nesta-semana.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "alckmi",
-   "camara",
-   "chegar",
-   "corret",
-   "defend",
-   "deve",
-   "direca",
-   "espera",
-   "fiscal",
-   "govern",
-   "projet",
-   "semana",
-   "votaca"
-  ],
-  "video_id": "k0F1hA6EbAI",
-  "fotos": [
-   "File:Reforma do ICMS só avança se governo criar fundos, defendem Pinheiro e Alckmin.webm",
-   "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg",
-   "File:História do Brasil é tema de coluna mensal da Agência e Jornal do Senado.webm",
-   "File:01.01.2023 - Posse de Geraldo Alckmin, Ministro de Estado do Desenvolvimento, Indústria e Comércio (52626803803).jpg",
-   "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
-   "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil).JPG",
-   "File:Governadores do Sudeste apoiam ajuste fiscal.webm"
-  ]
- },
- {
   "data": "2026-11-15T17:41:13.652616+00:00",
   "manchete": "Senadores discutem fim da reeleicao",
   "titulo": "Senadores discutem fim da reeleicao apos proposta de Flavio Bolsonaro",
@@ -12840,6 +12802,44 @@
    "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
    "File:Supreme Federal Court of Brazil.jpg",
    "File:Supremo Tribunal Federal (1091707775).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T16:13:28.739543+00:00",
+  "manchete": "Lula participa de corrida do MEC em Brasília",
+  "titulo": "Lula participa de corrida do MEC e defende investimento superior a 20% do PIB",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-participa-de-corrida-do-mec-e-fala-em-investimento-acima-de-20-do-pib/",
+   "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-participa-de-corrida-do-mec-em-brasilia",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml"
+  ],
+  "tokens": [
+   "20",
+   "acima",
+   "brasil",
+   "corrid",
+   "fala",
+   "invest",
+   "janja",
+   "janone",
+   "lado",
+   "lula",
+   "mec",
+   "minist",
+   "partic",
+   "pib"
+  ],
+  "video_id": "70MKWTjKrYQ",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
+   "File:Luiz Inácio Lula da Silva 03102008.jpg",
+   "File:V ambulanti z dr Orlom- Prof. Dr. Janja Ocvirk.webm",
+   "File:15.11.2026 - Luiz Inácio Lula da Silva, Bongbong Marcos, Liza Araneta Marcos, and Rosângela Lula da Silva at the 49th ASEAN Summit in Manila, Philippines.jpg",
+   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859197040).jpg",
+   "File:Esplanada dos Ministérios (48205132557).jpg",
+   "File:Presidente fala com a imprensa.webm"
   ]
  }
 ]
