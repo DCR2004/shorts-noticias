@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-15T20:11:09.593220+00:00",
-  "manchete": "Marinho descarta monotema sobre STF",
-  "titulo": "Rogerio Marinho fala sobre impeachment de ministros do STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/15/nao-queremos-fazer-de-impeachment-de-ministros-do-stf-monotema-diz-rogerio-marinho-na-tv.htm"
-  ],
-  "tokens": [
-   "fazer",
-   "impeac",
-   "marinh",
-   "minist",
-   "monote",
-   "nao",
-   "querem",
-   "rogeri",
-   "stf"
-  ],
-  "video_id": "zn3kNoSoK0k",
-  "fotos": [
-   "File:SciELO 15 Anos - Visibilidade internacional de periódicos, por Rogério Meneghini.webm"
-  ]
- },
- {
   "data": "2026-11-15T20:41:11.665439+00:00",
   "manchete": "Lula exige agregação de valor em minerais críticos",
   "titulo": "Lula condiciona minerais críticos e critica big techs em cúpula",
@@ -12847,6 +12823,33 @@
    "File:Pronunciamento de Natal do Presidente Lula em 2023.webm",
    "File:Brazilian National Congress.jpg",
    "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm"
+  ]
+ },
+ {
+  "data": "2026-11-29T19:09:17.978477+00:00",
+  "manchete": "PL debate candidatura na Câmara",
+  "titulo": "PL avalia candidatura própria para a presidência da Câmara em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/pl-enfrenta-obstaculos-para-desafiar-favoritismo-de-hugo-motta-na-camara/"
+  ],
+  "tokens": [
+   "camara",
+   "desafi",
+   "enfren",
+   "favori",
+   "hugo",
+   "motta",
+   "obstac"
+  ],
+  "video_id": "ASvpSMuipok",
+  "fotos": [
+   "File:Alerj Notícias - Com. Segurança Câmara Federal.webm",
+   "File:10.07.2024 - Nikolas Ferreira.jpg",
+   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
+   "File:14.07.2026 - Nikolas Ferreira.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg"
   ]
  }
 ]
