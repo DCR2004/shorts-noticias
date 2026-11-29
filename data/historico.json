@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-11-13T21:12:43.603216+00:00",
-  "manchete": "Relatório da PF cita Moraes e Daniel Vorcaro",
-  "titulo": "Relatório da PF aponta que Alexandre de Moraes teria antecipado voto a banqueiro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/investigacao-da-policia-federal-aponta-que-moraes-antecipou-voto-a-ex-banqueiro/",
-   "https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-relatorio-da-pf-aponta-que-moraes-antecipou-voto-em-julgamento-ligado-ao-banco-master/",
-   "https://www.gazetadopovo.com.br/republica/relatorio-rejeitado-pela-pf-aponta-possivel-antecipacao-de-voto-de-moraes-a-vorcaro/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/relatorio-rejeitado-na-pf-cita-suspeita-de-moraes-antecipar-voto-a-vorcaro.shtml"
-  ],
-  "tokens": [
-   "agora",
-   "anteci",
-   "aponta",
-   "banco",
-   "banque",
-   "cita",
-   "federa",
-   "gazeta",
-   "invest",
-   "julgam",
-   "ligado",
-   "master",
-   "moraes",
-   "polici",
-   "possiv",
-   "rejeit",
-   "relato",
-   "suspei",
-   "vorcar",
-   "voto"
-  ],
-  "video_id": "pNBgEwOfzbQ",
-  "fotos": [
-   "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
-   "File:Alexandre de Moraes 01.jpg",
-   "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm",
-   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg"
-  ]
- },
- {
   "data": "2026-11-13T21:40:36.969042+00:00",
   "manchete": "Congresso pede que STF rejeite liminar de Dino",
   "titulo": "Congress requests STF to reject changes by Dino on scale 6x1",
@@ -12794,6 +12753,40 @@
    "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg",
    "File:Luis Felipe Salomão em coletiva de imprensa durante as eleições (2020).jpg",
    "File:Ministro Luis Felipe Salomão (23071457381).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T00:39:38.544779+00:00",
+  "manchete": "MPAM investiga contratos de R$ 54,3 milhões",
+  "titulo": "MP do Amazonas investiga contratos de R$ 54 milhões com empresa ligada à família do governador",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/am/amazonas/noticia/2026/11/28/mpam-investiga-contratos-de-r-543-milhoes-entre-seguranca-publica-e-empresa-ligada-a-familia-do-governador-roberto-cidade.ghtml"
+  ],
+  "tokens": [
+   "3",
+   "54",
+   "cidade",
+   "contra",
+   "empres",
+   "famili",
+   "govern",
+   "invest",
+   "ligada",
+   "milhoe",
+   "mpam",
+   "public",
+   "robert",
+   "segura"
+  ],
+  "video_id": "0Ds7YDXQqv4",
+  "fotos": [
+   "File:Manaus tem ala exclusiva para tratar a comunidade indígena.webm",
+   "File:Presidente da ALEAM.jpg",
+   "File:Wie der Amazonas seine Richtung wechselte.webm",
+   "File:Roberto Cidade (PV) (1) (51561023217).jpg",
+   "File:Architecture in Manaus, Brazil. March 2024 01.jpg",
+   "File:Manaus commercial port, Brazil 13.jpg"
   ]
  }
 ]
