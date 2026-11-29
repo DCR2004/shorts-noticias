@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-11-16T17:10:21.848009+00:00",
-  "manchete": "Fachin defende reforma do Judiciário",
-  "titulo": "Fachin defende reforma do Judiciário com diálogo entre os Poderes",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-reforma-nao-pode-ser-contra-o-judiciario-e-defende-dialogo-entre-poderes.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-reforma-nao-pode-ser-contra-o-judiciario-e-defende-dialogo-entre-poderes.shtml",
-   "https://www.gazetadopovo.com.br/republica/sob-pressao-por-mudancas-no-stf-fachin-defende-reforma-com-participacao-do-judiciario/",
-   "https://www.cnnbrasil.com.br/politica/fachin-diz-que-reforma-do-judiciario-nao-pode-ser-feita-contra-o-poder/",
-   "https://g1.globo.com/politica/noticia/2026/11/16/fachin-diz-que-independencia-de-juizes-exige-integridade-e-que-nao-se-pode-fazer-uma-reforma-contra-o-judiciario.ghtml",
-   "https://www.gazetadopovo.com.br/opiniao/artigos/sem-transparencia-nao-existe-garantia-de-independencia-judicial/"
-  ],
-  "tokens": [
-   "defend",
-   "dialog",
-   "exige",
-   "existe",
-   "fachin",
-   "fazer",
-   "feita",
-   "garant",
-   "indepe",
-   "integr",
-   "judici",
-   "juizes",
-   "mudanc",
-   "nao",
-   "partic",
-   "pode",
-   "poder",
-   "podere",
-   "pressa",
-   "reform",
-   "stf",
-   "transp"
-  ],
-  "video_id": "o8zmJRhmi_M",
-  "fotos": []
- },
- {
   "data": "2026-11-16T17:40:47.315315+00:00",
   "manchete": "Tarcísio critica pacote fiscal do Senado",
   "titulo": "Tarcísio critica plano Moretti e defende adiar reforma tributária",
@@ -12841,6 +12801,41 @@
    "File:Supreme Federal Court.jpg",
    "File:Manaus commercial port, Brazil 09.jpg",
    "File:Manaus commercial port, Brazil 10.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T21:09:57.962975+00:00",
+  "manchete": "Fachin vê indicação do STF a Lula como inadequada",
+  "titulo": "Fachin diz que presidente do STF indicar nomes a Lula é inadequado",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/29/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula.htm",
+   "https://www.cnnbrasil.com.br/politica/presidente-do-stf-sugerir-nome-de-ministro-e-inadequado-diz-fachin/",
+   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml"
+  ],
+  "tokens": [
+   "chama",
+   "compor",
+   "corte",
+   "fachin",
+   "inadeq",
+   "indica",
+   "indiqu",
+   "lula",
+   "minist",
+   "nome",
+   "nomes",
+   "possib",
+   "presid",
+   "stf",
+   "sugeri"
+  ],
+  "video_id": "UOrxXJ9e26I",
+  "fotos": [
+   "File:Julgamentos STF (10-04-13).webm",
+   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
+   "File:Supreme Federal Court Azul.jpg",
+   "File:Supreme Federal Court - Side.jpg"
   ]
  }
 ]
