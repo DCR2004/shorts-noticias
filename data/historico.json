@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-14T19:14:45.552619+00:00",
-  "manchete": "Encontro entre Lula e Trump é provável no G20",
-  "titulo": "Ministro diz ser muito provável encontro entre Lula e Trump no G20",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/mundo/ministro-diz-que-lula-e-trump-devem-se-encontrar-no-g20-muito-provavel",
-   "https://g1.globo.com/politica/noticia/2026/11/14/ministro-diz-que-e-muito-provavel-que-lula-e-trump-se-encontrem-durante-g20-nos-eua-em-dezembro.ghtml"
-  ],
-  "tokens": [
-   "devem",
-   "dezemb",
-   "encont",
-   "eua",
-   "g20",
-   "lula",
-   "minist",
-   "provav",
-   "trump"
-  ],
-  "video_id": "ay2_OiZ8OSw",
-  "fotos": [
-   "File:Donald Trump signs executive orders on January 30, 2025.webm",
-   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
-   "File:PDVSA negocia la venta de petróleo con los Estados Unidos (2026).webm",
-   "File:Donald Trump swearing in ceremony.jpg",
-   "File:Lago Pippin, Copper Center, Alaska, Estados Unidos, 2017-08-22, DD 115-118 PAN.jpg",
-   "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 05-07 PAN.jpg",
-   "File:Lula faz pronunciamento oficial à nação sobre taxação de produtos brasileiros.webm"
-  ]
- },
- {
   "data": "2026-11-14T19:39:25.657883+00:00",
   "manchete": "Governo planeja criar Guarda Nacional permanente",
   "titulo": "Lula confirma plano de criar Guarda Nacional permanente no Brasil",
@@ -12837,6 +12806,34 @@
   "fotos": [
    "File:Ipanema and Leblon as seen from Morro Dois Irmãos, with Lagoa and Cantagalo in the background, Rio de Janeiro, Brazil.jpg",
    "File:Bell 206L-4 LongRanger IV over Botafogo Bay, Rio de Janeiro.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T13:09:35.307122+00:00",
+  "manchete": "MDB tenta evitar perda do Ministério das Cidades",
+  "titulo": "MDB tenta evitar perda do Ministerio das Cidades para o PSD",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml"
+  ],
+  "tokens": [
+   "cidade",
+   "evitar",
+   "mdb",
+   "pasta",
+   "psd",
+   "tenta"
+  ],
+  "video_id": "91TlqxHD7ds",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
+   "File:Gilberto Kassab (38973112205).jpg",
+   "File:Em Bangladesh, ONU realiza uma das maiores operações de sua história contra o cólera.webm",
+   "File:Marta Suplicy x Gilberto Kassab.jpg",
+   "File:01.01.2023 - Posse de Jader Filho, Ministro de Estado das Cidades (52626809658).jpg",
+   "File:01.01.2023 - Posse de Jader Filho, Ministro de Estado das Cidades (52626771790).jpg"
   ]
  }
 ]
