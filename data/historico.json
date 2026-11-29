@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-15T19:11:21.848561+00:00",
-  "manchete": "Lula fala sobre parcerias após tarifaço dos EUA",
-  "titulo": "Lula diz que Brasil buscou novos parceiros comerciais apos tarifiaco dos EUA",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lula-diz-buscar-parceiros-em-vez-de-chorar-por-tarifaco/",
-   "https://www.gazetadopovo.com.br/economia/lula-brasil-buscou-novos-parceiros-tarifaco-nao-ficou-chorando/",
-   "https://g1.globo.com/politica/noticia/2026/11/15/lula-diz-que-buscou-novos-parceiros-em-vez-de-ficar-chorando-apos-tarifaco-dos-eua.ghtml"
-  ],
-  "tokens": [
-   "apos",
-   "brasil",
-   "buscar",
-   "buscou",
-   "choran",
-   "chorar",
-   "eua",
-   "ficar",
-   "ficou",
-   "lula",
-   "nao",
-   "novos",
-   "parcei",
-   "tarifa",
-   "vez"
-  ],
-  "video_id": "ZrBnay3PJi8",
-  "fotos": [
-   "File:Metro Manila MRT-3 deployment of 4 Car Trains.webm",
-   "File:Manila, Rizal Park, Philippines.jpg",
-   "File:Ph fil manila santa ana.png"
-  ]
- },
- {
   "data": "2026-11-15T19:48:41.889121+00:00",
   "manchete": "Site do Inep é alvo de ataques durante o Enem",
   "titulo": "Site do Inep sofre tentativas de ataque hacker no segundo dia do Enem",
@@ -12866,6 +12832,37 @@
    "File:Invasões na Esplanada dos Ministérios (DF).webm",
    "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG",
    "File:Brasilia National Congress Buildings.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T18:11:00.392260+00:00",
+  "manchete": "Deputados do PL expõem aliado de André do Prado",
+  "titulo": "Deputados do PL resgatam apoio de favorito à presidência da Alesp a Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml"
+  ],
+  "tokens": [
+   "alesp",
+   "andre",
+   "deputa",
+   "favori",
+   "lula",
+   "prado",
+   "presid",
+   "regist",
+   "resgat"
+  ],
+  "video_id": "cGswVsK45d4",
+  "fotos": [
+   "File:Gleisi Hoffmann - Posse do Diretório Estadual do PT-SP.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 10.jpg",
+   "File:Dr Seth Thévoz on The Life Story of David Lloyd George at the National Liberal Club.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 02.jpg",
+   "File:Logo alternativo Partido Liberal de Chile (2022 - ) 03.png",
+   "File:Logo alternativo Partido Liberal de Chile (2022 - ) 02.png"
   ]
  }
 ]
