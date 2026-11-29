@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-14T21:39:16.725132+00:00",
-  "manchete": "Lula visita as Filipinas e defende parceria",
-  "titulo": "Lula se encontra com presidente das Filipinas e trata de minerais críticos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/lula-leva-as-filipinas-discurso-sobre-democracia-e-minerais-criticos/",
-   "https://g1.globo.com/politica/noticia/2026/11/14/lula-se-encontra-com-presidente-das-filipinas-e-fala-em-integrar-minerais-criticos-do-brasil-com-industria-local-de-semicondutores.ghtml"
-  ],
-  "tokens": [
-   "brasil",
-   "critic",
-   "democr",
-   "discur",
-   "encont",
-   "fala",
-   "filipi",
-   "indust",
-   "integr",
-   "leva",
-   "local",
-   "lula",
-   "minera",
-   "presid",
-   "semico"
-  ],
-  "video_id": "g8yaKrxRVcc",
-  "fotos": [
-   "File:Matsing at Pagong - Storytelling of Jose Rizal's Fable with Philippine President Ferdinand Bongbong Marcos Jr. - 2 June 2026.webm",
-   "File:Radosław Sikorski, Ferdinand Marcos Jr.jpg",
-   "File:Metro Manila MRT-3 Four Car Configuration.webm",
-   "File:Paweł Zalewski, Radosław Sikorski, Ferdinand Marcos Jr. and Foreign Secretary Enrique Manalo.jpg",
-   "File:Manila, Intramuros, Philippines.jpg",
-   "File:Manila, Manila Bay, Philippines.jpg"
-  ]
- },
- {
   "data": "2026-11-15T17:10:08.965799+00:00",
   "manchete": "Alckmin defende ajuste fiscal",
   "titulo": "Alckmin defende ajuste fiscal e prevê votação na Câmara nesta semana",
@@ -12843,6 +12807,39 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
    "File:Thales Tkzin vs Ney Matogrosso no FORMEMUS Mostra de Videoclipes 2024.jpg",
    "File:Ney Aranha - Valdinei Ferreira dos Santos.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T15:39:41.044072+00:00",
+  "manchete": "Fachin diz que cabe ao Senado avaliar escolha do STF",
+  "titulo": "Edson Fachin afirma ser inadequado indicar nomes para vaga no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-nao-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-nao-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-nao-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.shtml"
+  ],
+  "tokens": [
+   "analis",
+   "cabe",
+   "deve",
+   "escolh",
+   "fachin",
+   "indica",
+   "lula",
+   "nao",
+   "nome",
+   "senado",
+   "stf"
+  ],
+  "video_id": "AaboWCMW6gM",
+  "fotos": [
+   "File:Discurso do presidente Lula durante os ataques de 8 de janeiro.webm",
+   "File:Luiz Inacio Lula da Silva and Juan Manuel Santos.jpg",
+   "File:STF é depredado por manifestantes.webm",
+   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
+   "File:Supreme Federal Court of Brazil.jpg",
+   "File:Supremo Tribunal Federal (1091707775).jpg"
   ]
  }
 ]
