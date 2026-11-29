@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-16T18:10:08.998324+00:00",
-  "manchete": "Tarcísio defende oposição responsável a Lula",
-  "titulo": "Tarcísio defende oposição responsável a Lula em evento do agronegócio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-eleicoes/tarcisio-defende-oposicao-responsavel-da-direita-a-lula/"
-  ],
-  "tokens": [
-   "defend",
-   "direit",
-   "lula",
-   "oposic",
-   "respon",
-   "tarcis"
-  ],
-  "video_id": "FP6eN3lT3DI",
-  "fotos": [
-   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm",
-   "File:Governador do Estado de São Paulo, Tarcísio de Freitas - Foto Oficial.jpg",
-   "File:Serra da Cantareira, Sao Paulo.jpg",
-   "File:Telephone in the Botanical Garden of Sao Paulo.jpg"
-  ]
- },
- {
   "data": "2026-11-16T18:39:44.183227+00:00",
   "manchete": "Moraes proíbe visitas a Bolsonaro",
   "titulo": "Moraes proíbe Jair Bolsonaro de receber Tereza Cristina e Rogério Marinho",
@@ -12837,6 +12813,33 @@
    "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.4.jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.3.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T22:09:37.018761+00:00",
+  "manchete": "Haddad publica vídeo de retrospectiva política",
+  "titulo": "Fernando Haddad publica retrospectiva em meio a sinalizações sobre governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/fora-do-lula-4-haddad-publica-video-com-retrospectiva-de-trajetoria/"
+  ],
+  "tokens": [
+   "4",
+   "fora",
+   "haddad",
+   "lula",
+   "public",
+   "retros",
+   "trajet"
+  ],
+  "video_id": "XSfL1sopWiQ",
+  "fotos": [
+   "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
+   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746410).jpg",
+   "File:UAB São Paulo.webm",
+   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746500).jpg",
+   "File:Museu de Zoologia da Universidade de São Paulo.jpg",
+   "File:Cidade universitária da Universidade de São Paulo (USP).jpg"
   ]
  }
 ]
