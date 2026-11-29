@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-13T21:40:36.969042+00:00",
-  "manchete": "Congresso pede que STF rejeite liminar de Dino",
-  "titulo": "Congress requests STF to reject changes by Dino on scale 6x1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/camara-e-senado-pedem-que-plenario-do-stf-rejeite-pontos-da-liminar-de-dino-sobre-escala-6x1.shtml"
-  ],
-  "tokens": [
-   "6x1",
-   "camara",
-   "dino",
-   "escala",
-   "limina",
-   "pedem",
-   "plenar",
-   "pontos",
-   "rejeit",
-   "senado",
-   "stf"
-  ],
-  "video_id": "l6aJ5XzoXXY",
-  "fotos": [
-   "File:Governador do Maranhão afirma ter confiança de que impeachment não será aprovado.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803952).jpg",
-   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53538699332).jpg"
-  ]
- },
- {
   "data": "2026-11-14T17:09:30.942052+00:00",
   "manchete": "Moraes cobra GSI sobre segurança de Bolsonaro",
   "titulo": "Moraes cobra GSI sobre seguranca de Bolsonaro",
@@ -12787,6 +12759,34 @@
    "File:Roberto Cidade (PV) (1) (51561023217).jpg",
    "File:Architecture in Manaus, Brazil. March 2024 01.jpg",
    "File:Manaus commercial port, Brazil 13.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T01:09:09.844075+00:00",
+  "manchete": "Michelle Bolsonaro define rumo da direita no Senado",
+  "titulo": "Michelle Bolsonaro pode decidir candidatura da direita ao Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/michelle-sera-decisiva-na-escolha-de-candidatura-da-direita-a-chefia-do-senado/"
+  ],
+  "tokens": [
+   "candid",
+   "chefia",
+   "decisi",
+   "direit",
+   "escolh",
+   "michel",
+   "senado",
+   "sera"
+  ],
+  "video_id": "Pnj6Ca6VymI",
+  "fotos": [
+   "File:Cerimônia no Planalto comemora o Dia Internacional da Mulher.webm",
+   "File:Michelle Bolsonaro no Senado durante Posse Presidencial.jpg",
+   "File:África Agora- Cobertura Editorial em tempo de eleições com Luísa Rogério - VOA Português.webm",
+   "File:Michelle Bolsonaro (49615327948) (cropped).jpg",
+   "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg",
+   "File:Reunião com a Ministra Tereza Cristina (50955826868).jpg"
   ]
  }
 ]
