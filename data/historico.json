@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-14T17:39:21.593234+00:00",
-  "manchete": "Planalto avalia recriar secretaria de reforma",
-  "titulo": "Governo Lula estuda recriar secretaria de reforma do Judiciario",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/planalto-estuda-recriar-secretaria-de-reforma-do-judiciario/"
-  ],
-  "tokens": [
-   "estuda",
-   "judici",
-   "planal",
-   "recria",
-   "reform",
-   "secret"
-  ],
-  "video_id": "f_syamdXqZI",
-  "fotos": [
-   "File:Ministério da Justiça inaugura centro de inteligencia.webm",
-   "File:Ministério da justiça (47946741981).jpg",
-   "File:Sede do Ministério da Justiça, Bissau, Guiné-Bissau (1).jpg"
-  ]
- },
- {
   "data": "2026-11-14T18:10:02.077070+00:00",
   "manchete": "Crise entre Universal e Republicanos",
   "titulo": "Pastores da Universal criticam aproximação do Republicanos com Lula",
@@ -12816,5 +12793,44 @@
   ],
   "video_id": "fUd9zYDpkdo",
   "fotos": []
+ },
+ {
+  "data": "2026-11-29T02:09:43.868650+00:00",
+  "manchete": "Bolsonaro avança para dieta cremosa na UTI",
+  "titulo": "Bolsonaro segue em melhora clínica na UTI sem previsão de alta",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/bolsonaro-segue-em-melhora-clinica-mas-sem-previsao-de-alta-hospitalar/",
+   "https://www.infomoney.com.br/politica/bolsonaro-segue-em-melhora-clinica-e-passou-a-dieta-cremosa-diz-boletim-medico/",
+   "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/",
+   "https://www.metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico"
+  ],
+  "tokens": [
+   "alta",
+   "avanca",
+   "boleti",
+   "bolson",
+   "clinic",
+   "cremos",
+   "dieta",
+   "hospit",
+   "mas",
+   "medico",
+   "melhor",
+   "novo",
+   "passou",
+   "previs",
+   "segue",
+   "segund"
+  ],
+  "video_id": "Oxgo-FAnjfU",
+  "fotos": [
+   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm",
+   "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg",
+   "File:Parque da Serra da Capivara terá recursos do programa Investe Turismo.webm",
+   "File:Jair Bolsonaro (cropped).jpg",
+   "File:Michelle Bolsonaro (49628166816) (cropped).jpg",
+   "File:Surgeons operate on a patient at the 363rd Tactical Hospital during the multinational joint service Exercise Bright Star '85 DF-ST-86-07989.jpg"
+  ]
  }
 ]
