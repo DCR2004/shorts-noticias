@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-14T18:10:02.077070+00:00",
-  "manchete": "Crise entre Universal e Republicanos",
-  "titulo": "Pastores da Universal criticam aproximação do Republicanos com Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/pastores-da-universal-criticam-aproximacao-de-republicanos-com-lula-e-falam-em-deixar-o-partido.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pastores-da-universal-criticam-aproximacao-de-republicanos-com-lula-e-falam-em-deixar-o-partido.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pastores-da-universal-criticam-aproximacao-de-republicanos-com-lula-e-falam-em-deixar-o-partido.shtml"
-  ],
-  "tokens": [
-   "aproxi",
-   "critic",
-   "deixar",
-   "falam",
-   "lula",
-   "partid",
-   "pastor",
-   "republ",
-   "univer"
-  ],
-  "video_id": "GbdVOsdcVIw",
-  "fotos": [
-   "File:Indígenas e quilombolas brasileiros contam sua história - Povo Gavião - parte 07.webm",
-   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017 (cropped).jpg",
-   "File:Ser republicano no Brasil República - Heloisa Starling.webm",
-   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg"
-  ]
- },
- {
   "data": "2026-11-14T18:43:29.150457+00:00",
   "manchete": "Zanin suspende investigação da PF contra deputado",
   "titulo": "Zanin suspende investigação da Polícia Federal contra deputado Yury do Paredão",
@@ -12831,6 +12802,36 @@
    "File:Jair Bolsonaro (cropped).jpg",
    "File:Michelle Bolsonaro (49628166816) (cropped).jpg",
    "File:Surgeons operate on a patient at the 363rd Tactical Hospital during the multinational joint service Exercise Bright Star '85 DF-ST-86-07989.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T02:38:49.479513+00:00",
+  "manchete": "Governo e STF discutem reforma do Judiciario",
+  "titulo": "Governo e STF discutem propostas preliminares para reforma do Judiciario",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-reforma-do-judiciario-e-stf-mira-lentidao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-reforma-do-judiciario-e-stf-mira-lentidao.shtml"
+  ],
+  "tokens": [
+   "confli",
+   "freio",
+   "govern",
+   "idade",
+   "intere",
+   "judici",
+   "lentid",
+   "minima",
+   "mira",
+   "quer",
+   "reform",
+   "stf"
+  ],
+  "video_id": "il8RepRJrR8",
+  "fotos": [
+   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
+   "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
+   "File:Supremo Tribunal Federal2.jpg"
   ]
  }
 ]
