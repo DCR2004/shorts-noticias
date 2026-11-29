@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-14T18:43:29.150457+00:00",
-  "manchete": "Zanin suspende investigação da PF contra deputado",
-  "titulo": "Zanin suspende investigação da Polícia Federal contra deputado Yury do Paredão",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/14/zanin-suspende-investigacao-contra-deputado-mas-mantem-apuracao.ghtm"
-  ],
-  "tokens": [
-   "deputa",
-   "invest",
-   "pareda",
-   "suspen",
-   "yury",
-   "zanin"
-  ],
-  "video_id": "_g1e556FOAU",
-  "fotos": [
-   "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
-   "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757212731).jpg"
-  ]
- },
- {
   "data": "2026-11-14T19:14:45.552619+00:00",
   "manchete": "Encontro entre Lula e Trump é provável no G20",
   "titulo": "Ministro diz ser muito provável encontro entre Lula e Trump no G20",
@@ -12832,6 +12808,35 @@
    "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
    "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
    "File:Supremo Tribunal Federal2.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-29T12:44:18.757047+00:00",
+  "manchete": "ABRAz reage a fala de Lula sobre FHC",
+  "titulo": "Associacao de Alzheimer reage a fala de Lula sobre FHC",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml"
+  ],
+  "tokens": [
+   "alzhei",
+   "associ",
+   "brasil",
+   "demenc",
+   "dignid",
+   "fala",
+   "fhc",
+   "lula",
+   "merece",
+   "pessoa",
+   "reage",
+   "vive",
+   "viver"
+  ],
+  "video_id": "JFr2ARgD7Lk",
+  "fotos": [
+   "File:Ipanema and Leblon as seen from Morro Dois Irmãos, with Lagoa and Cantagalo in the background, Rio de Janeiro, Brazil.jpg",
+   "File:Bell 206L-4 LongRanger IV over Botafogo Bay, Rio de Janeiro.jpg"
   ]
  }
 ]
