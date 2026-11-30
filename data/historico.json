@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-17T17:14:09.833854+00:00",
-  "manchete": "Câmara analisa regras para big techs",
-  "titulo": "Câmara analisa projeto que regulamenta big techs e amplia poderes do Cade",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/ao-vivo-camara-analisa-projeto-que-regulamenta-big-techs/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/relator-vai-alterar-projeto-que-regula-mercados-digitais-para-restringir-empresas-fiscalizadas-pelo-cade.shtml",
-   "https://www.gazetadopovo.com.br/republica/governo-lula-divulga-estimativa-bilionaria-as-vesperas-de-votacao-sobre-regulacao-de-big-techs/"
-  ],
-  "tokens": [
-   "analis",
-   "big",
-   "bilion",
-   "cade",
-   "camara",
-   "divulg",
-   "empres",
-   "estima",
-   "fiscal",
-   "govern",
-   "lula",
-   "mudar",
-   "projet",
-   "propos",
-   "regula",
-   "relato",
-   "restri",
-   "techs",
-   "vesper",
-   "votaca"
-  ],
-  "video_id": "1eJ2Awr77qA",
-  "fotos": []
- },
- {
   "data": "2026-11-17T17:41:01.617998+00:00",
   "manchete": "PF entrega relatório sobre ministros ao STF",
   "titulo": "Polícia Federal entrega relatório sobre ministros do STF e caso Banco Master",
@@ -12799,6 +12764,38 @@
    "File:CDH - Comissão de Direitos Humanos e Legislação Participativa (31111169370).jpg",
    "File:Ministério da Justiça, Manatuto, 2018 (02).jpg",
    "File:Ministério da Justiça, Liquiçá, 2018 (01).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T02:10:03.330867+00:00",
+  "manchete": "STF flexibiliza imunidade parlamentar",
+  "titulo": "STF avalia punir parlamentares e gera atrito com o Congresso",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml"
+  ],
+  "tokens": [
+   "congre",
+   "discur",
+   "ensaia",
+   "flexib",
+   "imunid",
+   "parlam",
+   "poe",
+   "protec",
+   "stf",
+   "xeque"
+  ],
+  "video_id": "NjezvAHvXIY",
+  "fotos": [
+   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
+   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
+   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
+   "File:Supremo Tribunal Federal (5944394217).jpg",
+   "File:Congresso Nacional Brasília.jpg",
+   "File:Bancada Feminina do Congresso Nacional.jpg"
   ]
  }
 ]
