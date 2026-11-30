@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-18T16:00:01.396990+00:00",
-  "manchete": "Lula e Alcolumbre discutem STF e governo",
-  "titulo": "Lula e Davi Alcolumbre se reúnem hoje para discutir Supremo e novo governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-deve-encontrar-alcolumbre-hoje-para-tratar-de-stf-e-composicao-do-governo.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-deve-encontrar-alcolumbre-hoje-para-tratar-de-stf-e-composicao-do-governo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-deve-encontrar-alcolumbre-hoje-para-tratar-de-stf-e-composicao-do-governo.shtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "compos",
-   "deve",
-   "encont",
-   "govern",
-   "lula",
-   "stf",
-   "tratar"
-  ],
-  "video_id": "2NMMvXuqt64",
-  "fotos": [
-   "File:Governo - Posse presidencial.webm"
-  ]
- },
- {
   "data": "2026-11-18T16:12:26.737555+00:00",
   "manchete": "Tarcisio de Freitas altera secretariado paulista",
   "titulo": "Tarcisio de Freitas anuncia mudanças no secretariado do governo de São Paulo",
@@ -12708,5 +12683,38 @@
    "File:Rio de Janeiro skyline and Sugarloaf Mountain at sunset, Brazil 3.jpg",
    "File:Rocinha, Rio de Janeiro Project.jpg"
   ]
+ },
+ {
+  "data": "2026-11-30T19:40:17.172181+00:00",
+  "manchete": "Movimento negro cobra ministra negra no STF",
+  "titulo": "Movimento negro cobra indicação de mulher negra para vaga no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-e-cobrado-por-indicacao-de-ministra-negra-ao-stf-em-evento-no-planalto",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-ouve-gritos-por-ministra-negra-no-stf-em-ato-sobre-igualdade-racial-no-planalto.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-ouve-gritos-por-ministra-negra-no-stf-em-ato-sobre-igualdade-racial-no-planalto.shtml",
+   "https://www.poder360.com.br/poder-governo/no-planalto-movimento-negro-cobra-indicacao-de-mulher-negra-ao-stf/"
+  ],
+  "tokens": [
+   "ato",
+   "cobra",
+   "cobrad",
+   "evento",
+   "gritos",
+   "iguald",
+   "indica",
+   "lula",
+   "minist",
+   "movime",
+   "mulher",
+   "negra",
+   "negro",
+   "ouve",
+   "planal",
+   "racial",
+   "stf"
+  ],
+  "video_id": "XzBYqc4BNJk",
+  "fotos": []
  }
 ]
