@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-18T13:09:51.006113+00:00",
-  "manchete": "Lula defende ajuste fiscal em video",
-  "titulo": "Lula prepara video para defender ajuste fiscal apos criticas de aliados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lula-deve-gravar-video-em-defesa-do-ajuste-fiscal-depois-de-criticas-de-aliados/",
-   "https://www.poder360.com.br/poder-congresso/camara-deve-votar-ajuste-fiscal-de-lula-so-na-proxima-3a-feira/",
-   "https://www.cnnbrasil.com.br/politica/o-grande-debate-lula-conseguira-convencer-aliados-sobre-ajuste-fiscal/"
-  ],
-  "tokens": [
-   "ajuste",
-   "aliado",
-   "camara",
-   "conseg",
-   "conven",
-   "critic",
-   "debate",
-   "defesa",
-   "depois",
-   "deve",
-   "feira",
-   "fiscal",
-   "grande",
-   "gravar",
-   "lula",
-   "proxim",
-   "votar"
-  ],
-  "video_id": "Wr7pkswVgAU",
-  "fotos": [
-   "File:-AoVivo- Medidas de Fomento à Produção e ao Uso Sustentável do Biometano.webm",
-   "File:Palacio da Alvorada Restoration.JPG",
-   "File:Palácio da Alvorada (5).jpg"
-  ]
- },
- {
   "data": "2026-11-18T13:39:53.714306+00:00",
   "manchete": "Tarcísio cria nova pasta para supersecretária",
   "titulo": "Tarcísio cria nova pasta e amplia poderes de secretária em São Paulo",
@@ -12704,6 +12668,37 @@
    "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm",
    "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53857881807).jpg",
    "File:Governo - Discurso no Parlatório.webm"
+  ]
+ },
+ {
+  "data": "2026-11-30T17:09:57.721743+00:00",
+  "manchete": "Lei obriga bares a exibir cartazes anti-engasgo",
+  "titulo": "Lula sanciona lei que obriga restaurantes a exibirem cartazes contra engasgos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-que-obriga-restaurantes-a-exibir-cartazes-contra-engasgos/",
+   "https://www.gazetadopovo.com.br/republica/lula-sanciona-lei-contra-engasgos-que-gerou-disputa-de-autoria-no-congresso/"
+  ],
+  "tokens": [
+   "autori",
+   "cartaz",
+   "congre",
+   "disput",
+   "engasg",
+   "exibir",
+   "gerou",
+   "lei",
+   "lula",
+   "obriga",
+   "restau",
+   "sancio"
+  ],
+  "video_id": "aKLbkMOjlqQ",
+  "fotos": [
+   "File:National Congress of Brazil, Brasilia.jpg",
+   "File:National Congress of Brazil.jpg",
+   "File:Palácio do Planalto reflexcao em Rosa.jpg",
+   "File:Palácio do Planalto (14091328829).jpg"
   ]
  }
 ]
