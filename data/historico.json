@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-18T14:39:53.209072+00:00",
-  "manchete": "Justiça suspende compra de iPhones pelo Senado",
-  "titulo": "Justiça suspende compra de iPhones pelo Senado Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/justica-atende-nikolas-e-suspende-pregao-para-iphones-do-senado/"
-  ],
-  "tokens": [
-   "atende",
-   "iphone",
-   "justic",
-   "nikola",
-   "pregao",
-   "senado",
-   "suspen"
-  ],
-  "video_id": "86NVcKrH_RQ",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 162.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 145.jpg",
-   "File:10.07.2024 - Nikolas Ferreira.jpg",
-   "File:14.07.2026 - Nikolas Ferreira.jpg"
-  ]
- },
- {
   "data": "2026-11-18T15:10:28.936021+00:00",
   "manchete": "Senado aprova pena maior para motorista alcoolizado",
   "titulo": "CCJ do Senado aprova pena maior para motorista alcoolizado",
@@ -12706,6 +12681,36 @@
    "File:Sóstenes Cavalcante (cropped).jpg",
    "File:Sóstenes Cavalcante.jpg",
    "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T18:40:15.493215+00:00",
+  "manchete": "STF mantém passaportes de Flávio Bolsonaro suspensos",
+  "titulo": "STF mantém passaportes de Flavio Bolsonaro suspensos",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/dino-passaporte-flavio.ghtm",
+   "https://www.metropoles.com/colunas/manoela-alcantara/julgamento-flavio-bolsonaro-stf-passaportes"
+  ],
+  "tokens": [
+   "cancel",
+   "dino",
+   "flavio",
+   "manter",
+   "moraes",
+   "passap",
+   "segue",
+   "suspen",
+   "vota"
+  ],
+  "video_id": "AvoV5R3ZK0E",
+  "fotos": [
+   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
+   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
+   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
+   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
+   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
+   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
   ]
  }
 ]
