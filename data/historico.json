@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-11-16T21:13:19.643664+00:00",
-  "manchete": "Dólar fecha a R$ 5,77, maior valor desde abril de 2025",
-  "titulo": "Dólar dispara para R$ 5,77 com incertezas sobre ajuste fiscal e mercado",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/dolar-atinge-maior-valor-desde-abril-de-2025-com-incerteza-sobre-ajuste-fiscal-de-lula/",
-   "https://www.metropoles.com/brasil/dolar-dispara-e-fecha-a-r-577-maior-valor-desde-abril-de-2025",
-   "https://www.poder360.com.br/poder-economia/dolar-dispara-e-fecha-a-r-577-maior-valor-desde-abril-de-2025/",
-   "https://www.infomoney.com.br/mercados/dolar-hoje-avanca-com-dados-domesticos-e-politica-fiscal-em-foco/"
-  ],
-  "tokens": [
-   "2",
-   "2025",
-   "5",
-   "77",
-   "abril",
-   "ajuste",
-   "atinge",
-   "desde",
-   "dispar",
-   "dolar",
-   "fecha",
-   "fiscal",
-   "incert",
-   "lula",
-   "maior",
-   "risco",
-   "sobe",
-   "valor"
-  ],
-  "video_id": "9VJPhk5F8lg",
-  "fotos": [
-   "File:Ministro da Educação apresenta programa prioritários da pasta.webm",
-   "File:Ministro-Aloizio-Mercadante-coletiva-Foto-Lula-Marques-agencia PT-14 (25790623566).jpg",
-   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm",
-   "File:Ministro-Aloizio-Mercadante-coletiva-Foto-Lula-Marques-agencia PT-4 (25721686911).jpg",
-   "File:06.02.2023 - Cerimônia de posse do Presidente do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), Aloizio Mercadante (52673452566).jpg",
-   "File:06.02.2023 - Cerimônia de posse do Presidente do Banco Nacional de Desenvolvimento Econômico e Social (BNDES), Aloizio Mercadante (52673888320).jpg"
-  ]
- },
- {
   "data": "2026-11-16T21:40:07.570436+00:00",
   "manchete": "TRE do Ceara mantem maioria contra Ciro Gomes",
   "titulo": "TRE do Ceara mantem maioria para condenar Ciro Gomes",
@@ -12804,6 +12763,43 @@
    "File:Edifício sede do Banco Central do Brasil (16011634694).jpg",
    "File:Catedral da Sé, São Paulo, Brasil.jpg",
    "File:Teatro Municipal de São Paulo 8.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T01:09:25.529767+00:00",
+  "manchete": "Morre Eunício Oliveira, ex-presidente do Senado",
+  "titulo": "Morre aos 74 anos o deputado federal e ex-presidente do Senado Eunício Oliveira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos.ghtm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
+   "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml",
+   "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/",
+   "https://www.poder360.com.br/poder-congresso/eunicio-oliveira-morre-aos-74-anos/",
+   "https://www.metropoles.com/brasil/morre-o-deputado-federal-eunicio-oliveira-aos-74-anos"
+  ],
+  "tokens": [
+   "74",
+   "deputa",
+   "eunici",
+   "federa",
+   "lula",
+   "minist",
+   "morre",
+   "olivei",
+   "presid",
+   "senado"
+  ],
+  "video_id": "dFcBvjN5ock",
+  "fotos": [
+   "File:Porta-voz emite cumprimentos de Temer ao novo presidente do Senado, Eunício Oliveira.webm",
+   "File:Eunício Oliveira e Rodrigo Maia.jpg",
+   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
+   "File:Eunício Oliveira e Aloysio Nunes.jpg",
+   "File:Davi Alcolumbre e Paulo Guedes.jpg",
+   "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg"
   ]
  }
 ]
