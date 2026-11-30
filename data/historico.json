@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-18T15:10:28.936021+00:00",
-  "manchete": "Senado aprova pena maior para motorista alcoolizado",
-  "titulo": "CCJ do Senado aprova pena maior para motorista alcoolizado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/ccj-do-senado-aprova-pena-maior-para-quem-causar-acidente-alcoolizado",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/ccj-do-senado-eleva-pena-para-motorista-que-mata-sob-alcool-ou-drogas",
-   "https://g1.globo.com/politica/noticia/2026/11/18/ccj-do-senado-aprova-aumento-de-penas-para-motoristas-que-provocam-acidentes-graves-sob-efeito-de-alcool-ou-drogas.ghtml"
-  ],
-  "tokens": [
-   "aciden",
-   "alcool",
-   "aprova",
-   "aument",
-   "causar",
-   "ccj",
-   "drogas",
-   "efeito",
-   "eleva",
-   "graves",
-   "maior",
-   "mata",
-   "motori",
-   "pena",
-   "penas",
-   "provoc",
-   "senado"
-  ],
-  "video_id": "r5l8c48p8y0",
-  "fotos": [
-   "File:Médica detalha causas do alto número de cesarianas no Brasil.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 045.jpg",
-   "File:Anvisa autoriza Fiocruz a produzir o IFA.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 063.jpg",
-   "File:Reunião com o Senador Zequinha Marinho (50860164398).jpg",
-   "File:Reunião com o Senador Zequinha Marinho (50860879516).jpg"
-  ]
- },
- {
   "data": "2026-11-18T16:00:01.396990+00:00",
   "manchete": "Lula e Alcolumbre discutem STF e governo",
   "titulo": "Lula e Davi Alcolumbre se reúnem hoje para discutir Supremo e novo governo",
@@ -12711,6 +12672,41 @@
    "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
    "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
    "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T19:09:43.528552+00:00",
+  "manchete": "Deputada firma acordo de R$ 100 mil por assédio",
+  "titulo": "Deputada do RJ firma acordo de 100 mil reais com MPT por assédio eleitoral",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/30/deputada-que-incentivou-demissao-de-eleitores-do-lula-firma-acordo-de-r-100-mil-com-o-mpt.htm",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/deputada-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral"
+  ],
+  "tokens": [
+   "100",
+   "acao",
+   "acordo",
+   "assedi",
+   "demiss",
+   "deputa",
+   "eleito",
+   "encerr",
+   "firma",
+   "incent",
+   "lula",
+   "mil",
+   "mpt",
+   "pagara"
+  ],
+  "video_id": "Zar7NnGqkZk",
+  "fotos": [
+   "File:ONU lembra Dia da Visibilidade Trans e Travesti com debate sobre saúde, trabalho e direitos.webm",
+   "File:Ministério Público do Trabalho em Juazeiro do Norte.jpg",
+   "File:Rio de Janeiro na década de 60 - Sol no Labirinto.webm",
+   "File:IBPA 10167 - SMED é parceira do Ministério Público do Trabalho em Programa - 2017-09-26 - Bibiana Brum-Divulgação PMPA.jpg",
+   "File:Rio de Janeiro skyline and Sugarloaf Mountain at sunset, Brazil 3.jpg",
+   "File:Rocinha, Rio de Janeiro Project.jpg"
   ]
  }
 ]
