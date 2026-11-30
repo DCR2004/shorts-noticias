@@ -1,69 +1,5 @@
 [
  {
-  "data": "2026-11-18T11:14:54.382559+00:00",
-  "manchete": "Governo aposta em Alcolumbre para ajuste fiscal",
-  "titulo": "Governo aposta em Alcolumbre para votar ajuste fiscal no Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/governo-aposta-em-articulacao-de-alcolumbre-para-concluir-votacao-de-ajuste-fiscal/",
-   "https://revistaoeste.com/politica/alcolumbre-diz-que-senado-tem-votos-para-o-ajuste-fiscal/",
-   "https://revistaoeste.com/economia/um-insuficiente-ajuste-fiscal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/11/podcast-o-racha-na-esquerda-pelo-ajuste-fiscal-e-a-bancada-que-se-propoe-radical.shtml",
-   "https://www.cnnbrasil.com.br/politica/podemos-esperar-novo-parecer-do-ajuste-fiscal-com-acordos-diz-especialista/",
-   "https://www.cnnbrasil.com.br/politica/apos-falta-de-acordo-senado-tenta-concluir-hoje-votacao-do-ajuste-fiscal/",
-   "https://www.bbc.com/portuguese/articles/cklyw32d9n7vo?at_medium=RSS&at_campaign=rss",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/senado-adia-votacao-de-destaques-do-projeto-de-ajuste-fiscal"
-  ],
-  "tokens": [
-   "acordo",
-   "adia",
-   "ajuste",
-   "alcolu",
-   "apos",
-   "aposta",
-   "articu",
-   "bancad",
-   "cobra",
-   "conclu",
-   "desagr",
-   "destaq",
-   "divide",
-   "econom",
-   "entend",
-   "especi",
-   "espera",
-   "esquer",
-   "falta",
-   "fiscal",
-   "gente",
-   "govern",
-   "insufi",
-   "lula",
-   "mercad",
-   "muita",
-   "novo",
-   "parece",
-   "podcas",
-   "podemo",
-   "projet",
-   "propoe",
-   "racha",
-   "radica",
-   "senado",
-   "tenta",
-   "votaca",
-   "votos"
-  ],
-  "video_id": "N-kNS3FuF_U",
-  "fotos": [
-   "File:Bicentenário da Independência- Randolfe defende democracia e diz que país tem \"sede de futuro\".webm",
-   "File:Eduardo Braga (2) (8185771426).jpg",
-   "File:Eduardo Braga (1) (8185731537).jpg",
-   "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
-   "File:Randolfe Rodrigues Ideli Salvatti e artistas.JPG"
-  ]
- },
- {
   "data": "2026-11-18T11:41:01.322012+00:00",
   "manchete": "Nikolas ameaça deixar o PL",
   "titulo": "Nikolas Ferreira ameaça deixar o PL se partido apoiar Hugo Motta",
@@ -12716,6 +12652,33 @@
    "File:Pronunciamento de derrota do presidente Jair Bolsonaro.webm",
    "File:Homologação do tombamento de obras do Niemeyer (34321040524).jpg",
    "File:Brasilia 58 Anos.webm"
+  ]
+ },
+ {
+  "data": "2026-11-30T15:09:54.013536+00:00",
+  "manchete": "Lula planeja retorno de Gleisi Hoffmann",
+  "titulo": "Lula planeja retorno de Gleisi Hoffmann ao governo no próximo ano",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/"
+  ],
+  "tokens": [
+   "chamar",
+   "deve",
+   "gleisi",
+   "govern",
+   "hoffma",
+   "lula",
+   "volta"
+  ],
+  "video_id": "kqTFJtiCIHc",
+  "fotos": [
+   "File:Gleisi Hoffmann - Ato em defesa da Democracia.webm",
+   "File:Dilma Rousseff, Michel Temer, Gleisi Hoffmann e Aldo Rebelo 2011.jpg",
+   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
+   "File:Presidente-interino-André-Fufuca-Rodrigo-Maia-Gleisi-Hoffmann-Foto -Lula-Marques-agência-PT-4.jpg",
+   "File:Palacio do Planalto.jpeg",
+   "File:Palacio do Planalto - Brasilia.jpg"
   ]
  }
 ]
