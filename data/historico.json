@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-18T09:40:03.367719+00:00",
-  "manchete": "Ministro da Justiça vai ao Senado nesta quarta",
-  "titulo": "Ministro da Justiça vai ao Senado explicar troca de delegados da PF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/master-ministro-da-justica-vai-ao-senado-explicar-troca-de-delegados-na-pf/",
-   "https://g1.globo.com/politica/noticia/2026/11/18/senado-deve-ouvir-nesta-quarta-ministro-da-justica-sobre-troca-de-delegados-diretor-da-pf-nao-confirma-presenca.ghtml"
-  ],
-  "tokens": [
-   "confir",
-   "delega",
-   "deve",
-   "direto",
-   "explic",
-   "justic",
-   "master",
-   "minist",
-   "nao",
-   "ouvir",
-   "presen",
-   "quarta",
-   "senado",
-   "troca"
-  ],
-  "video_id": "S63xCVTq4is",
-  "fotos": [
-   "File:Polícia Federal envia equipe para conflito agrário no Maranhão.webm",
-   "File:Wellington César Lima e Silva.jpg",
-   "File:Wellington César Lima e Silva (3x4).jpg"
-  ]
- },
- {
   "data": "2026-11-18T10:11:09.553654+00:00",
   "manchete": "PF entrega a Fachin relatórios sobre ministros",
   "titulo": "PF entrega a Fachin relatórios sobre ministros no caso Banco Master",
@@ -12726,6 +12694,53 @@
    "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
    "File:President of Brazil Jair Bolsonaro - Duma.jpg",
    "File:Jair Bolsonaro paz e amor.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T13:41:14.974571+00:00",
+  "manchete": "Morre Eunício Oliveira aos 74 anos",
+  "titulo": "Morre o deputado e ex-presidente do Senado Eunício Oliveira aos 74 anos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/lula-lamenta-morte-de-eunicio-oliveira/",
+   "https://www.metropoles.com/brasil/lula-lamenta-morte-de-deputado-federal-eunicio-oliveira",
+   "https://g1.globo.com/politica/noticia/2026/11/30/lula-lamenta-morte-do-ex-ministro-e-deputado-eunicio-oliveira.ghtml",
+   "https://www.cnnbrasil.com.br/politica/lula-lamenta-morte-de-eunicio-oliveira-e-destaca-atuacao-conjunta-pelo-pais/",
+   "https://www.cnnbrasil.com.br/politica/congresso-decreta-luto-de-tres-dias-e-autoridades-lamentam-morte-de-eunicio/",
+   "https://www.cartacapital.com.br/politica/articulador-muito-respeitado-lideres-politicos-lamentam-a-morte-de-eunicio-oliveira/"
+  ],
+  "tokens": [
+   "articu",
+   "atuaca",
+   "autori",
+   "congre",
+   "conjun",
+   "decret",
+   "deputa",
+   "destac",
+   "eunici",
+   "lament",
+   "lidere",
+   "lula",
+   "luto",
+   "minist",
+   "morte",
+   "olivei",
+   "pais",
+   "papel",
+   "politi",
+   "releva",
+   "respei",
+   "tres"
+  ],
+  "video_id": "ETuLDew_utE",
+  "fotos": [
+   "File:Veja o perfil de Eunício Oliveira, candidato à Presidência do Senado.webm",
+   "File:Eunício Oliveira e José Serra.jpg",
+   "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm",
+   "File:Eunício Oliveira, Michel Temer e Eduardo Cunha.jpg",
+   "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
+   "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
   ]
  }
 ]
