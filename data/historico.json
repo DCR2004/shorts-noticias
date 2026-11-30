@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-16T20:41:03.066241+00:00",
-  "manchete": "Disputas no Congresso Nacional",
-  "titulo": "Eleicoes no Congresso terao disputa para comandar Camara e Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/11/apoio-de-lula-nao-garante-reeleicao-de-motta-e-alcolumbre.shtml",
-   "https://www.gazetadopovo.com.br/sem-rodeios/bolsonaristas-tentam-barrar-apoio-a-motta-e-alcolumbre/"
-  ],
-  "tokens": [
-   "alcolu",
-   "apoio",
-   "barrar",
-   "bolson",
-   "garant",
-   "lula",
-   "motta",
-   "nao",
-   "reelei",
-   "tentam"
-  ],
-  "video_id": "CwmCufO14XA",
-  "fotos": [
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
-   "File:Luiz Inácio Lula da Silva speaking.jpg"
-  ]
- },
- {
   "data": "2026-11-16T21:13:19.643664+00:00",
   "manchete": "Dólar fecha a R$ 5,77, maior valor desde abril de 2025",
   "titulo": "Dólar dispara para R$ 5,77 com incertezas sobre ajuste fiscal e mercado",
@@ -12799,6 +12771,39 @@
    "File:Planalto panorama.jpg",
    "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
    "File:Palácio do Planalto (8721928846).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T00:40:48.171338+00:00",
+  "manchete": "Trabuco diz que juro alto é central no Custo Brasil",
+  "titulo": "Trabuco aponta juro alto como central para reduzir o Custo Brasil",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.infomoney.com.br/economia/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil/",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reduzir-custo-brasil-exige-paciencia-dialogo-e-perseveranca-diz-trabuco/"
+  ],
+  "tokens": [
+   "alto",
+   "brasil",
+   "centra",
+   "custo",
+   "dialog",
+   "enfren",
+   "exige",
+   "juro",
+   "pacien",
+   "persev",
+   "reduzi",
+   "trabuc"
+  ],
+  "video_id": "goN7B0w5qE4",
+  "fotos": [
+   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
+   "File:Banco Central do Brasil 1966.jpg",
+   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm",
+   "File:Edifício sede do Banco Central do Brasil (16011634694).jpg",
+   "File:Catedral da Sé, São Paulo, Brasil.jpg",
+   "File:Teatro Municipal de São Paulo 8.jpg"
   ]
  }
 ]
