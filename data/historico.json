@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-18T11:41:01.322012+00:00",
-  "manchete": "Nikolas ameaça deixar o PL",
-  "titulo": "Nikolas Ferreira ameaça deixar o PL se partido apoiar Hugo Motta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/nikolas-ameaca-deixar-pl-se-partido-apoiar-hugo-motta/"
-  ],
-  "tokens": [
-   "ameaca",
-   "apoiar",
-   "deixar",
-   "hugo",
-   "motta",
-   "nikola",
-   "partid"
-  ],
-  "video_id": "cUt20p-khMk",
-  "fotos": [
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm",
-   "File:20250404 crowd waiting for Nikolas Ferreira in Fórum da Liberdade in 2025.jpg",
-   "File:21.05.2025 - Nikolas Ferreira.jpg",
-   "File:Roberto Freire e Sóstenes Cavalcante.jpg",
-   "File:Logo cian Partido Liberal de Chile.png"
-  ]
- },
- {
   "data": "2026-11-18T12:11:49.496155+00:00",
   "manchete": "Câmara aprova crédito para combustíveis",
   "titulo": "Câmara aprova crédito de seis bilhões e meio para combustíveis",
@@ -12679,6 +12653,47 @@
    "File:Presidente-interino-André-Fufuca-Rodrigo-Maia-Gleisi-Hoffmann-Foto -Lula-Marques-agência-PT-4.jpg",
    "File:Palacio do Planalto.jpeg",
    "File:Palacio do Planalto - Brasilia.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T15:41:15.895541+00:00",
+  "manchete": "STF determina reforço contra queimadas no PA e MA",
+  "titulo": "STF manda governo reforçar combate a queimadas no Pará e Maranhão",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/dino-decisao-queimadas-para-e-maranha.ghtm",
+   "https://www.poder360.com.br/poder-justica/dino-manda-governo-reforcar-combate-a-queimadas-no-para-e-maranhao/",
+   "https://g1.globo.com/meio-ambiente/noticia/2026/11/30/stf-determina-reforco-no-combate-a-queimadas-no-para-e-no-maranhao-e-cobra-medidas-de-governos-estaduais.ghtml",
+   "https://revistaoeste.com/politica/flavio-dino-manda-governo-lula-mobilizar-militares-para-combater-queimadas/",
+   "https://www.cnnbrasil.com.br/politica/dino-da-5-dias-para-uniao-reforcar-combate-a-queimadas-no-para-e-maranhao/"
+  ],
+  "tokens": [
+   "5",
+   "atuaca",
+   "cobra",
+   "combat",
+   "determ",
+   "dino",
+   "estadu",
+   "forca",
+   "govern",
+   "lula",
+   "manda",
+   "maranh",
+   "medida",
+   "milita",
+   "mobili",
+   "nacion",
+   "queima",
+   "reforc",
+   "stf",
+   "uniao"
+  ],
+  "video_id": "vC9Oo1ZT3UI",
+  "fotos": [
+   "File:Lançamento do Wikiconcurso Wiki Loves Maranhão.webm",
+   "File:Bandeira de Santana do Maranhão 3000x2000.png",
+   "File:Brasão de Santana do Maranhão, MA.png"
   ]
  }
 ]
