@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-18T19:40:55.088060+00:00",
-  "manchete": "Senado analisa mudanças no plano Moretti",
-  "titulo": "Senado retoma votação do plano Moretti para ajuste nas contas públicas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/senado-retoma-analise-de-possiveis-mudancas-no-plano-moretti-de-ajuste-nas-contas.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "analis",
-   "contas",
-   "morett",
-   "mudanc",
-   "plano",
-   "possiv",
-   "retoma",
-   "senado"
-  ],
-  "video_id": "aCwNL_dDoDw",
-  "fotos": [
-   "File:Veja como é feita a Bandeira do Brasil no carpete do Senado.webm"
-  ]
- },
- {
   "data": "2026-11-18T20:12:53.055296+00:00",
   "manchete": "PSD cobra plano fiscal de Lula",
   "titulo": "Eduardo Leite cobra plano fiscal de Lula para apoio do PSD",
@@ -12726,6 +12702,45 @@
   "fotos": [
    "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg",
    "File:Exposição do plano piloto de Brasília (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T23:39:35.891993+00:00",
+  "manchete": "MP Eleitoral pede rejeição de contas de Michelle",
+  "titulo": "MP Eleitoral pede rejeição de contas de campanha de Michelle Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/mp-eleitoral-pede-rejeicao-de-contas-de-michelle-bolsonaro-defesa-aponta-valor-irrisorio/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-publico-eleitoral-defende-rejeicao-de-contas-de-michelle-bolsonaro-ao-senado.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-publico-eleitoral-defende-rejeicao-de-contas-de-michelle-bolsonaro-ao-senado.shtml",
+   "https://www.cartacapital.com.br/justica/mp-eleitoral-pede-rejeicao-das-contas-de-michelle-bolsonaro/",
+   "https://g1.globo.com/politica/noticia/2026/11/30/mp-eleitoral-pede-rejeicao-das-contas-de-michelle-bolsonaro-por-irregularidades.ghtml"
+  ],
+  "tokens": [
+   "aponta",
+   "bolson",
+   "chapa",
+   "contas",
+   "defend",
+   "defesa",
+   "eleito",
+   "irriso",
+   "michel",
+   "minist",
+   "pede",
+   "procur",
+   "public",
+   "rejeic",
+   "senado",
+   "valor"
+  ],
+  "video_id": "gwUn0RgHswY",
+  "fotos": [
+   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
+   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
+   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
+   "File:Tribunal Superior Eleitoral.png",
+   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
   ]
  }
 ]
