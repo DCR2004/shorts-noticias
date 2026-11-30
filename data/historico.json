@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-18T10:11:09.553654+00:00",
-  "manchete": "PF entrega a Fachin relatórios sobre ministros",
-  "titulo": "PF entrega a Fachin relatórios sobre ministros no caso Banco Master",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/andrei-se-reune-com-fachin-e-deve-entregar-relatorio-sobre-ministros/",
-   "https://www.cnnbrasil.com.br/politica/pf-entrega-hoje-a-fachin-novo-relatorio-sobre-ministros-do-stf/",
-   "https://g1.globo.com/politica/noticia/2026/11/18/fachin-recebe-nesta-quarta-relatorio-da-pf-sobre-ministros-no-caso-master-e-deve-avaliar-modelo-para-definir-proximos-passos.ghtml",
-   "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/pf-relatorios-vorcaro-ministros-stf/"
-  ],
-  "tokens": [
-   "andrei",
-   "avalia",
-   "caso",
-   "defini",
-   "deve",
-   "entreg",
-   "fachin",
-   "inclui",
-   "master",
-   "minist",
-   "modelo",
-   "novo",
-   "novos",
-   "passos",
-   "proxim",
-   "quarta",
-   "recebe",
-   "relato",
-   "reune",
-   "stf",
-   "vorcar"
-  ],
-  "video_id": "6TJIVGcWXN4",
-  "fotos": [
-   "File:Justiça e Polícia Federal reafirmam compromisso com a modernização e capacitação de profissionais.webm"
-  ]
- },
- {
   "data": "2026-11-18T10:41:28.633410+00:00",
   "manchete": "STF pode julgar Lei da Dosimetria em breve",
   "titulo": "STF pode julgar Lei da Dosimetria ainda este ano",
@@ -12741,6 +12702,34 @@
    "File:Eunício Oliveira, Michel Temer e Eduardo Cunha.jpg",
    "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
    "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T14:10:19.682779+00:00",
+  "manchete": "PSD deve comandar Ministério das Cidades",
+  "titulo": "PSD de Gilberto Kassab deve comandar o Ministério das Cidades no governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/matheus-leitao/de-rival-a-aliado-psd-de-kassab-deve-comandar-cidades-no-lula-4"
+  ],
+  "tokens": [
+   "4",
+   "aliado",
+   "cidade",
+   "comand",
+   "deve",
+   "kassab",
+   "lula",
+   "psd",
+   "rival"
+  ],
+  "video_id": "FlWxNvVAPtU",
+  "fotos": [
+   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
+   "File:Marco Maia Gilberto Kassab.jpg",
+   "File:Kassab fala à imprensa após encontro com a presidenta Dilma Rousseff (2012).jpg",
+   "File:Eduardo Paes e Michel Temer visitam Parque Olimpico.jpg",
+   "File:Eduardo Paes - terceiro mandato como prefeito.jpg"
   ]
  }
 ]
