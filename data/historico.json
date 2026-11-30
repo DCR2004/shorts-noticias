@@ -1,59 +1,5 @@
 [
  {
-  "data": "2026-11-18T19:09:47.402568+00:00",
-  "manchete": "Avanço no ajuste fiscal e propostas do PT",
-  "titulo": "Governo avança em ajuste fiscal e PT apresenta propostas alternativas",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/durigan-demonstra-otimismo-com-avanco-de-pacote-fiscal-no-congresso/",
-   "https://www.cartacapital.com.br/economia/moralismo-fiscal/",
-   "https://www.gazetadopovo.com.br/republica/pt-apresenta-alternativa-ao-ajuste-fiscal-com-mais-impostos-e-mudanca-na-autonomia-do-bc/",
-   "https://www.gazetadopovo.com.br/republica/lindbergh-e-moretti-posam-juntos-para-foto-apos-atritos-por-ajuste-fiscal/",
-   "https://www.gazetadopovo.com.br/republica/janones-reage-a-criticas-em-meio-a-racha-no-pt-por-ajuste-fiscal/",
-   "https://www.gazetadopovo.com.br/economia/lula-ajuste-fiscal-tributaco-aumento-impostos/"
-  ],
-  "tokens": [
-   "ajuste",
-   "altern",
-   "apos",
-   "aprese",
-   "atrito",
-   "autono",
-   "avanco",
-   "congre",
-   "critic",
-   "demons",
-   "duriga",
-   "empenh",
-   "fiscal",
-   "flavio",
-   "foto",
-   "impost",
-   "janone",
-   "juntos",
-   "lindbe",
-   "lula",
-   "meio",
-   "modelo",
-   "morali",
-   "morett",
-   "mudanc",
-   "otimis",
-   "pacote",
-   "posam",
-   "racha",
-   "reage",
-   "tesour",
-   "tribut"
-  ],
-  "video_id": "6Mkwqvwl_0I",
-  "fotos": [
-   "File:Em nota, Ministério da Fazenda nega confisco da poupança.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg"
-  ]
- },
- {
   "data": "2026-11-18T19:40:55.088060+00:00",
   "manchete": "Senado analisa mudanças no plano Moretti",
   "titulo": "Senado retoma votação do plano Moretti para ajuste nas contas públicas",
@@ -12751,6 +12697,35 @@
    "File:Arquivo S - há 40 anos, ditadura fechava o Congresso.webm",
    "File:National Congress of Brazil in Brasília.jpg",
    "File:Construção do Congresso Nacional 1959-1.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T23:09:12.889641+00:00",
+  "manchete": "Lula fala em mudar patamar do país em novo mandato",
+  "titulo": "Lula diz querer mudar patamar do Brasil em proximo mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-diz-querer-mudar-o-patamar-do-pais-no-proximo-mandato/",
+   "https://g1.globo.com/politica/noticia/2026/11/30/quarto-mandato-lula-fala-em-mudar-patamar-e-em-tratar-mais-da-agenda-economica.ghtml"
+  ],
+  "tokens": [
+   "agenda",
+   "econom",
+   "fala",
+   "lula",
+   "mandat",
+   "mudar",
+   "pais",
+   "patama",
+   "proxim",
+   "quarto",
+   "querer",
+   "tratar"
+  ],
+  "video_id": "H-sORAd5inc",
+  "fotos": [
+   "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg",
+   "File:Exposição do plano piloto de Brasília (1).jpg"
   ]
  }
 ]
