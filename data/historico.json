@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-18T12:11:49.496155+00:00",
-  "manchete": "Câmara aprova crédito para combustíveis",
-  "titulo": "Câmara aprova crédito de seis bilhões e meio para combustíveis",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-credito-de-r-66-bi-para-pagar-subvencao-aos-combustiveis/",
-   "https://www.gazetadopovo.com.br/economia/camara-aprova-mais-r-65-bilhoes-para-exportadores-e-subsidios-a-combustiveis/"
-  ],
-  "tokens": [
-   "5",
-   "6",
-   "aprova",
-   "bilhoe",
-   "camara",
-   "combus",
-   "credit",
-   "export",
-   "pagar",
-   "subsid",
-   "subven"
-  ],
-  "video_id": "9DroQqyLyJ0",
-  "fotos": [
-   "File:ANP fecha locais clandestinos de venda de botijões de gás.webm",
-   "File:Anpfiscal.jpg"
-  ]
- },
- {
   "data": "2026-11-18T12:39:59.660154+00:00",
   "manchete": "Partido Novo lança Paulo Martins para a Câmara",
   "titulo": "Partido Novo lança Paulo Martins para a presidência da Câmara",
@@ -12694,6 +12666,34 @@
    "File:Lançamento do Wikiconcurso Wiki Loves Maranhão.webm",
    "File:Bandeira de Santana do Maranhão 3000x2000.png",
    "File:Brasão de Santana do Maranhão, MA.png"
+  ]
+ },
+ {
+  "data": "2026-11-30T16:09:48.461639+00:00",
+  "manchete": "Planalto mapeia ala governista no PL",
+  "titulo": "Planalto mapeia parlamentares do PL que podem votar com o governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/planalto-mapeia-ala-governista-no-pl-com-22-deputados-e-3-senadores/"
+  ],
+  "tokens": [
+   "22",
+   "3",
+   "ala",
+   "deputa",
+   "govern",
+   "mapeia",
+   "planal",
+   "senado"
+  ],
+  "video_id": "V-t7PYP6RSI",
+  "fotos": [
+   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III (Speech) - 1 October 2012.webm",
+   "File:Palácio do Planalto - 2 (8726935114).jpg",
+   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
+   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg",
+   "File:Logo nuevo Partido Liberal de Chile.png",
+   "File:María Luisa Candia Torrents Hija de Daniel Candia, fundador del Partido Liberal (1887) y Mercedes Torrents.jpg"
   ]
  }
 ]
