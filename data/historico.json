@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-17T21:09:32.817298+00:00",
-  "manchete": "Votação do PL das big techs é adiada na Câmara",
-  "titulo": "Câmara adia votação de projeto que regulamenta atuação das big techs",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/camara-adia-votacao-do-pl-das-big-techs-por-falta-de-consenso/",
-   "https://www.gazetadopovo.com.br/republica/sem-consenso-votacao-do-pl-das-big-techs-e-adiada-na-camara/",
-   "https://g1.globo.com/politica/noticia/2026/11/17/em-meio-a-duvidas-dos-partidos-camara-dos-deputados-adia-projeto-que-regulamenta-big-techs.ghtml"
-  ],
-  "tokens": [
-   "adia",
-   "adiada",
-   "big",
-   "camara",
-   "consen",
-   "deputa",
-   "duvida",
-   "falta",
-   "meio",
-   "partid",
-   "projet",
-   "regula",
-   "techs",
-   "votaca"
-  ],
-  "video_id": "3OnoBn1QRdQ",
-  "fotos": [
-   "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg"
-  ]
- },
- {
   "data": "2026-11-17T21:42:32.835242+00:00",
   "manchete": "PF conclui inquérito de respiradores",
   "titulo": "PF conclui inquerito de respiradores sem indiciar Rui Costa",
@@ -12724,6 +12693,32 @@
    "File:Prefeito de Araraquara Edinho Silva (52813002530).jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.5.jpg",
    "File:Diretório do Partido dos Trabalhadores das Zonais 213 no Rio Vermelho, Salvador, Bahia.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T12:09:23.626942+00:00",
+  "manchete": "Vaga de Pacheco no STF está incerta",
+  "titulo": "Vaga de Rodrigo Pacheco no STF incerta aponta colunista",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/vaga-de-pacheco-no-stf-esta-cada-vez-mais-incerta/"
+  ],
+  "tokens": [
+   "cada",
+   "incert",
+   "pachec",
+   "stf",
+   "vaga",
+   "vez"
+  ],
+  "video_id": "2EWnEftxT24",
+  "fotos": [
+   "File:Em Portugal, Rodrigo Pacheco destaca importância do Bicentenário da Independência do Brasil.webm",
+   "File:Ato de filiação Rodrigo Pacheco ao PSD.jpg",
+   "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
+   "File:Rodrigo Pacheco (Brazil) Congress president logo.png",
+   "File:Deputado Federal Davi Alcolumbre.jpg",
+   "File:Davi Alcolumbre (3x4).jpg"
   ]
  }
 ]
