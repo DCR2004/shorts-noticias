@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-17T20:09:09.077524+00:00",
-  "manchete": "Líder do PL critica reunião com Moraes",
-  "titulo": "Lider do PL critica reuniao entre cupula do Congresso e Alexandre de Moraes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/marcela-mattos/2026/11/17/piora-e-nos-irrita-mais-lider-do-pl-critica-reuniao-de-motta-e-moraes.htm"
-  ],
-  "tokens": [
-   "critic",
-   "irrita",
-   "lider",
-   "moraes",
-   "motta",
-   "piora",
-   "reunia"
-  ],
-  "video_id": "tPoXRwFmW7A",
-  "fotos": [
-   "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm",
-   "File:Sóstenes Cavalcante (cropped).jpg",
-   "File:Sóstenes Cavalcante.jpg"
-  ]
- },
- {
   "data": "2026-11-17T20:41:09.955810+00:00",
   "manchete": "Cobrança por ministra negra no STF",
   "titulo": "Marina Silva e juristas cobram de Lula indicação de ministra negra no STF",
@@ -12724,6 +12700,31 @@
    "File:Alessandro Vieira (49091630813).jpg",
    "File:Alessandro Vieira (49092345087).jpg",
    "File:Edifício do Tribunal de Justiça de São Paulo (4).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T11:10:05.482048+00:00",
+  "manchete": "STF julga Lei da Dosimetria em dezembro",
+  "titulo": "STF inicia julgamento da Lei da Dosimetria em dezembro de 2026",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/lei-da-dosimetria-e-eleicoes-no-rj-sao-destaques-da-agenda-do-stf-nesta-semana/"
+  ],
+  "tokens": [
+   "agenda",
+   "destaq",
+   "dosime",
+   "eleico",
+   "lei",
+   "sao",
+   "semana",
+   "stf"
+  ],
+  "video_id": "O7ghYl97VRc",
+  "fotos": [
+   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
+   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
+   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
   ]
  }
 ]
