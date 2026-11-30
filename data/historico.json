@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-18T16:12:26.737555+00:00",
-  "manchete": "Tarcisio de Freitas altera secretariado paulista",
-  "titulo": "Tarcisio de Freitas anuncia mudanças no secretariado do governo de São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/tarcisio-troca-comando-da-fazenda-e-anuncia-mudancas-no-secretariado/",
-   "https://www.cnnbrasil.com.br/politica/tarcisio-anuncia-mais-secretarios-indefinicao-na-saude-permanece/"
-  ],
-  "tokens": [
-   "anunci",
-   "comand",
-   "fazend",
-   "indefi",
-   "mudanc",
-   "perman",
-   "saude",
-   "secret",
-   "tarcis",
-   "troca"
-  ],
-  "video_id": "qs1KnnqEX6I",
-  "fotos": [
-   "File:Governo - Equipe de transição (2022-11-08).webm",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671421).jpg",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (46791864154).jpg",
-   "File:Transmissão de cargo no Palácio dos Bandeirantes - Governo do Estado de São Paulo 43.jpg",
-   "File:Transmissão de cargo no Palácio dos Bandeirantes - Governo do Estado de São Paulo 36.jpg"
-  ]
- },
- {
   "data": "2026-11-18T16:41:37.383272+00:00",
   "manchete": "Governo abre licitação de R$ 75 milhões",
   "titulo": "Governo Lula abre licitação de 75 milhões para empresas de comunicação",
@@ -12716,5 +12686,43 @@
   ],
   "video_id": "XzBYqc4BNJk",
   "fotos": []
+ },
+ {
+  "data": "2026-11-30T20:09:34.642281+00:00",
+  "manchete": "Novas portarias sobre escala 6x1 até quarta",
+  "titulo": "Governo deve publicar novas portarias sobre o fim da escala 6 por 1",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/fim-da-escala-6x1-tera-novas-portarias-publicadas-ate-quarta-feira-diz-ministro/",
+   "https://www.metropoles.com/brasil/ministro-preve-novas-portarias-sobre-fim-da-escala-6x1-ate-quarta-feira",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/portarias-sobre-fim-da-escala-6x1-devem-sair-nesta-semana-diz-marinho/"
+  ],
+  "tokens": [
+   "1",
+   "6",
+   "6x1",
+   "ate",
+   "devem",
+   "escala",
+   "feira",
+   "fim",
+   "marinh",
+   "minist",
+   "novas",
+   "portar",
+   "preve",
+   "public",
+   "quarta",
+   "sair",
+   "semana",
+   "tera"
+  ],
+  "video_id": "YPmPQGY_MNY",
+  "fotos": [
+   "File:Trabalho em Revista, edição 303.webm",
+   "File:Luiz Marinho e Rui Falcão 2017.jpg",
+   "File:Luiz Marinho em Esquenta para Greve Geral na Praça da Sé.jpg",
+   "File:Cachoeira de Brasília 1959-3.jpg"
+  ]
  }
 ]
