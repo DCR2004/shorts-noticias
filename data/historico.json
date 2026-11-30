@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-17T18:40:27.526228+00:00",
-  "manchete": "Lula ajusta decreto sobre o fim da escala 6 por 1",
-  "titulo": "Lula se reúne com ministros para ajustar decreto sobre o fim da escala 6 por 1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/11/17/lula-se-reune-com-ministro-do-trabalho-para-ajustes-no-decreto-que-regulamentara-fim-da-escala-6x1.ghtml"
-  ],
-  "tokens": [
-   "6x1",
-   "ajuste",
-   "decret",
-   "escala",
-   "fim",
-   "lula",
-   "minist",
-   "regula",
-   "reune",
-   "trabal",
-   "ultimo"
-  ],
-  "video_id": "Y9R3bYRvMIw",
-  "fotos": [
-   "File:Negacionismo eleitoral no Alvorada em 2022.webm",
-   "File:Luiz Marinho e Rui Falcão 2017.jpg",
-   "File:Luiz Marinho em Esquenta para Greve Geral na Praça da Sé.jpg",
-   "File:Palacio da Alvorada Exterior.JPG",
-   "File:Palácio da Alvorada (3).jpg"
-  ]
- },
- {
   "data": "2026-11-17T19:10:13.383005+00:00",
   "manchete": "Câmara prevê votar ajuste fiscal nesta terça",
   "titulo": "Câmara dos Deputados prevê votação do ajuste fiscal nesta terça-feira",
@@ -12771,6 +12741,35 @@
    "File:Deputado Marcel Van Hattem (NOVO-RS) 03.jpg",
    "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg",
    "File:Supreme Federal Court - Justice Statue.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T09:39:32.556159+00:00",
+  "manchete": "Agricultura familiar apoia ministra",
+  "titulo": "Movimentos pedem a Lula que mantenha ministra criticada pelo MST",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml"
+  ],
+  "tokens": [
+   "agricu",
+   "critic",
+   "famili",
+   "lula",
+   "manten",
+   "minist",
+   "movime",
+   "mst",
+   "pedem"
+  ],
+  "video_id": "d_vC8Jw6HFM",
+  "fotos": [
+   "File:CRA - Comissão de Agricultura e Reforma Agrária (18962860459).jpg",
+   "File:CRA - Comissão de Agricultura e Reforma Agrária (18961282750).jpg",
+   "File:MST 004.jpg",
+   "File:MST 003.jpg"
   ]
  }
 ]
