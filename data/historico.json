@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-11-18T17:11:48.586267+00:00",
-  "manchete": "Senado investiga Banco Master e mudanças na PF",
-  "titulo": "Senado investiga Banco Master e apura troca de delegados na PF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/senado-aprova-fiscalizacao-sobre-o-caso-banco-master/",
-   "https://www.poder360.com.br/brasil/ao-vivo-ministro-fala-ao-senado-sobre-saida-de-delegados-do-caso-master/",
-   "https://www.cartacapital.com.br/politica/andrei-rodrigues-vai-ao-senado-explicar-troca-de-delegados-no-caso-master/",
-   "https://www.cnnbrasil.com.br/politica/relatorios-da-pf-sobre-ministros-vao-ditar-rumo-do-caso-master-no-stf/"
-  ],
-  "tokens": [
-   "andrei",
-   "aprova",
-   "banco",
-   "caso",
-   "delega",
-   "ditar",
-   "explic",
-   "fiscal",
-   "master",
-   "minist",
-   "ouve",
-   "relato",
-   "rodrig",
-   "rumo",
-   "senado",
-   "stf",
-   "troca",
-   "vao"
-  ],
-  "video_id": "rKE4wrMjFOo",
-  "fotos": [
-   "File:Histórias do Brasil - Dois impeachments em apenas dez dias.webm",
-   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15849283636).jpg",
-   "File:BRASIL EM PAUTA - Adriano Marcos Furtado, Diretor-Geral da Polícia Rodoviária Federal.webm",
-   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15687774320).jpg",
-   "File:Ministra Damares no MCTI (50567051373).jpg",
-   "File:Ministra Damares no MCTI (50567936912).jpg"
-  ]
- },
- {
   "data": "2026-11-18T17:39:58.745540+00:00",
   "manchete": "Governo Lula usa mais sigilo em negativas da LAI",
   "titulo": "Governo Lula usa mais sigilo em pedidos da LAI do que gestão Bolsonaro",
@@ -12722,6 +12681,36 @@
    "File:Lobbe Neto - Camara dos Deputados 03.jpg",
    "File:Lobbe Neto - Camara dos Deputados 02.jpg",
    "File:Senado2006.jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T21:11:08.198191+00:00",
+  "manchete": "Parente de Ustra deve assumir vaga na Câmara",
+  "titulo": "Primo de Brilhante Ustra deve assumir vaga na Câmara em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/primo-de-brilhante-ustra-deve-assumir-vaga-na-camara-em-2027/",
+   "https://www.cartacapital.com.br/politica/primo-de-brilhante-ustra-deve-assumir-vaga-na-camara-em-2027/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/parente-de-brilhante-ustra-deve-assumir-vaga-na-camara-pelo-rs-em-2027.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "assumi",
+   "brilha",
+   "camara",
+   "deve",
+   "parent",
+   "primo",
+   "ustra",
+   "vaga"
+  ],
+  "video_id": "izc_bYuRmF4",
+  "fotos": [
+   "File:Chuvas no Rio Grande do Sul- o que está acontecendo-.webm",
+   "File:Sessão plenária na Câmara Municipal de Porto Alegre no Acampamento Farroupilha 1 de setembro de 2025 13.jpg",
+   "File:JUG6913 Posse da Legislatura 2025-2028 e do Prefeito Sebastião Melo - Retrato Vereador Coronel Ustra.jpg",
+   "File:Lobbe Neto - Camara dos Deputados 01.jpg",
+   "File:ImgNoticia-1541105351563-SergioMoro-Portal-Camara-dos-Deputados-2018.jpg"
   ]
  }
 ]
