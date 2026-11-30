@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-18T13:39:53.714306+00:00",
-  "manchete": "Tarcísio cria nova pasta para supersecretária",
-  "titulo": "Tarcísio cria nova pasta e amplia poderes de secretária em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/supersecretaria-de-tarcisio-ganha-nova-pasta-no-governo-de-sp-e-cuidara-de-orcamento-e-investimentos.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/supersecretaria-de-tarcisio-ganha-nova-pasta-no-governo-de-sp-e-cuidara-de-orcamento-e-investimentos.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/supersecretaria-de-tarcisio-ganha-nova-pasta-no-governo-de-sp-e-cuidara-de-orcamento-e-investimentos.shtml"
-  ],
-  "tokens": [
-   "cuidar",
-   "ganha",
-   "govern",
-   "invest",
-   "nova",
-   "orcame",
-   "pasta",
-   "supers",
-   "tarcis"
-  ],
-  "video_id": "YMc7v3KGuGA",
-  "fotos": [
-   "File:PRIMEIRA FILMAGEM- 1943 São Paulo a Poços de Caldas.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 05.jpg",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (46600211135).jpg",
-   "File:Palácio dos Bandeirantes 2018 052.jpg"
-  ]
- },
- {
   "data": "2026-11-18T14:13:05.416679+00:00",
   "manchete": "Governo negocia ministérios com partidos",
   "titulo": "Governo negocia ministérios com partidos para novo mandato",
@@ -12699,6 +12669,45 @@
    "File:National Congress of Brazil.jpg",
    "File:Palácio do Planalto reflexcao em Rosa.jpg",
    "File:Palácio do Planalto (14091328829).jpg"
+  ]
+ },
+ {
+  "data": "2026-11-30T17:40:06.761341+00:00",
+  "manchete": "Valdemar elogia Trabuco e quer falar com Lula",
+  "titulo": "Valdemar elogia escolha de Trabuco para a Fazenda e quer falar com Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/30/valdemar-elogia-trabuco-na-fazenda-alckmin-na-seguranca-e-diz-querer-conversar-com-lula.htm",
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml",
+   "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss"
+  ],
+  "tokens": [
+   "2015",
+   "alckmi",
+   "compar",
+   "conver",
+   "costa",
+   "crise",
+   "dilma",
+   "elogia",
+   "encont",
+   "escolh",
+   "fazend",
+   "lula",
+   "neto",
+   "pode",
+   "querer",
+   "remarc",
+   "segura",
+   "trabuc",
+   "valdem"
+  ],
+  "video_id": "KbD9jXUWMGs",
+  "fotos": [
+   "File:Dilma Rousseff e Geraldo Alckmin se encontram para falar sobre a crise de água em São Paulo.webm",
+   "File:Palácio do Planalto (14277980235).jpg",
+   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
+   "File:Reflexos do Planalto.jpg"
   ]
  }
 ]
