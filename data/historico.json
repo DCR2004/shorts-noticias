@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-19T14:40:27.201611+00:00",
-  "manchete": "Alcolumbre e Lula se reúnem para tratar de STF",
-  "titulo": "Alcolumbre e Lula devem se reunir para tratar de STF e governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/19/alcolumbre-vai-se-reunir-com-lula-nos-proximos-dias-para-debater-indicacao-ao-stf-e-montagem-do-novo-governo.ghtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "debate",
-   "govern",
-   "indica",
-   "lula",
-   "montag",
-   "novo",
-   "proxim",
-   "reunir",
-   "stf"
-  ],
-  "video_id": "xmfoXgLZgPo",
-  "fotos": []
- },
- {
   "data": "2026-11-19T15:10:49.510340+00:00",
   "manchete": "Hugo Motta articula controle da Caixa",
   "titulo": "Hugo Motta articula controle da Caixa Econômica Federal",
@@ -12774,6 +12751,54 @@
    "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg",
    "File:João Doria, participa ao vivo do Programa Brasil Urgente do Datena 03.jpg",
    "File:João Doria, participa ao vivo do Programa Brasil Urgente do Datena 04.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T18:40:03.776311+00:00",
+  "manchete": "PGR quer aprofundar relatórios da PF sobre STF",
+  "titulo": "PGR quer que Polícia Federal aprofunde relatórios sobre ministros do STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/01/pgr-pede-achados-da-pf-sobre-ministros-do-supremo-alem-do-caso-master.htm",
+   "https://www.gazetadopovo.com.br/republica/pgr-quer-que-pf-aprofunde-relatorios-sobre-ministros-citados-no-caso-master/",
+   "https://www.cartacapital.com.br/justica/pgr-requer-que-pf-complemente-relatorios-sobre-mencoes-a-ministros-do-stf-no-caso-master/",
+   "https://www.cnnbrasil.com.br/politica/pgr-pede-complementacao-em-relatorios-de-ministros-citados-no-caso-master/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gonet-pede-a-fachin-que-mande-pf-complementar-relatorio-sobre-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gonet-pede-a-fachin-que-mande-pf-complementar-relatorio-sobre-ministros.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml"
+  ],
+  "tokens": [
+   "achado",
+   "alem",
+   "aprofu",
+   "banco",
+   "caso",
+   "citado",
+   "comple",
+   "envolv",
+   "fachin",
+   "gonet",
+   "mandar",
+   "master",
+   "mencoe",
+   "minist",
+   "pede",
+   "pgr",
+   "quer",
+   "relaca",
+   "relato",
+   "requer",
+   "stf",
+   "suprem"
+  ],
+  "video_id": "bcb49we9q48",
+  "fotos": [
+   "File:Procuradoria-Geral tem papel fundamental para garantir estabilidade da democracia.webm",
+   "File:Brasilia ProcuradoriaGeral.jpg",
+   "File:Polícia Federal terá novo Diretor-Geral.webm",
+   "File:Sede da Procuradoria Geral da República Brasileira (Attorney General's Office), 2002.jpg",
+   "File:Paulo Gonet em sessão do TSE no dia 14.02.2023 (cropped).jpg",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
   ]
  }
 ]
