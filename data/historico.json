@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-19T10:51:16.933810+00:00",
-  "manchete": "PGR quer prorrogar inquérito contra Jaques Wagner",
-  "titulo": "PGR defende prorrogar inquérito do caso Master contra Jaques Wagner",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/gonet-defende-prorrogacao-de-investigacoes-do-caso-master-contra-jaques-wagner/"
-  ],
-  "tokens": [
-   "caso",
-   "defend",
-   "gonet",
-   "invest",
-   "jaques",
-   "master",
-   "prorro",
-   "wagner"
-  ],
-  "video_id": "IdOQl-B1ZSY",
-  "fotos": [
-   "File:Jaques Wagner fala sobre expectativas do governo para 2016.webm",
-   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3526425092.jpg",
-   "File:Polícia Federal vai investigar possível participação de empresas no bloqueio de rodovias pelo país.webm",
-   "File:Lula e Wagner inauguram campus da UFRB em Cachoeira - 3565677796.jpg",
-   "File:Paulo Gonet em sessão do TSE no dia 14.02.2023 (cropped).jpg"
-  ]
- },
- {
   "data": "2026-11-19T11:12:10.005621+00:00",
   "manchete": "Valdemar recua sobre candidatura de Nikolas",
   "titulo": "Valdemar Costa Neto recua após chamar candidatura de Nikolas de loucura",
@@ -12731,6 +12704,35 @@
    "File:Roberto Campos Neto CAE 2019-11-19 5.jpg",
    "File:Livro do Banco Central do Brasil em 1978.jpg",
    "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T14:42:21.007871+00:00",
+  "manchete": "Salomão ganha força para vaga no STF",
+  "titulo": "Luís Felipe Salomão ganha força como nome de consenso para vaga no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/luis-felipe-salomao-ganha-forca-como-nome-de-consenso-para-vaga-no-stf/"
+  ],
+  "tokens": [
+   "consen",
+   "felipe",
+   "forca",
+   "ganha",
+   "luis",
+   "nome",
+   "saloma",
+   "stf",
+   "vaga"
+  ],
+  "video_id": "_7P_ugmmW-Q",
+  "fotos": [
+   "File:Clique STJ - Elize Matsunaga (22-03-2019).webm",
+   "File:Ministro Luis Felipe Salomão (15158636159).jpg",
+   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
+   "File:Ministro Luis Felipe Salomão (23369785831).jpg",
+   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 025.jpg",
+   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 057.jpg"
   ]
  }
 ]
