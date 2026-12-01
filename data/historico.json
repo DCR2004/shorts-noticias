@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-19T14:10:34.149516+00:00",
-  "manchete": "PF investiga deputado João Coser no ES",
-  "titulo": "Polícia Federal investiga deputado João Coser por corrupção no ES",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/es/espirito-santo/noticia/2026/11/19/deputado-joao-coser-e-investigado-pela-pf-por-corrupcao-e-lavagem-de-dinheiro-durante-eleicoes-de-2024-no-es.ghtml"
-  ],
-  "tokens": [
-   "2024",
-   "corrup",
-   "coser",
-   "deputa",
-   "dinhei",
-   "eleico",
-   "invest",
-   "joao",
-   "lavage"
-  ],
-  "video_id": "LO0DTR7EUco",
-  "fotos": [
-   "File:Vitoria - Patinaje navideño en la Florida, 1 enero 2026 (1).webm",
-   "File:João Coser, Kátia Born, Dep. Luiza Erundina (PSB-SP), João Paulo Lima e Silva.jpg",
-   "File:Dobrado Espírito Santo - Banda Phoenix - Semana Santa Pirenópolis 2024.webm",
-   "File:Deputado João Coser - Solene para entrega da Ordem do Mérito Maria Ortiz - 31.05.2023 (52940943177).jpg",
-   "File:Jardim de Infância Ernestina Pessoa Vitória Espírito Santo Tiles 2019-5130.jpg",
-   "File:Palácio Anchieta Vitória Espírito Santo Interior 2019-2957.jpg"
-  ]
- },
- {
   "data": "2026-11-19T14:40:27.201611+00:00",
   "manchete": "Alcolumbre e Lula se reúnem para tratar de STF",
   "titulo": "Alcolumbre e Lula devem se reunir para tratar de STF e governo",
@@ -12765,6 +12736,44 @@
    "File:Isnaldo Bulhões (cropped2).jpg",
    "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
    "File:Deputado Federal Hugo Motta.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T18:10:01.250195+00:00",
+  "manchete": "Dino cobra dados sobre punições por queimadas",
+  "titulo": "Dino cobra relatorios de punicoes por queimadas no Brasil",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/dino-cobra-de-governo-federal-e-de-estados-balanco-de-punicoes-relacionadas-a-queimadas.shtml",
+   "https://www.gazetadopovo.com.br/republica/dino-cobra-governo-lula-estados-agravamento-incendios-florestais/",
+   "https://g1.globo.com/politica/noticia/2026/12/01/dino-cobra-dados-de-uniao-e-estados-sobre-punicao-por-incendios-florestais.ghtml"
+  ],
+  "tokens": [
+   "agrava",
+   "balanc",
+   "cobra",
+   "dados",
+   "dino",
+   "estado",
+   "federa",
+   "flores",
+   "govern",
+   "incend",
+   "lula",
+   "punica",
+   "punico",
+   "queima",
+   "respon",
+   "uniao"
+  ],
+  "video_id": "xfL3p3k6bWA",
+  "fotos": [
+   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
+   "File:Governo do Brasil não vai cobrar IPVA para bicicletas e cadeiras de rodas elétricas.webm",
+   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg",
+   "File:João Doria, participa ao vivo do Programa Brasil Urgente do Datena 03.jpg",
+   "File:João Doria, participa ao vivo do Programa Brasil Urgente do Datena 04.jpg"
   ]
  }
 ]
