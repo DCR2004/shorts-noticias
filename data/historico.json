@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-18T21:10:00.261742+00:00",
-  "manchete": "Lula visita cacique Raoni em Mato Grosso",
-  "titulo": "Lula viaja a Mato Grosso para se reunir com o cacique Raoni",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-viaja-ao-mato-grosso-para-se-reunir-com-o-cacique-raoni-nesta-quinta",
-   "https://www.poder360.com.br/poder-governo/lula-visitara-cacique-raoni-na-5a-feira-em-mato-grosso/"
-  ],
-  "tokens": [
-   "caciqu",
-   "feira",
-   "grosso",
-   "lula",
-   "mato",
-   "quinta",
-   "raoni",
-   "reunir",
-   "viaja",
-   "visita"
-  ],
-  "video_id": "k2VxAw_AzuE",
-  "fotos": [
-   "File:Lançamento do Wikiconcurso Wiki Loves Mato Grosso - Horizontal.webm",
-   "File:Raoni Metuktire 2010.jpg",
-   "File:Raoni Metuktire in April 2015.jpg",
-   "File:055 Pink Ipê tree in Mato Grosso Photo by Giles Laurent.jpg",
-   "File:Jabiru Mato Grosso Pantanal Brazil-3.jpg"
-  ]
- },
- {
   "data": "2026-11-18T21:56:03.468040+00:00",
   "manchete": "Senado rejeita destaques do pacote fiscal",
   "titulo": "Senado rejeita destaques e avança com pacote fiscal do governo Lula",
@@ -12757,6 +12727,49 @@
    "File:Senado Federal promove debate sobre a segurança pública no país.webm",
    "File:200 anos do Senado Federal (53454234104).jpg",
    "File:2024-11-12, Senado Federal do Brasil - 399.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T01:10:10.861610+00:00",
+  "manchete": "Plenário do STF definirá relatoria do caso Master",
+  "titulo": "STF deve definir relatoria do caso Banco Master ainda em 2026",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-neste-ano/",
+   "https://www.cartacapital.com.br/justica/stf-deve-decidir-ainda-em-2026-se-relatoria-do-caso-master-fica-com-mendonca-diz-fachin/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
+   "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/",
+   "https://www.cnnbrasil.com.br/politica/fachin-diz-que-stf-decidira-sobre-relatoria-do-master-ainda-este-ano/"
+  ],
+  "tokens": [
+   "2026",
+   "ainda",
+   "ate",
+   "caso",
+   "decidi",
+   "decisa",
+   "defini",
+   "deve",
+   "fachin",
+   "fica",
+   "fim",
+   "futuro",
+   "master",
+   "mendon",
+   "plenar",
+   "preve",
+   "relato",
+   "stf"
+  ],
+  "video_id": "auTH8FzMxgI",
+  "fotos": [
+   "File:Assinada a nomeação de André Mendonça para o STF.webm",
+   "File:André Mendonça 2011.jpg",
+   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
+   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg",
+   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg"
   ]
  }
 ]
