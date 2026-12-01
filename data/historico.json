@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-11-19T17:43:59.262766+00:00",
-  "manchete": "Wellington Dias deixa Ministério do Desenvolvimento Social",
-  "titulo": "Lula exonera Wellington Dias do Ministério do Desenvolvimento Social",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/11/19/lula-exonera-wellington-dias-ministro-do-desenvolvimento-social.ghtml"
-  ],
-  "tokens": [
-   "desenv",
-   "exoner",
-   "lula",
-   "minist",
-   "social",
-   "wellin"
-  ],
-  "video_id": "T7sExiAhUnw",
-  "fotos": [
-   "File:Ministro Wellington Dias (52757842858).jpg",
-   "File:Francia Marquez and Wellington Dias.jpg"
-  ]
- },
- {
   "data": "2026-11-19T18:11:38.303637+00:00",
   "manchete": "PF acessa dados de viagens pagas por Vorcaro",
   "titulo": "STF autoriza PF a acessar dados de viagens pagas por Vorcaro a autoridades",
@@ -12769,6 +12747,45 @@
    "File:Deputado Luiz Philippe de Orleans e Bragança (cropped).jpg",
    "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
    "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T21:39:32.634795+00:00",
+  "manchete": "Votação para vaga no STF ainda é possível",
+  "titulo": "Votação para vaga no STF ainda é possível em 2026, diz Otto Alencar",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/votacao-no-senado-de-nome-para-o-stf-neste-ano-ainda-e-possivel-mas-falta-indicativo-de-lula-diz-presidente-da-ccj.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senadores-pressionam-lula-a-indicar-nome-ao-stf-nesta-semana-para-ter-tempo-de-aprovacao.shtml"
+  ],
+  "tokens": [
+   "ainda",
+   "aprova",
+   "ccj",
+   "falta",
+   "indica",
+   "lula",
+   "mas",
+   "nome",
+   "possiv",
+   "presid",
+   "pressi",
+   "semana",
+   "senado",
+   "stf",
+   "tempo",
+   "votaca"
+  ],
+  "video_id": "pzpQlVlH-Lc",
+  "fotos": [
+   "File:Presidente Lula participa de coroação do rei Charles III.webm",
+   "File:Otto Alencar durante lançamento de programa.jpg",
+   "File:Em 190 anos de história, Senado teve papel decisivo na solução das grandes crises do Brasil.webm",
+   "File:Secretaria de Infraestrutura – Otto Alencar.jpg",
+   "File:Anuncio Rio2016.jpg",
+   "File:Brasília - Posse de Luiz Inácio Lula da Silva 2023 (87).jpg"
   ]
  }
 ]
