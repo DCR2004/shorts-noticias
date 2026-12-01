@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-19T11:43:49.747700+00:00",
-  "manchete": "Tarcísio mantém secretário da Habitação",
-  "titulo": "Tarcísio decide manter secretário da Habitação no segundo mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/tarcisio-decide-manter-secretario-da-habitacao-no-seu-segundo-mandato.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/tarcisio-decide-manter-secretario-da-habitacao-no-seu-segundo-mandato.shtml"
-  ],
-  "tokens": [
-   "decide",
-   "habita",
-   "mandat",
-   "manter",
-   "secret",
-   "segund",
-   "tarcis"
-  ],
-  "video_id": "YPlYwrsd1I0",
-  "fotos": [
-   "File:Monorail switch moving (São Paulo Metro).webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 07.jpg",
-   "File:Catedral da Sé, São Paulo, Brasil.jpg",
-   "File:Teatro Municipal de São Paulo 8.jpg",
-   "File:Logo do Palácio dos Bandeirantes.png"
-  ]
- },
- {
   "data": "2026-11-19T12:49:01.801386+00:00",
   "manchete": "PGR denuncia Flavio Bolsonaro",
   "titulo": "PGR denuncia senador Flavio Bolsonaro por calunia contra Lula",
@@ -12736,6 +12709,36 @@
    "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 072.jpg",
    "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
    "File:Exposição do plano piloto de Brasília (5).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T15:45:33.683912+00:00",
+  "manchete": "Padilha não confirma permanência na Saúde",
+  "titulo": "Alexandre Padilha fala sobre permanência no Ministério da Saúde",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/01/padilha-sobre-permanencia-no-ministerio-da-saude-sem-pressa.ghtm",
+   "https://www.metropoles.com/saude/padilha-nao-confirma-permanencia-na-saude-para-o-4o-mandato-de-lula"
+  ],
+  "tokens": [
+   "confir",
+   "lula",
+   "mandat",
+   "minist",
+   "nao",
+   "padilh",
+   "perman",
+   "pressa",
+   "saude"
+  ],
+  "video_id": "CFC3tt1pM-E",
+  "fotos": [
+   "File:Ministério da Saúde aprova inclusão pediátrica da Coronavac no PNI contra covid-19.webm",
+   "File:COP30 - Alexandre Padilha 04.jpg",
+   "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
+   "File:COP30 - Alexandre Padilha 06.jpg",
+   "File:Bell 222A, INEM - Ministerio da Saude (Omni Aviacao e Tecnologia) AN0666534.jpg",
+   "File:LANCAMENTO CAMARA SAUDE 4 (391) (49466111118).jpg"
   ]
  }
 ]
