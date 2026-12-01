@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-19T18:11:38.303637+00:00",
-  "manchete": "PF acessa dados de viagens pagas por Vorcaro",
-  "titulo": "STF autoriza PF a acessar dados de viagens pagas por Vorcaro a autoridades",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/fachin-autoriza-pf-a-acessar-dados-sobre-gastos-de-vorcaro-com-autoridades/",
-   "https://g1.globo.com/politica/noticia/2026/11/19/fachin-autoriza-pf-a-acessar-documentos-de-empresa-de-servicos-de-luxo-sobre-viagens-pagas-por-vorcaro.ghtml"
-  ],
-  "tokens": [
-   "acessa",
-   "autori",
-   "dados",
-   "docume",
-   "empres",
-   "fachin",
-   "gastos",
-   "luxo",
-   "pagas",
-   "relaci",
-   "servic",
-   "viagen",
-   "vorcar"
-  ],
-  "video_id": "DE2suEMLxJY",
-  "fotos": [
-   "File:Senador Ciro Nogueira foto oficial 2.jpg",
-   "File:Senador Ciro Nogueira foto oficial 2 (cropped).jpg"
-  ]
- },
- {
   "data": "2026-11-19T18:39:48.828621+00:00",
   "manchete": "Lula defende transporte gratuito no fim de semana",
   "titulo": "Governo articula transporte gratuito no fim de semana apos decreto da escala 5x2",
@@ -12786,6 +12756,35 @@
    "File:Secretaria de Infraestrutura – Otto Alencar.jpg",
    "File:Anuncio Rio2016.jpg",
    "File:Brasília - Posse de Luiz Inácio Lula da Silva 2023 (87).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T22:12:21.161453+00:00",
+  "manchete": "TSE julga contas de Lula e Alckmin",
+  "titulo": "TSE vai julgar contas da campanha de Lula e Alckmin nesta sexta",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/01/eleicoes-2026-tse-vai-julgar-contas-da-campanha-de-lula-e-alckmin-a-reeleicao-na-sexta.ghtml"
+  ],
+  "tokens": [
+   "2026",
+   "alckmi",
+   "campan",
+   "contas",
+   "eleico",
+   "julgar",
+   "lula",
+   "reelei",
+   "sexta",
+   "tse"
+  ],
+  "video_id": "BjAWkbIp8sk",
+  "fotos": [
+   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 18.jpg"
   ]
  }
 ]
