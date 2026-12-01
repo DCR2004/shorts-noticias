@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-18T20:12:53.055296+00:00",
-  "manchete": "PSD cobra plano fiscal de Lula",
-  "titulo": "Eduardo Leite cobra plano fiscal de Lula para apoio do PSD",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/psd-quer-ajudar-o-pais-mas-lula-precisa-de-plano-fiscal-diz-leite-a-cnn/"
-  ],
-  "tokens": [
-   "ajudar",
-   "cnn",
-   "fiscal",
-   "leite",
-   "lula",
-   "mas",
-   "pais",
-   "plano",
-   "precis",
-   "psd",
-   "quer"
-  ],
-  "video_id": "CRd69Kxokao",
-  "fotos": [
-   "File:Pronunciamento do governador Leite a prefeitos sobre a pandemia de Covid-19.webm",
-   "File:Eduardo Leite e Bruno Covas em 2009.jpg",
-   "File:IL- Carla Castro não quer “PSD 2”.webm",
-   "File:Willian Chimura e Eduardo Leite - Lançamento Política Autismo RS 2021.jpg",
-   "File:Wiesenknopf Blüte 6260037-PSD-PSD.jpg",
-   "File:KLIA ERL Station PSD (211128) 01.jpg",
-   "File:Eduardo Leite fala sobre a Reforma Estrutural do Estado.webm"
-  ]
- },
- {
   "data": "2026-11-18T20:45:55.402105+00:00",
   "manchete": "Câmara aprova punição para falhas em transição",
   "titulo": "Camara aprova projeto que pune falta de colaboracao em transicao de governo",
@@ -12741,6 +12709,36 @@
    "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
    "File:Tribunal Superior Eleitoral.png",
    "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T00:09:44.679684+00:00",
+  "manchete": "Nikolas obriga vereadores do PL a votarem em BH",
+  "titulo": "Nikolas Ferreira obriga vereadores do PL a votarem em BH",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/minas-gerais/nikolas-obriga-vereadores-a-apoiar-candidato-a-presidencia-da-camara-de-bh",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/candidato-a-presidente-da-camara-pelo-pl-aposta-em-pauta-fiscal.shtml"
+  ],
+  "tokens": [
+   "apoiar",
+   "aposta",
+   "camara",
+   "candid",
+   "fiscal",
+   "nikola",
+   "obriga",
+   "pauta",
+   "presid",
+   "veread"
+  ],
+  "video_id": "CQaHnyTrZeA",
+  "fotos": [
+   "File:Presidente Bolsonaro sobrevoa Belo Horizonte após enchentes.webm",
+   "File:02.08.2023 - Nikolas Ferreira.jpg",
+   "File:Nikolas Ferreira in 2023 (cropped).jpg",
+   "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
+   "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
   ]
  }
 ]
