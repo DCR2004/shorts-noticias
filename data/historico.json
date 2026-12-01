@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-19T00:40:30.634417+00:00",
-  "manchete": "PF investiga vazamento sobre ministros do STF",
-  "titulo": "Polícia Federal investiga vazamento de relatórios que citam ministros do STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/11/18/pf-investiga-vazamento-de-informacoes-sobre-relatorios-citando-ministros-do-stf.ghtml",
-   "https://www.cartacapital.com.br/politica/pf-investiga-vazamento-de-relatorio-do-caso-master-com-mencoes-ao-stf-diz-andrei/"
-  ],
-  "tokens": [
-   "andrei",
-   "caso",
-   "citand",
-   "inform",
-   "invest",
-   "master",
-   "mencoe",
-   "minist",
-   "relato",
-   "stf",
-   "vazame"
-  ],
-  "video_id": "-y64WZjx5bg",
-  "fotos": [
-   "File:CPI deverá apurar relação da Petrobras com Operação Lava Jato da Polícia Federal, diz Alvaro Dias.webm",
-   "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm"
-  ]
- },
- {
   "data": "2026-11-19T01:25:02.395149+00:00",
   "manchete": "Inicio de Lula 4 enfrenta desafios e criticas",
   "titulo": "Inicio de Lula 4 enfrenta desafios economicos e criticas da esquerda",
@@ -12792,6 +12764,30 @@
   "video_id": "EE4SYUDYfZk",
   "fotos": [
    "File:Pronunciamento do presidente da República Jair Bolsonaro (06-03-2020).webm"
+  ]
+ },
+ {
+  "data": "2026-12-01T10:40:04.615625+00:00",
+  "manchete": "Deputados do PL contrariam partido em votações",
+  "titulo": "Deputados do PL votam com governo Lula e geram divergência no partido",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/13-deputados-do-pl-contrariaram-partido-em-votacoes-de-interesse-de-lula/"
+  ],
+  "tokens": [
+   "13",
+   "contra",
+   "deputa",
+   "intere",
+   "lula",
+   "partid",
+   "votaco"
+  ],
+  "video_id": "vAemK6Kj7zY",
+  "fotos": [
+   "File:Deputados pedem ao STF para suspender tramitação da Reforma da Previdência.webm",
+   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
+   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg"
   ]
  }
 ]
