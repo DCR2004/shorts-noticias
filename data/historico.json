@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-19T00:09:15.095451+00:00",
-  "manchete": "Câmara votará plano Moretti na próxima segunda",
-  "titulo": "Câmara votará plano Moretti na próxima segunda-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/motta-afirma-que-camara-votara-plano-moretti-na-proxima-segunda-23.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/motta-afirma-que-camara-votara-plano-moretti-na-proxima-segunda-23.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/motta-afirma-que-camara-votara-plano-moretti-na-proxima-segunda-23.shtml"
-  ],
-  "tokens": [
-   "23",
-   "camara",
-   "discus",
-   "inicia",
-   "morett",
-   "motta",
-   "plano",
-   "proxim",
-   "segund",
-   "votara"
-  ],
-  "video_id": "Rw6bQZ82dQI",
-  "fotos": []
- },
- {
   "data": "2026-11-19T00:40:30.634417+00:00",
   "manchete": "PF investiga vazamento sobre ministros do STF",
   "titulo": "Polícia Federal investiga vazamento de relatórios que citam ministros do STF",
@@ -12785,6 +12760,38 @@
    "File:Fortaleza Árabe Alcalá la Vieja - Parque Natural Los Cerros de Alcalá - Alcalá de Henares.webm",
    "File:Vista de Fortaleza, 2021.jpg",
    "File:Fortaleza Esporte Clube - 1947.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T10:08:55.210706+00:00",
+  "manchete": "Valdemar ameaça travar Congresso por anistia",
+  "titulo": "Valdemar ameaça travar Congresso por anistia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/apos-impasse-sobre-reuniao-valdemar-ameaca-travar-congresso-por-anistia/",
+   "https://www.gazetadopovo.com.br/republica/valdemar-elogia-lula-e-oferece-oposicao-moderada-em-troca-de-anistia-a-presos-do-8-1/"
+  ],
+  "tokens": [
+   "1",
+   "8",
+   "ameaca",
+   "anisti",
+   "apos",
+   "congre",
+   "elogia",
+   "impass",
+   "lula",
+   "mas",
+   "oferec",
+   "presos",
+   "reunia",
+   "travar",
+   "tregua",
+   "valdem"
+  ],
+  "video_id": "EE4SYUDYfZk",
+  "fotos": [
+   "File:Pronunciamento do presidente da República Jair Bolsonaro (06-03-2020).webm"
   ]
  }
 ]
