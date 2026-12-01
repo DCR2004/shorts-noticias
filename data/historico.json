@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-19T10:14:36.331391+00:00",
-  "manchete": "Governo assina decreto da escala 6 por 1",
-  "titulo": "Governo assina decreto que regulamenta fim da escala 6 por 1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/governo-assina-hoje-decreto-que-regulamenta-fim-da-escala-de-trabalho-6x1/"
-  ],
-  "tokens": [
-   "1",
-   "6",
-   "assina",
-   "decret",
-   "escala",
-   "fim",
-   "govern",
-   "regula",
-   "trabal"
-  ],
-  "video_id": "YzCB13x4hPk",
-  "fotos": [
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626564889).jpg"
-  ]
- },
- {
   "data": "2026-11-19T10:51:16.933810+00:00",
   "manchete": "PGR quer prorrogar inquérito contra Jaques Wagner",
   "titulo": "PGR defende prorrogar inquérito do caso Master contra Jaques Wagner",
@@ -12727,6 +12703,34 @@
    "File:Guilherme Boulos na Frente Povo Sem Medo.jpg",
    "File:Conversatorio con Erika Hilton 02.jpg",
    "File:Conversatorio con Erika Hilton 03.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T14:11:14.681104+00:00",
+  "manchete": "Campos Neto elogia indicação de Trabuco",
+  "titulo": "Campos Neto elogia escolha de Trabuco para a Fazenda",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://revistaoeste.com/economia/campos-neto-chama-indicacao-de-trabuco-de-golpe-de-mestre-de-lula/"
+  ],
+  "tokens": [
+   "campos",
+   "chama",
+   "golpe",
+   "indica",
+   "lula",
+   "mestre",
+   "neto",
+   "trabuc"
+  ],
+  "video_id": "FipXM7VDcNc",
+  "fotos": [
+   "File:Lançamento do PIX.webm",
+   "File:Roberto Campos Neto BC firma.png",
+   "File:Brasil em Dia - 18 de março de 2021.webm",
+   "File:Roberto Campos Neto CAE 2019-11-19 5.jpg",
+   "File:Livro do Banco Central do Brasil em 1978.jpg",
+   "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg"
   ]
  }
 ]
