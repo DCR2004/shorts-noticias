@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-19T01:39:26.252021+00:00",
-  "manchete": "Motta pede a Moraes liberação de lei do 8/1",
-  "titulo": "Motta pede a Moraes votação sobre Lei da Dosimetria para condenados do 8 de Janeiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/motta-diz-que-pediu-para-moraes-liberar-acao-sobre-dosimetria-para-virar-pagina-do-81.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/motta-diz-que-pediu-para-moraes-liberar-acao-sobre-dosimetria-para-virar-pagina-do-81.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/motta-diz-que-pediu-para-moraes-liberar-acao-sobre-dosimetria-para-virar-pagina-do-81.shtml"
-  ],
-  "tokens": [
-   "1",
-   "8",
-   "acao",
-   "dosime",
-   "libera",
-   "moraes",
-   "motta",
-   "pagina",
-   "pediu",
-   "virar"
-  ],
-  "video_id": "yRg1zBqqkBQ",
-  "fotos": []
- },
- {
   "data": "2026-11-19T02:11:26.178816+00:00",
   "manchete": "Câmara vota pacote fiscal na próxima segunda",
   "titulo": "Camara vota pacote de ajuste fiscal na proxima segunda-feira",
@@ -12791,6 +12766,36 @@
    "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
    "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
    "File:2024-11-12, Senado Federal do Brasil - 407.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T11:39:41.900654+00:00",
+  "manchete": "Zema rebate Cleitinho sobre dívida",
+  "titulo": "Zema rebate Cleitinho e nega responsabilidade por dívida de Minas Gerais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17429397"
+  ],
+  "tokens": [
+   "1",
+   "bilion",
+   "cleiti",
+   "divida",
+   "fez",
+   "gerais",
+   "minas",
+   "nao",
+   "real",
+   "rebate",
+   "zema"
+  ],
+  "video_id": "-uWg34eggAc",
+  "fotos": [
+   "File:Grupo Rouge faz mega show em Belo Horizonte.webm",
+   "File:Romeu Zema em maio de 2019.jpg",
+   "File:17.12.2024- Entrevistas Diversas- Romeu Zema.jpg",
+   "File:Agostinho Patrus, Presidente da Assembleia Legislativa de Minas Gerais (ALMG).jpg",
+   "File:Assembléia Legislativa de Minas Gerais - panoramio.jpg"
   ]
  }
 ]
