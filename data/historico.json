@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-18T21:56:03.468040+00:00",
-  "manchete": "Senado rejeita destaques do pacote fiscal",
-  "titulo": "Senado rejeita destaques e avança com pacote fiscal do governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/senado-rejeita-destaques-e-avanca-com-pacote-fiscal-proposto-pelo-governo-lula/",
-   "https://www.gazetadopovo.com.br/economia/governo-lula-avanca-com-ajuste-fiscal-baseado-em-aumento-de-impostos/",
-   "https://www.gazetadopovo.com.br/republica/lider-da-oposicao-diz-que-governo-lula-rejeitou-contraproposta-de-ajuste-fiscal/"
-  ],
-  "tokens": [
-   "ajuste",
-   "aument",
-   "avanca",
-   "basead",
-   "contra",
-   "destaq",
-   "fiscal",
-   "govern",
-   "impost",
-   "lider",
-   "lula",
-   "oposic",
-   "pacote",
-   "propos",
-   "rejeit",
-   "senado"
-  ],
-  "video_id": "V8AO6LJTR3o",
-  "fotos": []
- },
- {
   "data": "2026-11-18T22:09:41.276775+00:00",
   "manchete": "PSB e PDT oficializam federação partidária",
   "titulo": "PSB e PDT oficializam federação partidária com planos para 2028 e 2030",
@@ -12770,6 +12739,38 @@
    "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg",
    "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
    "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T01:39:12.886485+00:00",
+  "manchete": "Gonet pede que STF aceite denúncia sobre STJ",
+  "titulo": "Gonet pede que STF aceite denúncia contra 9 por venda de decisões",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/gonet-ve-indicios-de-mais-agentes-do-stj-em-venda-de-decisoes.ghtm",
+   "https://www.cartacapital.com.br/justica/gonet-pede-que-stf-aceite-denuncia-contra-9-pessoas-por-suposta-venda-de-decisoes-no-stj/"
+  ],
+  "tokens": [
+   "9",
+   "aceite",
+   "deciso",
+   "denunc",
+   "gonet",
+   "pede",
+   "pessoa",
+   "stf",
+   "stj",
+   "supost",
+   "venda"
+  ],
+  "video_id": "rrJdirvUNB0",
+  "fotos": [
+   "File:Minuto STJ -45 (14.08.2020).webm",
+   "File:STJ visto do TST 02.jpg",
+   "File:Cristiano Zanin Martins - Coletiva de Imprensa (13.07.2017).webm",
+   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 013.jpg",
+   "File:Benedito Gonçalves, Ricardo Lewandowski e Paulo Gonet na sessão do TSE 23.03.2023.jpg",
+   "File:Paulo Gonet.jpg"
   ]
  }
 ]
