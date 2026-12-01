@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-19T09:13:11.444699+00:00",
-  "manchete": "PSB e PDT oficializam federação partidária",
-  "titulo": "PSB e PDT oficializam criacao de federacao partidaria",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/psb-e-pdt-aprovam-criacao-de-federacao-partidaria/",
-   "https://www.cartacapital.com.br/politica/psb-e-pdt-oficializam-formacao-de-federacao-partidaria/",
-   "https://g1.globo.com/politica/noticia/2026/11/18/psb-pdt-federacao-entenda.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "criaca",
-   "entend",
-   "federa",
-   "formac",
-   "funcio",
-   "oficia",
-   "partid",
-   "pdt",
-   "psb",
-   "uniao"
-  ],
-  "video_id": "pwNHrW8gWPc",
-  "fotos": [
-   "File:Governo quer informações da Comissão de Ética Pública ao recomendar exoneração de Carlos Lupi.webm",
-   "File:Tabata Amaral (15) (2).jpg",
-   "File:Tabata Amaral (22).jpg",
-   "File:João Henrique Campos (49092345997).jpg",
-   "File:João Campos em 24 de maio de 2019 (2).jpg"
-  ]
- },
- {
   "data": "2026-11-19T09:43:30.712155+00:00",
   "manchete": "Moraes arquiva investigação contra Carla Zambelli",
   "titulo": "STF arquiva investigação contra Carla Zambelli por prescrição",
@@ -12736,6 +12704,30 @@
    "File:Palácio do Planalto (14091329059).jpg",
    "File:Novo piso salarial para professores da Educação Básica.webm",
    "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T13:12:39.279724+00:00",
+  "manchete": "Durigan e Trabuco discutem PEC de gastos",
+  "titulo": "Dario Durigan e Luiz Carlos Trabuco discutem PEC de gastos em São Paulo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/economia/trabuco-se-reune-com-durigan-para-discutir-pec-de-contencao-de-gastos/"
+  ],
+  "tokens": [
+   "conten",
+   "discut",
+   "duriga",
+   "gastos",
+   "pec",
+   "reune",
+   "trabuc"
+  ],
+  "video_id": "cFln507PcVM",
+  "fotos": [
+   "File:Monorail switch moving (São Paulo Metro).webm",
+   "File:Homless selling flowers in São Paulo downtown.jpg",
+   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
   ]
  }
 ]
