@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-19T15:42:15.814105+00:00",
-  "manchete": "Lula nega pressa para anunciar novos ministros",
-  "titulo": "Lula nega pressa para indicar ministros e critica especulações da imprensa",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/sou-eu-que-vou-indicar-os-ministros-nao-a-imprensa-diz-lula/",
-   "https://www.cnnbrasil.com.br/politica/lula-diz-que-nao-tem-pressa-e-que-vai-indicar-ministros-quando-quiser/",
-   "https://g1.globo.com/politica/noticia/2026/11/19/pressionado-a-apresentar-nomes-da-equipe-economica-lula-diz-que-vai-indicar-ministerios-quando-quiser.ghtml"
-  ],
-  "tokens": [
-   "aprese",
-   "econom",
-   "equipe",
-   "impren",
-   "indica",
-   "lula",
-   "minist",
-   "nao",
-   "nomes",
-   "pressa",
-   "pressi",
-   "quiser",
-   "sou",
-   "vou"
-  ],
-  "video_id": "lJyGWIX-oSU",
-  "fotos": []
- },
- {
   "data": "2026-11-19T16:10:50.853587+00:00",
   "manchete": "Avança votação do pacote de ajuste fiscal",
   "titulo": "Ajuste fiscal avança e gera embates entre governo e Congresso",
@@ -12805,6 +12776,41 @@
    "File:Guarda Civil do Paraná - 1913.jpg",
    "File:Palácio Iguaçu Curitiba Paraná Brasil.JPG",
    "File:Palácio Iguaçu Bandeiras do Brasil e do PR.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-01T19:40:01.793192+00:00",
+  "manchete": "Trabuco defende responsabilidade fiscal",
+  "titulo": "Trabuco defende responsabilidade fiscal em primeiro discurso na Fazenda",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://g1.globo.com/economia/noticia/2026/12/01/os-recados-de-trabuco-em-seu-1o-discurso-publico-como-futuro-ministro-da-fazenda.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "carlos",
+   "discur",
+   "escolh",
+   "fazend",
+   "futuro",
+   "integr",
+   "leia",
+   "luiz",
+   "minist",
+   "primei",
+   "public",
+   "recado",
+   "trabuc"
+  ],
+  "video_id": "QOap2gmMhkc",
+  "fotos": [
+   "File:Cachorro caramelo vira estrela de campanha do Banco Central sobre cédula de R$ 200.webm",
+   "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília (cropped).jpg",
+   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm",
+   "File:Edifício sede do Banco Central do Brasil (16011635094).jpg",
+   "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg",
+   "File:Lembranças de Brasília 2023.jpg"
   ]
  }
 ]
