@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-11-18T20:45:55.402105+00:00",
-  "manchete": "Câmara aprova punição para falhas em transição",
-  "titulo": "Camara aprova projeto que pune falta de colaboracao em transicao de governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/11/18/camara-aprova-projeto-que-pune-politico-que-nao-colaborar-com-transicao-entre-governos.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "camara",
-   "colabo",
-   "govern",
-   "nao",
-   "politi",
-   "projet",
-   "pune",
-   "transi"
-  ],
-  "video_id": "hpG2LMIr01w",
-  "fotos": []
- },
- {
   "data": "2026-11-18T21:10:00.261742+00:00",
   "manchete": "Lula visita cacique Raoni em Mato Grosso",
   "titulo": "Lula viaja a Mato Grosso para se reunir com o cacique Raoni",
@@ -12739,6 +12717,46 @@
    "File:Nikolas Ferreira in 2023 (cropped).jpg",
    "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
    "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T00:39:38.730384+00:00",
+  "manchete": "Alessandro Vieira critica Alcolumbre",
+  "titulo": "Alessandro Vieira critica Alcolumbre e cobra investigações sobre Banco Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/alcolumbre-infla-apoio-no-senado-para-simular-favoritismo-contra-rogerio-marinho/",
+   "https://www.gazetadopovo.com.br/vozes/flavio-gordon/davi-alcolumbre-coturno-do-senado/",
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/alessandro-vieira-entrevista-estudio-i.ghtml"
+  ],
+  "tokens": [
+   "alcolu",
+   "alessa",
+   "apoio",
+   "apurac",
+   "atuaca",
+   "caso",
+   "coturn",
+   "critic",
+   "davi",
+   "favori",
+   "infla",
+   "marinh",
+   "master",
+   "nada",
+   "nao",
+   "presid",
+   "rogeri",
+   "senado",
+   "simula",
+   "teremo",
+   "vieira"
+  ],
+  "video_id": "FaYfhRWu4FI",
+  "fotos": [
+   "File:Senado Federal promove debate sobre a segurança pública no país.webm",
+   "File:200 anos do Senado Federal (53454234104).jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 399.jpg"
   ]
  }
 ]
