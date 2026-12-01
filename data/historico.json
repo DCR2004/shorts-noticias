@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-19T11:12:10.005621+00:00",
-  "manchete": "Valdemar recua sobre candidatura de Nikolas",
-  "titulo": "Valdemar Costa Neto recua após chamar candidatura de Nikolas de loucura",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/valdemar-recua-apos-chamar-candidatura-de-nikolas-a-presidencia-da-camara-de-loucura/"
-  ],
-  "tokens": [
-   "apos",
-   "camara",
-   "candid",
-   "chamar",
-   "loucur",
-   "nikola",
-   "presid",
-   "recua",
-   "valdem"
-  ],
-  "video_id": "_xgaUmOha-U",
-  "fotos": [
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III (Speech) - 1 October 2012.webm",
-   "File:Valdemar131895.jpg",
-   "File:Dep. Valdemar Costa Neto.jpg",
-   "File:02.08.2023 - Nikolas Ferreira.jpg",
-   "File:Nikolas Ferreira in 2023 (cropped).jpg"
-  ]
- },
- {
   "data": "2026-11-19T11:43:49.747700+00:00",
   "manchete": "Tarcísio mantém secretário da Habitação",
   "titulo": "Tarcísio decide manter secretário da Habitação no segundo mandato",
@@ -12733,6 +12705,37 @@
    "File:Ministro Luis Felipe Salomão (23369785831).jpg",
    "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 025.jpg",
    "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 057.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T15:10:30.443988+00:00",
+  "manchete": "Disputa por vaga no STF divide ministros e Lula",
+  "titulo": "Disputa por vaga no STF divide ministros e pressiona o presidente Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml"
+  ],
+  "tokens": [
+   "corte",
+   "disput",
+   "lula",
+   "minist",
+   "pressi",
+   "provoc",
+   "racha",
+   "stf",
+   "vaga"
+  ],
+  "video_id": "uxhPeGKe5g8",
+  "fotos": [
+   "File:30 Anos STJ - Ministro Nilson Naves.webm",
+   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 064.jpg",
+   "File:Brasília foi inaugurada em 21 de abril de 1960.webm",
+   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 072.jpg",
+   "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
+   "File:Exposição do plano piloto de Brasília (5).jpg"
   ]
  }
 ]
