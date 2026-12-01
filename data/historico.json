@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-19T12:49:01.801386+00:00",
-  "manchete": "PGR denuncia Flavio Bolsonaro",
-  "titulo": "PGR denuncia senador Flavio Bolsonaro por calunia contra Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/pgr-denuncia-flavio-bolsonaro-por-calunia-contra-lula/",
-   "https://www.gazetadopovo.com.br/republica/pgr-denuncia-flavio-bolsonaro-por-suposta-calunia-contra-lula/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/pgr-denuncia-flavio-bolsonaro-sob-acusacao-de-calunia-contra-lula-em-postagem-sobre-maduro.shtml",
-   "https://www.cartacapital.com.br/politica/pgr-denuncia-flavio-bolsonaro-por-calunia-contra-lula/"
-  ],
-  "tokens": [
-   "acusac",
-   "bolson",
-   "caluni",
-   "denunc",
-   "flavio",
-   "lula",
-   "maduro",
-   "pgr",
-   "postag",
-   "supost"
-  ],
-  "video_id": "DjIJr7cjXxw",
-  "fotos": [
-   "File:Procuradoria-Geral da República Portuguesa 02.jpg",
-   "File:Palácio Palmela - Procuradoria Geral da República - Lisboa - Portugal 🇵🇹 (54881495808).jpg"
-  ]
- },
- {
   "data": "2026-11-19T13:11:25.859254+00:00",
   "manchete": "Van Hattem pode virar réu no STF",
   "titulo": "Marcel van Hattem pode virar réu no STF por discurso na Câmara",
@@ -12739,6 +12710,35 @@
    "File:COP30 - Alexandre Padilha 06.jpg",
    "File:Bell 222A, INEM - Ministerio da Saude (Omni Aviacao e Tecnologia) AN0666534.jpg",
    "File:LANCAMENTO CAMARA SAUDE 4 (391) (49466111118).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T16:46:21.982729+00:00",
+  "manchete": "Ana Carolina Oliveira assume secretaria em SP",
+  "titulo": "Ana Carolina Oliveira é escolhida por Tarcísio para secretaria em SP",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/01/tarcisio-escolhe-ana-carolina-mae-de-isabella-nardoni-como-secretaria-no-governo-de-sp.htm"
+  ],
+  "tokens": [
+   "ana",
+   "caroli",
+   "escolh",
+   "govern",
+   "isabel",
+   "mae",
+   "nardon",
+   "secret",
+   "tarcis"
+  ],
+  "video_id": "tflnr2QVWFA",
+  "fotos": [
+   "File:Entenda a logística de abastecimento durante a pandemia da Covid-19.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
+   "File:Famílias de Aparecida, em São Paulo, recebem alimentos.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg",
+   "File:2025-06-09 Ana Carolina Oliveira - Podemos 20, 015.jpg",
+   "File:2025-06-09 Ana Carolina Oliveira - Podemos 20, 014.jpg"
   ]
  }
 ]
