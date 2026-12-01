@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-19T19:11:39.826608+00:00",
-  "manchete": "Justiça autoriza licitação de iPhones do Senado",
-  "titulo": "Justiça libera licitação do Senado que prevê iPhones para parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/justica-libera-licitacao-de-iphones-do-senado-e-derruba-vitoria-de-nikolas/",
-   "https://www.cnnbrasil.com.br/politica/desembargadora-derruba-liminar-e-libera-compra-de-iphones-para-senadores/"
-  ],
-  "tokens": [
-   "compra",
-   "derrub",
-   "desemb",
-   "iphone",
-   "justic",
-   "libera",
-   "licita",
-   "limina",
-   "nikola",
-   "senado",
-   "vitori"
-  ],
-  "video_id": "7oVqQO7VnCM",
-  "fotos": []
- },
- {
   "data": "2026-11-19T19:42:15.381265+00:00",
   "manchete": "Salles assume Secretaria da Justiça em SP",
   "titulo": "Ricardo Salles assume Secretaria da Justiça em São Paulo no governo Tarcísio",
@@ -12793,6 +12768,36 @@
    "File:Kleber Mendonça Filho at 2025 Cannes Red Carpet for O Agente Secreto 1.jpg",
    "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
    "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T23:09:35.852625+00:00",
+  "manchete": "PT e PSD negociam Ministério das Cidades",
+  "titulo": "PT e PSD negociam Ministério das Cidades e geram atrito com MDB",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/01/pt-e-psd-negociam-ministerio-das-cidades-para-kassab-mudanca-desagrada-ao-mdb-que-quer-compensacao.ghtml"
+  ],
+  "tokens": [
+   "cidade",
+   "compen",
+   "desagr",
+   "kassab",
+   "mdb",
+   "minist",
+   "mudanc",
+   "negoci",
+   "psd",
+   "quer"
+  ],
+  "video_id": "iqQcy7A27_0",
+  "fotos": [
+   "File:Simone Tebet é a nona candidata mulher à Presidência no Brasil.webm",
+   "File:MinGilberto Kassab (36763611254).jpg",
+   "File:PSD-Congresso- “Nunca nos associaremos a qualquer política xenófoba ou racista” - Montenegro.webm",
+   "File:Frédérique Vidal - Gilberto Kassab (1).jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg",
+   "File:Partido do Movimento Democrático Brasileiro logo (1980–1990).png"
   ]
  }
 ]
