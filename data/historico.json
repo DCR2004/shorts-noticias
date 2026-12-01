@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-11-19T17:09:41.760250+00:00",
-  "manchete": "Lula anuncia Ministério das Pessoas Idosas",
-  "titulo": "Lula confirma criação do Ministério das Pessoas Idosas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-diz-que-vai-criar-o-ministerio-das-pessoas-idosas/",
-   "https://www.cnnbrasil.com.br/politica/lula-confirma-que-vai-criar-ministerio-voltado-a-pessoas-idosas/"
-  ],
-  "tokens": [
-   "confir",
-   "criar",
-   "idosas",
-   "lula",
-   "minist",
-   "pessoa",
-   "voltad"
-  ],
-  "video_id": "BOolqWc7Awg",
-  "fotos": []
- },
- {
   "data": "2026-11-19T17:43:59.262766+00:00",
   "manchete": "Wellington Dias deixa Ministério do Desenvolvimento Social",
   "titulo": "Lula exonera Wellington Dias do Ministério do Desenvolvimento Social",
@@ -12765,6 +12744,31 @@
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg",
    "File:Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
    "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T21:13:41.509032+00:00",
+  "manchete": "Luiz Philippe reafirma candidatura",
+  "titulo": "Luiz Philippe de Orleans e Bragança reafirma candidatura na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/luiz-philippe-candidatura-presidencia-camara/"
+  ],
+  "tokens": [
+   "camara",
+   "candid",
+   "luiz",
+   "philip",
+   "presid",
+   "reafir"
+  ],
+  "video_id": "zfX83hAnu_o",
+  "fotos": [
+   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
+   "File:Luiz Philippe de Orleans e Bragança.jpg",
+   "File:Deputado Luiz Philippe de Orleans e Bragança (cropped).jpg",
+   "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
+   "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
   ]
  }
 ]
