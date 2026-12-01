@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-19T13:43:26.040866+00:00",
-  "manchete": "TSE julgará contas de Lula em dezembro",
-  "titulo": "TSE deve julgar contas da campanha de Lula na primeira semana de dezembro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/igor-gadelha/tse-julgara-contas-da-campanha-de-lula-na-1a-semana-de-dezembro"
-  ],
-  "tokens": [
-   "campan",
-   "contas",
-   "dezemb",
-   "julgar",
-   "lula",
-   "semana",
-   "tse"
-  ],
-  "video_id": "Hi-utDDG7kk",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 04-09-2025 27.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 18.jpg",
-   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 02.jpg",
-   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 01.jpg"
-  ]
- },
- {
   "data": "2026-11-19T14:10:34.149516+00:00",
   "manchete": "PF investiga deputado João Coser no ES",
   "titulo": "Polícia Federal investiga deputado João Coser por corrupção no ES",
@@ -12760,6 +12735,36 @@
    "File:Eunício Oliveira na Comissão de Constituição e Justiça (CAS).jpg",
    "File:Acervo - Congresso Nacional (51330207948).jpg",
    "File:Visitação ao Palácio do Congresso Nacional (54631351819).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T17:39:49.222295+00:00",
+  "manchete": "MDB debate cargo de Isnaldo Bulhões",
+  "titulo": "MDB avalia indicação de Isnaldo Bulhões para Ministério",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-diz-que-indicacao-de-lider-na-camara-para-ministerio-nao-seria-parte-da-cota-do-partido-no-governo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-diz-que-indicacao-de-lider-na-camara-para-ministerio-nao-seria-parte-da-cota-do-partido-no-governo.shtml"
+  ],
+  "tokens": [
+   "camara",
+   "cota",
+   "govern",
+   "indica",
+   "lider",
+   "mdb",
+   "minist",
+   "nao",
+   "parte",
+   "partid",
+   "seria"
+  ],
+  "video_id": "niSvItg8BWQ",
+  "fotos": [
+   "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm",
+   "File:Isnaldo Bulhões (cropped2).jpg",
+   "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
+   "File:Deputado Federal Hugo Motta.jpg"
   ]
  }
 ]
