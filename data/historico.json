@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-19T15:10:49.510340+00:00",
-  "manchete": "Hugo Motta articula controle da Caixa",
-  "titulo": "Hugo Motta articula controle da Caixa Econômica Federal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-deve-passar-controle-da-caixa-de-arthur-lira-para-hugo-motta/"
-  ],
-  "tokens": [
-   "arthur",
-   "caixa",
-   "contro",
-   "deve",
-   "hugo",
-   "lira",
-   "lula",
-   "motta",
-   "passar"
-  ],
-  "video_id": "d2vy-vygMzc",
-  "fotos": [
-   "File:-AoVivo- Lançamento do Crédito CAIXA Tem.webm",
-   "File:Arthur Lira como presidente da Câmara.jpg",
-   "File:Discurso de Nikolas Ferreira (PL-MG) sobre mulheres trans no Dia Internacional da Mulher - Plenário da Câmara dos Deputados - 2023-03-08.webm",
-   "File:Arthur Lira in 2021.jpg",
-   "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
-   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
-  ]
- },
- {
   "data": "2026-11-19T15:42:15.814105+00:00",
   "manchete": "Lula nega pressa para anunciar novos ministros",
   "titulo": "Lula nega pressa para indicar ministros e critica especulações da imprensa",
@@ -12799,6 +12770,41 @@
    "File:Sede da Procuradoria Geral da República Brasileira (Attorney General's Office), 2002.jpg",
    "File:Paulo Gonet em sessão do TSE no dia 14.02.2023 (cropped).jpg",
    "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T19:09:03.452275+00:00",
+  "manchete": "Servidores do PR são investigados por perfil falso",
+  "titulo": "Servidores do Paraná são apontados como autores de perfil falso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/pr/parana/noticia/2026/12/01/investigacao-perfil-que-atacava-alto-escalao-do-governo-do-parana-nas-redes-sociais.ghtml"
+  ],
+  "tokens": [
+   "alto",
+   "aponta",
+   "assess",
+   "atacav",
+   "atuava",
+   "casa",
+   "celepa",
+   "escala",
+   "govern",
+   "invest",
+   "milita",
+   "parana",
+   "perfil",
+   "redes",
+   "respon",
+   "sociai"
+  ],
+  "video_id": "cuJCa-Rgmqk",
+  "fotos": [
+   "File:Kite flown in Curitiba.webm",
+   "File:Foto Polícia Civil do Paraná.jpg",
+   "File:Guarda Civil do Paraná - 1913.jpg",
+   "File:Palácio Iguaçu Curitiba Paraná Brasil.JPG",
+   "File:Palácio Iguaçu Bandeiras do Brasil e do PR.JPG"
   ]
  }
 ]
