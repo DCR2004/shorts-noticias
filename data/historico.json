@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-18T22:09:41.276775+00:00",
-  "manchete": "PSB e PDT oficializam federação partidária",
-  "titulo": "PSB e PDT oficializam federação partidária com planos para 2028 e 2030",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/igor-gadelha/joao-campos-sera-o-1o-presidente-da-federacao-psb-pdt",
-   "https://www.cnnbrasil.com.br/politica/pdt-e-psb-oficializam-federacao-partidaria-por-pelo-menos-4-anos/"
-  ],
-  "tokens": [
-   "4",
-   "campos",
-   "federa",
-   "joao",
-   "oficia",
-   "partid",
-   "pdt",
-   "presid",
-   "psb",
-   "sera"
-  ],
-  "video_id": "c3X6BaMNykw",
-  "fotos": [
-   "File:João-de-barro (Furnarius rufus) cuidando do filhote de chupim (Molothrus bonariensis)..webm",
-   "File:2013 IPC Athletics World Championships - 26072013 - Maria Fiuza and Joao Campos of Spain, Amanda Crotty and Kevin Nolan of Ireland and Elena Pautova of Russia during the Women's 1500m - T12 first semifinal.jpg",
-   "File:Comissão de Etica Pública recomenda exoneração do ministro do Trabalho, Carlos Lupi.webm",
-   "File:João Campos discursa no PSB.jpg",
-   "File:Carlos Lupi. CAS - Comissão de Assuntos Sociais.jpg",
-   "File:Dagoberto Nogueira Filho, Carlos Lupi e Michel Temer.jpg"
-  ]
- },
- {
   "data": "2026-11-18T22:42:35.857650+00:00",
   "manchete": "Senado aprova ajuste fiscal de Lula",
   "titulo": "Senado aprova ajuste fiscal após acordo sobre Lei Kandir",
@@ -12771,6 +12740,46 @@
    "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 013.jpg",
    "File:Benedito Gonçalves, Ricardo Lewandowski e Paulo Gonet na sessão do TSE 23.03.2023.jpg",
    "File:Paulo Gonet.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-01T02:10:15.481554+00:00",
+  "manchete": "Senado pode flexibilizar regras para agências",
+  "titulo": "Senado avalia fim de quarentena para diretores de agências reguladoras",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/mais-avanco-da-politicagem-contra-agencias-reguladoras.shtml",
+   "https://www.gazetadopovo.com.br/republica/senado-avalia-projeto-para-flexibilizar-indicacoes-politicas-em-agencias/",
+   "https://www.gazetadopovo.com.br/republica/entidades-empresariais-mobilizam-contra-flexibilizacao-regras-agencias-reguladoras/",
+   "https://www.gazetadopovo.com.br/republica/senado-pode-abrir-caminho-loteamento-politico-agencias-reguladoras/"
+  ],
+  "tokens": [
+   "abrir",
+   "agenci",
+   "avalia",
+   "avanco",
+   "caminh",
+   "empres",
+   "entida",
+   "flexib",
+   "indica",
+   "loteam",
+   "mobili",
+   "pode",
+   "politi",
+   "projet",
+   "regras",
+   "regula",
+   "senado"
+  ],
+  "video_id": "VaakuxpOmEY",
+  "fotos": [
+   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 395.jpg",
+   "File:Congresso em Brasília discute a utilização de substâncias químicas na natureza.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
+   "File:Congresso Nacional (29532228922).jpg",
+   "File:Brasília Souvenir 01.jpg"
   ]
  }
 ]
