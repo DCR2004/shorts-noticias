@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-11-20T17:05:23.606709+00:00",
-  "manchete": "Governo atrela indicações a vaga no STF",
-  "titulo": "Governo Lula vincula nomeações de agências a indicação de ministro para o STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/governo-espera-definir-vaga-no-stf-para-soltar-nomeacoes-de-agencias/"
-  ],
-  "tokens": [
-   "agenci",
-   "defini",
-   "espera",
-   "govern",
-   "nomeac",
-   "soltar",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "5_tu9jr9bvA",
-  "fotos": []
- },
- {
   "data": "2026-11-20T17:12:00.300700+00:00",
   "manchete": "Disputas na direita podem favorecer Lula",
   "titulo": "Disputas na direita no Congresso podem favorecer o governo Lula, diz analista",
@@ -12825,6 +12804,44 @@
    "File:Jorge Antonio de Oliveira Francisco, Jair Bolsonaro e Floriano Peixoto Vieira Neto.jpg",
    "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992237042).jpg",
    "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992908075).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T20:49:54.707395+00:00",
+  "manchete": "Senado aprova PEC do Fundo do DF",
+  "titulo": "Senado aprova PEC que inclui Fundo Constitucional do Distrito Federal na Constituição",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/senado-aprova-pec-que-corrige-repasses-da-uniao-ao-distrito-federal/",
+   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/02/senado-aprova-pec-do-fundo-constitucional-do-df.ghtml",
+   "https://www.metropoles.com/brasil/senado-aprova-pec-do-fundo-do-df"
+  ],
+  "tokens": [
+   "aprova",
+   "blinda",
+   "capita",
+   "consti",
+   "corrig",
+   "custea",
+   "distri",
+   "federa",
+   "fundo",
+   "papel",
+   "pec",
+   "public",
+   "reafir",
+   "reajus",
+   "regra",
+   "repass",
+   "segura",
+   "senado",
+   "texto",
+   "uniao"
+  ],
+  "video_id": "UbbojuGRYv8",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 112.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 156.jpg"
   ]
  }
 ]
