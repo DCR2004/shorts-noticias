@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-20T10:40:27.700721+00:00",
-  "manchete": "OAB pede julgamento presencial para van Hattem",
-  "titulo": "OAB pede que julgamento de Marcel van Hattem no STF seja presencial",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/oab-contesta-dino-e-pede-julgamento-presencial-de-van-hattem-no-stf/",
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/stf-inicia-julgamento-criminal-contra-o-deputado-marcel-van-hattem/",
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/oab-pede-que-julgamento-de-marcel-van-hattem-no-stf-seja-presencial/",
-   "https://www.cnnbrasil.com.br/politica/oab-discorda-de-dino-e-pede-que-stf-julgue-van-hattem-em-sessao-presencial/"
-  ],
-  "tokens": [
-   "contes",
-   "crimin",
-   "deputa",
-   "dino",
-   "discor",
-   "hattem",
-   "inicia",
-   "julgam",
-   "julgue",
-   "marcel",
-   "oab",
-   "pede",
-   "presen",
-   "seja",
-   "sessao",
-   "stf",
-   "van"
-  ],
-  "video_id": "C7Ex7HTIKLU",
-  "fotos": [
-   "File:Felipe Santa Cruz, Presidente da OAB, fala sobre Pinheirinho.webm",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 01.jpg",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 04.jpg",
-   "File:Ordem dos Advogados do Brasil - Rio Grande do Sul 0.jpg",
-   "File:Número de advogados Brasil.png"
-  ]
- },
- {
   "data": "2026-11-20T11:10:06.123859+00:00",
   "manchete": "Zucco anuncia novos secretários no RS",
   "titulo": "Luciano Zucco anuncia novos secretarios no Rio Grande do Sul",
@@ -12817,6 +12778,35 @@
    "File:Senador Lindbergh por Lula 2018.jpg",
    "File:Banco Central do Brasil de Fortaleza 01.jpg",
    "File:Banco Central do Brasil de Fortaleza 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T14:39:23.194891+00:00",
+  "manchete": "CCJ aprova punição por violência de gênero e raça",
+  "titulo": "CCJ do Senado aprova punição por violência de gênero e raça",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/punicao-por-violencia-de-genero-e-raca-no-senado-vai-ao-plenario/",
+   "https://www.cnnbrasil.com.br/politica/ccj-do-senado-aprova-cassacao-de-mandato-por-violencia-de-genero-e-raca/"
+  ],
+  "tokens": [
+   "aprova",
+   "cassac",
+   "ccj",
+   "genero",
+   "mandat",
+   "plenar",
+   "punica",
+   "raca",
+   "senado",
+   "violen"
+  ],
+  "video_id": "zmQPRc3Qyw0",
+  "fotos": [
+   "File:Leany Lemos Gravacao.jpg",
+   "File:Sessão especial em homenagem às cientistas brasileiras no Senado Federal, 27 de novembro de 2026 (55677407875).jpg",
+   "File:Eliziane Gama Liderança da Bancada Feminina no Senado Federal (52549175445).jpg",
+   "File:Foto oficial de Eliziane Gama (cropped).jpg"
   ]
  }
 ]
