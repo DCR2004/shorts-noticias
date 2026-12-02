@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-20T15:41:29.498200+00:00",
-  "manchete": "Dino vota para tornar Juscelino Filho réu",
-  "titulo": "STF: Flávio Dino vota para tornar Juscelino Filho réu por desvios",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/brasil/dino-vota-para-tornar-deputado-juscelino-filho-reu-por-desvio-de-emendas",
-   "https://www.cnnbrasil.com.br/politica/dino-vota-para-tornar-juscelino-filho-reu-por-suspeita-de-desvio-de-emendas/"
-  ],
-  "tokens": [
-   "deputa",
-   "desvio",
-   "dino",
-   "emenda",
-   "filho",
-   "juscel",
-   "reu",
-   "suspei",
-   "tornar",
-   "vota"
-  ],
-  "video_id": "Wl6oJ5ahkbs",
-  "fotos": []
- },
- {
   "data": "2026-11-20T16:10:55.155913+00:00",
   "manchete": "Dino vota para tornar Van Hattem réu no STF",
   "titulo": "STF: Flávio Dino vota para tornar deputado Marcel Van Hattem réu",
@@ -12817,6 +12793,41 @@
    "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg",
    "File:Port Santos.jpg",
    "File:Junta de freguesia do Porto Santo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T19:41:30.246843+00:00",
+  "manchete": "Projeto barra facções em contratos públicos",
+  "titulo": "Governo envia ao Congresso projeto para barrar facções em contratos públicos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/lula-envia-projeto-antifaccao-servico-publico.ghtm",
+   "https://g1.globo.com/politica/noticia/2026/12/02/lula-envia-ao-congresso-projeto-para-combater-infiltracao-de-faccoes-no-servico-publico-cortar-o-fluxo-do-dinheiro-diz-alckmin.ghtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "barra",
+   "combat",
+   "congre",
+   "cortar",
+   "dinhei",
+   "empres",
+   "envia",
+   "faccoe",
+   "fluxo",
+   "infilt",
+   "lula",
+   "projet",
+   "public",
+   "servic",
+   "setor"
+  ],
+  "video_id": "6haRk1sSu9U",
+  "fotos": [
+   "File:Plataforma da CGU recebe mensagens sobre a -Covid-19.webm",
+   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
+   "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC.jpg",
+   "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (1).jpg"
   ]
  }
 ]
