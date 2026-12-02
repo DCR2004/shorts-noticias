@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-11-20T09:40:04.222462+00:00",
-  "manchete": "Ajuste fiscal avança na Câmara",
-  "titulo": "Ajuste Fiscal Chega à Câmara Sem Mudanças",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-chega-a-camara-sob-pressao-apos-resistencias-no-senado/",
-   "https://revistaoeste.com/politica/relator-do-ajuste-fiscal-na-camara-mantem-texto-aprovado-pelo-senado/",
-   "https://www.gazetadopovo.com.br/economia/relator-do-ajuste-fiscal-mantem-texto-do-senado-para-agilizar-votacao-na-camara/",
-   "https://g1.globo.com/politica/noticia/2026/11/19/relator-do-ajuste-fiscal-na-camara-mantem-texto-do-senado-projeto-deve-ser-votado-segunda-feira.ghtml"
-  ],
-  "tokens": [
-   "agiliz",
-   "ajuste",
-   "apos",
-   "aprova",
-   "camara",
-   "chega",
-   "deve",
-   "feira",
-   "fiscal",
-   "mantem",
-   "pressa",
-   "projet",
-   "relato",
-   "resist",
-   "segund",
-   "senado",
-   "texto",
-   "votaca",
-   "votado"
-  ],
-  "video_id": "YJya66Zaego",
-  "fotos": [
-   "File:Mauro Benevides Filho (13).jpg",
-   "File:Mauro Benevides Filho (6).jpg"
-  ]
- },
- {
   "data": "2026-11-20T10:10:21.504257+00:00",
   "manchete": "PL tenta lançar nome contra Hugo Motta",
   "titulo": "PL articula candidatura de Pedro Lupion contra Hugo Motta na Câmara",
@@ -12817,6 +12779,37 @@
    "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52889973395).jpg",
    "File:01.01.2023 - Posse de Vinicius Marques de Carvalho, Ministro de Estado da CGU (52625918697).jpg",
    "File:01.01.2023 - Posse de Vinicius Marques de Carvalho, Ministro de Estado da CGU (52626432761).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T13:44:57.340678+00:00",
+  "manchete": "Governo oferece ministérios ao Centrão",
+  "titulo": "Governo oferece dois ministérios por partido do Centrão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/governo-oferece-dois-ministerios-a-cada-partido-do-centrao-em-busca-de-apoio-para-lula-no-congresso.ghtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-oferece-normalidade.shtml"
+  ],
+  "tokens": [
+   "apoio",
+   "busca",
+   "cada",
+   "centra",
+   "congre",
+   "dois",
+   "govern",
+   "lula",
+   "minist",
+   "normal",
+   "oferec",
+   "partid"
+  ],
+  "video_id": "fdJ2v3GNlVM",
+  "fotos": [
+   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
+   "File:Esplanada dos Ministérios em 2018.jpg",
+   "File:Governo - População na posse.webm",
+   "File:Esplanada dos Ministérios - 50494146283.jpg"
   ]
  }
 ]
