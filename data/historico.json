@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-20T18:09:14.185970+00:00",
-  "manchete": "Cleitinho buscará Lula para negociar dívida de MG",
-  "titulo": "Cleitinho quer negociar divida de Minas Gerais com Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/cleitinho-diz-que-buscara-lula-para-negociar-divida-de-minas-gerais/"
-  ],
-  "tokens": [
-   "buscar",
-   "cleiti",
-   "divida",
-   "gerais",
-   "lula",
-   "minas",
-   "negoci"
-  ],
-  "video_id": "Z8bZVoqPOgQ",
-  "fotos": [
-   "File:Luiz Inácio Lula da Silva es reelecto en segunda vuelta electoral como presidente de Brasil.webm",
-   "File:Senadores da 57ª Legislatura (52689522963).jpg",
-   "File:Aqui é Minas Gerais. É mais infraestrutura. Aqui é Brasil..webm",
-   "File:Senador Cleitinho (Republicanos-MG) (54473572136).jpg",
-   "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg",
-   "File:Kunzite, Minas Gerais, Brazil-8801.jpg"
-  ]
- },
- {
   "data": "2026-11-20T18:40:10.577796+00:00",
   "manchete": "Investigação de passaportes na Itália",
   "titulo": "Deputado italiano pede investigação de passaportes de irmãos Bolsonaro",
@@ -12845,5 +12818,40 @@
   ],
   "video_id": "0uGjda4-Lzs",
   "fotos": []
+ },
+ {
+  "data": "2026-12-02T22:09:28.910897+00:00",
+  "manchete": "Rui Costa cotado para Minas e Energia",
+  "titulo": "Lula escolhe Rui Costa para o Ministério de Minas e Energia, dizem aliados",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.redetv.uol.com.br/jornalismo/politica/aliados-afirmam-que-lula-escolheu-rui-costa-para-o-ministerio-de-minas-e-en",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-escolhe-rui-costa-para-minas-e-energia-apos-pressao-do-pt-da-bahia.shtml",
+   "https://www.cnnbrasil.com.br/politica/lula-escolhe-rui-costa-para-comandar-ministerio-de-minas-e-energia/"
+  ],
+  "tokens": [
+   "afirma",
+   "aliado",
+   "apos",
+   "bahia",
+   "comand",
+   "costa",
+   "energi",
+   "escolh",
+   "lula",
+   "minas",
+   "minist",
+   "pressa",
+   "rui"
+  ],
+  "video_id": "HekKvmpBezY",
+  "fotos": [
+   "File:Rui Rocha quer Costa irritado com os liberais.webm",
+   "File:Rui Costa 2017.jpg",
+   "File:Agenda-Brasil - Ministro Bento Albuquerque fala das entregas do Ministério de Minas e Energia.webm",
+   "File:Rui Costa 2017-2.jpg",
+   "File:Jeronimo Rodrigues e Lídice em 2018.jpg",
+   "File:Jeronimo Rodrigues em Araci BA 06.jpg"
+  ]
  }
 ]
