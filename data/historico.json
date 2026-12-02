@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-19T22:41:27.577833+00:00",
-  "manchete": "MDB quer Cidades e Transportes em 2027",
-  "titulo": "MDB busca manter ministérios no governo Lula a partir de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-partidos-politicos/mdb-trabalha-para-manter-cidades-e-transportes-no-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "cidade",
-   "lula",
-   "manter",
-   "mdb",
-   "trabal",
-   "transp"
-  ],
-  "video_id": "JeKlRaycbCk",
-  "fotos": [
-   "File:Segurança - Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:Esplanada dos Ministerios a noite.jpg",
-   "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG"
-  ]
- },
- {
   "data": "2026-11-19T23:14:33.921684+00:00",
   "manchete": "Fachin arquiva relatórios e envia 4 à PGR",
   "titulo": "STF arquiva relatórios sobre ministros e envia quatro à PGR no caso Master",
@@ -12794,6 +12770,35 @@
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg",
    "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
    "File:Ciro Nogueira Filho 2013.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T02:39:48.804216+00:00",
+  "manchete": "Lula orienta Alckmin no Ministério da Segurança",
+  "titulo": "Lula orienta Alckmin a focar em finanças de facções no Ministério da Segurança",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-orienta-alckmin-a-priorizar-no-ministerio-da-seguranca-publica-cerco-a-financas-de-faccoes.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-orienta-alckmin-a-priorizar-no-ministerio-da-seguranca-publica-cerco-a-financas-de-faccoes.shtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "cerco",
+   "faccoe",
+   "financ",
+   "lula",
+   "minist",
+   "orient",
+   "priori",
+   "public",
+   "segura"
+  ],
+  "video_id": "kSNJaQ7Xhak",
+  "fotos": [
+   "File:Conheça o Palácio do Planalto, a sede do executivo federal.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
+   "File:Marcha das Mulheres Negras em Brasília 2015.webm",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg"
   ]
  }
 ]
