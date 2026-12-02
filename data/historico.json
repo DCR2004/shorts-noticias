@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-20T09:09:55.833427+00:00",
-  "manchete": "Ex-BBB Matteus Amaral vai assumir vaga na Câmara",
-  "titulo": "Ex-BBB Matteus Amaral vai assumir vaga de deputado federal em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/suplente-ex-bbb-matteus-amaral-devera-assumir-vaga-de-deputado-federal",
-   "https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/11/20/ex-bbb-vaga-deputado-camara.ghtml"
-  ],
-  "tokens": [
-   "amaral",
-   "assumi",
-   "bbb",
-   "camara",
-   "deputa",
-   "devera",
-   "federa",
-   "matteu",
-   "suplen",
-   "vaga"
-  ],
-  "video_id": "YPYkXIfzKJg",
-  "fotos": [
-   "File:WDUDesafíoUruguayMaríaSelvaOrtiz.webm",
-   "File:Dep. Luciano Zucco.jpg",
-   "File:Enchente em Porto Alegre - 4MAI2024.webm",
-   "File:Deputado tenente-coronel Zucco.jpg",
-   "File:Any Ortiz (PPS) (8293789253).jpg",
-   "File:Any Ortiz in Abril 2024.jpg"
-  ]
- },
- {
   "data": "2026-11-20T09:40:04.222462+00:00",
   "manchete": "Ajuste fiscal avança na Câmara",
   "titulo": "Ajuste Fiscal Chega à Câmara Sem Mudanças",
@@ -12818,6 +12787,36 @@
    "File:Delegacia do Ministério da Fazenda de Aracaju.jpg",
    "File:Lembranças de Brasília em forma de souvenir.jpg",
    "File:Obras de construção de Brasília - Plano Piloto (3).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T13:09:48.483792+00:00",
+  "manchete": "Governo envia projeto para alterar regras na CGU",
+  "titulo": "Governo envia ao Congresso projeto que altera regras na CGU",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/crise-na-cgu-governo-quer-dar-poderes-de-auditores-a-comissionados-e-restringir-fiscalizacoes/"
+  ],
+  "tokens": [
+   "audito",
+   "cgu",
+   "comiss",
+   "crise",
+   "dar",
+   "fiscal",
+   "govern",
+   "podere",
+   "quer",
+   "restri"
+  ],
+  "video_id": "wPTHKGaW6jo",
+  "fotos": [
+   "File:Ministro da Controladoria-Geral da União, Wagner do Rosário.webm",
+   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52890040498).jpg",
+   "File:ESTHER DWECK - A VOZ DO BRASIL.webm",
+   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52889973395).jpg",
+   "File:01.01.2023 - Posse de Vinicius Marques de Carvalho, Ministro de Estado da CGU (52625918697).jpg",
+   "File:01.01.2023 - Posse de Vinicius Marques de Carvalho, Ministro de Estado da CGU (52626432761).jpg"
   ]
  }
 ]
