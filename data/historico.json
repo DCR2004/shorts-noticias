@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-20T14:39:28.554144+00:00",
-  "manchete": "Congresso aprova crédito de 149 bi",
-  "titulo": "Congresso aprova crédito de 149 bilhões para Previdência e Bolsa Família",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/previdencia-e-bolsa-familia-terao-credito-de-r-149-bi-apos-aval-do-congresso/"
-  ],
-  "tokens": [
-   "149",
-   "apos",
-   "aval",
-   "bolsa",
-   "congre",
-   "credit",
-   "famili",
-   "previd",
-   "terao"
-  ],
-  "video_id": "BCOkBQW3N7s",
-  "fotos": [
-   "File:Why Chinese Migrants Are Making Risky Journey From South America to US.webm",
-   "File:Hugo Leal (cropped).png",
-   "File:Hugo Leal (49647857113).jpg"
-  ]
- },
- {
   "data": "2026-11-20T15:15:02.445203+00:00",
   "manchete": "Moraes vota para manter restricoes a Flavio",
   "titulo": "Moraes vota para manter restricoes e diz que viagem de Flavio aos EUA buscou obstruir investigacoes",
@@ -12817,6 +12791,28 @@
    "File:Foto oficial de Eliziane Gama (cropped - 3x4).jpg",
    "File:Reginaldo Lopes em junho de 2018.jpg",
    "File:2023-06-19 Seminário Reforma Tributária - Reginaldo Lopes 01.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T18:45:45.607742+00:00",
+  "manchete": "Valdemar articula reaproximação do PL com governo",
+  "titulo": "Valdemar Costa Neto articula reaproximação do PL com o governo federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-articula-reaproximacao-do-pl-com-o-governo-federal/"
+  ],
+  "tokens": [
+   "articu",
+   "costa",
+   "federa",
+   "govern",
+   "neto",
+   "reapro",
+   "valdem"
+  ],
+  "video_id": "cWZ725pFitg",
+  "fotos": [
+   "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm"
   ]
  }
 ]
