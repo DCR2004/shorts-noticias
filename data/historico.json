@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-19T20:41:23.256625+00:00",
-  "manchete": "PSD recorre ao STF por 2º turno no RJ",
-  "titulo": "PSD recorre ao STF para tentar garantir segundo turno no Rio de Janeiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/psd-recorre-de-decisao-de-zanin-que-barrou-2o-turno-no-rio-de-janeiro",
-   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/19/psd-recorre-ao-stf-por-2o-turno-no-rj-e-pede-suspensao-da-diplomacao-ate-decisao.ghtml"
-  ],
-  "tokens": [
-   "ate",
-   "barrou",
-   "decisa",
-   "diplom",
-   "janeir",
-   "novo",
-   "pede",
-   "psd",
-   "recorr",
-   "rio",
-   "stf",
-   "suspen",
-   "tse",
-   "turno",
-   "zanin"
-  ],
-  "video_id": "7pMvJeDcGLI",
-  "fotos": [
-   "File:Cristiano Zanin Martins - Coletiva de Imprensa (13.07.2017).webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048878454).jpg",
-   "File:Colégio Militar do Rio de Janeiro completa 130 anos.webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 20.jpg",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 13.jpg"
-  ]
- },
- {
   "data": "2026-11-19T21:11:22.461438+00:00",
   "manchete": "Defesa de Bolsonaro recorre contra veto de Moraes",
   "titulo": "Defesa de Jair Bolsonaro recorre de veto de Alexandre de Moraes a visitas",
@@ -12805,6 +12769,45 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 26.jpg",
    "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
    "File:Foto oficial do senador Flávio Bolsonaro (v. AgSen).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T00:39:34.463381+00:00",
+  "manchete": "STF agenda depoimento de Sergio Moro",
+  "titulo": "STF marca interrogatório de Sergio Moro em ação movida por Gilmar Mendes",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/carmen-lucia-agenda-depoimento-de-sergio-moro-em-processo-sobre-gilmar-mendes/",
+   "https://www.gazetadopovo.com.br/republica/carmen-lucia-marca-interrogatorio-de-moro-por-suposta-calunia-contra-gilmar/",
+   "https://www.cartacapital.com.br/politica/por-que-carmen-lucia-rejeitou-a-absolvicao-sumaria-de-sergio-moro-em-processo-no-stf/"
+  ],
+  "tokens": [
+   "absolv",
+   "agenda",
+   "caluni",
+   "carmen",
+   "depoim",
+   "gilmar",
+   "interr",
+   "lucia",
+   "marca",
+   "mendes",
+   "moro",
+   "proces",
+   "rejeit",
+   "sergio",
+   "stf",
+   "sumari",
+   "supost"
+  ],
+  "video_id": "Zl_rWRlhCgY",
+  "fotos": [
+   "File:Conversa com Roseann Kennedy - Ministra Cármen Lúcia.webm",
+   "File:Cármen Lúcia em 2016 01.jpg",
+   "File:Hamilton Mourão e Sergio Moro visitam Pacaraima (RR).webm",
+   "File:Cármen Lúcia abre em novembro.jpg",
+   "File:Sergio F Moro Signature.jpg",
+   "File:Sergio Moro Judas2.jpg"
   ]
  }
 ]
