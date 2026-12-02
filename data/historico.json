@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-20T18:04:34.008815+00:00",
-  "manchete": "Ministro do TSE vota para barrar Ney Santos",
-  "titulo": "Ministro do TSE vota para barrar Ney Santos por suspeita com PCC",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/20/relator-do-tse-vota-para-barrar-eleicao-de-ney-santos-por-suspeita-de-ligacao-com-pcc-e-anular-votos-do-ex-prefeito.ghtml"
-  ],
-  "tokens": [
-   "anular",
-   "barrar",
-   "eleica",
-   "ligaca",
-   "ney",
-   "pcc",
-   "prefei",
-   "relato",
-   "santos",
-   "suspei",
-   "tse",
-   "vota",
-   "votos"
-  ],
-  "video_id": "X1Crf5AGvRw",
-  "fotos": [
-   "File:São Paulo em 1985.webm",
-   "File:Homless selling flowers in São Paulo downtown.jpg",
-   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
-  ]
- },
- {
   "data": "2026-11-20T18:09:14.185970+00:00",
   "manchete": "Cleitinho buscará Lula para negociar dívida de MG",
   "titulo": "Cleitinho quer negociar divida de Minas Gerais com Lula",
@@ -12849,5 +12819,31 @@
   "fotos": [
    "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg"
   ]
+ },
+ {
+  "data": "2026-12-02T21:43:16.362652+00:00",
+  "manchete": "Nova PEC prevê corte em emendas e Previdência",
+  "titulo": "Nova PEC de ajuste fiscal prevê corte em emendas e Previdência",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-deve-prever-corte-de-emendas-e-contencao-na-previdencia-se-divida-publica-subir.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-deve-prever-corte-de-emendas-e-contencao-na-previdencia-se-divida-publica-subir.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "conten",
+   "corte",
+   "deve",
+   "divida",
+   "emenda",
+   "fiscal",
+   "pec",
+   "prever",
+   "previd",
+   "public",
+   "subir"
+  ],
+  "video_id": "0uGjda4-Lzs",
+  "fotos": []
  }
 ]
