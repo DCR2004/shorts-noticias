@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-20T11:41:38.700155+00:00",
-  "manchete": "Mendonça pede fim de sigilo em relatório da PF",
-  "titulo": "Mendonca pede fim de sigilo em relatorio da PF sobre Caso Master",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/mendonca-abre-mao-de-sigilo-e-pede-a-fachin-que-torne-publico-relatorio-da-pf/",
-   "https://www.metropoles.com/colunas/mario-sabino/master-mendonca-pede-ampla-publicidade-ao-relatorio-da-pf-que-o-menciona",
-   "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/11/20/caso-master-mendonca-pede-a-presidencia-do-stf-que-torne-publico-relatorio-da-pf-com-mencoes-a-ele.ghtml"
-  ],
-  "tokens": [
-   "abre",
-   "ampla",
-   "caso",
-   "fachin",
-   "mao",
-   "master",
-   "mencio",
-   "mencoe",
-   "mendon",
-   "pede",
-   "presid",
-   "public",
-   "relato",
-   "sigilo",
-   "stf",
-   "torne"
-  ],
-  "video_id": "VHIdfP0sko0",
-  "fotos": [
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 04.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 02.jpg"
-  ]
- },
- {
   "data": "2026-11-20T12:11:45.859710+00:00",
   "manchete": "Governo busca espaco no Orcamento para promessas",
   "titulo": "Governo precisa achar espaco no Orcamento para promessas de campanha",
@@ -12812,6 +12778,41 @@
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg",
    "File:Ministério do Trabalho e Emprego de Araripina.jpg",
    "File:Obras de construção de Brasília - Plano Piloto (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T15:43:57.556819+00:00",
+  "manchete": "Lula deixa indicação ao STF para 2027",
+  "titulo": "Lula decide deixar indicação para vaga no STF para o ano de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avisa-aliados-que-deixara-indicacao-do-stf-para-2027.shtml",
+   "https://www.metropoles.com/colunas/igor-gadelha/lula-avisa-a-alcolumbre-que-deixara-indicacao-ao-stf-para-2027",
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/02/lula-indicacao-ministro-stf.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "alcolu",
+   "aliado",
+   "avisa",
+   "avisar",
+   "decida",
+   "deixar",
+   "expect",
+   "indica",
+   "lula",
+   "manda",
+   "minist",
+   "quarta",
+   "stf",
+   "tribun"
+  ],
+  "video_id": "3rjSlV7omw8",
+  "fotos": [
+   "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
+   "File:Foto oficial 2 de Davi Alcolumbre (recorte II).jpg"
   ]
  }
 ]
