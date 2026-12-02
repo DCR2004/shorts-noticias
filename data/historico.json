@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-20T02:11:24.961135+00:00",
-  "manchete": "Entidades criticam decreto de Lula sobre escala 6x1",
-  "titulo": "Entidades criticam decreto de Lula que regulamenta fim da escala 6x1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/entidades-criticam-decreto-de-lula-que-regulamenta-fim-da-escala-6x1-e-falam-em-falta-de-informacoes.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/entidades-criticam-decreto-de-lula-que-regulamenta-fim-da-escala-6x1-e-falam-em-falta-de-informacoes.shtml",
-   "https://g1.globo.com/politica/ao-vivo/lula-decreto-regras-fim-da-escala-6x1.ghtml"
-  ],
-  "tokens": [
-   "6x1",
-   "assina",
-   "assist",
-   "critic",
-   "decret",
-   "entida",
-   "escala",
-   "falam",
-   "falta",
-   "fim",
-   "inform",
-   "lula",
-   "regras",
-   "regula"
-  ],
-  "video_id": "HLKMRMP1bFI",
-  "fotos": []
- },
- {
   "data": "2026-11-20T02:45:46.768695+00:00",
   "manchete": "Lula busca equipe sólida para evitar trocas",
   "titulo": "Lula busca equipe sólida e quer evitar trocas de ministros no início do mandato",
@@ -12809,6 +12780,33 @@
    "File:26.08.2026 - Quebra-Queixo com Davi Alcolumbre e Hugo Motta - 55490146224.jpg",
    "File:Hugo Motta em fevereiro de 2015.jpg",
    "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T12:10:01.906149+00:00",
+  "manchete": "PL busca unidade e aposta em Rogério Marinho",
+  "titulo": "PL tenta manter unidade interna e apoia Rogério Marinho no Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/pl-busca-manter-unidade-e-fortalecer-candidatura-de-marinho-no-senado/"
+  ],
+  "tokens": [
+   "busca",
+   "candid",
+   "fortal",
+   "manter",
+   "marinh",
+   "senado",
+   "unidad"
+  ],
+  "video_id": "c4zMMG1ATzg",
+  "fotos": [
+   "File:Chuvas em Minas Gerais.webm",
+   "File:Entrevistas Diversas (33317612900).jpg",
+   "File:Conheça Jair Bolsonaro, candidato à reeleição no Brasil.webm",
+   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 46.jpg",
+   "File:Michelle Bolsonaro e Jair Bolsonaro.jpg",
+   "File:Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg"
   ]
  }
 ]
