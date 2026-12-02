@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-19T23:45:12.757184+00:00",
-  "manchete": "Senado gasta 11 mil reais com retrato",
-  "titulo": "Senado gasta 11 mil reais em novo retrato a oleo de Davi Alcolumbre",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/senado-gasta-r-114-mil-com-retrato-de-alcolumbre/",
-   "https://www.cartacapital.com.br/politica/senado-encomenda-pintura-de-davi-alcolumbre-por-mais-de-r-11-mil/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/senado-encomenda-novo-retrato-de-davi-alcolumbre-por-r-114-mil.shtml"
-  ],
-  "tokens": [
-   "11",
-   "4",
-   "alcolu",
-   "davi",
-   "encome",
-   "gasta",
-   "mil",
-   "novo",
-   "pintur",
-   "retrat",
-   "senado"
-  ],
-  "video_id": "-PXC8N46N7A",
-  "fotos": []
- },
- {
   "data": "2026-11-20T00:11:09.380542+00:00",
   "manchete": "Fachin mantém prisão de Felipe Vorcaro",
   "titulo": "STF Mantém Prisão Preventiva de Primo de Daniel Vorcaro",
@@ -12793,6 +12767,37 @@
    "File:2025-11-06, Senado Federal do Brasil - 039.jpg",
    "File:Eliziane Gama (sessão).jpg",
    "File:Foto oficial de Eliziane Gama.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T09:39:45.941680+00:00",
+  "manchete": "TSE pode contestar autodeclaração de gênero",
+  "titulo": "TSE decide que autodeclaracao de genero pode ser contestada",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/02/tse-decide-que-autodeclaracao-de-genero-para-fins-eleitorais-pode-ser-contestada.ghtml",
+   "https://www.cnnbrasil.com.br/politica/tse-decide-que-autodeclaracao-nao-pode-servir-para-fraudar-cota-de-genero/"
+  ],
+  "tokens": [
+   "autode",
+   "contes",
+   "cota",
+   "decide",
+   "eleito",
+   "fins",
+   "frauda",
+   "genero",
+   "nao",
+   "pode",
+   "servir",
+   "tse"
+  ],
+  "video_id": "DIpJ-Xo5ZoE",
+  "fotos": [
+   "File:Coragyps atratus on Araucaria angustifolia.webm",
+   "File:Tribunal Superior Eleitoral in 28-08-2025 13.jpg",
+   "File:Ipê Araucária PR.jpg",
+   "File:Araucaria angustifolia (Paraná candelabra pine) range.png"
   ]
  }
 ]
