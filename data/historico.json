@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-20T12:41:32.294201+00:00",
-  "manchete": "Lula avalia Zarattini para liderança",
-  "titulo": "Lula avalia Carlos Zarattini para liderança do governo no Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-avalia-escolher-deputado-como-lider-do-governo-no-congresso/"
-  ],
-  "tokens": [
-   "avalia",
-   "congre",
-   "deputa",
-   "escolh",
-   "govern",
-   "lider",
-   "lula"
-  ],
-  "video_id": "PZQBh07flwY",
-  "fotos": [
-   "File:Recebe em audiência o deputado Carlos Zarattini (PT-SP). (16244383014).jpg",
-   "File:Carlos Zarattini em agosto de 2016.jpg",
-   "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
-  ]
- },
- {
   "data": "2026-11-20T13:29:25.712742+00:00",
   "manchete": "PF descarta contato de Mendonça e Vorcaro",
   "titulo": "Relatorio da PF descarta contato direto entre Mendonca e Vorcaro no caso Master",
@@ -12818,6 +12794,38 @@
    "File:BOLETIM REPÓRTER NBR 12h - 8 de novembro de 2017.webm",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T16:39:37.621802+00:00",
+  "manchete": "Senado aprova fim de ultraprocessados em escolas",
+  "titulo": "Comissão do Senado aprova projeto que proíbe ultraprocessados em escolas",
+  "categoria": "BRASIL",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/comissao-aprova-veto-a-ultraprocessados-nas-cantinas-escolares/",
+   "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-veto-a-venda-de-ultraprocessados-nas-escolas/",
+   "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml"
+  ],
+  "tokens": [
+   "aprova",
+   "cantin",
+   "comiss",
+   "escola",
+   "proibe",
+   "projet",
+   "senado",
+   "ultrap",
+   "venda",
+   "veto"
+  ],
+  "video_id": "rzJV-xZ5L74",
+  "fotos": [
+   "File:Na Semana Nacional de Museus, conheça tesouros em exposição no Senado.webm",
+   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
+   "File:Conselho de Desenvolvimento Econômico e Social promove diálogo social, afirma Jaques Wagner.webm",
+   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
+   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3526426114.jpg",
+   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3525620223.jpg"
   ]
  }
 ]
