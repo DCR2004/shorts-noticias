@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-19T22:11:21.642620+00:00",
-  "manchete": "Câmara aprova regras para transição presidencial",
-  "titulo": "Câmara aprova projeto que cria regras e multa para transição presidencial",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/19/camara-aprova-regras-para-transicao-entre-mandatos-da-presidencia-da-republica.htm",
-   "https://www.gazetadopovo.com.br/republica/camara-aprova-regras-para-transicao-presidencial-e-preve-multa-para-quem-dificultar-processo/"
-  ],
-  "tokens": [
-   "aprova",
-   "camara",
-   "dificu",
-   "mandat",
-   "multa",
-   "presid",
-   "preve",
-   "projet",
-   "regras",
-   "republ",
-   "transi"
-  ],
-  "video_id": "yikpoXTpIsA",
-  "fotos": [
-   "File:Últimas - Deputado defende que presidenta não cometeu crime de responsabilidade.webm",
-   "File:Deputado Chico Alencar (PSOL-RJ) 01.jpg",
-   "File:Deputado Chico Alencar (PSOL-RJ) 02.jpg",
-   "File:Sâmia Bomfim - Img20230516175109613.jpg",
-   "File:Sâmia Bomfim (50010113443).jpg"
-  ]
- },
- {
   "data": "2026-11-19T22:41:27.577833+00:00",
   "manchete": "MDB quer Cidades e Transportes em 2027",
   "titulo": "MDB busca manter ministérios no governo Lula a partir de 2027",
@@ -12799,6 +12768,32 @@
    "File:Mounted police of the Argentine Federal Police.JPG",
    "File:MAPA CAFEEIRO - ESTADO DE MINAS GERAIS 1944.jpg",
    "File:Reassentamento urbano de Bento Rodrigues (Mariana, Minas Gerais) 12.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T02:10:38.297574+00:00",
+  "manchete": "PP mira ministérios de Lula",
+  "titulo": "PP negocia ministérios no quarto mandato de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-partidos-politicos/pp-mira-ministerios-do-esporte-e-da-industria-no-lula-4/"
+  ],
+  "tokens": [
+   "4",
+   "esport",
+   "indust",
+   "lula",
+   "minist",
+   "mira"
+  ],
+  "video_id": "YcWbBybTUFo",
+  "fotos": [
+   "File:Chuvas no Piauí.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
+   "File:Pazuello vai ao Congresso para falar sobre o combate à pandemia.webm",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg",
+   "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
+   "File:Ciro Nogueira Filho 2013.jpg"
   ]
  }
 ]
