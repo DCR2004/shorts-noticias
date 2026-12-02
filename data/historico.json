@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-19T21:11:22.461438+00:00",
-  "manchete": "Defesa de Bolsonaro recorre contra veto de Moraes",
-  "titulo": "Defesa de Jair Bolsonaro recorre de veto de Alexandre de Moraes a visitas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/19/bolsonaro-recorre-contra-decisao-de-moraes-que-vetou-visita-de-marinho.ghtm",
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-recorre-de-decisao-de-moraes-que-barrou-visita-de-marinho/",
-   "https://www.gazetadopovo.com.br/republica/defesa-de-bolsonaro-recorre-contra-veto-de-moraes-a-visita-de-marinho/",
-   "https://g1.globo.com/politica/noticia/2026/11/19/defesa-diz-que-bolsonaro-nao-tem-voto-na-eleicao-do-senado-e-recorre-para-que-ex-presidente-receba-marinho.ghtml"
-  ],
-  "tokens": [
-   "barrou",
-   "bolson",
-   "decisa",
-   "defesa",
-   "eleica",
-   "marinh",
-   "moraes",
-   "nao",
-   "presid",
-   "receba",
-   "recorr",
-   "senado",
-   "veto",
-   "vetou",
-   "visita",
-   "vota"
-  ],
-  "video_id": "kxENHAEZAIk",
-  "fotos": [
-   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
-   "File:Jair Bolsonaro S2.jpg",
-   "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg"
-  ]
- },
- {
   "data": "2026-11-19T21:44:08.540645+00:00",
   "manchete": "STF julgará Lei da Dosimetria em dezembro",
   "titulo": "STF vai julgar a Lei da Dosimetria em dezembro",
@@ -12808,6 +12772,39 @@
    "File:Cármen Lúcia abre em novembro.jpg",
    "File:Sergio F Moro Signature.jpg",
    "File:Sergio Moro Judas2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T01:10:12.402643+00:00",
+  "manchete": "Áreas queimadas na Amazônia serão embargadas",
+  "titulo": "Governo vai embargar áreas queimadas na Amazônia para impedir exploração",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/governo-lula-vai-embargar-areas-queimadas-na-amazonia-para-impedir-exploracao-economica/",
+   "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/areas-queimadas-na-amazonia-serao-embargadas-para-evitar-uso-economico"
+  ],
+  "tokens": [
+   "amazon",
+   "areas",
+   "econom",
+   "embarg",
+   "evitar",
+   "explor",
+   "govern",
+   "impedi",
+   "lula",
+   "queima",
+   "serao",
+   "uso"
+  ],
+  "video_id": "Sd6yOaIsJX8",
+  "fotos": [
+   "File:Madeira ilegal é apreendida em Chopinzinho.webm",
+   "File:Ibama 35 anos (53582106355).jpg",
+   "File:BRASIL EM PAUTA - Homero Cerqueira, Diretor-presidente do Instituto Chico Mendes de Biodiversidade.webm",
+   "File:Ibama 32 Anos (50969768191).jpg",
+   "File:Adriana Miranda ICMBio CMA Amazônia 2.jpg",
+   "File:Matheus Lopes ICMBio CMA Amazônia 1.jpg"
   ]
  }
 ]
