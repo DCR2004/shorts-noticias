@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-20T18:40:10.577796+00:00",
-  "manchete": "Investigação de passaportes na Itália",
-  "titulo": "Deputado italiano pede investigação de passaportes de irmãos Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/20/passaportes-de-irmaos-bolsonaro-sao-alvo-de-pedido-de-inquerito-na-italia.ghtm"
-  ],
-  "tokens": [
-   "bolson",
-   "deputa",
-   "invest",
-   "irmaos",
-   "italia",
-   "passap",
-   "pede"
-  ],
-  "video_id": "rLrBcUmvbVo",
-  "fotos": [
-   "File:FINALISTA DO PRÊMIO VLADIMIR HERZOG- Parou por quê? A reforma agrária no governo Bolsonaro.webm",
-   "File:Eduardo Bolsonaro Green Card.jpg",
-   "File:Caso Queiroz pode derrubar o clã Bolsonaro? -ContaTudoQueiroz.webm",
-   "File:Eduardo Bolsonaro (SP).jpg",
-   "File:Carlos Bolsonaro durante Encontro Brasil-Rússia em 2022.jpg",
-   "File:Palazzo Esercito (Roma).jpg"
-  ]
- },
- {
   "data": "2026-11-20T19:10:17.482075+00:00",
   "manchete": "Trump quer taxar data centers fora dos EUA",
   "titulo": "Trump anuncia imposto para empresas dos EUA com data centers no exterior",
@@ -12852,6 +12825,39 @@
    "File:Rui Costa 2017-2.jpg",
    "File:Jeronimo Rodrigues e Lídice em 2018.jpg",
    "File:Jeronimo Rodrigues em Araci BA 06.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T22:42:19.953329+00:00",
+  "manchete": "Alckmin mira fluxo de dinheiro do crime",
+  "titulo": "Alckmin defende sufocar crime organizado cortando fluxo de dinheiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-futuro-ministro-da-seguranca-defende-cortar-fluxo-do-dinheiro-no-combate-a-organizacoes-criminosas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-futuro-ministro-da-seguranca-defende-cortar-fluxo-do-dinheiro-no-combate-a-organizacoes-criminosas.shtml",
+   "https://www.cnnbrasil.com.br/politica/escolha-acertada-diz-temer-sobre-alckmin-no-ministerio-da-seguranca/"
+  ],
+  "tokens": [
+   "acerta",
+   "alckmi",
+   "combat",
+   "cortar",
+   "crimin",
+   "defend",
+   "dinhei",
+   "escolh",
+   "fluxo",
+   "futuro",
+   "minist",
+   "organi",
+   "segura",
+   "temer"
+  ],
+  "video_id": "zGetn4Pyedo",
+  "fotos": [
+   "File:Michel Temer fala sobre o cenário político no Brasil – MacroDay 2021.webm",
+   "File:Michel temer sarney dilma rousseff.jpg",
+   "File:Presidente da República, Michel Temer acompanhado da senhora Marcela Temer (cropped).jpg"
   ]
  }
 ]
