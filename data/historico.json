@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-20T10:10:21.504257+00:00",
-  "manchete": "PL tenta lançar nome contra Hugo Motta",
-  "titulo": "PL articula candidatura de Pedro Lupion contra Hugo Motta na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/igor-gadelha/pl-tenta-convencer-deputado-do-republicanos-a-concorrer-contra-motta"
-  ],
-  "tokens": [
-   "concor",
-   "conven",
-   "deputa",
-   "motta",
-   "republ",
-   "tenta"
-  ],
-  "video_id": "3q0pP54xcFM",
-  "fotos": [
-   "File:Pedro Lupion (45178901555).jpg",
-   "File:Reunião com o - Deputado Pedro Lupion DEM PR (51188107361).jpg",
-   "File:Valdemar Costa Neto 7 de Junho de 2005.jpg"
-  ]
- },
- {
   "data": "2026-11-20T10:40:27.700721+00:00",
   "manchete": "OAB pede julgamento presencial para van Hattem",
   "titulo": "OAB pede que julgamento de Marcel van Hattem no STF seja presencial",
@@ -12810,6 +12787,36 @@
    "File:Esplanada dos Ministérios em 2018.jpg",
    "File:Governo - População na posse.webm",
    "File:Esplanada dos Ministérios - 50494146283.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T14:09:49.169966+00:00",
+  "manchete": "PIB brasileiro recua 0,4% no terceiro trimestre",
+  "titulo": "PIB brasileiro recua 0,4% e Lindbergh critica ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/apos-tombo-do-pib-lindbergh-critica-ajuste-fiscal-de-lula-nao-e-hora"
+  ],
+  "tokens": [
+   "ajuste",
+   "apos",
+   "critic",
+   "fiscal",
+   "hora",
+   "lindbe",
+   "lula",
+   "nao",
+   "pib",
+   "tombo"
+  ],
+  "video_id": "5BT0wKmnIyY",
+  "fotos": [
+   "File:Sérgio Moro e Lindberg Farias debatem sobre Lava Jato.webm",
+   "File:Dep. Lindbergh Farias.jpg",
+   "File:Brasil em Dia - 22 de novembro de 2019.webm",
+   "File:Senador Lindbergh por Lula 2018.jpg",
+   "File:Banco Central do Brasil de Fortaleza 01.jpg",
+   "File:Banco Central do Brasil de Fortaleza 02.jpg"
   ]
  }
 ]
