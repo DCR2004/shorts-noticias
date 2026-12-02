@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-20T01:27:45.800755+00:00",
-  "manchete": "ONU condena Mianmar por genocídio",
-  "titulo": "Corte da ONU condena Mianmar por genocídio contra o povo rohingya",
-  "categoria": "MUNDO",
-  "links": [
-   "https://g1.globo.com/jornal-nacional/noticia/2026/11/19/tribunal-penal-internacional-condena-pela-primeira-vez-por-genocidio-o-governo-de-um-pais.ghtml",
-   "https://www.bbc.com/portuguese/articles/cjvg2dlxe7gzo?at_medium=RSS&at_campaign=rss"
-  ],
-  "tokens": [
-   "conden",
-   "genoci",
-   "govern",
-   "intern",
-   "onu",
-   "pais",
-   "penal",
-   "primei",
-   "tribun",
-   "vez"
-  ],
-  "video_id": "ip2GBzcMCxA",
-  "fotos": [
-   "File:Global Calls for Climate Justice.webm",
-   "File:International Court of Justice HQ 2006.jpg",
-   "File:Celebrando os 78 anos da ONU- Impacto das Nações Unidas ao redor do mundo.webm",
-   "File:Grand Hall de Justice de Palais de La Paix à La Haye Pays-Bas.jpg",
-   "File:21.05.2023 - Encontro com o Secretário-Geral da Organização das Nações Unidas, António Guterres - 52914049620.jpg",
-   "File:21.05.2023 - Encontro com o Secretário-Geral da Organização das Nações Unidas, António Guterres.jpg"
-  ]
- },
- {
   "data": "2026-11-20T01:42:32.178588+00:00",
   "manchete": "CMN amplia controle fiscal de bancos no Brasil",
   "titulo": "CMN amplia monitoramento fiscal e tributário de bancos no Brasil",
@@ -12810,6 +12779,34 @@
    "File:Ministério da Cultura - Abertura - 29ª Bienal de São Paulo (5).jpg",
    "File:Viaturas de 1910 - Polícia Civil de São Paulo (4253204597).jpg",
    "File:Antiga viatura Chevrolet Veraneio da Polícia Civil de São Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T11:10:52.785429+00:00",
+  "manchete": "MDB reprova movimento com Tarcísio",
+  "titulo": "MDB reprova movimento político de deputado com Tarcísio de Freitas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-reprova-ideia-de-movimento-politico-com-participacao-de-tarcisio.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-reprova-ideia-de-movimento-politico-com-participacao-de-tarcisio.shtml"
+  ],
+  "tokens": [
+   "ideia",
+   "mdb",
+   "movime",
+   "partic",
+   "politi",
+   "reprov",
+   "tarcis"
+  ],
+  "video_id": "cnmJdZUb5qQ",
+  "fotos": [
+   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
+   "File:Governador do Estado de São Paulo, Tarcísio de Freitas - Foto Oficial.jpg",
+   "File:São Paulo em 1985.webm",
+   "File:Left to right- Helder Barbalho, Baleia Rossi, Alceu Moreira together in 2023 (52992242395).jpg",
+   "File:CCJ Câmara dos Deputados (21466018090).jpg",
+   "File:Reunião com Prefeito Municipal de São Paulo, Ricardo Nunes mais participantes.jpg"
   ]
  }
 ]
