@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-20T11:10:06.123859+00:00",
-  "manchete": "Zucco anuncia novos secretários no RS",
-  "titulo": "Luciano Zucco anuncia novos secretarios no Rio Grande do Sul",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/zucco-anuncia-novos-secretarios-para-o-governo-do-rio-grande-do-sul/"
-  ],
-  "tokens": [
-   "anunci",
-   "govern",
-   "grande",
-   "novos",
-   "rio",
-   "secret",
-   "sul",
-   "zucco"
-  ],
-  "video_id": "ba77_A7zg2Y",
-  "fotos": [
-   "File:Governador participa de reunião de integração na Assembleia Legislativa.webm",
-   "File:Deputado Zucco e Familia.jpg",
-   "File:Ranolfo Vieira Júnior Palácio Piratini.webm",
-   "File:Deputado Zucco em Homenagem.jpg",
-   "File:Elizandro Sabino durante pronunciamento na Assembleia Legislativa do Rio Grande do Sul 01.jpg",
-   "File:Elizandro Sabino durante pronunciamento no Plenário 20 de Setembro da Assembleia Legislativa do Rio Grande do Sul.jpg"
-  ]
- },
- {
   "data": "2026-11-20T11:41:38.700155+00:00",
   "manchete": "Mendonça pede fim de sigilo em relatório da PF",
   "titulo": "Mendonca pede fim de sigilo em relatorio da PF sobre Caso Master",
@@ -12807,6 +12779,39 @@
    "File:Sessão especial em homenagem às cientistas brasileiras no Senado Federal, 27 de novembro de 2026 (55677407875).jpg",
    "File:Eliziane Gama Liderança da Bancada Feminina no Senado Federal (52549175445).jpg",
    "File:Foto oficial de Eliziane Gama (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T15:09:42.192826+00:00",
+  "manchete": "Dino cobra explicações sobre escala 6x1",
+  "titulo": "Dino da cinco dias para governo explicar regras do fim da escala 6x1",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/02/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula.ghtml",
+   "https://www.metropoles.com/colunas/manoela-alcantara/dino-da-5-dias-para-governo-federal-detalhar-regras-sobre-fim-da-escala-6x1"
+  ],
+  "tokens": [
+   "5",
+   "6x1",
+   "cinco",
+   "decret",
+   "detalh",
+   "dino",
+   "escala",
+   "explic",
+   "federa",
+   "fim",
+   "govern",
+   "lula",
+   "regras"
+  ],
+  "video_id": "36u7MQkr3pw",
+  "fotos": [
+   "File:Trabalho Infantil II.webm",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg",
+   "File:Ministério do Trabalho e Emprego de Araripina.jpg",
+   "File:Obras de construção de Brasília - Plano Piloto (2).jpg"
   ]
  }
 ]
