@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-20T16:10:55.155913+00:00",
-  "manchete": "Dino vota para tornar Van Hattem réu no STF",
-  "titulo": "STF: Flávio Dino vota para tornar deputado Marcel Van Hattem réu",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/dino-vota-para-tornar-van-hattem-reu-no-stf-por-calunia-e-injuria/",
-   "https://www.gazetadopovo.com.br/republica/dino-vota-por-tornar-marcel-van-hattem-reu-por-calunia-contra-fabio-shor/",
-   "https://g1.globo.com/politica/noticia/2026/11/20/dino-vota-para-tornar-van-hattem-reu-por-calunia-e-injuria-contra-delegado-da-policia-federal.ghtml"
-  ],
-  "tokens": [
-   "caluni",
-   "delega",
-   "dino",
-   "fabio",
-   "federa",
-   "hattem",
-   "injuri",
-   "marcel",
-   "polici",
-   "reu",
-   "shor",
-   "stf",
-   "tornar",
-   "van",
-   "vota"
-  ],
-  "video_id": "SHTAKXcfDVY",
-  "fotos": [
-   "File:GRS5803 Deputado Federal, Marcel Van Hattem, e estadual, Felipe Camozzato na Câmara Municipal de Porto Alegre em 2023.jpg",
-   "File:GRS5792 Deputado Federal, Marcel Van Hattem, e estadual, Felipe Camozzato na Câmara Municipal de Porto Alegre em 2023.jpg"
-  ]
- },
- {
   "data": "2026-11-20T17:05:23.606709+00:00",
   "manchete": "Governo atrela indicações a vaga no STF",
   "titulo": "Governo Lula vincula nomeações de agências a indicação de ministro para o STF",
@@ -12828,6 +12795,36 @@
    "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
    "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC.jpg",
    "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T20:09:55.972361+00:00",
+  "manchete": "Jorge Oliveira e eleito presidente do TCU",
+  "titulo": "Jorge Oliveira e eleito presidente do Tribunal de Contas da Uniao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/manoela-alcantara/ex-ministro-de-bolsonaro-jorge-oliveira-e-eleito-para-presidir-o-tcu",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/ex-ministro-de-bolsonaro-sera-novo-presidente-do-tcu.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/ex-ministro-de-bolsonaro-sera-novo-presidente-do-tcu.shtml"
+  ],
+  "tokens": [
+   "bolson",
+   "jorge",
+   "minist",
+   "novo",
+   "olivei",
+   "presid",
+   "sera",
+   "tcu"
+  ],
+  "video_id": "-pSkNF_X2hM",
+  "fotos": [
+   "File:Ministro-chefe da Secretaria-Geral da Presidência, Jorge Oliveira.webm",
+   "File:Jorge Antonio de Oliveira Francisco e Jair Bolsonaro.jpg",
+   "File:Energia - Capitalização da Eletrobras.webm",
+   "File:Jorge Antonio de Oliveira Francisco, Jair Bolsonaro e Floriano Peixoto Vieira Neto.jpg",
+   "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992237042).jpg",
+   "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992908075).jpg"
   ]
  }
 ]
