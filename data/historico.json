@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-20T13:41:50.333970+00:00",
-  "manchete": "Moraes autoriza visita a Bolsonaro",
-  "titulo": "Moraes autoriza vice-presidente do TCU a visitar Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/moraes-autoriza-visita-de-vice-presidente-do-tcu-a-bolsonaro/"
-  ],
-  "tokens": [
-   "autori",
-   "bolson",
-   "moraes",
-   "presid",
-   "tcu",
-   "vice",
-   "visita"
-  ],
-  "video_id": "LINEfCFOG9k",
-  "fotos": [
-   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm",
-   "File:Tribunal de Contas da União.png",
-   "File:Bandeira do Tribunal de Contas da União.png"
-  ]
- },
- {
   "data": "2026-11-20T14:11:31.050465+00:00",
   "manchete": "Fachin retira sigilo de relatorio da PF",
   "titulo": "STF retira sigilo de relatorio da PF sobre Andre Mendonca",
@@ -12821,6 +12797,40 @@
    "File:Plaza Pedro Lucas Urribarrí II.jpg",
    "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa.jpg",
    "File:Ministro Camilo Santana perante a Comissão de Constituição, Justiça e Cidadania.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T17:39:54.415601+00:00",
+  "manchete": "Comissão da Câmara vota PEC da maioridade penal",
+  "titulo": "Comissão da Câmara vota PEC que reduz maioridade penal para 16 anos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml",
+   "https://www.poder360.com.br/poder-congresso/ao-vivo-comissao-da-camara-analisa-reducao-da-maioridade-penal/",
+   "https://www.cartacapital.com.br/cartaexpressa/comissao-da-camara-vota-reducao-da-maioridade-penal-nesta-quarta/"
+  ],
+  "tokens": [
+   "analis",
+   "camara",
+   "comiss",
+   "maiori",
+   "pec",
+   "penal",
+   "pode",
+   "quarta",
+   "reduca",
+   "reduz",
+   "vota",
+   "votar"
+  ],
+  "video_id": "NDoF-IVvGHc",
+  "fotos": [
+   "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
+   "File:Kleber Mendonca Filho com o diretor de fotografia Eduardo Guimaraes.jpg",
+   "File:Ministro da Educação faz balanço do primeiro dia de provas do Enem 2017.webm",
+   "File:Kleber Mendonca Filho on the Green Carpet at the 2025 Zurich Film Festival 01.jpg",
+   "File:Memorial J Kubitschek Brasilia 2009.jpg",
+   "File:Memorial J Kubitschek Brasilia statue.jpg"
   ]
  }
 ]
