@@ -1,25 +1,5 @@
 [
  {
-  "data": "2026-11-20T00:50:03.949307+00:00",
-  "manchete": "PT propõe taxar títulos do agro em 7,5%",
-  "titulo": "Projeto na Câmara quer taxar títulos do agro em 7,5%",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/agronegocio/deputados-do-pt-propoem-cobranca-de-imposto-de-renda-sobre-titulos-do-agro/"
-  ],
-  "tokens": [
-   "agro",
-   "cobran",
-   "deputa",
-   "impost",
-   "propoe",
-   "renda",
-   "titulo"
-  ],
-  "video_id": "8UIVECTnKnI",
-  "fotos": []
- },
- {
   "data": "2026-11-20T01:27:45.800755+00:00",
   "manchete": "ONU condena Mianmar por genocídio",
   "titulo": "Corte da ONU condena Mianmar por genocídio contra o povo rohingya",
@@ -12793,6 +12773,43 @@
    "File:Deputado Federal Hugo Motta (cropped).jpg",
    "File:Deputado Vermelho.jpg",
    "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-02T10:39:26.635959+00:00",
+  "manchete": "Operação do MP investiga lavagem do PCC em SP",
+  "titulo": "Operação do MP investiga lavagem de dinheiro do PCC em prefeituras de SP",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/02/operacao-pcc-licitacoes-prefeituras.ghtm",
+   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/operacao-mira-lavagem-de-dinheiro-do-pcc-em-prefeituras-da-grande-sp/",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/02/mp-faz-operacao-contra-esquema-do-pcc-para-fraudar-licitacoes-e-pagar-propina-a-servidores-de-prefeituras-da-grande-sp.ghtml"
+  ],
+  "tokens": [
+   "contra",
+   "dinhei",
+   "esquem",
+   "faz",
+   "frauda",
+   "grande",
+   "lavage",
+   "licita",
+   "mira",
+   "operac",
+   "pagar",
+   "pcc",
+   "prefei",
+   "propin",
+   "servid"
+  ],
+  "video_id": "TsT6gV2NnKk",
+  "fotos": [
+   "File:Lincoln Gakiya explica consequências da classificação de Trump ao crime organizado no Alô Alô Brasil.webm",
+   "File:Ministério da Cultura - Abertura - 29ª Bienal de São Paulo (1).jpg",
+   "File:Polícias Civil e Federal de São Paulo continuam à procura de foragidos que roubaram carga de ouro.webm",
+   "File:Ministério da Cultura - Abertura - 29ª Bienal de São Paulo (5).jpg",
+   "File:Viaturas de 1910 - Polícia Civil de São Paulo (4253204597).jpg",
+   "File:Antiga viatura Chevrolet Veraneio da Polícia Civil de São Paulo.jpg"
   ]
  }
 ]
