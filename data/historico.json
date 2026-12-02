@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-20T15:15:02.445203+00:00",
-  "manchete": "Moraes vota para manter restricoes a Flavio",
-  "titulo": "Moraes vota para manter restricoes e diz que viagem de Flavio aos EUA buscou obstruir investigacoes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/moraes-mantem-restricoes-e-diz-que-ida-de-flavio-aos-eua-e-para-obstruir-investigacao/",
-   "https://g1.globo.com/politica/noticia/2026/11/20/moraes-diz-que-fuga-de-flavio-para-os-eua-e-tentativa-de-obstruir-investigacao-e-vota-para-manter-restricoes-a-senador.ghtml"
-  ],
-  "tokens": [
-   "eua",
-   "flavio",
-   "fuga",
-   "ida",
-   "invest",
-   "mantem",
-   "manter",
-   "moraes",
-   "obstru",
-   "restri",
-   "senado",
-   "tentat",
-   "vota"
-  ],
-  "video_id": "Xvp75gOKF5s",
-  "fotos": []
- },
- {
   "data": "2026-11-20T15:41:29.498200+00:00",
   "manchete": "Dino vota para tornar Juscelino Filho réu",
   "titulo": "STF: Flávio Dino vota para tornar Juscelino Filho réu por desvios",
@@ -12813,6 +12786,37 @@
   "video_id": "cWZ725pFitg",
   "fotos": [
    "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm"
+  ]
+ },
+ {
+  "data": "2026-12-02T19:11:16.858446+00:00",
+  "manchete": "Republicanos indica Anderson Pomini para ministério",
+  "titulo": "Republicanos indica Anderson Pomini para Ministério de Portos e Aeroportos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/republicanos-indica-anderson-pomini-para-ministerio-de-portos-e-aeroportos.ghtm",
+   "https://www.poder360.com.br/poder-governo/republicanos-indica-presidente-do-porto-de-santos-para-ministerio/"
+  ],
+  "tokens": [
+   "aeropo",
+   "anders",
+   "indica",
+   "minist",
+   "pomini",
+   "porto",
+   "portos",
+   "presid",
+   "republ",
+   "santos"
+  ],
+  "video_id": "v6faf3Nwv2M",
+  "fotos": [
+   "File:Indígenas e quilombolas brasileiros contam sua história - Povo Gavião - parte 07.webm",
+   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017 (cropped).jpg",
+   "File:Asari di rebḥar jar Madeira d Porto Santo, 2013.webm",
+   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg",
+   "File:Port Santos.jpg",
+   "File:Junta de freguesia do Porto Santo.jpg"
   ]
  }
 ]
