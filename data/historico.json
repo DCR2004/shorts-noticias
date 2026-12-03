@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-21T16:08:58.127920+00:00",
-  "manchete": "Idade da aposentadoria nao vai subir, diz Lula",
-  "titulo": "Lula garante que idade da aposentadoria nao vai subir",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/21/lula-garante-que-idade-da-aposentadoria-nao-aumentara-no-proximo-mandato.htm",
-   "https://www.metropoles.com/brasil/lula-afirma-que-nao-havera-mudanca-nas-regras-de-aposentadoria-por-idade"
-  ],
-  "tokens": [
-   "aposen",
-   "aument",
-   "garant",
-   "havera",
-   "idade",
-   "lula",
-   "mandat",
-   "mudanc",
-   "nao",
-   "proxim",
-   "regras"
-  ],
-  "video_id": "kjeQ1lYk3Mg",
-  "fotos": [
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635489790.jpg"
-  ]
- },
- {
   "data": "2026-11-21T16:40:27.243452+00:00",
   "manchete": "Temporal devasta Tupanciretã",
   "titulo": "Lula presta solidariedade a cidade gaúcha devastada por temporal",
@@ -12821,6 +12794,42 @@
    "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm",
    "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
    "File:20250731 091348 pagenumber-1.png"
+  ]
+ },
+ {
+  "data": "2026-12-03T20:09:23.870687+00:00",
+  "manchete": "Lula cria Ministério da Segurança",
+  "titulo": "Lula assina MP que cria Ministério da Segurança Pública para Alckmin",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/mp-assinada-por-lula-inclui-secretarias-e-pf-no-ministerio-da-seguranca/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico",
+   "https://www.gazetadopovo.com.br/republica/congresso-promulga-pec-seguranca-lula-recria-ministerio-alckmin/",
+   "https://g1.globo.com/politica/ao-vivo/congresso-pec-da-seguranca-publica.ghtml",
+   "https://www.cartacapital.com.br/politica/congresso-promulga-pec-da-seguranca-e-lula-oficializa-ministerio-de-alckmin/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-condicao-colocada-por-lula-para-recriacao-de-ministerio.ghtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "assina",
+   "congre",
+   "cria",
+   "inclui",
+   "lula",
+   "medida",
+   "minist",
+   "oficia",
+   "pec",
+   "promul",
+   "provis",
+   "public",
+   "recria",
+   "secret",
+   "segura"
+  ],
+  "video_id": "L4sQHH51cYM",
+  "fotos": [
+   "File:Geraldo Alckmin (8532349687).jpg"
   ]
  }
 ]
