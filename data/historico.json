@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-11-20T21:10:45.074492+00:00",
-  "manchete": "Trump quer Filipinas sem agro brasileiro",
-  "titulo": "Trump diz que Filipinas vão trocar produtos do Brasil pelos EUA",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/11/trump-diz-ter-exigido-que-filipinas-comprem-produtos-agricolas-dos-eua-e-cancelem-negocios-com-brasil.shtml",
-   "https://www.cnnbrasil.com.br/agro/trump-diz-que-filipinas-trocarao-produtos-agricolas-do-brasil-pelos-dos-eua/",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-cita-brasil-ao-comentar-pressao-para-que-filipinas-comprem-dos-eua/",
-   "https://www.gazetadopovo.com.br/mundo/trump-diz-que-filipinas-deixarao-de-comprar-produtos-agricolas-do-brasil-apos-acordo-com-os-eua/"
-  ],
-  "tokens": [
-   "acordo",
-   "agrico",
-   "apos",
-   "brasil",
-   "cancel",
-   "cita",
-   "coment",
-   "compra",
-   "compre",
-   "deixar",
-   "eua",
-   "exigid",
-   "filipi",
-   "negoci",
-   "pressa",
-   "produt",
-   "trocar",
-   "trump"
-  ],
-  "video_id": "-8FvQJx7nn4",
-  "fotos": [
-   "File:Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
-   "File:Maithripala Sirisena, Donald Trump, Melania Trump, Jayanthi Sirisena.jpg",
-   "File:Kapihan of Philippines President Ferdinand Marcos Jr. with the Media in Tokyo, Japan - 29 May 2026.webm",
-   "File:Donald Trump by Gage Skidmore 12.jpg",
-   "File:Ferdinand \"Bongbong\" Marcos Jr. 2023 SONA Portrait.jpg",
-   "File:Ferdinand \"Bongbong\" Marcos Jr. 2024 SONA Portrait.jpg"
-  ]
- },
- {
   "data": "2026-11-20T21:40:08.201323+00:00",
   "manchete": "Ministra nega fim da Igualdade Racial",
   "titulo": "Ministra da Igualdade Racial desconhece rumores sobre fim da pasta",
@@ -12833,6 +12792,33 @@
    "File:Aneel abre consulta pública sobre produção de energia em casa.webm",
    "File:CCT - Plano Nacional de Banda Larga (15090429104).jpg",
    "File:CCT - Plano Nacional de Banda Larga (15524498139).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T01:09:10.907041+00:00",
+  "manchete": "PGE quer aprovar contas de Lula com ressalvas",
+  "titulo": "PGE defende contas de Lula e Alckmin com ressalvas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/pge-defende-aprovacao-com-ressalvas-das-contas-de-lula-e-alckmin/",
+   "https://www.metropoles.com/brasil/pge-defende-aprovacao-com-ressalvas-das-contas-eleitorais-de-lula"
+  ],
+  "tokens": [
+   "alckmi",
+   "aprova",
+   "contas",
+   "defend",
+   "eleito",
+   "lula",
+   "pge",
+   "ressal"
+  ],
+  "video_id": "I1VI6oJ2xYI",
+  "fotos": [
+   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
+   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
+   "File:Webysther 20180212174501 - PGR - Procuradoria Geral da República.jpg",
+   "File:Brasilia DF Brasil - PGR - Procuradoria Geral da República - panoramio.jpg"
   ]
  }
 ]
