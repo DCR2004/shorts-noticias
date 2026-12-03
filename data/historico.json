@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-20T22:40:37.870343+00:00",
-  "manchete": "Embaixada do Brasil em Kiev é atingida por drones",
-  "titulo": "Embaixada do Brasil em Kiev é atingida por destroços de drones russos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/mundo/itamaraty-condena-ataques-que-atingiram-embaixada-do-brasil-na-ucrania/",
-   "https://www.cnnbrasil.com.br/internacional/embaixada-do-brasil-na-ucrania-e-atingida-por-destrocos-de-drones-russos/"
-  ],
-  "tokens": [
-   "ataque",
-   "atingi",
-   "brasil",
-   "conden",
-   "destro",
-   "drones",
-   "embaix",
-   "itamar",
-   "russos",
-   "ucrani"
-  ],
-  "video_id": "xbiOS_UygXI",
-  "fotos": [
-   "File:Palácio do Itamaraty completa 50 anos de inauguração.webm",
-   "File:Palácio Itamaraty- Local de Recepção.jpg",
-   "File:Destructions in Kyiv after Russian attack, 2024-02-07 (001).webm",
-   "File:Palácio Itamaraty- Jardim.jpg",
-   "File:2017 - Київ - Світанок над Дніпром.jpg",
-   "File:80-391-5003 Kyiv Volodymyrska Hirka RB.jpg"
-  ]
- },
- {
   "data": "2026-11-20T23:12:31.259717+00:00",
   "manchete": "Temporal deixa mortos e destruição em Tupanciretã",
   "titulo": "Tempestade destrói casas e deixa mortos em Tupanciretã no RS",
@@ -12825,6 +12794,35 @@
    "File:Sérgio Moro cerimônia Medalha Honra ao Mérito.jpg",
    "File:Dr Moro do Brazil.png",
    "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm"
+  ]
+ },
+ {
+  "data": "2026-12-03T02:52:28.184308+00:00",
+  "manchete": "Projetos no Congresso têm risco fiscal",
+  "titulo": "Um terço dos projetos no Congresso tem risco fiscal, diz Insper",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/um-terco-dos-projetos-no-congresso-traz-risco-para-contas-publicas-ou-pode-ser-bomba-fiscal-mostra-levantamento.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/um-terco-dos-projetos-no-congresso-traz-risco-para-contas-publicas-ou-pode-ser-bomba-fiscal-mostra-levantamento.shtml"
+  ],
+  "tokens": [
+   "bomba",
+   "congre",
+   "contas",
+   "fiscal",
+   "levant",
+   "mostra",
+   "pode",
+   "projet",
+   "public",
+   "risco",
+   "terco",
+   "traz"
+  ],
+  "video_id": "blhLOEGv4Ow",
+  "fotos": [
+   "File:Insper - coda.br Open Knowledge.jpg",
+   "File:Insper - Débora Menezes no coda.br (42156).jpg"
   ]
  }
 ]
