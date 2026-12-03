@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-21T10:08:55.832730+00:00",
-  "manchete": "Moraes manda prender condenado por 8 de janeiro",
-  "titulo": "STF determina prisão de condenado a 14 anos pelos atos de 8 de janeiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/manoela-alcantara/moraes-manda-pf-prender-goiano-condenado-a-14-anos-pelos-atos-de-8-1"
-  ],
-  "tokens": [
-   "1",
-   "14",
-   "8",
-   "atos",
-   "conden",
-   "goiano",
-   "manda",
-   "moraes",
-   "prende"
-  ],
-  "video_id": "krkZfGVUWsI",
-  "fotos": [
-   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
-   "File:Supreme Federal Court of Brazil.jpg",
-   "File:STF é depredado por manifestantes.webm",
-   "File:Supremo Tribunal Federal (1091707775).jpg"
-  ]
- },
- {
   "data": "2026-11-21T10:39:40.356520+00:00",
   "manchete": "Senadores propõem prorrogar dívida do RS",
   "titulo": "Senadores propõem prorrogar dívida do Rio Grande do Sul por doze meses",
@@ -12830,6 +12803,37 @@
    "File:Recebe em audiência o governador de Alagoas, Renan Filho. (16551164323).jpg",
    "File:Ministério dos Transportes e Comunicações, Díli, 2023 (02).jpg",
    "File:Ministério dos Transportes e Comunicações, Díli, 2023 (01).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T14:09:51.382579+00:00",
+  "manchete": "Lula discute ajuste fiscal com Alcolumbre e Motta",
+  "titulo": "Lula se reúne com presidentes do Congresso para discutir ajuste fiscal e ministérios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-discute-pec-fiscal-motta-alcolumbre-ministros",
+   "https://www.poder360.com.br/poder-governo/lula-recebe-motta-e-alcolumbre-para-discutir-ministerios-e-ajuste-fiscal/"
+  ],
+  "tokens": [
+   "ajuste",
+   "alcolu",
+   "discut",
+   "fechar",
+   "fiscal",
+   "lula",
+   "minist",
+   "motta",
+   "pec",
+   "recebe",
+   "texto"
+  ],
+  "video_id": "ZQfuld5P3Ng",
+  "fotos": [
+   "File:Negacionismo eleitoral no Alvorada em 2022.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg",
+   "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
+   "File:Palácio da Alvorada brasilia.jpg"
   ]
  }
 ]
