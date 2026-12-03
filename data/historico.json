@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-20T23:39:08.073776+00:00",
-  "manchete": "Bolsonaro internado em Brasília",
-  "titulo": "Bolsonaro esta internado em Brasilia sem previsao de alta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/bolsonaro-esta-estavel-mas-sem-previsao-de-alta-diz-medico/",
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-esta-medicado-em-observacao-e-sem-previsao-de-alta-diz-medico/"
-  ],
-  "tokens": [
-   "alta",
-   "bolson",
-   "estave",
-   "mas",
-   "medica",
-   "medico",
-   "observ",
-   "previs"
-  ],
-  "video_id": "NpZX0_ZROQM",
-  "fotos": [
-   "File:Pronunciamento oficial do Presidente Jair Bolsonaro sobre COVID-19.webm"
-  ]
- },
- {
   "data": "2026-11-21T00:10:13.188258+00:00",
   "manchete": "Gilmar Mendes fala sobre relatórios da PF",
   "titulo": "Gilmar Mendes comenta sigilo de relatorios da PF sobre ministros e caso Master",
@@ -12821,6 +12797,40 @@
   "video_id": "2szZLVnafJg",
   "fotos": [
    "File:Senador Davi Alcolumbre (52757789270).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T09:41:11.057734+00:00",
+  "manchete": "Lula vai à Cúpula do Mercosul com tensão com Milei",
+  "titulo": "Lula viaja para Cúpula do Mercosul em meio a crise com Javier Milei",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-vai-a-cupula-do-mercosul-sob-tensao-com-milei-e-impasses-para-resolver",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-viaja-a-montevideu-para-cupula-do-mercosul-em-meio-a-crise-com-javier-milei.shtml"
+  ],
+  "tokens": [
+   "crise",
+   "cupula",
+   "impass",
+   "javier",
+   "lula",
+   "meio",
+   "mercos",
+   "milei",
+   "montev",
+   "resolv",
+   "tensao",
+   "viaja"
+  ],
+  "video_id": "SCwrzaEi4gA",
+  "fotos": [
+   "File:\"Javier Negre y su diario se está expandiendo gracias a Milei y la extrema derecha latinoamericana\".webm",
+   "File:Javier Milei VIVA 24 (5).jpg",
+   "File:30 anos do Mercosul.webm",
+   "File:Javier Milei VIVA 24.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 33.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 32.jpg",
+   "File:VIAGEM INTERNACIONAL - Presidente Lula defende fortalecimento do Mercosul.webm"
   ]
  }
 ]
