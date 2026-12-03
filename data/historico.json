@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-21T10:39:40.356520+00:00",
-  "manchete": "Senadores propõem prorrogar dívida do RS",
-  "titulo": "Senadores propõem prorrogar dívida do Rio Grande do Sul por doze meses",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/senadores-querem-prorrogar-pausa-na-divida-do-rio-grande-do-sul-por-12-meses/"
-  ],
-  "tokens": [
-   "12",
-   "divida",
-   "grande",
-   "meses",
-   "pausa",
-   "prorro",
-   "querem",
-   "rio",
-   "senado",
-   "sul"
-  ],
-  "video_id": "KSr_XtfayoA",
-  "fotos": [
-   "File:Paim- Só quem viveu a ditadura sabe o quanto é importante a liberdade.webm",
-   "File:Luis Carlos Heinze.jpg",
-   "File:BRASIL EM PAUTA - Hamilton Mourão, vice-presidente da República.webm",
-   "File:Senador Luis Carlos Heinze.jpg",
-   "File:Jayme Campos, Paulo Paim & Mão Santa.jpg",
-   "File:Jayme Campos, Paulo Paim & Mão Santa (I).jpg"
-  ]
- },
- {
   "data": "2026-11-21T11:09:03.495454+00:00",
   "manchete": "Bolsonaro é internado em Brasília",
   "titulo": "Jair Bolsonaro internado em Brasilia com obstrucao intestinal",
@@ -12835,5 +12805,32 @@
    "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
    "File:Palácio da Alvorada brasilia.jpg"
   ]
+ },
+ {
+  "data": "2026-12-03T14:40:04.154649+00:00",
+  "manchete": "Câmara anuncia esforço concentrado até recesso",
+  "titulo": "Câmara anuncia esforço concentrado e votações até o recesso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/motta-esforco-concentrado-camara-encerrar-votacoes-do-ano/",
+   "https://g1.globo.com/politica/noticia/2026/12/02/motta-anuncia-esforco-concentrado-na-camara-ate-recesso-ritmo-forte-para-entregar-resultados.ghtml"
+  ],
+  "tokens": [
+   "anunci",
+   "ate",
+   "camara",
+   "concen",
+   "encerr",
+   "entreg",
+   "esforc",
+   "forte",
+   "motta",
+   "recess",
+   "result",
+   "ritmo",
+   "votaco"
+  ],
+  "video_id": "OLC2h5vKG_w",
+  "fotos": []
  }
 ]
