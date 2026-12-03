@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-21T01:40:45.184885+00:00",
-  "manchete": "Deputados questionam carpetes no Senado",
-  "titulo": "Deputados vão ao TCU contra licitação de carpetes no Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/deputados-questionam-gasto-de-r-33-mi-com-carpetes-no-senado/"
-  ],
-  "tokens": [
-   "3",
-   "carpet",
-   "deputa",
-   "gasto",
-   "questi",
-   "senado"
-  ],
-  "video_id": "dSvP5NAhbjs",
-  "fotos": [
-   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
-   "File:200 anos do Senado Federal (53454234104).jpg",
-   "File:Energia - Capitalização da Eletrobras.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 399.jpg",
-   "File:Documento falso de Nikolas Ferreira.jpg",
-   "File:Lançamento Livro do Dep. Duarte Jr. 18 03 2024 - Foto Chico Ferreira (54395764306).png"
-  ]
- },
- {
   "data": "2026-11-21T02:11:57.736107+00:00",
   "manchete": "Governo discute troca no comando do BB",
   "titulo": "Governo avalia trocar comando do Banco do Brasil após queda nos lucros",
@@ -12823,6 +12797,38 @@
    "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512461486).jpg",
    "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512893965).jpg",
    "File:Plenário do Senado Federal.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T11:39:26.365839+00:00",
+  "manchete": "Governo demite agente da Abin com canal no YouTube",
+  "titulo": "Governo demite agente da Abin por manter canal no YouTube durante licença",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/agente-da-abin-e-demitido-apos-manter-canal-durante-licenca-medica.ghtm",
+   "https://www.poder360.com.br/poder-governo/governo-demite-agente-da-abin-que-mantem-canal-no-youtube/"
+  ],
+  "tokens": [
+   "abin",
+   "agente",
+   "canal",
+   "demite",
+   "demiti",
+   "govern",
+   "licenc",
+   "mantem",
+   "manter",
+   "medica",
+   "youtub"
+  ],
+  "video_id": "8XQtQobP-ow",
+  "fotos": [
+   "File:ABIN tem novo diretor-geral, Alexandre Ramagem.webm",
+   "File:ABIN logo 2022.jpeg",
+   "File:Ministra Miriam Belchior passa mal e é internada no Hospital Sírio Libanês.webm",
+   "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22900782296).jpg",
+   "File:Miriam Belchior (2010).jpg",
+   "File:PHC 0546.JPG"
   ]
  }
 ]
