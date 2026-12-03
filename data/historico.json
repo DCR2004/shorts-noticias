@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-21T02:11:57.736107+00:00",
-  "manchete": "Governo discute troca no comando do BB",
-  "titulo": "Governo avalia trocar comando do Banco do Brasil após queda nos lucros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://c-level.folha.uol.com.br/financas/2026/11/equipe-economica-vai-levar-a-lula-nomes-para-substituir-presidente-do-banco-do-brasil.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/equipe-economica-vai-levar-a-lula-nomes-para-substituir-presidente-do-banco-do-brasil.shtml"
-  ],
-  "tokens": [
-   "banco",
-   "brasil",
-   "econom",
-   "equipe",
-   "levar",
-   "lula",
-   "nomes",
-   "presid",
-   "substi"
-  ],
-  "video_id": "YphetT3q6HI",
-  "fotos": [
-   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
-   "File:26.05.2023 - Presidenta do Banco do Brasil, Tarciana Medeiros, e Presidenta da Caixa Econômica Federal, Rita Serrano e diretoras (52928465059).jpg",
-   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
-   "File:26.05.2023 - Presidenta do Banco do Brasil, Tarciana Medeiros, e Presidenta da Caixa Econômica Federal, Rita Serrano e diretoras (52928464939).jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg",
-   "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
-  ]
- },
- {
   "data": "2026-11-21T02:39:08.263964+00:00",
   "manchete": "PGR é acionada contra Carlos Jordy",
   "titulo": "PGR recebe pedido de investigação contra Carlos Jordy por chamar Lula de bêbado",
@@ -12829,6 +12799,35 @@
    "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22900782296).jpg",
    "File:Miriam Belchior (2010).jpg",
    "File:PHC 0546.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-03T12:09:48.391416+00:00",
+  "manchete": "Ação no STF pode tirar vagas de 36 deputados",
+  "titulo": "Ação no STF pode fazer 36 deputados perderem vaga na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/acao-no-stf-relatada-por-gilmar-mendes-pode-fazer-36-deputados-perderem-vaga-na-camara/"
+  ],
+  "tokens": [
+   "36",
+   "acao",
+   "camara",
+   "deputa",
+   "fazer",
+   "gilmar",
+   "mendes",
+   "perder",
+   "pode",
+   "relata",
+   "stf",
+   "vaga"
+  ],
+  "video_id": "DbKVahvV5-I",
+  "fotos": [
+   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
+   "File:Gilmar Mendes.jpg",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg"
   ]
  }
 ]
