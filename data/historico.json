@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-11-20T20:42:53.100808+00:00",
-  "manchete": "Bolsonaro vai a hospital após dores abdominais",
-  "titulo": "Jair Bolsonaro é levado a hospital em Brasília após fortes dores abdominais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/20/bolsonaro-e-levado-ao-hospital-apos-dores-abdominais-diz-carlos.ghtm",
-   "https://www.infomoney.com.br/politica/jair-bolsonaro-hospital-dores-abdominais/",
-   "https://www.poder360.com.br/poder-justica/bolsonaro-vai-a-hospital-depois-de-sentir-dores-abdominais/",
-   "https://revistaoeste.com/politica/bolsonaro-sente-dores-abdominais-e-e-levado-a-hospital-em-brasilia/",
-   "https://www.cartacapital.com.br/politica/jair-bolsonaro-e-levado-para-hospital-apos-sentir-dores-abdominais-diz-filho/",
-   "https://g1.globo.com/politica/noticia/2026/11/20/bolsonaro-hospital-apos-sentir-dores-abdominais.ghtml",
-   "https://www.metropoles.com/brasil/bolsonaro-e-encaminhado-ao-hospital-apos-sentir-dores-abdominais"
-  ],
-  "tokens": [
-   "abdomi",
-   "apos",
-   "bolson",
-   "brasil",
-   "carlos",
-   "depois",
-   "dores",
-   "encami",
-   "exames",
-   "filho",
-   "hospit",
-   "jair",
-   "levado",
-   "sente",
-   "sentir"
-  ],
-  "video_id": "ZTPaV_tGTb8",
-  "fotos": [
-   "File:Pronunciamento do presidente da República Jair Bolsonaro em 24-03-2020.webm",
-   "File:Surgeons operate on a patient at the 363rd Tactical Hospital during the multinational joint service Exercise Bright Star '85 DF-ST-86-07989.jpg",
-   "File:BOLSONARO E A POLÍTICA NOS EXTREMOS - Vladimir Safatle.webm"
-  ]
- },
- {
   "data": "2026-11-20T21:10:45.074492+00:00",
   "manchete": "Trump quer Filipinas sem agro brasileiro",
   "titulo": "Trump diz que Filipinas vão trocar produtos do Brasil pelos EUA",
@@ -12841,6 +12803,36 @@
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
    "File:Luiz Edson Fachin-12-05.2015.jpg",
    "File:Edson Fachin.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T00:41:20.904254+00:00",
+  "manchete": "Relator divide custo de baterias com consumidores",
+  "titulo": "Relator divide custo de baterias com consumidores e inclui mudanças",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/deputado-apresenta-relatorio-para-mudar-conta-das-baterias-durante-o-leilao-e-inclui-jabutis.shtml",
+   "https://www.cnnbrasil.com.br/infra/relator-divide-com-consumidores-os-custos-do-leilao-de-baterias/"
+  ],
+  "tokens": [
+   "aprese",
+   "bateri",
+   "consum",
+   "conta",
+   "custos",
+   "deputa",
+   "divide",
+   "inclui",
+   "jabuti",
+   "leilao",
+   "mudar",
+   "relato"
+  ],
+  "video_id": "4uYzzc9fwJs",
+  "fotos": [
+   "File:Aneel abre consulta pública sobre produção de energia em casa.webm",
+   "File:CCT - Plano Nacional de Banda Larga (15090429104).jpg",
+   "File:CCT - Plano Nacional de Banda Larga (15524498139).jpg"
   ]
  }
 ]
