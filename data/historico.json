@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-21T17:10:20.318430+00:00",
-  "manchete": "Lula poderá indicar quatro nomes para o Banco Central",
-  "titulo": "Lula podera indicar quatro nomes para o Banco Central ate fevereiro de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-economia/critico-dos-juros-elevados-lula-pode-reformular-bc-saiba-os-cotados/"
-  ],
-  "tokens": [
-   "cotado",
-   "critic",
-   "elevad",
-   "juros",
-   "lula",
-   "pode",
-   "reform"
-  ],
-  "video_id": "py_I3zXSg3g",
-  "fotos": [
-   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
-   "File:Banco Central do Brasil 1966.jpg",
-   "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
-   "File:Edifício sede do Banco Central do Brasil (16011634694).jpg",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746410).jpg",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746500).jpg"
-  ]
- },
- {
   "data": "2026-11-21T17:40:53.094830+00:00",
   "manchete": "Lula diz ter sugerido reunião a Trump, Xi e Putin",
   "titulo": "Lula diz ter conversado com Trump, Xi e Putin antes de encontro trilateral",
@@ -12832,5 +12805,60 @@
    "File:Gilberto Kassab & Jacques Biot (38973114225).jpg",
    "File:Frédérique Vidal - Gilberto Kassab (3).jpg"
   ]
+ },
+ {
+  "data": "2026-12-03T21:10:02.247456+00:00",
+  "manchete": "Câmara aprova regulação de big techs",
+  "titulo": "Camara aprova projeto de regulacao economica das big techs no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vida-e-cidadania/camara-aprova-regulacao-economica-das-big-techs/",
+   "https://www.infomoney.com.br/politica/camara-aprova-projeto-que-regulamenta-atuacao-das-big-techs-no-brasil/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/entenda-a-regulacao-concorrencial-que-mobiliza-governo-lula-e-preocupa-big-techs.shtml",
+   "https://www.cartacapital.com.br/politica/camara-aprova-pl-das-big-techs-texto-amplia-poderes-do-cade-sobre-plataformas-digitais/",
+   "https://revistaoeste.com/politica/camara-aprova-projeto-que-amplia-poder-do-governo-sobre-big-techs/",
+   "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-regulamenta-mercado-de-big-techs/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/camara-aprova-projeto-dos-mercados-digitais-para-regular-big-techs.shtml",
+   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-cria-regras-para-big-techs/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/camara-regulamentacao-economica-das-big-techs.ghtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-elogia-relatorio-do-pl-das-big-techs-e-motta-conta-votos-para-aprovar-projeto.shtml"
+  ],
+  "tokens": [
+   "amplia",
+   "aprova",
+   "atuaca",
+   "big",
+   "brasil",
+   "cade",
+   "camara",
+   "concor",
+   "conta",
+   "conteu",
+   "cria",
+   "digita",
+   "econom",
+   "elogia",
+   "entend",
+   "govern",
+   "lula",
+   "mercad",
+   "mobili",
+   "modera",
+   "motta",
+   "plataf",
+   "poder",
+   "podere",
+   "preocu",
+   "projet",
+   "regras",
+   "regula",
+   "relato",
+   "senado",
+   "techs",
+   "texto",
+   "votos"
+  ],
+  "video_id": "M3cElY4ETOA",
+  "fotos": []
  }
 ]
