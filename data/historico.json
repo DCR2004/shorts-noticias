@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-21T12:39:44.432427+00:00",
-  "manchete": "Queda no engajamento de Flávio Bolsonaro",
-  "titulo": "Engajamento de Flávio Bolsonaro no Instagram despenca 81% em dez dias",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-tech/engajamento-de-flavio-no-instagram-cai-81-em-10-dias/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/engajamento-de-flavio-bolsonaro-no-instagram-cai-81-em-dez-dias-aponta-estudo.shtml"
-  ],
-  "tokens": [
-   "10",
-   "81",
-   "aponta",
-   "bolson",
-   "cai",
-   "dez",
-   "engaja",
-   "estudo",
-   "flavio",
-   "instag"
-  ],
-  "video_id": "-WXgk5Z2EuU",
-  "fotos": [
-   "File:Matthew Modine responds to Instagram comments.jpg",
-   "File:Williamsburg NYC Instagram ad.jpg"
-  ]
- },
- {
   "data": "2026-11-21T13:11:30.506595+00:00",
   "manchete": "Defesa pede visitas diárias a Bolsonaro internado",
   "titulo": "Defesa de Bolsonaro pede a Moraes autorização para visitas diárias de filhos",
@@ -12831,5 +12804,33 @@
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 14.jpg",
    "File:Polícia Federal.png"
   ]
+ },
+ {
+  "data": "2026-12-03T16:43:30.864950+00:00",
+  "manchete": "Governo inclui big techs em ajuste",
+  "titulo": "Governo discute tributação de big techs em novo pacote de ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-discute-tributacao-de-big-techs-na-pec-do-ajuste-fiscal/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-incluira-tributacao-de-big-techs-em-novo-ajuste-diz-relator-do-plano-moretti.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "big",
+   "discut",
+   "fiscal",
+   "govern",
+   "inclui",
+   "lula",
+   "morett",
+   "novo",
+   "pec",
+   "plano",
+   "relato",
+   "techs",
+   "tribut"
+  ],
+  "video_id": "fJ9lVkPBW6Q",
+  "fotos": []
  }
 ]
