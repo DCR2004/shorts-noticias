@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-21T01:10:36.441870+00:00",
-  "manchete": "Terremoto atinge o Peru e é sentido em Lima",
-  "titulo": "Terremoto atinge o Peru e tremor é sentido na capital Lima",
-  "categoria": "MUNDO",
-  "links": [
-   "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/11/20/terremoto-de-magnitude-67-atinge-o-peru-diz-agencia.ghtm",
-   "https://g1.globo.com/mundo/noticia/2026/11/20/peru-registra-terremoto-de-magnitude-67-tremor-foi-sentido-em-lima.ghtml",
-   "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-69-atinge-lima-capital-do-peru/"
-  ],
-  "tokens": [
-   "6",
-   "7",
-   "9",
-   "agenci",
-   "atinge",
-   "lima",
-   "magnit",
-   "peru",
-   "regist",
-   "sentid",
-   "terrem",
-   "tremor"
-  ],
-  "video_id": "7K040rwbEmc",
-  "fotos": [
-   "File:Discurso de la presidenta Dina Boluarte en el Congreso de la República.webm",
-   "File:Congreso de la República del Perú en 2018.jpg",
-   "File:Arenga 8M Lima Palestina Libertad.webm",
-   "File:Marcha Disolución del Congreso de la República del Perú en 2019 IMG 20190930 200131.jpg",
-   "File:Circuito mágico del agua, Parque Reserva, Lima, Perú, 2015-07-28, DD 124.JPG",
-   "File:Lima public square.jpg"
-  ]
- },
- {
   "data": "2026-11-21T01:40:45.184885+00:00",
   "manchete": "Deputados questionam carpetes no Senado",
   "titulo": "Deputados vão ao TCU contra licitação de carpetes no Senado",
@@ -12830,5 +12796,33 @@
   ],
   "video_id": "ls71QqKFw2s",
   "fotos": []
+ },
+ {
+  "data": "2026-12-03T11:09:54.276494+00:00",
+  "manchete": "Desenrola 3.0 adiado por impasse sobre combustíveis",
+  "titulo": "Votacao do Desenrola 3.0 e adiada por impasse sobre multas a combustiveis",
+  "categoria": "POLITICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/multa-a-postos-e-distribuidores-de-combustiveis-trava-votacao-do-desenrola-30.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/multa-a-postos-e-distribuidores-de-combustiveis-trava-votacao-do-desenrola-30.shtml"
+  ],
+  "tokens": [
+   "0",
+   "3",
+   "combus",
+   "desenr",
+   "distri",
+   "multa",
+   "postos",
+   "trava",
+   "votaca"
+  ],
+  "video_id": "7eRbW8IX2Tk",
+  "fotos": [
+   "File:Governador Cid Gomes destaca parceria entre governos federal e estaduais com o Melhor em Casa.webm",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512461486).jpg",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512893965).jpg",
+   "File:Plenário do Senado Federal.jpg"
+  ]
  }
 ]
