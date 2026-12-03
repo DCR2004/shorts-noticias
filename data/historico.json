@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-20T21:40:08.201323+00:00",
-  "manchete": "Ministra nega fim da Igualdade Racial",
-  "titulo": "Ministra da Igualdade Racial desconhece rumores sobre fim da pasta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/ministra-da-igualdade-racial-diz-que-desconhece-discurso-sobre-fim-da-pasta/"
-  ],
-  "tokens": [
-   "descon",
-   "discur",
-   "fim",
-   "iguald",
-   "minist",
-   "pasta",
-   "racial"
-  ],
-  "video_id": "pdMZqRbgntc",
-  "fotos": [
-   "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm",
-   "File:FIDAE 2026 opens in Chile, showcasing global air and space partnership (9606727).jpg",
-   "File:Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:COP30 - Rachel Barros 03.jpg",
-   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
-   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg"
-  ]
- },
- {
   "data": "2026-11-20T22:10:40.467000+00:00",
   "manchete": "Moraes vota para manter restrições na Celepar",
   "titulo": "STF mantem restricoes a privatizacao da Celepar no Parana",
@@ -12819,6 +12792,40 @@
    "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
    "File:Webysther 20180212174501 - PGR - Procuradoria Geral da República.jpg",
    "File:Brasilia DF Brasil - PGR - Procuradoria Geral da República - panoramio.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T01:41:32.501451+00:00",
+  "manchete": "Senado aprova Estatuto do Aprendiz",
+  "titulo": "Senado aprova o Estatuto do Aprendiz e texto volta para a Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-estatuto-do-aprendiz-apos-pressao-de-setores-e-projeto-segue-para-sancao.shtml",
+   "https://www.cnnbrasil.com.br/politica/senado-aprova-estatuto-do-aprendiz-apos-impasse-historico-sobre-cota-minima/"
+  ],
+  "tokens": [
+   "apos",
+   "aprend",
+   "aprova",
+   "cota",
+   "estatu",
+   "histor",
+   "impass",
+   "minima",
+   "pressa",
+   "projet",
+   "sancao",
+   "segue",
+   "senado",
+   "setore"
+  ],
+  "video_id": "oFSkbWJUtkI",
+  "fotos": [
+   "File:Ministra da Agricultura, Tereza Cristina.webm",
+   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg",
+   "File:Tereza Cristina (politician) in 2025 Plenário do Senado.jpg",
+   "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
+   "File:Veneziano Vital do Rêgo.jpg"
   ]
  }
 ]
