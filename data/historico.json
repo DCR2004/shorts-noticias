@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-21T14:41:31.253024+00:00",
-  "manchete": "Cidadania suspende votação de fusão com o PP",
-  "titulo": "Cidadania suspende votação de incorporação ao PP após racha interno",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/depois-de-racha-presidente-do-cidadania-suspende-votacao-de-incorporacao-ao-pp/"
-  ],
-  "tokens": [
-   "cidada",
-   "depois",
-   "incorp",
-   "presid",
-   "racha",
-   "suspen",
-   "votaca"
-  ],
-  "video_id": "0rbQdoLMQGI",
-  "fotos": [
-   "File:Wanderléa canta e bate um papo em Arte do Artista.webm",
-   "File:Alex Manente 2014.png",
-   "File:Cidadania Mil, Viviane Nogueira, Criola.webm",
-   "File:Alex Manente em abril de 2017.jpg",
-   "File:Roberto Freire (PPS) no metrô.JPG",
-   "File:Ministro da Cultura Roberto Freire (34289375130).jpg"
-  ]
- },
- {
   "data": "2026-11-21T15:09:59.745168+00:00",
   "manchete": "Lula diz estar triste com críticas da esquerda",
   "titulo": "Lula critica esquerda e mercado financeiro sobre ajuste fiscal",
@@ -12833,6 +12806,37 @@
    "File:Edson Fachin (3x4).jpg",
    "File:Alexandre de Moraes 03.jpg",
    "File:Alexandre de Moraes 01.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T18:40:04.610805+00:00",
+  "manchete": "Lula barra mudanças em pisos de saúde e educação",
+  "titulo": "Lula barra mudancas em pisos de saude e educacao em PEC de ajuste",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-barra-mudanca-em-pisos-de-saude-e-educacao-apos-impasse-na-equipe-economica-sobre-pec.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "barra",
+   "econom",
+   "educac",
+   "equipe",
+   "impass",
+   "lula",
+   "mudanc",
+   "pec",
+   "pisos",
+   "saude"
+  ],
+  "video_id": "sBFp6HfBtOs",
+  "fotos": [
+   "File:-AoVivo- Medidas de Fomento à Produção e ao Uso Sustentável do Biometano.webm",
+   "File:Palacio da Alvorada Exterior.JPG",
+   "File:Ministério da Fazenda e deputados discutem novo regime fiscal.webm",
+   "File:Palacio da Alvorada Restoration.JPG",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6008.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6028.jpg"
   ]
  }
 ]
