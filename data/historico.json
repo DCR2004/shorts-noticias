@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-21T15:09:59.745168+00:00",
-  "manchete": "Lula diz estar triste com críticas da esquerda",
-  "titulo": "Lula critica esquerda e mercado financeiro sobre ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/21/lula-live-janones.ghtm",
-   "https://g1.globo.com/politica/noticia/2026/11/21/lula-diz-que-projeto-aprovado-no-senado-nao-e-reforma-fiscal-mas-ajuste-para-orcamento-de-2027-e-critica-faria-lima.ghtml"
-  ],
-  "tokens": [
-   "2027",
-   "ajuste",
-   "aprova",
-   "compan",
-   "critic",
-   "esquer",
-   "faria",
-   "fiscal",
-   "lima",
-   "lula",
-   "mas",
-   "nao",
-   "orcame",
-   "projet",
-   "reform",
-   "senado",
-   "triste"
-  ],
-  "video_id": "uDvXfOmkt5o",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
-   "File:2024-11-12, Senado Federal do Brasil - 395.jpg",
-   "File:Senado Federal promove debate sobre a segurança pública no país.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
-   "File:Brasilia National Congress Buildings.jpg"
-  ]
- },
- {
   "data": "2026-11-21T15:39:42.931929+00:00",
   "manchete": "Lula defende pacote fiscal e critica mercado",
   "titulo": "Lula defende ajuste fiscal e critica mercado financeiro em transmissao",
@@ -12837,6 +12800,31 @@
    "File:Palacio da Alvorada Restoration.JPG",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6008.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6028.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T19:10:13.635729+00:00",
+  "manchete": "Lula veta ensino superior para técnicos do BC",
+  "titulo": "Lula veta exigência de diploma superior para técnicos do Banco Central",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/lula-veta-diploma-universitario-para-tecnicos-do-banco-central.ghtm",
+   "https://www.gazetadopovo.com.br/republica/lula-veta-exigencia-de-ensino-superior-para-tecnicos-do-bc/"
+  ],
+  "tokens": [
+   "diplom",
+   "ensino",
+   "exigen",
+   "lula",
+   "necess",
+   "superi",
+   "tecnic",
+   "univer",
+   "veta"
+  ],
+  "video_id": "VFQUE3ZRJTg",
+  "fotos": [
+   "File:Nota do Banco Central esclarece pagamento de passivos determinados pelo TCU.webm"
   ]
  }
 ]
