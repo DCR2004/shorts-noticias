@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-21T11:41:30.478963+00:00",
-  "manchete": "Sigilo retirado de relatório da PF",
-  "titulo": "STF retira sigilo de relatório da PF sobre ministro André Mendonça",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/jornal-nacional/noticia/2026/11/20/fachin-retira-sigilo-de-relatorio-da-pf-com-11-conversas-que-citam-andre-mendonca-no-caso-master.ghtml",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-diz-que-nao-ha-conversas-de-mendonca-com-vorcaro"
-  ],
-  "tokens": [
-   "11",
-   "andre",
-   "caso",
-   "citam",
-   "conver",
-   "fachin",
-   "master",
-   "mendon",
-   "nao",
-   "relato",
-   "retira",
-   "sigilo",
-   "vorcar"
-  ],
-  "video_id": "pPDAlU1nYxE",
-  "fotos": [
-   "File:Julgamentos STF (10-04-13).webm",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 56.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 12.jpg",
-   "File:Supremo Tribunal Federal (1).jpg",
-   "File:Supreme Federal Court.jpg"
-  ]
- },
- {
   "data": "2026-11-21T12:09:54.063783+00:00",
   "manchete": "Brasil e EUA negociam fim de impasse sobre vistos",
   "titulo": "Brasil e Estados Unidos negociam fim de impasse sobre vistos diplomáticos",
@@ -12834,6 +12801,34 @@
   "video_id": "nflch0MhG-o",
   "fotos": [
    "File:Brasilia, Brazil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T15:39:50.938209+00:00",
+  "manchete": "Governo avalia vetar trechos de dívidas do agro",
+  "titulo": "Governo Lula avalia vetar trechos da renegociação de dívidas do agro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/governo-avalia-vetar-trechos-da-renegociacao-de-dividas-do-agro-que-ampliam-alcance-da-medida.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/governo-avalia-vetar-trechos-da-renegociacao-de-dividas-do-agro-que-ampliam-alcance-da-medida.shtml"
+  ],
+  "tokens": [
+   "agro",
+   "alcanc",
+   "amplia",
+   "avalia",
+   "divida",
+   "govern",
+   "medida",
+   "renego",
+   "trecho",
+   "vetar"
+  ],
+  "video_id": "-iFfqc8GTsE",
+  "fotos": [
+   "File:Brasil possui maior rede de banco de leite materno do mundo.webm",
+   "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
+   "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
   ]
  }
 ]
