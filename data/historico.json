@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-21T18:41:41.711845+00:00",
-  "manchete": "Votação da PEC do Banco Central fica para 2027",
-  "titulo": "Votacao da PEC da autonomia do Banco Central deve ficar para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-economia/votacao-da-pec-de-autonomia-do-bc-ficara-para-2027/"
-  ],
-  "tokens": [
-   "2027",
-   "autono",
-   "ficara",
-   "pec",
-   "votaca"
-  ],
-  "video_id": "Mi64wmDZ-ro",
-  "fotos": [
-   "File:Banco Central mantém Selic em 2% ao ano.webm",
-   "File:Gabriel Galípolo in 2023.jpg",
-   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm",
-   "File:Senador Davi Alcolumbre (52757382146).jpg",
-   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
-   "File:Banco Central do Brasil de Fortaleza 07.jpg"
-  ]
- },
- {
   "data": "2026-11-21T19:09:52.127069+00:00",
   "manchete": "Agressão doméstica pode virar crime hediondo",
   "titulo": "Câmara aprova projeto que torna agressão doméstica crime hediondo",
@@ -12863,6 +12838,39 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 - 54765265193.jpg",
    "File:Bandeira-partido-avante.png",
    "File:Hyundai Elantra & Avante (26).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T22:41:09.645498+00:00",
+  "manchete": "Diretor da Anvisa alvo da PF pede férias",
+  "titulo": "Diretor da Anvisa investigado pela PF pede férias antes de votação",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/03/diretor-da-anvisa-investigado-pela-pf-pede-ferias-e-nao-participara-de-votacao-sobre-canetas-emagrecedoras.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/diretor-da-anvisa-alvo-da-pf-pede-ferias-e-nao-participara-de-reuniao-sobre-canetas-emagrecedoras.shtml",
+   "https://www.cartacapital.com.br/politica/direto-do-mangue/"
+  ],
+  "tokens": [
+   "alvo",
+   "anvisa",
+   "caneta",
+   "direto",
+   "emagre",
+   "ferias",
+   "invest",
+   "mangue",
+   "nao",
+   "partic",
+   "pede",
+   "reunia",
+   "votaca"
+  ],
+  "video_id": "GdCUr15GWbs",
+  "fotos": [
+   "File:Anvisa autoriza Fiocruz a produzir o IFA.webm",
+   "File:Logotipo da Anvisa.jpg",
+   "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
+   "File:Diretora da ANVISA Meiruze Freitas (52796182263).jpg"
   ]
  }
 ]
