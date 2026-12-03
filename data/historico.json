@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-20T20:09:31.686584+00:00",
-  "manchete": "Zanin suspende julgamento de Van Hattem",
-  "titulo": "STF: Zanin suspende julgamento de Marcel van Hattem",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/zanin-suspende-julgamento-virtual-e-leva-caso-de-van-hattem-a-sessao-presencial/",
-   "https://revistaoeste.com/politica/zanin-interrompe-julgamento-virtual-de-marcel-van-hattem-no-stf-caso-vai-para-sessao-presencial/",
-   "https://www.gazetadopovo.com.br/republica/zanin-paralisa-julgamento-sobre-van-hattem-e-denuncia-sera-analisada-em-sessao-presencial/"
-  ],
-  "tokens": [
-   "analis",
-   "caso",
-   "denunc",
-   "hattem",
-   "interr",
-   "julgam",
-   "leva",
-   "marcel",
-   "parali",
-   "presen",
-   "sera",
-   "sessao",
-   "stf",
-   "suspen",
-   "van",
-   "virtua",
-   "zanin"
-  ],
-  "video_id": "dEls4EmI6JY",
-  "fotos": [
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048877864).jpg",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757213051).jpg",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 04 (cropped).jpg",
-   "File:HFB1702 Lançamento da Frente Parlamentar de Empreendedorismo e Desburocratização. Na foto, o Deputado Estadual Marcel Van Hattem.jpg"
-  ]
- },
- {
   "data": "2026-11-20T20:42:53.100808+00:00",
   "manchete": "Bolsonaro vai a hospital após dores abdominais",
   "titulo": "Jair Bolsonaro é levado a hospital em Brasília após fortes dores abdominais",
@@ -12846,6 +12809,38 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg",
    "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T00:09:54.088828+00:00",
+  "manchete": "STF valida dispensa de licenca para baixo risco",
+  "titulo": "STF valida dispensa de licenca ambiental para atividades de baixo risco",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-valida-dispensa-de-licencas-ambientais-para-atividades-de-baixo-risco.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/02/stf-diz-que-e-constitucional-regra-que-dispensa-fim-do-alvara-para-atividades-de-baixo-risco.ghtml"
+  ],
+  "tokens": [
+   "alvara",
+   "ambien",
+   "ativid",
+   "baixo",
+   "consti",
+   "dispen",
+   "fim",
+   "licenc",
+   "regra",
+   "risco",
+   "stf",
+   "valida"
+  ],
+  "video_id": "qYsVBJLDl80",
+  "fotos": [
+   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048878454).jpg",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
+   "File:Luiz Edson Fachin-12-05.2015.jpg",
+   "File:Edson Fachin.jpg"
   ]
  }
 ]
