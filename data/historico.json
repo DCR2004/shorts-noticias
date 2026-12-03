@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-21T00:40:35.910080+00:00",
-  "manchete": "Alcolumbre busca apoio de senadoras para o Senado",
-  "titulo": "Alcolumbre marca encontro com senadoras de olho na reeleição do Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/alcolumbre-marca-encontro-com-senadoras-eleitas-para-quarta-feira-25-11"
-  ],
-  "tokens": [
-   "11",
-   "25",
-   "alcolu",
-   "eleita",
-   "encont",
-   "feira",
-   "marca",
-   "quarta",
-   "senado"
-  ],
-  "video_id": "B6o7gwf_a-0",
-  "fotos": [
-   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
-   "File:África Agora- Cobertura Editorial em tempo de eleições com Luísa Rogério - VOA Português.webm",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50956533971).jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50955827428).jpg"
-  ]
- },
- {
   "data": "2026-11-21T01:10:36.441870+00:00",
   "manchete": "Terremoto atinge o Peru e é sentido em Lima",
   "titulo": "Terremoto atinge o Peru e tremor é sentido na capital Lima",
@@ -12830,5 +12801,34 @@
    "File:Entrevistas Diversas (16939134987).jpg",
    "File:Pastor Sargento Isidório.jpg"
   ]
+ },
+ {
+  "data": "2026-12-03T10:39:43.875047+00:00",
+  "manchete": "Congresso promulga PEC da Segurança Pública",
+  "titulo": "Congresso promulga PEC da Segurança com presença de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-vai-ao-senado-para-promulgacao-da-pec-seguranca/",
+   "https://www.cnnbrasil.com.br/politica/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "area",
+   "congre",
+   "cuidar",
+   "feira",
+   "lula",
+   "minist",
+   "novo",
+   "pec",
+   "promul",
+   "public",
+   "quinta",
+   "segura",
+   "senado"
+  ],
+  "video_id": "ls71QqKFw2s",
+  "fotos": []
  }
 ]
