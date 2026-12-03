@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-21T13:41:15.695712+00:00",
-  "manchete": "Planalto avalia fusão de ministérios",
-  "titulo": "Governo estuda fusao entre Ministerios da Justica e Direitos Humanos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/planalto-estuda-fusao-de-ministerios-da-justica-e-direitos-humanos/"
-  ],
-  "tokens": [
-   "direit",
-   "estuda",
-   "fusao",
-   "humano",
-   "justic",
-   "minist",
-   "planal"
-  ],
-  "video_id": "8E5f3Y8O5YI",
-  "fotos": [
-   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm",
-   "File:PalaciodoplanaltoFR.jpg",
-   "File:Discurso do presidente Lula durante os ataques de 8 de janeiro.webm",
-   "File:Palácio do Planalto em 2020.jpg",
-   "File:Luiz Inacio Lula da Silva and Juan Manuel Santos.jpg",
-   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg"
-  ]
- },
- {
   "data": "2026-11-21T14:11:30.660627+00:00",
   "manchete": "Canal Exército do Lula perde 1,4 milhão de seguidores",
   "titulo": "Canal Exército do Lula perde 1,4 milhão de seguidores após racha",
@@ -12828,5 +12801,30 @@
    "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
    "File:Congresso Nacional do Brasil - Purple Day (1).jpg"
   ]
+ },
+ {
+  "data": "2026-12-03T17:43:01.504247+00:00",
+  "manchete": "Lula compara ministérios à Seleção Brasileira",
+  "titulo": "Lula compara novos ministros à Seleção e promete nomes após Uruguai",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-compara-ministerios-a-selecao-e-promete-convocacao-na-proxima-semana/",
+   "https://www.poder360.com.br/poder-governo/lula-diz-que-escolha-de-ministros-e-como-fazer-a-selecao-brasileira/"
+  ],
+  "tokens": [
+   "brasil",
+   "compar",
+   "convoc",
+   "escolh",
+   "fazer",
+   "lula",
+   "minist",
+   "promet",
+   "proxim",
+   "seleca",
+   "semana"
+  ],
+  "video_id": "RFLGT06dq2A",
+  "fotos": []
  }
 ]
