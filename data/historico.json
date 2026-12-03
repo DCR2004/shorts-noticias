@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-21T19:40:38.064105+00:00",
-  "manchete": "Balanço econômico aponta dívida alta em 2026",
-  "titulo": "Balanço econômico de Lula em 2026 aponta dívida e juros altos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/lula-deixa-de-entregar-transformacoes-estruturais-prometidas-na-economia/",
-   "https://www.gazetadopovo.com.br/economia/promessas-lula-2022-economia/"
-  ],
-  "tokens": [
-   "2022",
-   "deixa",
-   "econom",
-   "entreg",
-   "estrut",
-   "lula",
-   "nao",
-   "promet",
-   "transf"
-  ],
-  "video_id": "2Xm9_kN8spE",
-  "fotos": [
-   "File:Presidente Lula participa de coroação do rei Charles III.webm",
-   "File:Edificio Sede del Banco Central de Brasil en São Paulo.jpg",
-   "File:Presidente Jair Bolsonaro sanciona Lei que garante a autonomia do Banco Central.webm",
-   "File:BSB-BancoCentralDoBrasil.jpg",
-   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg",
-   "File:Supreme Federal Court - Justice Statue.jpg"
-  ]
- },
- {
   "data": "2026-11-21T20:09:53.997409+00:00",
   "manchete": "Zanin suspende congresso sobre fusão do Cidadania",
   "titulo": "Zanin suspende congresso do Cidadania para discutir fusão com PP",
@@ -12876,6 +12846,38 @@
    "File:Mapa do Paraná em 1912.jpg",
    "File:2021 Cerimônia de Anúncios do Governo Federal ao Estado do Paraná - Ponta Grossa.jpg",
    "File:Proteção de dados é o assunto do Brasil em Pauta.webm"
+  ]
+ },
+ {
+  "data": "2026-12-03T23:42:15.355776+00:00",
+  "manchete": "Governo anuncia auxílio ao setor aéreo",
+  "titulo": "Governo anuncia auxilio de R$ 3 bilhões para companhias aereas",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+   "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/governo-prepara-medidas-para-beneficiar-companhias-aereas.ghtml"
+  ],
+  "tokens": [
+   "3",
+   "aereas",
+   "aereo",
+   "anunci",
+   "auxili",
+   "benefi",
+   "bilhoe",
+   "compan",
+   "credit",
+   "govern",
+   "medida",
+   "setor"
+  ],
+  "video_id": "BbqEgm73Ppc",
+  "fotos": [
+   "File:Vídeo de encerramento do Wikiconcurso Casa Brasileira.webm",
+   "File:Agência do Banco do Brasil em Caetité.jpg",
+   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
+   "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (2).jpg"
   ]
  }
 ]
