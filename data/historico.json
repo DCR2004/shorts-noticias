@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-21T15:39:42.931929+00:00",
-  "manchete": "Lula defende pacote fiscal e critica mercado",
-  "titulo": "Lula defende ajuste fiscal e critica mercado financeiro em transmissao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/lula-ataca-yuppies-da-faria-lima-e-diz-que-mercado-financeiro-nao-vai-ensina-lo-a-governar.shtml",
-   "https://revistaoeste.com/politica/nao-e-o-sistema-financeiro-que-vai-me-ensinar-a-dirigir-o-pais-diz-lula/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-ataca-yuppies-da-faria-lima-e-diz-que-mercado-financeiro-nao-vai-ensina-lo-a-governar.shtml"
-  ],
-  "tokens": [
-   "ataca",
-   "dirigi",
-   "ensina",
-   "faria",
-   "financ",
-   "govern",
-   "lima",
-   "lula",
-   "mercad",
-   "nao",
-   "pais",
-   "sistem",
-   "yuppie"
-  ],
-  "video_id": "WQT8ZO_qkfk",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm",
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069386.jpg",
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635489875.jpg",
-   "File:Avenida Faria Lima, São Paulo.jpg",
-   "File:Avenida Faria Lima, cruce de peatones.jpg"
-  ]
- },
- {
   "data": "2026-11-21T16:08:58.127920+00:00",
   "manchete": "Idade da aposentadoria nao vai subir, diz Lula",
   "titulo": "Lula garante que idade da aposentadoria nao vai subir",
@@ -12825,6 +12791,36 @@
   "video_id": "VFQUE3ZRJTg",
   "fotos": [
    "File:Nota do Banco Central esclarece pagamento de passivos determinados pelo TCU.webm"
+  ]
+ },
+ {
+  "data": "2026-12-03T19:41:30.573158+00:00",
+  "manchete": "Moraes mantém julgamento virtual da dosimetria",
+  "titulo": "STF mantem julgamento virtual da Lei da Dosimetria para dezembro",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/moraes-mantem-julgamento-virtual-da-lei-da-dosimetria/",
+   "https://www.cartacapital.com.br/justica/instituto-vladimir-herzog-pede-julgamento-presencial-da-lei-da-dosimetria-no-stf/"
+  ],
+  "tokens": [
+   "dosime",
+   "herzog",
+   "instit",
+   "julgam",
+   "lei",
+   "mantem",
+   "moraes",
+   "pede",
+   "presen",
+   "stf",
+   "virtua",
+   "vladim"
+  ],
+  "video_id": "BafPogNuqyk",
+  "fotos": [
+   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm",
+   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
+   "File:20250731 091348 pagenumber-1.png"
   ]
  }
 ]
