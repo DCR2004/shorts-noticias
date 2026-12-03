@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-21T13:11:30.506595+00:00",
-  "manchete": "Defesa pede visitas diárias a Bolsonaro internado",
-  "titulo": "Defesa de Bolsonaro pede a Moraes autorização para visitas diárias de filhos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/21/bolsonaro-pede-visita-filhos-hospital.ghtm",
-   "https://www.metropoles.com/colunas/manoela-alcantara/defesa-pede-a-moraes-permissao-para-filhos-visitarem-bolsonaro-no-hospital",
-   "https://g1.globo.com/politica/noticia/2026/11/21/defesa-de-bolsonaro-pede-a-moraes-autorizacao-para-visitas-diarias-de-filhos-durante-internacao.ghtml"
-  ],
-  "tokens": [
-   "autori",
-   "bolson",
-   "defesa",
-   "diaria",
-   "filhos",
-   "hospit",
-   "intern",
-   "moraes",
-   "pede",
-   "permis",
-   "visita"
-  ],
-  "video_id": "65GpZ-TZhvQ",
-  "fotos": [
-   "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm",
-   "File:Supreme Federal Court Azul.jpg",
-   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
-   "File:Supreme Federal Court - Side.jpg",
-   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
-   "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
-  ]
- },
- {
   "data": "2026-11-21T13:41:15.695712+00:00",
   "manchete": "Planalto avalia fusão de ministérios",
   "titulo": "Governo estuda fusao entre Ministerios da Justica e Direitos Humanos",
@@ -12832,5 +12799,34 @@
   ],
   "video_id": "fJ9lVkPBW6Q",
   "fotos": []
+ },
+ {
+  "data": "2026-12-03T17:10:44.193433+00:00",
+  "manchete": "Lula cria Ministério da Segurança Pública",
+  "titulo": "Lula cria Ministerio da Seguranca Publica e coloca Alckmin no comando",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "federa",
+   "lula",
+   "minist",
+   "penite",
+   "polici",
+   "politi",
+   "transf"
+  ],
+  "video_id": "ml1u_Mz9k5Y",
+  "fotos": [
+   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
+   "File:Geraldo Alckmin TV A Crítica.jpg",
+   "File:Auxílio Brasil 05.webm",
+   "File:Geraldo Alckmin (8533456890).jpg",
+   "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
+   "File:Congresso Nacional do Brasil - Purple Day (1).jpg"
+  ]
  }
 ]
