@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-21T11:09:03.495454+00:00",
-  "manchete": "Bolsonaro é internado em Brasília",
-  "titulo": "Jair Bolsonaro internado em Brasilia com obstrucao intestinal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/bolsonaro-pode-precisar-de-10a-cirurgia-diz-carlos/",
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-passara-por-novos-exames-e-cirurgia-e-possibilidade-diz-carlos/"
-  ],
-  "tokens": [
-   "10a",
-   "bolson",
-   "carlos",
-   "cirurg",
-   "exames",
-   "novos",
-   "passar",
-   "pode",
-   "possib",
-   "precis"
-  ],
-  "video_id": "SOVEIKSs26o",
-  "fotos": [
-   "File:Pronunciamento do presidente da República Jair Bolsonaro (06-03-2020).webm"
-  ]
- },
- {
   "data": "2026-11-21T11:41:30.478963+00:00",
   "manchete": "Sigilo retirado de relatório da PF",
   "titulo": "STF retira sigilo de relatório da PF sobre ministro André Mendonça",
@@ -12832,5 +12806,34 @@
   ],
   "video_id": "OLC2h5vKG_w",
   "fotos": []
+ },
+ {
+  "data": "2026-12-03T15:09:40.380515+00:00",
+  "manchete": "Indicação para o STF é adiada para 2027",
+  "titulo": "Lobby de ministros e pressão por mulher adiam escolha para o STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lobby-de-ministros-sobre-lula-para-emplacar-aliados-complica-indicacao-para-o-stf/",
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/03/lula-indicacao-stf-mulher.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "adiame",
+   "aliado",
+   "compli",
+   "determ",
+   "emplac",
+   "indica",
+   "lobby",
+   "lula",
+   "minist",
+   "mulher",
+   "pressa",
+   "stf"
+  ],
+  "video_id": "nflch0MhG-o",
+  "fotos": [
+   "File:Brasilia, Brazil.jpg"
+  ]
  }
 ]
