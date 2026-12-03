@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-21T18:10:01.312936+00:00",
-  "manchete": "STF libera auxílio para atingidos em Brumadinho",
-  "titulo": "STF autoriza retomada de auxílio financeiro a atingidos pela tragédia de Brumadinho",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.infomoney.com.br/brasil/stf-libera-retomada-de-auxilio-a-mais-de-51-mil-atingidos-por-tragedia-em-brumadinho/"
-  ],
-  "tokens": [
-   "51",
-   "atingi",
-   "auxili",
-   "brumad",
-   "libera",
-   "mil",
-   "retoma",
-   "stf",
-   "traged"
-  ],
-  "video_id": "F7Pa8Kq-UqQ",
-  "fotos": [
-   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
-   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
-   "File:Rompimento da Barragem de Brumadinho completa um ano.webm",
-   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
-   "File:Supremo Tribunal Federal (5944394217).jpg",
-   "File:Brumadinho - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-11-21T18:41:41.711845+00:00",
   "manchete": "Votação da PEC do Banco Central fica para 2027",
   "titulo": "Votacao da PEC da autonomia do Banco Central deve ficar para 2027",
@@ -12860,6 +12831,38 @@
    "File:30.11.2023 - Plenário – Sessão Deliberativa - Dep. Márcio Correa (MDB-GO).jpg",
    "File:Vigna di Valle 20110812 — Macchi Hanriot HD.1.jpg",
    "File:Teatro Flavio , Veduta.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T22:11:18.302910+00:00",
+  "manchete": "TSE autoriza deputados a deixarem o Avante",
+  "titulo": "TSE autoriza deputados a deixarem o Avante sem perder mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/tse-autoriza-que-deputados-da-bahia-deixem-o-avante-sem-perda-de-mandato/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/tse-autoriza-deputados-eleitos-pelo-avante-a-deixar-partido-sem-perder-mandato.ghtml"
+  ],
+  "tokens": [
+   "autori",
+   "avante",
+   "bahia",
+   "deixar",
+   "deixem",
+   "deputa",
+   "eleito",
+   "mandat",
+   "partid",
+   "perda",
+   "perder",
+   "tse"
+  ],
+  "video_id": "wcAfPsxLvaU",
+  "fotos": [
+   "File:Avante!- PCP anuncia compra de mais sete hectares no Seixal por 950 mil euros.webm",
+   "File:Tribunal Superior Eleitoral in 28-08-2025 17.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 - 54765265193.jpg",
+   "File:Bandeira-partido-avante.png",
+   "File:Hyundai Elantra & Avante (26).jpg"
   ]
  }
 ]
