@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-20T22:10:40.467000+00:00",
-  "manchete": "Moraes vota para manter restrições na Celepar",
-  "titulo": "STF mantem restricoes a privatizacao da Celepar no Parana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/moraes-vota-para-manter-restricoes-a-venda-da-celepar-e-cita-risco-a-protecao-de-dados-no-pr.shtml",
-   "https://www.gazetadopovo.com.br/parana/moraes-suspensao-privatizacao-celepar/"
-  ],
-  "tokens": [
-   "celepa",
-   "cita",
-   "dados",
-   "manter",
-   "moraes",
-   "privat",
-   "protec",
-   "restri",
-   "risco",
-   "suspen",
-   "venda",
-   "vota"
-  ],
-  "video_id": "f1gw0adwUAQ",
-  "fotos": [
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35079260893) (cropped).jpg",
-   "File:Advogado Cristiano Zanin - Gabinte da Liderança do PT (52974166584).jpg",
-   "File:Universidade Federal do Parana 4 Curitiba Parana.jpg",
-   "File:Parana atardecer.JPG"
-  ]
- },
- {
   "data": "2026-11-20T22:40:37.870343+00:00",
   "manchete": "Embaixada do Brasil em Kiev é atingida por drones",
   "titulo": "Embaixada do Brasil em Kiev é atingida por destroços de drones russos",
@@ -12826,6 +12795,36 @@
    "File:Tereza Cristina (politician) in 2025 Plenário do Senado.jpg",
    "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
    "File:Veneziano Vital do Rêgo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T02:11:07.128269+00:00",
+  "manchete": "PGR pede fim de inquérito sobre Bolsonaro",
+  "titulo": "PGR pede o arquivamento de inquérito contra Jair Bolsonaro na Polícia Federal",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/pgr-pede-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf.ghtm",
+   "https://www.metropoles.com/colunas/grande-angular/gonet-pede-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf"
+  ],
+  "tokens": [
+   "bolson",
+   "fim",
+   "gonet",
+   "inquer",
+   "interf",
+   "pede",
+   "pgr",
+   "supost"
+  ],
+  "video_id": "l925LjHEZR0",
+  "fotos": [
+   "File:Exclusiva de Jair Bolsonaro parcerias.webm",
+   "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
+   "File:Alexandre de Moraes toma posse no STF.webm",
+   "File:Alexandre de Moraes 02.jpg",
+   "File:Sérgio Moro cerimônia Medalha Honra ao Mérito.jpg",
+   "File:Dr Moro do Brazil.png",
+   "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm"
   ]
  }
 ]
