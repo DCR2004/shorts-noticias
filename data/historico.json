@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-21T19:09:52.127069+00:00",
-  "manchete": "Agressão doméstica pode virar crime hediondo",
-  "titulo": "Câmara aprova projeto que torna agressão doméstica crime hediondo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/projeto-que-torna-hedionda-a-agressao-no-ambiente-domestico-avanca-na-camara/"
-  ],
-  "tokens": [
-   "agress",
-   "ambien",
-   "avanca",
-   "camara",
-   "domest",
-   "hedion",
-   "projet",
-   "torna"
-  ],
-  "video_id": "jTH3vtGTBmA",
-  "fotos": [
-   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
-   "File:Lobbe Neto - Camara dos Deputados 01.jpg",
-   "File:Congresso celebra os 200 anos da Independência do Brasil.webm",
-   "File:ImgNoticia-1541105351563-SergioMoro-Portal-Camara-dos-Deputados-2018.jpg",
-   "File:Congresso Nacional.jpg",
-   "File:Congresso Nacional Brasil.jpg"
-  ]
- },
- {
   "data": "2026-11-21T19:40:38.064105+00:00",
   "manchete": "Balanço econômico aponta dívida alta em 2026",
   "titulo": "Balanço econômico de Lula em 2026 aponta dívida e juros altos",
@@ -12871,6 +12843,39 @@
    "File:Logotipo da Anvisa.jpg",
    "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
    "File:Diretora da ANVISA Meiruze Freitas (52796182263).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-03T23:10:31.929592+00:00",
+  "manchete": "ANPD processa Paraná por biometria de alunos",
+  "titulo": "ANPD abre processo contra governo do Paraná por biometria de alunos",
+  "categoria": "BRASIL",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/agencia-abre-processo-contra-o-governo-do-parana-por-coleta-de-biometria-de-1-milhao-de-alunos.shtml",
+   "https://www.poder360.com.br/poder-seguranca-publica/anpd-abre-processo-contra-governo-do-pr-por-coleta-de-biometria/"
+  ],
+  "tokens": [
+   "1",
+   "abre",
+   "agenci",
+   "alunos",
+   "anpd",
+   "biomet",
+   "coleta",
+   "govern",
+   "milhao",
+   "parana",
+   "proces"
+  ],
+  "video_id": "2XeL4RfG00A",
+  "fotos": [
+   "File:Equipe do Paraná realiza resgate emocionante no RS.webm",
+   "File:Agência Nacional de Proteção de Dados - Logo.png",
+   "File:Bicicletada Climática Global - Curitiba - 2015-.webm",
+   "File:Iluminação - Proteção das Mulheres com Deficiência contra a Violência.jpg",
+   "File:Mapa do Paraná em 1912.jpg",
+   "File:2021 Cerimônia de Anúncios do Governo Federal ao Estado do Paraná - Ponta Grossa.jpg",
+   "File:Proteção de dados é o assunto do Brasil em Pauta.webm"
   ]
  }
 ]
