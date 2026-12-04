@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-21T21:39:50.106950+00:00",
-  "manchete": "Bolsonaro é internado em UTI em Brasília",
-  "titulo": "Jair Bolsonaro é internado em UTI com quadro de abdômen agudo obstrutivo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/com-diagnostico-de-abdomen-agudo-obstrutivo-bolsonaro-esta-na-uti-diz-boletim/",
-   "https://www.cartacapital.com.br/politica/bolsonaro-e-diagnosticado-com-abdomen-agudo-obstrutivo-sem-previsao-de-alta-diz-boletim/",
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-esta-internado-em-uti-com-abdomen-agudo-obstrutivo-diz-boletim/",
-   "https://g1.globo.com/politica/noticia/2026/11/21/bolsonaro-tem-obstrucao-intestinal-quadro-estavel-e-segue-sem-previsao-de-alta-diz-boletim-medico.ghtml"
-  ],
-  "tokens": [
-   "abdome",
-   "agudo",
-   "alta",
-   "boleti",
-   "bolson",
-   "diagno",
-   "estave",
-   "hospit",
-   "intern",
-   "intest",
-   "nao",
-   "obstru",
-   "previs",
-   "uti"
-  ],
-  "video_id": "4gBc2_mhzZ0",
-  "fotos": [
-   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
-   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
-   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
-  ]
- },
- {
   "data": "2026-11-21T22:10:12.956377+00:00",
   "manchete": "André do Prado relata ataques após apoio político",
   "titulo": "Senador André do Prado relata ataques após apoiar Rogério Marinho ao Senado",
@@ -12863,6 +12828,58 @@
    "File:Flávio Bolsonaro em entrevista (3x4).jpg",
    "File:ValdemarCostaNeto107405.jpeg",
    "File:CostaNeto120090.jpeg"
+  ]
+ },
+ {
+  "data": "2026-12-04T01:39:56.205639+00:00",
+  "manchete": "Governo cria Ministério da Segurança Pública",
+  "titulo": "Governo cria o Ministério da Segurança Pública com comando de Alckmin",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/pf-abin-e-mais-saiba-o-que-muda-com-a-criacao-do-ministerio-da-seguranca-publica/",
+   "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica/",
+   "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
+   "https://www.cartacapital.com.br/politica/pf-e-prf-serao-comandadas-pelo-futuro-ministerio-da-seguranca-publica/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-seguranca-publica-tera-pf-e-prf-ministerio-da-justica-cuidara-de-politicas-sobre-drogas-e-tera-abin.ghtml"
+  ],
+  "tokens": [
+   "abin",
+   "atuara",
+   "brasil",
+   "comand",
+   "concep",
+   "criaca",
+   "crime",
+   "cuidar",
+   "drogas",
+   "expans",
+   "faccoe",
+   "facili",
+   "ficara",
+   "futuro",
+   "govern",
+   "justic",
+   "minist",
+   "modelo",
+   "muda",
+   "mudar",
+   "novo",
+   "politi",
+   "precis",
+   "prf",
+   "public",
+   "segura",
+   "serao",
+   "sociol",
+   "tera",
+   "transf"
+  ],
+  "video_id": "JEe-v-imZ94",
+  "fotos": [
+   "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
+   "File:Geraldo Alckmin in 2006.jpg",
+   "File:Polícia Federal vai investigar possível participação de empresas no bloqueio de rodovias pelo país.webm",
+   "File:Geraldo Alckmin (8533452842).jpg"
   ]
  }
 ]
