@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-11-22T10:42:00.411092+00:00",
-  "manchete": "Dino reacende debate sobre imunidade no STF",
-  "titulo": "STF debate imunidade parlamentar após voto de Dino contra deputado",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/dino-reacende-debate-sobre-imunidade-parlamentar-no-caso-van-hattem/"
-  ],
-  "tokens": [
-   "caso",
-   "debate",
-   "dino",
-   "hattem",
-   "imunid",
-   "parlam",
-   "reacen",
-   "van"
-  ],
-  "video_id": "nxL7VyThBvU",
-  "fotos": []
- },
- {
   "data": "2026-11-22T11:13:12.065153+00:00",
   "manchete": "Alcolumbre quer Pacheco no STF",
   "titulo": "Davi Alcolumbre insiste em Rodrigo Pacheco para vaga no Supremo Tribunal Federal",
@@ -12922,6 +12901,36 @@
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T14:41:26.959203+00:00",
+  "manchete": "Novo pacote fiscal será anunciado na segunda-feira",
+  "titulo": "Governo Lula anuncia novo pacote fiscal na segunda-feira",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/governo-lula-deixa-novo-pacote-fiscal-para-2a-feira/",
+   "https://www.cartacapital.com.br/politica/lula-barra-cortes-em-areas-sociais-e-deve-apresentar-novo-pacote-fiscal-nesta-sexta/"
+  ],
+  "tokens": [
+   "aprese",
+   "areas",
+   "barra",
+   "cortes",
+   "deixa",
+   "deve",
+   "feira",
+   "fiscal",
+   "govern",
+   "lula",
+   "novo",
+   "pacote",
+   "sexta",
+   "sociai"
+  ],
+  "video_id": "KnmDyxEuclY",
+  "fotos": [
+   "File:Google Earth Timelapse- Brasilia, Brazil.webm"
   ]
  }
 ]
