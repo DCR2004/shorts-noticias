@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-22T19:40:38.327695+00:00",
-  "manchete": "Proposta de Ministério da Soberania Digital",
-  "titulo": "Proposta sugere criacao de Ministerio da Soberania Digital",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/andreza-matais/brasil-precisa-discutir-criacao-do-ministerio-da-soberania-digital",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/11/o-brasil-precisa-subir-a-serra.shtml"
-  ],
-  "tokens": [
-   "brasil",
-   "criaca",
-   "digita",
-   "discut",
-   "minist",
-   "precis",
-   "serra",
-   "sobera",
-   "subir"
-  ],
-  "video_id": "e5TpiSur4r8",
-  "fotos": [
-   "File:Comandante do Exército em Mensagem através de Vídeo Institucional responde a Gilmar Mendes.webm",
-   "File:Presidência do Senado - Gilmar Mendes, presidente do TSE, e senador Romero Jucá, 2016 (27386543423).jpg",
-   "File:Conheça as ações do Ministério da Justiça no enfrentamento à -Covid19.webm",
-   "File:Gilmar Mendes e Celso de Mello.jpg",
-   "File:Ministério da Justiça, Guiné-Bissau.jpg",
-   "File:08062020 Posse do Secretário Nacional de Justiça do Ministério da Justiça e Segurança Pública, Claudio de Castro Panoeiro - 49985188067.jpg"
-  ]
- },
- {
   "data": "2026-11-22T20:10:07.360291+00:00",
   "manchete": "Bolsonaro segue internado em Brasília",
   "titulo": "Jair Bolsonaro segue internado em Brasília com obstrução intestinal",
@@ -12995,6 +12965,39 @@
    "File:Luiz Edson Fachin sabatina.jpg",
    "File:Geraldo Nogueira, Marcelo Crivella, Cláudio Castro, Márcio Pacheco e Otávio Leite - Rio Prefeitura.jpg",
    "File:Castro Caldelas, Claudio Movilla Álvarez.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-04T23:40:42.726319+00:00",
+  "manchete": "TRE mantém Ciro Gomes inelegível",
+  "titulo": "TRE do Ceará mantém condenação e Ciro Gomes fica inelegível por 8 anos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/tre-ce-mantem-ciro-gomes-inelegivel-por-cometer-violencia-politica-de-genero.htm",
+   "https://www.cartacapital.com.br/politica/ciro-gomes-fica-inelegivel-por-8-anos-apos-condenacao-por-ataques-machistas-a-janaina-farias/"
+  ],
+  "tokens": [
+   "8",
+   "ciro",
+   "comete",
+   "conden",
+   "fica",
+   "genero",
+   "gomes",
+   "ineleg",
+   "mantem",
+   "politi",
+   "tre",
+   "violen"
+  ],
+  "video_id": "8tnLFBxB3kg",
+  "fotos": [
+   "File:Ciro Gomes na CEO Conference 2022 - BTG Pactual.webm",
+   "File:Ciro-gomes-ebc.jpg",
+   "File:Ministros visitam o Ceará para verificar a situação da Segurança Pública.webm",
+   "File:Ciro Gomes Ministro da Integração.jpg",
+   "File:Sede TRE CE 01.jpg",
+   "File:Flag of Iracema Municipality in the State of Ceará in Brazil.jpg"
   ]
  }
 ]
