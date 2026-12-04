@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-22T19:09:36.563438+00:00",
-  "manchete": "Lula diz ter sugerido reunião a líderes globais",
-  "titulo": "Lula diz ter sugerido encontro entre líderes de EUA, China e Rússia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mundo/2026/11/lula-diz-nao-saber-se-foi-responsavel-por-reuniao-de-trump-putin-e-xi-mas-que-sugeriu-conversa-aos-tres.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/lula-diz-nao-saber-se-foi-responsavel-por-reuniao-de-trump-putin-e-xi-mas-que-sugeriu-conversa-aos-tres.shtml"
-  ],
-  "tokens": [
-   "conver",
-   "lula",
-   "mas",
-   "nao",
-   "putin",
-   "respon",
-   "reunia",
-   "saber",
-   "sugeri",
-   "tres",
-   "trump"
-  ],
-  "video_id": "gsiVsve8VRM",
-  "fotos": [
-   "File:Donald Trump Swears In Pam Bondi as the U.S. Attorney General.webm",
-   "File:Donald Trump official portrait.jpg",
-   "File:China President Xi Jinping met with Philippines President Ferdinand Marcos Jr. - 17 November 2023.webm",
-   "File:January 2025 Official Presidential Portrait of Donald J. Trump.jpg",
-   "File:Xi Jinping 2019 (49060546152) 2.jpg",
-   "File:Xi Jinping in 2025.jpg"
-  ]
- },
- {
   "data": "2026-11-22T19:40:38.327695+00:00",
   "manchete": "Proposta de Ministério da Soberania Digital",
   "titulo": "Proposta sugere criacao de Ministerio da Soberania Digital",
@@ -12998,6 +12966,35 @@
   "fotos": [
    "File:Tabata Amaral (22).jpg",
    "File:Tabata Amaral (15) (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T23:10:41.154702+00:00",
+  "manchete": "Fachin prorroga inquérito contra Cláudio Castro",
+  "titulo": "Fachin prorroga por 60 dias investigação da PF contra Cláudio Castro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/fachin-da-mais-60-dias-a-pf-para-investigar-claudio-castro-no-caso-master/",
+   "https://www.gazetadopovo.com.br/republica/fachin-prorroga-investigacao-contra-castro-no-master/"
+  ],
+  "tokens": [
+   "60",
+   "caso",
+   "castro",
+   "claudi",
+   "fachin",
+   "invest",
+   "master",
+   "prorro"
+  ],
+  "video_id": "ewIZqhqxJEc",
+  "fotos": [
+   "File:Governo do Brasil fornece apoio para que o Rio de Janeiro supere crise na segurança pública.webm",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
+   "File:Hotel PORTOBAY RIO DE JANEIRO - Rio de Janeiro -- Brazil.webm",
+   "File:Luiz Edson Fachin sabatina.jpg",
+   "File:Geraldo Nogueira, Marcelo Crivella, Cláudio Castro, Márcio Pacheco e Otávio Leite - Rio Prefeitura.jpg",
+   "File:Castro Caldelas, Claudio Movilla Álvarez.JPG"
   ]
  }
 ]
