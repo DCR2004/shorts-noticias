@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-22T18:39:46.065834+00:00",
-  "manchete": "Cleitinho elogia deputada Ana Elisa e busca diálogo",
-  "titulo": "Governador eleito de Minas Gerais, Cleitinho Azevedo elogia deputada do PT",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/cleitinho-elogia-ana-elisa-e-diz-ter-orgulho-da-deputada-petista.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/cleitinho-elogia-ana-elisa-e-diz-ter-orgulho-da-deputada-petista.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/cleitinho-elogia-ana-elisa-e-diz-ter-orgulho-da-deputada-petista.shtml"
-  ],
-  "tokens": [
-   "ana",
-   "cleiti",
-   "deputa",
-   "elisa",
-   "elogia",
-   "orgulh",
-   "petist"
-  ],
-  "video_id": "kWnkOaJSwAI",
-  "fotos": [
-   "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
-   "File:Ana Gomes e Elisa Ferreira.jpg",
-   "File:Grupo Rouge faz mega show em Belo Horizonte.webm",
-   "File:Perrinia elisa 01.jpg",
-   "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
-   "File:Foto oficial do senador Flávio Bolsonaro (v. AgSen).jpg"
-  ]
- },
- {
   "data": "2026-11-22T19:09:36.563438+00:00",
   "manchete": "Lula diz ter sugerido reunião a líderes globais",
   "titulo": "Lula diz ter sugerido encontro entre líderes de EUA, China e Rússia",
@@ -13000,6 +12971,33 @@
    "File:2024 DPGF Leonardo Magalhães com a Ministra dos Povos Indígenas Sonia Guajajara, Brasília-DF 01.jpg",
    "File:2024 DPGF Leonardo Magalhães com a Ministra dos Povos Indígenas Sonia Guajajara, Brasília-DF 04.jpg",
    "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm"
+  ]
+ },
+ {
+  "data": "2026-12-04T22:38:59.159909+00:00",
+  "manchete": "Tabata altera PL da misoginia para buscar apoio",
+  "titulo": "Tabata Amaral altera projeto sobre misoginia para buscar apoio de cristãos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/tabata-tenta-garantir-votacao-do-pl-da-misoginia-com-aceno-a-cristaos-e-mencao-a-liberdade-religiosa.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/tabata-tenta-garantir-votacao-do-pl-da-misoginia-com-aceno-a-cristaos-e-mencao-a-liberdade-religiosa.shtml"
+  ],
+  "tokens": [
+   "aceno",
+   "crista",
+   "garant",
+   "liberd",
+   "mencao",
+   "misogi",
+   "religi",
+   "tabata",
+   "tenta",
+   "votaca"
+  ],
+  "video_id": "BWKQ7-lkjKc",
+  "fotos": [
+   "File:Tabata Amaral (22).jpg",
+   "File:Tabata Amaral (15) (2).jpg"
   ]
  }
 ]
