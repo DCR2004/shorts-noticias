@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-22T17:09:43.031060+00:00",
-  "manchete": "Voo com 128 deportados chega ao Brasil",
-  "titulo": "Voo com 128 brasileiros deportados dos Estados Unidos chega a Minas Gerais",
-  "categoria": "MUNDO",
-  "links": [
-   "https://www.cartacapital.com.br/politica/voo-com-128-deportados-pelo-governo-trump-chega-ao-brasil/"
-  ],
-  "tokens": [
-   "128",
-   "brasil",
-   "chega",
-   "deport",
-   "govern",
-   "trump",
-   "voo"
-  ],
-  "video_id": "wBss7g-TrCM",
-  "fotos": [
-   "File:Presidente Bolsonaro sobrevoa Belo Horizonte após enchentes.webm",
-   "File:Tancredo Neves International Airport 2014-11-20 008.JPG",
-   "File:Tancredo Neves International Airport 2014-11-20 007.JPG",
-   "File:27.09.2024 - Cerimônia de posse da Ministra dos Direitos Humanos e da Cidadania, Macaé Evaristo (54025594176).jpg",
-   "File:CDH - Comissão de Direitos Humanos e Legislação Participativa (27463941002).jpg"
-  ]
- },
- {
   "data": "2026-11-22T17:43:42.137391+00:00",
   "manchete": "COP31 termina sem acordo final",
   "titulo": "COP31 termina sem acordo final na Turquia apos impasse sobre combustiveis fosseis",
@@ -13006,6 +12980,36 @@
    "File:Baleia Rossi (MDB - SP).jpg",
    "File:Recebe em audiência o governador de Alagoas, Renan Filho. (16985168979).jpg",
    "File:Renan Filho Gov AL 2016 (recorte).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T21:11:42.369414+00:00",
+  "manchete": "Lula acusa Europa de difamar carne do Mercosul",
+  "titulo": "Lula acusa Europa de difamar carne do Mercosul em cupula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml"
+  ],
+  "tokens": [
+   "acusa",
+   "baixa",
+   "carne",
+   "compet",
+   "difama",
+   "europa",
+   "lula",
+   "mascar",
+   "mercos"
+  ],
+  "video_id": "t_Kq1ASuA0M",
+  "fotos": [
+   "File:(AUDIO) Discurso do ministro Aloysio Nunes Ferreira no CMC do Mercosul.webm",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 28.jpg",
+   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Saturday V4.webm",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 5.jpg",
+   "File:Taxi of Montevideo, Uruguay.png",
+   "File:Desfile de Llamadas en Montevideo - Carnaval de Uruguay 2024 - Berna Gaitán Otarán 17.jpg"
   ]
  }
 ]
