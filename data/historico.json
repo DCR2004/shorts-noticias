@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-22T13:40:30.541201+00:00",
-  "manchete": "Queda no numero de partidos no Brasil",
-  "titulo": "Queda no numero de partidos politicos no Brasil desde 2018",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-partidos-politicos/numero-de-partidos-cai-desde-o-inicio-da-clausula-de-desempenho/"
-  ],
-  "tokens": [
-   "cai",
-   "clausu",
-   "desde",
-   "desemp",
-   "inicio",
-   "numero",
-   "partid"
-  ],
-  "video_id": "51o6A86pOEs",
-  "fotos": [
-   "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm",
-   "File:Tribunal Superior Eleitoral.png",
-   "File:Brasilia 58 Anos.webm",
-   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
-  ]
- },
- {
   "data": "2026-11-22T14:11:33.875379+00:00",
   "manchete": "Crítica à falta de mulheres negras no STF",
   "titulo": "Entorno de Lula dificulta ministra negra no STF, diz Vera Lúcia Santana",
@@ -12961,6 +12936,46 @@
    "File:Esther Dweck.img20190514150632460.jpg",
    "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267777070).jpg",
    "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267592733).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T17:40:51.059240+00:00",
+  "manchete": "Trump critica eleicao brasileira, mas elogia Lula",
+  "titulo": "Trump critica eleicao brasileira mas diz gostar de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-internacional/trump-volta-a-dizer-que-eleicao-no-brasil-foi-injusta/",
+   "https://www.cartacapital.com.br/mundo/trump-volta-a-atacar-eleicoes-do-brasil-mas-afirma-que-gosta-de-lula/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-gostei-das-eleicoes-no-brasil-mas-gosto-do-lula-diz-trump.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-gostei-das-eleicoes-no-brasil-mas-gosto-do-lula-diz-trump.shtml",
+   "https://www.cnnbrasil.com.br/internacional/trump-diz-que-gosta-de-lula-mas-afirma-que-eleicoes-nao-foram-justas/"
+  ],
+  "tokens": [
+   "atacar",
+   "brasil",
+   "dizer",
+   "eleica",
+   "eleico",
+   "foram",
+   "gosta",
+   "gostei",
+   "gosto",
+   "injust",
+   "justas",
+   "lula",
+   "mas",
+   "nao",
+   "trump",
+   "volta"
+  ],
+  "video_id": "F3py2xbQ0r4",
+  "fotos": [
+   "File:Donald Trump signs executive orders on February 4, 2025.webm",
+   "File:Kim Jong-un and Donald Trump impersonators.jpg",
+   "File:Candidatos à presidência já votaram. Lula em São Paulo e Flávio, no Rio.webm",
+   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
+   "File:Entrevistas Diversas (52068540141) (cropped).jpg",
+   "File:Casa Branca de Gramido - Valbom, Gondomar - 03.jpg"
   ]
  }
 ]
