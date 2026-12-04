@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-22T02:11:06.892919+00:00",
-  "manchete": "Nova política contra violência de gênero em 2026",
-  "titulo": "Ministério das Mulheres planeja política contra violência de gênero",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/ministerio-das-mulheres-vai-criar-politica-de-protecao-contra-violencia-politica-de-genero-e-raca.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-das-mulheres-vai-criar-politica-de-protecao-contra-violencia-politica-de-genero-e-raca.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-das-mulheres-vai-criar-politica-de-protecao-contra-violencia-politica-de-genero-e-raca.shtml"
-  ],
-  "tokens": [
-   "criar",
-   "genero",
-   "minist",
-   "mulher",
-   "politi",
-   "protec",
-   "raca",
-   "violen"
-  ],
-  "video_id": "4NlgvHcg_t4",
-  "fotos": [
-   "File:Janja e Ministério das Mulheres- Campanha Ligue 180.webm",
-   "File:Ministério das Mulheres - Defeso Eleitoral.png",
-   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
-   "File:MarchaDasMulheresIndigenas MarchaDasMulheresIndigenas Marcha das Mulheres Indígenas - 14 09 2019 - Brasília (DF) © Douglas Freitas @alassderivas (48554373861).jpg",
-   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
-  ]
- },
- {
   "data": "2026-11-22T02:41:52.939682+00:00",
   "manchete": "Talíria Petrone relata ameaças de morte",
   "titulo": "Talíria Petrone denuncia ameaças de morte e violência sexual",
@@ -12910,6 +12881,38 @@
    "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22927771255).jpg",
    "File:Diário Oficial da União (Brazil).jpg",
    "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T12:15:36.949204+00:00",
+  "manchete": "Justiça anula indenização a Bolsonaro e Michelle",
+  "titulo": "Justiça anula indenização da União a Bolsonaro e Michelle por móveis",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/justica-derruba-indenizacao-que-a-uniao-teria-de-pagar-a-bolsonaro-e-michelle/",
+   "https://www.metropoles.com/colunas/grande-angular/trf-1-anula-decisao-que-mandou-uniao-pagar-r-15-mil-a-michelle-e-bolsonaro"
+  ],
+  "tokens": [
+   "anula",
+   "bolson",
+   "decisa",
+   "derrub",
+   "indeni",
+   "justic",
+   "mandou",
+   "michel",
+   "pagar",
+   "teria",
+   "uniao"
+  ],
+  "video_id": "DM59HgHKaUI",
+  "fotos": [
+   "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
+   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (cropped).jpg",
+   "File:Libras Gov - Pátria Voluntária - Presidente Michelle Bolsonaro.webm",
+   "File:2020-03-24 Pronunciamento do Presidente da República, Jair Bolsonaro em Rede Nacional de Rádio e Televisão - 49695919452 (cropped 2).jpg",
+   "File:Michelle Bolsonaro acena.jpg",
+   "File:Michelle Bolsonaro acena (cropped).jpg"
   ]
  }
 ]
