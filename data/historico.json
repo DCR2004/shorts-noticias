@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-21T23:13:30.575082+00:00",
-  "manchete": "Bolsonaro sem tornozeleira e internado na UTI",
-  "titulo": "Jair Bolsonaro tem tornozeleira retirada e segue internado em UTI em Brasília",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/bolsonaro-esta-sem-tornozeleira-eletronica-e-tera-seguranca-24h-no-hospital",
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-tem-tornozeleira-retirada-e-fica-sob-custodia-24h-no-hospital/"
-  ],
-  "tokens": [
-   "24h",
-   "bolson",
-   "custod",
-   "eletro",
-   "fica",
-   "hospit",
-   "retira",
-   "segura",
-   "tera",
-   "tornoz"
-  ],
-  "video_id": "kX5QMQljQrw",
-  "fotos": [
-   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
-   "File:President of Brazil Jair Bolsonaro - Duma.jpg",
-   "File:-AoVivo- Declaração no Palácio do Planalto.webm",
-   "File:Jair Bolsonaro paz e amor.jpg",
-   "File:Planalto panorama.jpg",
-   "File:Palácio do Planalto (8721928846).jpg"
-  ]
- },
- {
   "data": "2026-11-21T23:39:51.863646+00:00",
   "manchete": "Michelle Bolsonaro retorna ao Brasil após internação",
   "titulo": "Michelle Bolsonaro retorna ao Brasil para acompanhar marido internado",
@@ -12882,6 +12851,35 @@
    "File:Eduardo Bolsonaro em abril de 2019.jpg",
    "File:CENTRO HISTÓRICO DE ANTONIO PRADO 1.jpg",
    "File:02264-vasco-prado---modelo-.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T09:13:20.391151+00:00",
+  "manchete": "TSE julga contas de Lula e Alckmin nesta sexta",
+  "titulo": "TSE julga nesta sexta-feira as contas de campanha de Lula e Alckmin",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/tse-julga-nesta-sexta-contas-de-lula-e-relatorio-de-totalizacao-do-2o-turno/",
+   "https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacao.ghtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "contas",
+   "destra",
+   "diplom",
+   "julga",
+   "lula",
+   "relato",
+   "sexta",
+   "totali",
+   "tse",
+   "turno"
+  ],
+  "video_id": "1p50CNB905Q",
+  "fotos": [
+   "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 12.jpg",
+   "File:Geraldo Alckmin novos Trens.jpg"
   ]
  }
 ]
