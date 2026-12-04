@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-22T01:44:24.640425+00:00",
-  "manchete": "Senado aprova plano fiscal de Lula",
-  "titulo": "Senado aprova plano fiscal do governo, mas dólar sobe para 5 reais e 93 centavos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/plano-fiscal-mostra-que-lula-ainda-aposta-em-remendos.shtml"
-  ],
-  "tokens": [
-   "ainda",
-   "aposta",
-   "fiscal",
-   "lula",
-   "mostra",
-   "plano",
-   "remend"
-  ],
-  "video_id": "My3KhPchm6U",
-  "fotos": [
-   "File:Lula dá posse ao general Amaro no GSI.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
-   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 407.jpg",
-   "File:Central Bank of Brazil.jpg",
-   "File:Banco Central do Brasil 1970.jpg",
-   "File:BRASIL E ITÁLIA NA LIDERANÇA DE GRUPOS QUE REÚNEM AS MAIORES ECONOMIAS DO MUNDO.webm"
-  ]
- },
- {
   "data": "2026-11-22T02:11:06.892919+00:00",
   "manchete": "Nova política contra violência de gênero em 2026",
   "titulo": "Ministério das Mulheres planeja política contra violência de gênero",
@@ -12903,6 +12875,41 @@
    "File:Praia Grumari Plage de Grumari Rio de Janeiro Brésil Mavic 2 Pro 4k.webm",
    "File:Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg",
    "File:Sugarloaf Cable Car viewed from Rio de Janeiro, Brazil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T11:42:07.818676+00:00",
+  "manchete": "Criado o Ministério da Segurança Pública",
+  "titulo": "Lula cria Ministerio da Seguranca Publica e coloca Alckmin no comando",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/lula-publica-mp-que-oficializa-a-criacao-do-ministerio-da-seguranca-publica.htm",
+   "https://g1.globo.com/politica/noticia/2026/12/04/lula-publica-mp-que-cria-ministerio-da-seguranca-publica-e-transfere-abin-para-a-justica.ghtml",
+   "https://revistaoeste.com/politica/seguranca-publica-fica-com-a-pf-e-justica-passa-a-abrigar-a-abin/"
+  ],
+  "tokens": [
+   "abin",
+   "abriga",
+   "cria",
+   "criaca",
+   "fica",
+   "justic",
+   "lula",
+   "minist",
+   "oficia",
+   "passa",
+   "public",
+   "segura",
+   "transf"
+  ],
+  "video_id": "32pALWO2-wI",
+  "fotos": [
+   "File:Polícia Federal vai investigar a morte da juíza de São Gonçalo (RJ) Patrícia Acioli.webm",
+   "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22738768010).jpg",
+   "File:Minuto Brasil - 11-07-19.webm",
+   "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22927771255).jpg",
+   "File:Diário Oficial da União (Brazil).jpg",
+   "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg"
   ]
  }
 ]
