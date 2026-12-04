@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-21T20:39:13.540561+00:00",
-  "manchete": "STF apreende passaporte de Flávio Bolsonaro",
-  "titulo": "STF determina apreensão do passaporte do senador Flávio Bolsonaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/alexandre-de-moraes-ordena-apreensao-do-passaporte-de-flavio-bolsonaro/",
-   "https://www.gazetadopovo.com.br/republica/fala-de-flavio-contra-resultado-da-eleicao-motivou-moraes-a-apreender-passaporte/"
-  ],
-  "tokens": [
-   "alexan",
-   "apreen",
-   "bolson",
-   "eleica",
-   "fala",
-   "flavio",
-   "moraes",
-   "motivo",
-   "ordena",
-   "passap",
-   "result"
-  ],
-  "video_id": "PW5C1wDiXAo",
-  "fotos": [
-   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
-   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
-   "File:Diário Oficial publica indicação de Alexandre de Moraes para ministro do STF.webm",
-   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
-   "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
-   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg"
-  ]
- },
- {
   "data": "2026-11-21T21:15:31.661426+00:00",
   "manchete": "Dois tornados atingem cidades no Paraná",
   "titulo": "Paraná registra dois tornados com ventos de até 180 km/h",
@@ -12882,6 +12850,36 @@
    "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565184).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T00:41:17.890282+00:00",
+  "manchete": "Toffoli cobra governo sobre reforma tributária",
+  "titulo": "STF cobra governo e Congresso sobre pedido de adiamento da reforma tributária",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria/",
+   "https://www.gazetadopovo.com.br/economia/toffoli-cobra-governo-e-congresso-sobre-acao-para-adiar-reforma-tributaria/"
+  ],
+  "tokens": [
+   "acao",
+   "adiame",
+   "adiar",
+   "cobra",
+   "congre",
+   "govern",
+   "manda",
+   "pronun",
+   "reform",
+   "toffol",
+   "tribut"
+  ],
+  "video_id": "hyY_2R9P_-Q",
+  "fotos": [
+   "File:Dias Toffoli, Nelson Jobim e Rafael Favetti comentam o cenário atual.webm",
+   "File:Toffoli aniversario da constituição.jpg",
+   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm",
+   "File:Dias Toffoli em setembro de 2018.jpg"
   ]
  }
 ]
