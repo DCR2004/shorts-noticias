@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-22T10:10:43.246651+00:00",
-  "manchete": "Tarcísio anuncia mudanças em secretarias",
-  "titulo": "Tarcísio de Freitas anuncia mudanças em secretarias em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/22/secretariado-tarcisio-sao-paulo-governo.htm"
-  ],
-  "tokens": [
-   "2030",
-   "acena",
-   "aliado",
-   "anunci",
-   "distri",
-   "nomes",
-   "olho",
-   "pastas",
-   "tarcis"
-  ],
-  "video_id": "uVBHymlF-4A",
-  "fotos": [
-   "File:Entenda a logística de abastecimento durante a pandemia da Covid-19.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
-   "File:Parada Gay São Paulo 2018.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (46600209415).jpg",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671041).jpg"
-  ]
- },
- {
   "data": "2026-11-22T10:42:00.411092+00:00",
   "manchete": "Dino reacende debate sobre imunidade no STF",
   "titulo": "STF debate imunidade parlamentar após voto de Dino contra deputado",
@@ -12923,6 +12894,34 @@
    "File:Efraim Filho (PB).jpg",
    "File:2025-11-06, Senado Federal do Brasil - 035.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 225.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T14:12:24.122120+00:00",
+  "manchete": "Zanin vota contra escolas civico-militares em SP",
+  "titulo": "STF: Cristiano Zanin vota contra escolas civico-militares em Sao Paulo",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/zanin-vota-pela-inconstitucionalidade-em-escolas-civico-militares-de-tarcisio.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/zanin-vota-pela-inconstitucionalidade-em-escolas-civico-militares-de-tarcisio.shtml"
+  ],
+  "tokens": [
+   "civico",
+   "escola",
+   "incons",
+   "milita",
+   "tarcis",
+   "vota",
+   "zanin"
+  ],
+  "video_id": "Qmft960ekbQ",
+  "fotos": [
+   "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757212731).jpg",
+   "File:Governo não vai aceitar obras em estradas com baixa qualidade.webm",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg"
   ]
  }
 ]
