@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-22T14:40:45.523680+00:00",
-  "manchete": "Reforma do Código Civil vai para 2027",
-  "titulo": "Reforma do Código Civil no Senado é adiada para debates em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/senado-encaminha-reforma-do-codigo-civil-para-2027-com-novos-debates/"
-  ],
-  "tokens": [
-   "2027",
-   "civil",
-   "codigo",
-   "debate",
-   "encami",
-   "novos",
-   "reform",
-   "senado"
-  ],
-  "video_id": "_F8q7atec1c",
-  "fotos": [
-   "File:Esquecida pela história, Guerra do Contestado terminou há 100 anos - Senado Federal.webm",
-   "File:Senado2006.jpg",
-   "File:National Congress of Brazil, Brasilia.jpg",
-   "File:National Congress of Brazil.jpg",
-   "File:Veneziano Vital do Rêgo.jpg"
-  ]
- },
- {
   "data": "2026-11-22T15:09:46.662217+00:00",
   "manchete": "Relatório da maioridade penal fica para dezembro",
   "titulo": "Relatorio da reducao da maioridade penal fica para dezembro na Camara",
@@ -12987,6 +12960,31 @@
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
    "File:Viatura da Polícia Civil de São Paulo II.jpg",
    "File:Museu da Polícia Civil de São Paulo - 09.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T18:42:57.561165+00:00",
+  "manchete": "Entidades pedem fim de projeto em agências",
+  "titulo": "Entidades pedem que Senado barre projeto sobre políticos em agências",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/entidades-pedem-que-senado-barre-pl-que-abre-espaco-a-politicos-em-agencias"
+  ],
+  "tokens": [
+   "abre",
+   "agenci",
+   "barre",
+   "entida",
+   "espaco",
+   "pedem",
+   "politi",
+   "senado"
+  ],
+  "video_id": "RyCGkcQeNno",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 202.jpg",
+   "File:Eliziane Gama durante reunião no Senado.jpg",
+   "File:Senadora Eliziane Gama.jpg"
   ]
  }
 ]
