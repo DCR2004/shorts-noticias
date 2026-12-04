@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-22T12:39:39.853485+00:00",
-  "manchete": "Governo regulamenta nova jornada de trabalho",
-  "titulo": "Governo regulamenta regras para transicao da nova jornada de trabalho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/governo-regulamenta-jornada-5x2-enquanto-stf-ainda-discute-flexibilizacao/"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "ainda",
-   "discut",
-   "enquan",
-   "flexib",
-   "govern",
-   "jornad",
-   "regula",
-   "stf"
-  ],
-  "video_id": "yafnD_Iw2u4",
-  "fotos": [
-   "File:Lula participa da Caminhada do Dois de Julho.webm",
-   "File:Palacio do Planalto.jpeg",
-   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
-   "File:Palacio do Planalto - Brasilia.jpg"
-  ]
- },
- {
   "data": "2026-11-22T13:13:03.564263+00:00",
   "manchete": "Queda no engajamento de André Janones",
   "titulo": "Janones perde engajamento no Instagram ao defender ajuste fiscal de Lula",
@@ -12953,5 +12925,42 @@
   ],
   "video_id": "jZCLGIZDK5o",
   "fotos": []
+ },
+ {
+  "data": "2026-12-04T16:41:09.190066+00:00",
+  "manchete": "Lula critica potências e cobra união no Mercosul",
+  "titulo": "Lula diz em cúpula do Mercosul que América do Sul não pode esperar ajuda externa",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-diz-que-america-do-sul-nao-pode-esperar-ajuda-de-putin-xi-ou-trump/",
+   "https://www.metropoles.com/mundo/nem-xi-nem-trump-nem-ninguem-vai-ajudar-a-america-do-sul-diz-lula",
+   "https://www.cnnbrasil.com.br/internacional/lula-cita-putin-xi-e-trump-e-diz-que-nenhum-lider-ajudara-america-do-sul/"
+  ],
+  "tokens": [
+   "ajuda",
+   "ajudar",
+   "americ",
+   "cita",
+   "espera",
+   "lider",
+   "lula",
+   "nao",
+   "nem",
+   "nenhum",
+   "ningue",
+   "pode",
+   "putin",
+   "sul",
+   "trump"
+  ],
+  "video_id": "WjPDDVxL7pg",
+  "fotos": [
+   "File:Ministro Aloysio Nunes fala sobre o seminário MERCOSUL - Aliança para o Pacífico.webm",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 9.jpg",
+   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Sunday V2.webm",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 19.jpg",
+   "File:Montevideo, Uruguay (51251686803).jpg",
+   "File:Montevideo - Rambla by night - Flickr - Romina Campos.jpg"
+  ]
  }
 ]
