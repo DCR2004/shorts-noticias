@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-22T18:09:38.762287+00:00",
-  "manchete": "Zanin interrompe julgamento no STF",
-  "titulo": "Zanin interrompe julgamento de ex-ministro Juscelino Filho no STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/22/zanin-interrompe-julgamento-de-ex-ministro-de-lula-por-desvio-de-emendas.ghtm"
-  ],
-  "tokens": [
-   "desvio",
-   "emenda",
-   "interr",
-   "julgam",
-   "lula",
-   "minist",
-   "zanin"
-  ],
-  "video_id": "l7suySYv2g8",
-  "fotos": [
-   "File:Cristiano Zanin (cropped).jpg",
-   "File:Cristiano Zanin, 2012.jpg",
-   "File:Deputado Federal visita o MCTIC (49653154056).jpg",
-   "File:Fotos oficiais do Ministro de Estado das Comunicações Juscelino Filho (52682904289).jpg"
-  ]
- },
- {
   "data": "2026-11-22T18:39:46.065834+00:00",
   "manchete": "Cleitinho elogia deputada Ana Elisa e busca diálogo",
   "titulo": "Governador eleito de Minas Gerais, Cleitinho Azevedo elogia deputada do PT",
@@ -12990,6 +12965,41 @@
   "video_id": "zIq6rn7ByaM",
   "fotos": [
    "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
+  ]
+ },
+ {
+  "data": "2026-12-04T22:10:45.006347+00:00",
+  "manchete": "Alas do PSOL formam novo grupo político",
+  "titulo": "PSOL cria novo grupo político em meio à saída de Guilherme Boulos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/psol-anuncia-novo-grupo-politico-em-meio-a-saida-de-boulos/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alas-do-psol-se-unem-em-novo-grupo-majoritario-em-meio-a-saida-iminente-de-boulos.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alas-do-psol-se-unem-em-novo-grupo-majoritario-em-meio-a-saida-iminente-de-boulos.shtml"
+  ],
+  "tokens": [
+   "alas",
+   "anunci",
+   "boulos",
+   "grupo",
+   "iminen",
+   "majori",
+   "meio",
+   "novo",
+   "politi",
+   "psol",
+   "saida",
+   "unem"
+  ],
+  "video_id": "9Q3T0LS1kuU",
+  "fotos": [
+   "File:Boulos diz que fim da escala 6X1 é prioridade do Governo.webm",
+   "File:Guilherme Boulos - Housing the Majority 02.jpg",
+   "File:Originários - Sônia Guajajara.webm",
+   "File:Guilherme Boulos - Housing the Majority 01.jpg",
+   "File:2024 DPGF Leonardo Magalhães com a Ministra dos Povos Indígenas Sonia Guajajara, Brasília-DF 01.jpg",
+   "File:2024 DPGF Leonardo Magalhães com a Ministra dos Povos Indígenas Sonia Guajajara, Brasília-DF 04.jpg",
+   "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm"
   ]
  }
 ]
