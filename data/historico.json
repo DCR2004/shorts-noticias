@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-22T01:11:06.534774+00:00",
-  "manchete": "PL elege 20% dos deputados estaduais",
-  "titulo": "PL elege 20% dos deputados estaduais do pais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/brasil/pl-deputados-estaduais-projetos-direita-pais/"
-  ],
-  "tokens": [
-   "20",
-   "avanca",
-   "deputa",
-   "direit",
-   "estadu",
-   "pais",
-   "projet",
-   "tera",
-   "total"
-  ],
-  "video_id": "3-Bkqh7WNh8",
-  "fotos": [
-   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
-   "File:Logo nuevo Partido Liberal de Chile.png",
-   "File:María Luisa Candia Torrents Hija de Daniel Candia, fundador del Partido Liberal (1887) y Mercedes Torrents.jpg",
-   "File:Congresso Nacional Brasília.jpg",
-   "File:Bancada Feminina do Congresso Nacional.jpg"
-  ]
- },
- {
   "data": "2026-11-22T01:44:24.640425+00:00",
   "manchete": "Senado aprova plano fiscal de Lula",
   "titulo": "Senado aprova plano fiscal do governo, mas dólar sobe para 5 reais e 93 centavos",
@@ -12899,6 +12871,38 @@
    "File:20250731 091348 pagenumber-2.png",
    "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
    "File:Presidente Jair Messias Bolsonaro.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T11:12:03.345826+00:00",
+  "manchete": "STF analisa recurso do PSD sobre 2º turno no RJ",
+  "titulo": "STF julga nesta sexta recurso do PSD sobre segundo turno no Rio de Janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-recurso-do-psd-sobre-eleicao-no-rio-nesta-sexta-4/",
+   "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/04/stf-comeca-a-julgar-nesta-sexta-em-plenario-virtual-acao-do-psd-que-pede-2o-turno-no-rj.ghtml"
+  ],
+  "tokens": [
+   "4",
+   "acao",
+   "comeca",
+   "eleica",
+   "julgar",
+   "pede",
+   "plenar",
+   "psd",
+   "recurs",
+   "rio",
+   "sexta",
+   "stf",
+   "turno",
+   "virtua"
+  ],
+  "video_id": "_Hk1ojAz300",
+  "fotos": [
+   "File:Praia Grumari Plage de Grumari Rio de Janeiro Brésil Mavic 2 Pro 4k.webm",
+   "File:Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg",
+   "File:Sugarloaf Cable Car viewed from Rio de Janeiro, Brazil.jpg"
   ]
  }
 ]
