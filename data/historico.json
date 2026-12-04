@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-22T09:39:15.329683+00:00",
-  "manchete": "Disputa no STF sobre caso Master",
-  "titulo": "Disputa no STF sobre o caso Banco Master acirra-se apos relatorios da PF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/documentos-da-pf-acirram-disputa-no-stf-sobre-relatoria-do-caso-master.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/documentos-da-pf-acirram-disputa-no-stf-sobre-relatoria-do-caso-master.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/documentos-da-pf-acirram-disputa-no-stf-sobre-relatoria-do-caso-master.shtml"
-  ],
-  "tokens": [
-   "acirra",
-   "caso",
-   "disput",
-   "docume",
-   "master",
-   "relato",
-   "stf"
-  ],
-  "video_id": "NcMgWKYtUZA",
-  "fotos": [
-   "File:Pleno - STF mantém desmembramento em ação penal contra deputado federal baiano.webm",
-   "File:André Mendonça 2011.jpg",
-   "File:Assinada a nomeação de André Mendonça para o STF.webm",
-   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg",
-   "File:STF - Julgamento das algemas, 7-8-2008 - Marco Aurélio e Gilmar Mendes.jpg",
-   "File:Presidência do Senado - Gilmar Mendes, Romero Jucá e Renan Calheiros, junho de 2016 (27386542773).jpg"
-  ]
- },
- {
   "data": "2026-11-22T10:10:43.246651+00:00",
   "manchete": "Tarcísio anuncia mudanças em secretarias",
   "titulo": "Tarcísio de Freitas anuncia mudanças em secretarias em São Paulo",
@@ -12929,6 +12900,29 @@
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 11.jpg",
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 10.jpg",
    "File:Brasil seguirá defendendo seus interesses comerciais, afirma embaixador Mauro Vieira.webm"
+  ]
+ },
+ {
+  "data": "2026-12-04T13:41:14.047664+00:00",
+  "manchete": "Dialogo com Lula nao ofende o PL, diz senador",
+  "titulo": "Dialogo com Lula nao ofende o PL, diz senador Efraim Filho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/dialogo-com-lula-nao-ofende-diz-senador-do-pl/"
+  ],
+  "tokens": [
+   "dialog",
+   "lula",
+   "nao",
+   "ofende",
+   "senado"
+  ],
+  "video_id": "sZ3Q3Bhn_js",
+  "fotos": [
+   "File:Efraim Filho.jpg",
+   "File:Efraim Filho (PB).jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 035.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 225.jpg"
   ]
  }
 ]
