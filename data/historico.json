@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-21T23:39:51.863646+00:00",
-  "manchete": "Michelle Bolsonaro retorna ao Brasil após internação",
-  "titulo": "Michelle Bolsonaro retorna ao Brasil para acompanhar marido internado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/michelle-antecipa-retorno-ao-brasil-apos-internacao-de-bolsonaro/",
-   "https://www.cnnbrasil.com.br/politica/michelle-chega-ao-brasil-apos-internacao-de-jair-bolsonaro/",
-   "https://www.cnnbrasil.com.br/esportes/brasileirao/remo-pede-adiamento-de-jogo-do-brasileirao-apos-aviao-fazer-retorno-forcado/"
-  ],
-  "tokens": [
-   "adiame",
-   "apos",
-   "aviao",
-   "bolson",
-   "brasil",
-   "chega",
-   "fazer",
-   "forcad",
-   "intern",
-   "jair",
-   "jogo",
-   "michel",
-   "pede",
-   "remo",
-   "retorn"
-  ],
-  "video_id": "N1Vl8NjEzLM",
-  "fotos": [
-   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
-   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
-   "File:Exclusiva de Jair Bolsonaro parcerias.webm",
-   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
-   "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg",
-   "File:Jair Bolsonaro, Carlos Bolsonaro, Hamilton Mourão e Michelle Bolsonaro.jpg"
-  ]
- },
- {
   "data": "2026-11-22T00:09:22.208470+00:00",
   "manchete": "OAB-SP alerta STF sobre pejotização",
   "titulo": "OAB-SP alerta STF sobre perdas de duzentos bilhões com pejotização",
@@ -12880,6 +12843,43 @@
    "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
    "File:Tribunal Superior Eleitoral in 04-09-2025 12.jpg",
    "File:Geraldo Alckmin novos Trens.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T09:40:25.752342+00:00",
+  "manchete": "Câmara aprova projeto que amplia poderes do Cade",
+  "titulo": "Câmara aprova projeto que amplia poderes do Cade sobre grandes empresas de tecnologia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17430786",
+   "https://www.metropoles.com/blog-do-noblat/enquetes/o-poder-que-nos-escuta-mais",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pl-de-mercados-digitais-amplia-poder-do-cade-sem-novas-regras-para-dirigentes-critica-estudo.shtml"
+  ],
+  "tokens": [
+   "amplia",
+   "aposta",
+   "aument",
+   "cade",
+   "congre",
+   "corte",
+   "critic",
+   "digita",
+   "dirige",
+   "emenda",
+   "escuta",
+   "estudo",
+   "govern",
+   "hora",
+   "lidere",
+   "mercad",
+   "novas",
+   "poder",
+   "regras"
+  ],
+  "video_id": "3p8ewtFFSRI",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 175.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 140.jpg"
   ]
  }
 ]
