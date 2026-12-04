@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-22T16:40:11.611423+00:00",
-  "manchete": "CentrÃ£o e direita em cargos federais",
-  "titulo": "CentrÃ£o e direita ocupam quase metade de cargos federais fora de BrasÃlia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/centrao-e-direita-sao-quase-metade-dos-filiados-em-cargos-politicos-do-governo-lula-fora-de-brasilia.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/centrao-e-direita-sao-quase-metade-dos-filiados-em-cargos-politicos-do-governo-lula-fora-de-brasilia.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/centrao-e-direita-sao-quase-metade-dos-filiados-em-cargos-politicos-do-governo-lula-fora-de-brasilia.shtml"
-  ],
-  "tokens": [
-   "brasil",
-   "cargos",
-   "centra",
-   "direit",
-   "filiad",
-   "fora",
-   "govern",
-   "lula",
-   "metade",
-   "politi",
-   "quase",
-   "sao"
-  ],
-  "video_id": "Ox1_ODyPp90",
-  "fotos": [
-   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
-   "File:Palácio do Planalto (14277980235).jpg",
-   "File:Pazuello vai ao Congresso para falar sobre o combate à pandemia.webm",
-   "File:Reflexos do Planalto.jpg",
-   "File:Congresso do Brasil.jpg",
-   "File:Congresso Nacional (29532228922).jpg"
-  ]
- },
- {
   "data": "2026-11-22T17:09:43.031060+00:00",
   "manchete": "Voo com 128 deportados chega ao Brasil",
   "titulo": "Voo com 128 brasileiros deportados dos Estados Unidos chega a Minas Gerais",
@@ -13013,6 +12979,33 @@
    "File:Pescadores devem procurar agências do INSS para dar entrada no seguro defeso.webm",
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470802).jpg",
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095608191).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T20:40:04.363850+00:00",
+  "manchete": "Lula e MDB vão se reunir na próxima semana",
+  "titulo": "Lula e presidente do MDB devem se reunir na próxima semana para negociar apoio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/presidente-do-mdb-diz-que-se-encontrara-com-lula-na-proxima-semana/",
+   "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml"
+  ],
+  "tokens": [
+   "encont",
+   "lula",
+   "mdb",
+   "presid",
+   "proxim",
+   "reunir",
+   "semana"
+  ],
+  "video_id": "vEQg7JVs-40",
+  "fotos": [
+   "File:Drops Fórum - Delegado confirma que filho de Bolsonaro namorou filha de Lessa.webm",
+   "File:Baleia Rossi (MDB) firma.jpg",
+   "File:Baleia Rossi (MDB - SP).jpg",
+   "File:Recebe em audiência o governador de Alagoas, Renan Filho. (16985168979).jpg",
+   "File:Renan Filho Gov AL 2016 (recorte).jpg"
   ]
  }
 ]
