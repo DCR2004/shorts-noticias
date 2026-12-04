@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-22T09:10:39.689341+00:00",
-  "manchete": "Projeto quer cassar senador por violência política",
-  "titulo": "Senadoras articulam resolução para punir violência política no Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/senadoras-articulam-resolucao-para-punir-violencia-politica-de-genero-com-perda-de-mandato.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/senadoras-articulam-resolucao-para-punir-violencia-politica-de-genero-com-perda-de-mandato.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/senadoras-articulam-resolucao-para-punir-violencia-politica-de-genero-com-perda-de-mandato.shtml"
-  ],
-  "tokens": [
-   "articu",
-   "genero",
-   "mandat",
-   "perda",
-   "politi",
-   "punir",
-   "resolu",
-   "senado",
-   "violen"
-  ],
-  "video_id": "4akFgz1H8HY",
-  "fotos": [
-   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm"
-  ]
- },
- {
   "data": "2026-11-22T09:39:15.329683+00:00",
   "manchete": "Disputa no STF sobre caso Master",
   "titulo": "Disputa no STF sobre o caso Banco Master acirra-se apos relatorios da PF",
@@ -12916,6 +12890,45 @@
    "File:Brasilia night.jpg",
    "File:Sovenirs of Brasilia.jpg",
    "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm"
+  ]
+ },
+ {
+  "data": "2026-12-04T13:10:59.865971+00:00",
+  "manchete": "Lula e Milei na cúpula do Mercosul",
+  "titulo": "Lula e Milei participam da cúpula do Mercosul em Montevidéu",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/ao-vivo-lula-participa-da-cupula-do-mercosul-2/",
+   "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+   "https://www.gazetadopovo.com.br/mundo/em-meio-a-tensoes-com-lula-milei-assume-comando-do-mercosul-com-proposta-de-flexibilizacao-comercial/"
+  ],
+  "tokens": [
+   "assume",
+   "comand",
+   "comerc",
+   "cupula",
+   "desgas",
+   "flexib",
+   "impass",
+   "lidere",
+   "lula",
+   "meio",
+   "mercos",
+   "milei",
+   "partic",
+   "propos",
+   "reune",
+   "tensoe"
+  ],
+  "video_id": "DV_cdNuUPBc",
+  "fotos": [
+   "File:Incontro Meloni - Milei.webm",
+   "File:Javier Milei VIVA 24 (3).jpg",
+   "File:-AoVivo- Reunião de Cúpula do Mercosul.webm",
+   "File:Visitas oficiales de Milei a mayo de 2024.png",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 11.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 10.jpg",
+   "File:Brasil seguirá defendendo seus interesses comerciais, afirma embaixador Mauro Vieira.webm"
   ]
  }
 ]
