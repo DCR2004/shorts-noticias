@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-21T22:10:12.956377+00:00",
-  "manchete": "André do Prado relata ataques após apoio político",
-  "titulo": "Senador André do Prado relata ataques após apoiar Rogério Marinho ao Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/andre-do-prado-relata-ataques-por-apoio-a-marinho-para-presidir-o-senado/"
-  ],
-  "tokens": [
-   "andre",
-   "apoio",
-   "ataque",
-   "marinh",
-   "prado",
-   "presid",
-   "relata",
-   "senado"
-  ],
-  "video_id": "t_uQetQSm8Y",
-  "fotos": [
-   "File:Chuvas em Minas Gerais.webm",
-   "File:CENTRO HISTÓRICO DE ANTONIO PRADO 1.jpg",
-   "File:Ministra da Agricultura, Tereza Cristina.webm",
-   "File:02264-vasco-prado---modelo-.jpg",
-   "File:Entrevistas Diversas (33317612900).jpg",
-   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 46.jpg"
-  ]
- },
- {
   "data": "2026-11-21T22:40:28.536942+00:00",
   "manchete": "Haddad defende taxar super-ricos em Paris",
   "titulo": "Haddad defende imposto de 2% sobre super-ricos em cúpula na França",
@@ -12880,6 +12852,33 @@
    "File:Geraldo Alckmin in 2006.jpg",
    "File:Polícia Federal vai investigar possível participação de empresas no bloqueio de rodovias pelo país.webm",
    "File:Geraldo Alckmin (8533452842).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T02:09:58.394010+00:00",
+  "manchete": "Márcio Elias Rosa pode assumir a Defesa",
+  "titulo": "Márcio Elias Rosa é favorito para assumir o Ministério da Defesa",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/ministro-do-desenvolvimento-conversa-com-lula-e-e-favorito-para-assumir-a-defesa.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ministro-do-desenvolvimento-conversa-com-lula-e-e-favorito-para-assumir-a-defesa.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ministro-do-desenvolvimento-conversa-com-lula-e-e-favorito-para-assumir-a-defesa.shtml"
+  ],
+  "tokens": [
+   "assumi",
+   "conver",
+   "defesa",
+   "desenv",
+   "favori",
+   "lula",
+   "minist"
+  ],
+  "video_id": "e0fc_h8mQRU",
+  "fotos": [
+   "File:Ministra da Defesa diz que cibersegurança é \"da maior importância\".webm",
+   "File:Márcio Fernando Elias Rosa.jpg",
+   "File:Coletiva Cansipam Ministério da Defesa (49884822707).jpg",
+   "File:Coletiva Cansipam Ministério da Defesa (49883988773).jpg"
   ]
  }
 ]
