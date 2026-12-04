@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-11-22T17:43:42.137391+00:00",
-  "manchete": "COP31 termina sem acordo final",
-  "titulo": "COP31 termina sem acordo final na Turquia apos impasse sobre combustiveis fosseis",
-  "categoria": "CLIMA",
-  "links": [
-   "https://www.gazetadopovo.com.br/mundo/cupula-clima-fracassa-termina-sem-acordo/",
-   "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/com-impasse-sobre-combustiveis-fosseis-cop31-termina-sem-acordo-final",
-   "https://www.bbc.com/portuguese/articles/cq742zpk1ln4o?at_medium=RSS&at_campaign=rss",
-   "https://revistaoeste.com/mundo/cop31-termina-sem-acordo-entre-os-paises/",
-   "https://www.cartacapital.com.br/mundo/cop31-termina-sem-acordo-apos-divergencias-sobre-combustiveis-fosseis/",
-   "https://www.cnnbrasil.com.br/internacional/negociacoes-na-cop31-fracassam-apos-ue-e-outros-paises-rejeitarem-acordo/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/cop31-se-torna-a-mais-longa-conferencia-climatica-da-onu.shtml"
-  ],
-  "tokens": [
-   "acordo",
-   "apos",
-   "clima",
-   "combus",
-   "cop31",
-   "cupula",
-   "diverg",
-   "final",
-   "fossei",
-   "fracas",
-   "impass",
-   "negoci",
-   "outros",
-   "paises",
-   "rejeit",
-   "termin"
-  ],
-  "video_id": "ZeWu09Xc87U",
-  "fotos": [
-   "File:Celebrando os 78 anos da ONU- Impacto das Nações Unidas ao redor do mundo (parte 2).webm",
-   "File:21.05.2023 - Encontro com o Secretário-Geral da Organização das Nações Unidas, António Guterres - 52913814699.jpg",
-   "File:2025 Antalya Turkey.webm",
-   "File:21.05.2023 - Encontro com o Secretário-Geral da Organização das Nações Unidas, António Guterres - 52914128393.jpg",
-   "File:Antalya Bight.jpg",
-   "File:Antalya, Turkey Feb 2022 - Pomegranates 2.jpg",
-   "File:Guterres- -COP28 precisa quebrar “ciclo mortal” de derretimento do gelo da Antártida.webm"
-  ]
- },
- {
   "data": "2026-11-22T18:09:38.762287+00:00",
   "manchete": "Zanin interrompe julgamento no STF",
   "titulo": "Zanin interrompe julgamento de ex-ministro Juscelino Filho no STF",
@@ -13010,6 +12967,29 @@
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 5.jpg",
    "File:Taxi of Montevideo, Uruguay.png",
    "File:Desfile de Llamadas en Montevideo - Carnaval de Uruguay 2024 - Berna Gaitán Otarán 17.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T21:40:23.557801+00:00",
+  "manchete": "Medidas provisórias de Lula correm risco",
+  "titulo": "Medidas provisórias do governo Lula correm risco de caducar",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/mps-de-lula-risco-caducar-recesso/"
+  ],
+  "tokens": [
+   "caduca",
+   "correm",
+   "lula",
+   "medida",
+   "provis",
+   "recess",
+   "risco",
+   "vesper"
+  ],
+  "video_id": "zIq6rn7ByaM",
+  "fotos": [
+   "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
   ]
  }
 ]
