@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-22T11:41:35.273584+00:00",
-  "manchete": "Governo avalia projeto contra supersalários",
-  "titulo": "Governo Lula estuda enviar projeto para acabar com supersalários no funcionalismo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-lula-avalia-enviar-projeto-proprio-para-limitar-supersalarios-na-administracao-publica.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-lula-avalia-enviar-projeto-proprio-para-limitar-supersalarios-na-administracao-publica.shtml"
-  ],
-  "tokens": [
-   "admini",
-   "avalia",
-   "enviar",
-   "govern",
-   "limita",
-   "lula",
-   "projet",
-   "propri",
-   "public",
-   "supers"
-  ],
-  "video_id": "TtNbkR8hdFk",
-  "fotos": [
-   "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm",
-   "File:Palácio do Planalto - 2 (8726935114).jpg",
-   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
-   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg",
-   "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
-   "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
-  ]
- },
- {
   "data": "2026-11-22T12:11:44.880521+00:00",
   "manchete": "PEC da Segurança é aprovada pelo Congresso",
   "titulo": "PEC da Segurança Pública permite criação de polícias municipais",
@@ -12934,6 +12903,49 @@
   "fotos": [
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792278).jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803802).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T15:43:56.771001+00:00",
+  "manchete": "Lula critica o Mercosul e anuncia negociações solo",
+  "titulo": "Lula critica Mercosul e diz que Brasil vai negociar sozinho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/mundo/discurso-lula-mercosul-paises-acordos-individuais",
+   "https://g1.globo.com/politica/noticia/2026/12/04/lula-critica-paises-que-querem-flexibilizar-regras-do-mercosul-entristece-o-brasil.ghtml",
+   "https://www.cnnbrasil.com.br/politica/brasil-se-ve-em-vantagem-caso-mercosul-abandone-negociacoes-em-bloco/"
+  ],
+  "tokens": [
+   "abando",
+   "ameaca",
+   "bloco",
+   "brasil",
+   "caso",
+   "citar",
+   "critic",
+   "defend",
+   "flexib",
+   "grupo",
+   "lula",
+   "membro",
+   "mercos",
+   "negoci",
+   "nomes",
+   "outros",
+   "paises",
+   "regras",
+   "revisa",
+   "sozinh",
+   "vantag"
+  ],
+  "video_id": "L3ZOsaGi_Vk",
+  "fotos": [
+   "File:Saúde no Mercosul.webm",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 17.jpg",
+   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Saturday V6.webm",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 30.jpg",
+   "File:Avenida 18 de Julio Montevideo, Uruguay 2021.jpg",
+   "File:Atardecer en Pocitos, Montevideo, Uruguay.jpg"
   ]
  }
 ]
