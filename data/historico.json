@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-22T11:13:12.065153+00:00",
-  "manchete": "Alcolumbre quer Pacheco no STF",
-  "titulo": "Davi Alcolumbre insiste em Rodrigo Pacheco para vaga no Supremo Tribunal Federal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/alcolumbre-insiste-em-pacheco-para-vaga-no-stf-e-espera-reuniao-com-lula"
-  ],
-  "tokens": [
-   "alcolu",
-   "espera",
-   "insist",
-   "lula",
-   "pachec",
-   "reunia",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "bd8NmPTISJo",
-  "fotos": [
-   "File:Em Portugal, Rodrigo Pacheco destaca importância do Bicentenário da Independência do Brasil.webm",
-   "File:Deputado Federal Davi Alcolumbre.jpg",
-   "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
-   "File:Davi Alcolumbre (3x4).jpg",
-   "File:Ato de filiação Rodrigo Pacheco ao PSD.jpg",
-   "File:Rodrigo Pacheco (Brazil) Congress president logo.png"
-  ]
- },
- {
   "data": "2026-11-22T11:41:35.273584+00:00",
   "manchete": "Governo avalia projeto contra supersalários",
   "titulo": "Governo Lula estuda enviar projeto para acabar com supersalários no funcionalismo",
@@ -12931,6 +12903,37 @@
   "video_id": "KnmDyxEuclY",
   "fotos": [
    "File:Google Earth Timelapse- Brasilia, Brazil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-04T15:11:37.524925+00:00",
+  "manchete": "PF quer investigar mudança política de lobista",
+  "titulo": "PF pede investigação sobre mudança política de Roberta Luchsinger",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-pede-a-dino-para-investigar-mudanca-de-postura-de-amiga-de-lulinha.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-pede-a-dino-para-investigar-mudanca-de-postura-de-amiga-de-lulinha.shtml",
+   "https://www.gazetadopovo.com.br/republica/pf-quer-investigar-mudanca-politica-de-amiga-de-lulinha-antes-da-eleicao-lobista-reage/"
+  ],
+  "tokens": [
+   "amiga",
+   "antes",
+   "dino",
+   "eleica",
+   "invest",
+   "lobist",
+   "lulinh",
+   "mudanc",
+   "pede",
+   "politi",
+   "postur",
+   "quer",
+   "reage"
+  ],
+  "video_id": "zbNwJIKT-SA",
+  "fotos": [
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792278).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803802).jpg"
   ]
  }
 ]
