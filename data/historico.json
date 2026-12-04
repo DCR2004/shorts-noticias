@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-22T14:11:33.875379+00:00",
-  "manchete": "Crítica à falta de mulheres negras no STF",
-  "titulo": "Entorno de Lula dificulta ministra negra no STF, diz Vera Lúcia Santana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/entorno-branco-e-masculino-de-lula-dificulta-uma-ministra-negra-no-stf-diz-ex-ministra-do-tse.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/entorno-branco-e-masculino-de-lula-dificulta-uma-ministra-negra-no-stf-diz-ex-ministra-do-tse.shtml"
-  ],
-  "tokens": [
-   "branco",
-   "dificu",
-   "entorn",
-   "lula",
-   "mascul",
-   "minist",
-   "negra",
-   "stf",
-   "tse"
-  ],
-  "video_id": "tamh9KCZX-o",
-  "fotos": []
- },
- {
   "data": "2026-11-22T14:40:45.523680+00:00",
   "manchete": "Reforma do Código Civil vai para 2027",
   "titulo": "Reforma do Código Civil no Senado é adiada para debates em 2027",
@@ -12976,6 +12953,40 @@
    "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
    "File:Entrevistas Diversas (52068540141) (cropped).jpg",
    "File:Casa Branca de Gramido - Valbom, Gondomar - 03.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T18:10:03.078838+00:00",
+  "manchete": "Delegada de SP é exonerada após suspeita com PCC",
+  "titulo": "Governador de SP exonera delegada suspeita de ligação com o PCC",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/delegada-suspeita-de-namorar-lider-do-pcc-e-exonerada-da-policia-civil-pelo-governador-de-sp.htm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/delegada-suspeita-de-ligacao-com-o-pcc-e-demitida-da-policia-civil-de-sp.shtml",
+   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/delegada-suspeita-de-atuar-para-o-pcc-e-exonerada-da-policia-civil-de-sp/"
+  ],
+  "tokens": [
+   "atuar",
+   "civil",
+   "delega",
+   "demiti",
+   "exoner",
+   "govern",
+   "lider",
+   "ligaca",
+   "namora",
+   "pcc",
+   "polici",
+   "suspei"
+  ],
+  "video_id": "5qpr5Suc9mE",
+  "fotos": [
+   "File:Cerimônias Públicas - Força Pública Do Estado De São Paulo - 1925-1930.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 05.jpg",
+   "File:A luta dos Guarani contra o Palácio dos Bandeirantes.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
+   "File:Viatura da Polícia Civil de São Paulo II.jpg",
+   "File:Museu da Polícia Civil de São Paulo - 09.jpg"
   ]
  }
 ]
