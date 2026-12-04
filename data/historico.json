@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-22T12:11:44.880521+00:00",
-  "manchete": "PEC da Segurança é aprovada pelo Congresso",
-  "titulo": "PEC da Segurança Pública permite criação de polícias municipais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/11/22/pec-da-seguranca-como-uma-guarda-civil-municipal-pode-virar-policia.ghtml"
-  ],
-  "tokens": [
-   "civil",
-   "guarda",
-   "muda",
-   "munici",
-   "pec",
-   "pode",
-   "polici",
-   "popula",
-   "segura",
-   "virar"
-  ],
-  "video_id": "P75Rn7LUOPk",
-  "fotos": [
-   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm"
-  ]
- },
- {
   "data": "2026-11-22T12:39:39.853485+00:00",
   "manchete": "Governo regulamenta nova jornada de trabalho",
   "titulo": "Governo regulamenta regras para transicao da nova jornada de trabalho",
@@ -12947,5 +12922,36 @@
    "File:Avenida 18 de Julio Montevideo, Uruguay 2021.jpg",
    "File:Atardecer en Pocitos, Montevideo, Uruguay.jpg"
   ]
+ },
+ {
+  "data": "2026-12-04T16:09:47.418153+00:00",
+  "manchete": "PEC da primeira infância aprovada na Câmara",
+  "titulo": "Câmara aprova PEC que inclui proteção à primeira infância na Constituição",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/camara-aprova-pec-que-inclui-politicas-para-1a-infancia-na-constituicao",
+   "https://www.gazetadopovo.com.br/vozes/polzonoff/sua-majestade-politica/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/politicos-das-cinco-regioes-do-brasil-gastam-com-reveillon-mesmo-com-problemas-financeiros.shtml"
+  ],
+  "tokens": [
+   "aprova",
+   "brasil",
+   "camara",
+   "cinco",
+   "consti",
+   "financ",
+   "gastam",
+   "inclui",
+   "infanc",
+   "majest",
+   "mesmo",
+   "pec",
+   "politi",
+   "proble",
+   "regioe",
+   "reveil"
+  ],
+  "video_id": "jZCLGIZDK5o",
+  "fotos": []
  }
 ]
