@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-21T20:09:53.997409+00:00",
-  "manchete": "Zanin suspende congresso sobre fusão do Cidadania",
-  "titulo": "Zanin suspende congresso do Cidadania para discutir fusão com PP",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/colunas/demetrio-vecchioli/zanin-suspende-congresso-do-cidadania-para-aprovar-incorporacao-ao-pp",
-   "https://www.poder360.com.br/poder-partidos-politicos/cidadania-suspende-votacao-sobre-incorporacao-ao-pp/"
-  ],
-  "tokens": [
-   "aprova",
-   "cidada",
-   "congre",
-   "incorp",
-   "suspen",
-   "votaca",
-   "zanin"
-  ],
-  "video_id": "RQF8kufl26k",
-  "fotos": [
-   "File:Posse do Doutor Cristiano Zanin Martins no STF (53092259618).jpg",
-   "File:Advogado Cristiano Zanin - Gabinte da Liderança do PT (52974475288).jpg",
-   "File:Alex Manente in 2024.jpg",
-   "File:Alex Manente.jpg"
-  ]
- },
- {
   "data": "2026-11-21T20:39:13.540561+00:00",
   "manchete": "STF apreende passaporte de Flávio Bolsonaro",
   "titulo": "STF determina apreensão do passaporte do senador Flávio Bolsonaro",
@@ -12878,6 +12852,36 @@
    "File:Agência do Banco do Brasil em Caetité.jpg",
    "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
    "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T00:09:53.926205+00:00",
+  "manchete": "Proposta cria código único para rastrear emendas",
+  "titulo": "Governo e Congresso enviam ao STF plano para rastrear emendas parlamentares",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/governo-e-congresso-propoem-ao-stf-codigo-unico-para-rastrear-emendas/",
+   "https://g1.globo.com/politica/noticia/2026/12/03/governo-e-congresso-enviam-ao-stf-proposta-para-criar-identificador-unico-das-emendas-parlamentares.ghtml"
+  ],
+  "tokens": [
+   "codigo",
+   "congre",
+   "criar",
+   "emenda",
+   "enviam",
+   "govern",
+   "parlam",
+   "propoe",
+   "propos",
+   "rastre",
+   "stf",
+   "unico"
+  ],
+  "video_id": "8GYNNbx-KpI",
+  "fotos": [
+   "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565184).jpg"
   ]
  }
 ]
