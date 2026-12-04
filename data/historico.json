@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-22T13:13:03.564263+00:00",
-  "manchete": "Queda no engajamento de André Janones",
-  "titulo": "Janones perde engajamento no Instagram ao defender ajuste fiscal de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/janones-perde-mais-de-60-de-engajamento-no-instagram-ao-defender-ajuste-fiscal-de-lula/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/os-riscos-politicos-do-ajuste-fiscal.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/os-riscos-politicos-do-ajuste-fiscal.shtml"
-  ],
-  "tokens": [
-   "60",
-   "ajuste",
-   "defend",
-   "engaja",
-   "fiscal",
-   "instag",
-   "janone",
-   "lula",
-   "perde",
-   "politi",
-   "riscos"
-  ],
-  "video_id": "gYLWdWfM6Q4",
-  "fotos": [
-   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm"
-  ]
- },
- {
   "data": "2026-11-22T13:40:30.541201+00:00",
   "manchete": "Queda no numero de partidos no Brasil",
   "titulo": "Queda no numero de partidos politicos no Brasil desde 2018",
@@ -12961,6 +12933,34 @@
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 19.jpg",
    "File:Montevideo, Uruguay (51251686803).jpg",
    "File:Montevideo - Rambla by night - Flickr - Romina Campos.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T17:09:36.121012+00:00",
+  "manchete": "Reajuste do STF preocupa governo",
+  "titulo": "Ministra diz que reajuste salarial do STF preocupa o Executivo",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/esther-dweck-salario-stf.ghtm"
+  ],
+  "tokens": [
+   "debate",
+   "dweck",
+   "legiti",
+   "mas",
+   "percen",
+   "preocu",
+   "salari",
+   "stf"
+  ],
+  "video_id": "2FylkDRBElE",
+  "fotos": [
+   "File:ENTREVISTA- ESTHER DWECK FALA SOBRE O CONCURSO PÚBLICO NACIONAL UNIFICADO.webm",
+   "File:Esther Dweck.img201611282117407666011.jpg",
+   "File:TOME NOTA! COMO SE INSCREVER NO CPNU - NIVEL MÉDIO.webm",
+   "File:Esther Dweck.img20190514150632460.jpg",
+   "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267777070).jpg",
+   "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267592733).jpg"
   ]
  }
 ]
