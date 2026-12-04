@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-22T02:41:52.939682+00:00",
-  "manchete": "Talíria Petrone relata ameaças de morte",
-  "titulo": "Talíria Petrone denuncia ameaças de morte e violência sexual",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/deputada-taliria-petrone-e-ameacada-de-morte-e-violencia-sexual"
-  ],
-  "tokens": [
-   "ameaca",
-   "deputa",
-   "morte",
-   "petron",
-   "sexual",
-   "taliri",
-   "violen"
-  ],
-  "video_id": "7rzGC-UIMAg",
-  "fotos": [
-   "File:O QUE É POLÍTICA- COM TALÍRIA PETRONE - Marias do brejo.webm",
-   "File:Talíria Petrone (49621975653).jpg",
-   "File:Homenagem ao aniversário da Batalha Naval do Riachuelo - intervenção do ministro Ernesto Araújo.webm",
-   "File:Talíria Petrone (49623042602).jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg",
-   "File:Regimento Interno da Câmara dos Deputados do Brasil(exposição).JPG"
-  ]
- },
- {
   "data": "2026-11-22T09:10:39.689341+00:00",
   "manchete": "Projeto quer cassar senador por violência política",
   "titulo": "Senadoras articulam resolução para punir violência política no Senado",
@@ -12913,6 +12886,36 @@
    "File:2020-03-24 Pronunciamento do Presidente da República, Jair Bolsonaro em Rede Nacional de Rádio e Televisão - 49695919452 (cropped 2).jpg",
    "File:Michelle Bolsonaro acena.jpg",
    "File:Michelle Bolsonaro acena (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-04T12:44:25.970667+00:00",
+  "manchete": "Regras para jornadas especiais no fim da escala 6x1",
+  "titulo": "Governo publica regras para jornadas especiais com fim da escala 6 por 1",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml"
+  ],
+  "tokens": [
+   "catego",
+   "define",
+   "govern",
+   "lista",
+   "outras",
+   "petrol",
+   "regras",
+   "telema"
+  ],
+  "video_id": "_bNfwGun8JM",
+  "fotos": [
+   "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm",
+   "File:Diário Oficial da União, 15 de outubro de 1987 - Schuma Schumaher, CNDM.jpg",
+   "File:Brasilia, Brazil.webm",
+   "File:PrjDiarioLivre-tela1.png",
+   "File:Brasilia night.jpg",
+   "File:Sovenirs of Brasilia.jpg",
+   "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm"
   ]
  }
 ]
