@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-22T23:39:50.160445+00:00",
-  "manchete": "Flávio Bolsonaro diz que direita tem vários nomes",
-  "titulo": "Flávio Bolsonaro fala sobre eleições de 2030 e diz que esquerda tem só Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/direita-tem-muitos-craques-e-esquerda-so-lula-de-lider-diz-flavio/"
-  ],
-  "tokens": [
-   "craque",
-   "direit",
-   "esquer",
-   "flavio",
-   "lider",
-   "lula",
-   "muitos"
-  ],
-  "video_id": "qLUXL5Cijdc",
-  "fotos": [
-   "File:Candidatos à presidência já votaram. Lula em São Paulo e Flávio, no Rio.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
-   "File:Em 190 anos de história, Senado teve papel decisivo na solução das grandes crises do Brasil.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 008.jpg"
-  ]
- },
- {
   "data": "2026-11-23T00:10:19.038915+00:00",
   "manchete": "PF prevê gastar 11 milhões em carros para Lula",
   "titulo": "Polícia Federal abre licitação para comprar carros blindados para Lula",
@@ -13088,6 +13063,36 @@
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória.jpg",
    "File:01.01.2023 - Posse de Geraldo Alckmin, Ministro de Estado do Desenvolvimento, Indústria e Comércio (52626328956).jpg",
    "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T09:39:56.951614+00:00",
+  "manchete": "MP investiga Secretaria de Esportes de SP",
+  "titulo": "MP investiga Secretaria de Esportes de SP por suspeita de superfaturamento",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/promotoria-investiga-secretaria-do-governo-tarcisio-por-aval-em-contas-suspeitas-de-sobrepreco.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/promotoria-investiga-secretaria-do-governo-tarcisio-por-aval-em-contas-suspeitas-de-sobrepreco.shtml"
+  ],
+  "tokens": [
+   "aval",
+   "contas",
+   "govern",
+   "invest",
+   "promot",
+   "secret",
+   "sobrep",
+   "suspei",
+   "tarcis"
+  ],
+  "video_id": "YWAZE-0ZMrw",
+  "fotos": [
+   "File:Secretário de Estado do Meio Ambiente visita OAB Santos.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 07.jpg",
+   "File:Venezolanos en São Paulo en apoyo a nuestros hermanos.webm",
+   "File:Troféu Palácio dos Bandeirantes do Campeonato Paulista.jpg",
+   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (33638921998).jpg",
+   "File:Governador se reúne com o Ministério Público em São Sebastião, sede proviória do Governo do Estado (52707168560).jpg"
   ]
  }
 ]
