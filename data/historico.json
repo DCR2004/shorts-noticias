@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-11-23T21:39:34.219242+00:00",
-  "manchete": "AGU pede dispensa de liminar sobre escala 5 por 2",
-  "titulo": "AGU defende dispensa de liminar de Dino sobre nova escala 5 por 2",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/regras-da-escala-5x2/",
-   "https://www.cartacapital.com.br/justica/agu-defende-dispensa-de-liminar-de-dino-sobre-escala-5x2/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/agu-defende-dispensa-de-liminar-de-dino-sobre-escala-5x2",
-   "https://g1.globo.com/politica/noticia/2026/11/23/escala-5x2-agu-diz-ao-stf-que-decisao-provisoria-de-dino-nao-e-mais-necessaria-apos-regulamentacao-do-governo.ghtml"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "5x2",
-   "agu",
-   "apos",
-   "decisa",
-   "defend",
-   "dino",
-   "dispen",
-   "escala",
-   "govern",
-   "limina",
-   "nao",
-   "necess",
-   "provis",
-   "public",
-   "regras",
-   "regula",
-   "stf"
-  ],
-  "video_id": "a88sTlEljFw",
-  "fotos": [
-   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
-   "File:Conheça o Palácio do Planalto, a sede do executivo federal.webm",
-   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg"
-  ]
- },
- {
   "data": "2026-11-23T22:09:46.685676+00:00",
   "manchete": "Deputada de SP é deportada por Israel",
   "titulo": "Deputada de SP Monica Seixas afirma ter sido deportada por Israel",
@@ -12985,5 +12945,28 @@
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069386.jpg",
    "File:Camilo Santana 2023.jpg"
   ]
+ },
+ {
+  "data": "2026-12-05T20:09:15.696089+00:00",
+  "manchete": "Lula da aval a PEC de ajuste fiscal",
+  "titulo": "Lula da aval a PEC de ajuste fiscal que sera apresentada na segunda",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/"
+  ],
+  "tokens": [
+   "7",
+   "ajuste",
+   "aprese",
+   "aval",
+   "fiscal",
+   "lula",
+   "pec",
+   "segund",
+   "sera",
+   "texto"
+  ],
+  "video_id": "VU5usVcZUBw",
+  "fotos": []
  }
 ]
