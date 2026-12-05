@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-23T10:18:42.264186+00:00",
-  "manchete": "Lula e Alcolumbre tratam de vaga no STF",
-  "titulo": "Lula e Alcolumbre devem se reunir para discutir vaga no STF e governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/lula-deve-se-reunir-com-alcolumbre-para-tratar-de-formacao-do-governo-e-vaga-no-stf/"
-  ],
-  "tokens": [
-   "alcolu",
-   "deve",
-   "formac",
-   "govern",
-   "lula",
-   "reunir",
-   "stf",
-   "tratar",
-   "vaga"
-  ],
-  "video_id": "wnMw4f-yHhM",
-  "fotos": [
-   "File:Na Semana Nacional de Museus, conheça tesouros em exposição no Senado.webm",
-   "File:Senador Davi Alcolumbre (52756845272).jpg",
-   "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
-   "File:Foto oficial de Davi Alcolumbre (v. Flickr).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 112.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 039.jpg"
-  ]
- },
- {
   "data": "2026-11-23T10:40:02.460347+00:00",
   "manchete": "Câmara dos Deputados tem pauta intensa hoje",
   "titulo": "Câmara dos Deputados analisa ajuste fiscal e novas leis nesta segunda-feira",
@@ -13092,6 +13063,34 @@
    "File:Indicadores globais de Desenvolvimento Sustentável para monitoramento da Agenda 2030.webm",
    "File:Ministries Esplanade Brasilia.jpg",
    "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53180385102).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T14:11:31.681862+00:00",
+  "manchete": "STF suspende julgamento de escolas em SP",
+  "titulo": "STF suspende julgamento sobre escolas civico-militares em Sao Paulo",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/sao-paulo/moraes-pede-vista-e-julgamento-de-escola-civico-militar-em-sp-e-suspenso"
+  ],
+  "tokens": [
+   "civico",
+   "escola",
+   "julgam",
+   "milita",
+   "moraes",
+   "pede",
+   "suspen",
+   "vista"
+  ],
+  "video_id": "MQJhqSrcOhg",
+  "fotos": [
+   "File:Esquema de segurança dos Jogos Rio 2016 não será alterado após ataque à Força Nacional.webm",
+   "File:STF - Julgamento das algemas, 7-8-2008 - Marco Aurélio e Gilmar Mendes.jpg",
+   "File:Comandante do Exército em Mensagem através de Vídeo Institucional responde a Gilmar Mendes.webm",
+   "File:Presidência do Senado - Gilmar Mendes, Romero Jucá e Renan Calheiros, junho de 2016 (27386542773).jpg",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048877864).jpg",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757213051).jpg"
   ]
  }
 ]
