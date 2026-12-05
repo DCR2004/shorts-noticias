@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-23T09:10:54.903582+00:00",
-  "manchete": "José Guimarães deixa Relações Institucionais",
-  "titulo": "Governo publica saída de José Guimarães das Relações Institucionais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/governo-publica-saida-de-jose-guimaraes-das-relacoes-institucionais/"
-  ],
-  "tokens": [
-   "govern",
-   "guimar",
-   "instit",
-   "jose",
-   "public",
-   "relaco",
-   "saida"
-  ],
-  "video_id": "uLu3f1IFVxo",
-  "fotos": [
-   "File:Treinador do Vitória quer equipa “audaz e mandona” na receção ao FC Porto.webm",
-   "File:2026-05-21 Reunião com José Nobre Guimarães 02.jpg",
-   "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
-   "File:José de Guimarães (2019).jpg",
-   "File:Palácio do Planalto (14091329059).jpg",
-   "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
-  ]
- },
- {
   "data": "2026-11-23T09:41:00.297476+00:00",
   "manchete": "Lula busca aproximação com Canadá e México",
   "titulo": "Lula busca reforcar relacao com Canada e Mexico",
@@ -13100,6 +13073,30 @@
    "File:Guilherme Boulos (cropped).jpg",
    "File:Renata Souza, deputada ALERJ.jpg",
    "File:Renata Souza candidata a Deputada Estadual.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T13:10:45.673449+00:00",
+  "manchete": "Deputada do PL é indiciada por transfobia",
+  "titulo": "Deputada eleita do PL é indiciada por transfobia no Paraná",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/grande-angular/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-jogadora-de-volei"
+  ],
+  "tokens": [
+   "deputa",
+   "eleita",
+   "indici",
+   "jogado",
+   "transf",
+   "volei"
+  ],
+  "video_id": "r2ER4vsnSvo",
+  "fotos": [
+   "File:Hospital do Câncer de Londrina - Vídeo Institucional.webm",
+   "File:Tiffany Abreu, Ilustração.jpg",
+   "File:Correios (Londrina, Brasil).jpg",
+   "File:Catedral de Londrina 4.jpg"
   ]
  }
 ]
