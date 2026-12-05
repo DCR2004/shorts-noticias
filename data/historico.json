@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-23T12:10:29.327444+00:00",
-  "manchete": "Zanin suspende congresso do Cidadania",
-  "titulo": "Zanin suspende congresso do Cidadania e aponta conflito com Nunes Marques",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/zanin-tensiona-com-nunes-marques-em-decisao-sobre-incorporacao-do-cidadania-ao-pp/"
-  ],
-  "tokens": [
-   "cidada",
-   "confro",
-   "decisa",
-   "incorp",
-   "marque",
-   "nunes",
-   "zanin"
-  ],
-  "video_id": "pHLq0Oh7EXM",
-  "fotos": [
-   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
-   "File:Cristiano Zanin, 2023.jpg",
-   "File:Vem Comigo - Posse TSE (09-02-2018).webm",
-   "File:17.06.2026 - Cristiano Zanin (cropped).jpg",
-   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 03.jpg",
-   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 04.jpg"
-  ]
- },
- {
   "data": "2026-11-23T12:41:23.027185+00:00",
   "manchete": "Portaria detalha regras para fim da escala 6x1",
   "titulo": "Governo publica portaria para regulamentar o fim da escala 6 por 1",
@@ -13094,6 +13067,33 @@
    "File:21-11-2024 Reunião com Camilo Santana, Ministro da Educação (54155746245).jpg",
    "File:(2019-05-01) 1º de Maio São Paulo 064 Romerito Pontes (cropped).jpg",
    "File:Audiência Pública - Guilherme Boulos (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T16:11:39.297244+00:00",
+  "manchete": "Alckmin deve manter comando da PF por ora",
+  "titulo": "Alckmin deve manter Andrei Rodrigues na PF por ora, diz CartaCapital",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/alckmin-deve-manter-atual-comando-da-pf-por-ora-apesar-de-planos-de-lula/"
+  ],
+  "tokens": [
+   "alckmi",
+   "apesar",
+   "atual",
+   "comand",
+   "deve",
+   "lula",
+   "manter",
+   "ora",
+   "planos"
+  ],
+  "video_id": "KExx4peJf2g",
+  "fotos": [
+   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
+   "File:Policia Rodoviaria Federal.jpg",
+   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
+   "File:Policia-federal-arg.JPG"
   ]
  }
 ]
