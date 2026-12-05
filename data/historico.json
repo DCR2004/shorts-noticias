@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-23T11:39:28.850534+00:00",
-  "manchete": "Lula exonera José Guimarães temporariamente",
-  "titulo": "Lula exonera temporariamente José Guimarães para votação de ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/11/23/lula-exonera-ministro-da-articulacao-para-votacao-do-projeto-de-ajuste-na-camara-medida-e-temporaria.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "camara",
-   "exoner",
-   "lula",
-   "medida",
-   "minist",
-   "projet",
-   "tempor",
-   "votaca"
-  ],
-  "video_id": "LvqTc_AHd0E",
-  "fotos": [
-   "File:UnB relembra Honestino Guimarães- Deputada Maninha.webm",
-   "File:Adair José Guimarães - (3x4).png",
-   "File:Salão Branco do Congresso recebe painel 'Alumbramento' de Marianne Peretti.webm",
-   "File:José Guimarães Menegale.png"
-  ]
- },
- {
   "data": "2026-11-23T12:10:29.327444+00:00",
   "manchete": "Zanin suspende congresso do Cidadania",
   "titulo": "Zanin suspende congresso do Cidadania e aponta conflito com Nunes Marques",
@@ -13092,6 +13065,35 @@
    "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
    "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS.jpg",
    "File:Jair Bolsonaro S2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T15:41:44.135048+00:00",
+  "manchete": "Lula define núcleo e enfrenta disputa",
+  "titulo": "Lula define núcleo do Planalto e enfrenta disputa por ministérios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-encaminha-nucleo-do-planalto-mas-enfrenta-disputa-por-secom-e-sri/"
+  ],
+  "tokens": [
+   "disput",
+   "encami",
+   "enfren",
+   "lula",
+   "mas",
+   "nucleo",
+   "planal",
+   "secom",
+   "sri"
+  ],
+  "video_id": "SkfSbwbf12o",
+  "fotos": [
+   "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm",
+   "File:Lula, Elmano e Camilo Santana em 2022.jpg",
+   "File:O que Marx, Lenin e Trotsky pensariam da nova esquerda- - Guilherme Boulos.webm",
+   "File:21-11-2024 Reunião com Camilo Santana, Ministro da Educação (54155746245).jpg",
+   "File:(2019-05-01) 1º de Maio São Paulo 064 Romerito Pontes (cropped).jpg",
+   "File:Audiência Pública - Guilherme Boulos (cropped).jpg"
   ]
  }
 ]
