@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-11-23T10:40:02.460347+00:00",
-  "manchete": "Câmara dos Deputados tem pauta intensa hoje",
-  "titulo": "Câmara dos Deputados analisa ajuste fiscal e novas leis nesta segunda-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/saiba-quais-acoes-estao-na-pauta-da-camara-nesta-2a-feira/"
-  ],
-  "tokens": [
-   "acoes",
-   "camara",
-   "estao",
-   "feira",
-   "pauta"
-  ],
-  "video_id": "t8FqDnbzXQU",
-  "fotos": [
-   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
-   "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg",
-   "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg"
-  ]
- },
- {
   "data": "2026-11-23T11:10:35.799983+00:00",
   "manchete": "Lula entrega cargos da Caixa para Hugo Motta",
   "titulo": "Lula deve entregar cargos da Caixa para Hugo Motta",
@@ -13091,6 +13069,31 @@
    "File:Presidência do Senado - Gilmar Mendes, Romero Jucá e Renan Calheiros, junho de 2016 (27386542773).jpg",
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048877864).jpg",
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757213051).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T14:39:49.852845+00:00",
+  "manchete": "Flávio Bolsonaro e Valdemar batem de frente no PL",
+  "titulo": "Flávio Bolsonaro bate de frente com Valdemar Costa Neto por rumos do PL",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/"
+  ],
+  "tokens": [
+   "bate",
+   "bolson",
+   "ditar",
+   "flavio",
+   "frente",
+   "pragma",
+   "quer",
+   "rumos",
+   "valdem"
+  ],
+  "video_id": "nK1esMOuXeI",
+  "fotos": [
+   "File:Fundadores del Partido Liberal Paraguayo.jpg",
+   "File:Logo del Partido Liberal Colombiano.jpg"
   ]
  }
 ]
