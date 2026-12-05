@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-24T00:41:10.505277+00:00",
-  "manchete": "Bolsonaro tem pneumonia e segue na UTI",
-  "titulo": "Jair Bolsonaro tem pneumonia bilateral e segue internado na UTI em Brasília",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/bolsonaro-tem-pneumonia-e-segue-na-uti/",
-   "https://www.gazetadopovo.com.br/republica/bolsonaro-contrai-pneumonia-dois-pulmoes-segue-uti/",
-   "https://www.cartacapital.com.br/politica/bolsonaro-tem-pneumonia-bilateral-e-segue-na-uti-sem-previsao-de-alta/",
-   "https://g1.globo.com/politica/noticia/2026/11/23/bolsonaro-continuara-internado-na-uti-por-dores-abdominais-e-pneumonia-medicos-descartam-cirurgia-neste-momento.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/bolsonaro-tem-diagnostico-de-pneumonia-e-continuara-na-uti-dizem-medicos.shtml"
-  ],
-  "tokens": [
-   "abdomi",
-   "alta",
-   "apos",
-   "bilate",
-   "bolson",
-   "contin",
-   "diagno",
-   "dois",
-   "dores",
-   "intern",
-   "medico",
-   "pneumo",
-   "presid",
-   "previs",
-   "pulmoe",
-   "segue",
-   "uti"
-  ],
-  "video_id": "1HNPwXRT1lo",
-  "fotos": []
- },
- {
   "data": "2026-11-24T01:09:52.948747+00:00",
   "manchete": "Damares pede visita a Vorcaro",
   "titulo": "Damares pede autorização a Fachin para visitar Daniel Vorcaro na Papuda",
@@ -12945,6 +12911,35 @@
    "File:Pieter Brueghel the Elder - The Dutch Proverbs - Google Art Project.jpg",
    "File:Botafogo with the Rio Sul Center and the University Palace, Rio de Janeiro.jpg",
    "File:Pronome neutro na Universidade Federal do Rio de Janeiro (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T22:39:32.463025+00:00",
+  "manchete": "PSOL continua na base de Lula e aprova congresso",
+  "titulo": "PSOL decide continuar na base de Lula e aprova congresso para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "aprova",
+   "base",
+   "congre",
+   "lula",
+   "psol",
+   "segue"
+  ],
+  "video_id": "JUQXR7CSaIA",
+  "fotos": [
+   "File:Boulos- \"Queremos uma aliança com o povo, e não com o MDB'\".webm",
+   "File:Guilherme Boulos pela Democratização da Justiça.jpg",
+   "File:\"Marielle Franco sempre quis ser honesta consigo e com as pessoas\", diz Jean Wyllys.webm",
+   "File:Guilherme Boulos em São Paulo.jpg",
+   "File:Caminhada na praia de Copacabana - PSOL (14611053534).jpg",
+   "File:Erika Hilton 20 anos PSOL 2019 2.jpg"
   ]
  }
 ]
