@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-24T00:10:11.155606+00:00",
-  "manchete": "Moraes se declara suspeito em ação no STF",
-  "titulo": "Alexandre de Moraes se declara suspeito em inquérito sobre interferência",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/23/moraes-deixa-inquerito-sobre-suposta-interferencia-eleitoral-estrangeira.ghtm",
-   "https://www.gazetadopovo.com.br/republica/moraes-se-declara-suspeito-para-julgar-suposta-interferencia-dos-eua-nas-eleicoes/",
-   "https://www.cnnbrasil.com.br/politica/moraes-se-declara-suspeito-em-acao-sobre-suposta-interferencia-estrangeira/"
-  ],
-  "tokens": [
-   "acao",
-   "declar",
-   "eleico",
-   "eleito",
-   "estran",
-   "eua",
-   "interf",
-   "julgar",
-   "moraes",
-   "supost",
-   "suspei"
-  ],
-  "video_id": "6DOVVJu7Kv0",
-  "fotos": [
-   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
-   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg",
-   "File:Federal Reserve Police car.jpg",
-   "File:Presidential review of Mexican Federal Police, on 2018 Federal Police Day.jpg"
-  ]
- },
- {
   "data": "2026-11-24T00:41:10.505277+00:00",
   "manchete": "Bolsonaro tem pneumonia e segue na UTI",
   "titulo": "Jair Bolsonaro tem pneumonia bilateral e segue internado na UTI em Brasília",
@@ -12950,6 +12917,34 @@
    "File:Hospital Sírio-Libanês visto do MASP em Julho de 2025.jpg",
    "File:La Madone de São Paulo painting by Alexis Diaz and INTI in São Paulo downtown.jpg",
    "File:Pinacoteca de São Paulo 6.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T22:10:40.868077+00:00",
+  "manchete": "Estudo aponta propaganda eleitoral no Google",
+  "titulo": "Estudo aponta que Google divulgou propaganda eleitoral",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/eleicoes/google-divulgou-propaganda-eleitoral-e-descumpriu-regras-do-tse-diz-estudo/"
+  ],
+  "tokens": [
+   "descum",
+   "divulg",
+   "eleito",
+   "estudo",
+   "google",
+   "propag",
+   "regras",
+   "tse"
+  ],
+  "video_id": "uUrEMsN89Oo",
+  "fotos": [
+   "File:Lake Urmia Google Earth Timelapse 1984–2018.webm",
+   "File:Googleplex HQ (cropped).jpg",
+   "File:Mensagem do presidente do STF, Luiz Fux - 9º Prêmio AMAERJ Patrícia Acioli de Direitos Humanos.webm",
+   "File:Pieter Brueghel the Elder - The Dutch Proverbs - Google Art Project.jpg",
+   "File:Botafogo with the Rio Sul Center and the University Palace, Rio de Janeiro.jpg",
+   "File:Pronome neutro na Universidade Federal do Rio de Janeiro (2).jpg"
   ]
  }
 ]
