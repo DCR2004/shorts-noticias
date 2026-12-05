@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-22T22:39:35.726485+00:00",
-  "manchete": "Chanceler argentino questiona eleição no Brasil",
-  "titulo": "Chanceler argentino coloca em dúvida eleição no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mundo/2026/11/chanceler-argentino-repete-milei-e-sem-provas-coloca-em-duvida-vitoria-de-lula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/chanceler-argentino-repete-milei-e-sem-provas-coloca-em-duvida-vitoria-de-lula.shtml"
-  ],
-  "tokens": [
-   "argent",
-   "chance",
-   "coloca",
-   "duvida",
-   "lula",
-   "milei",
-   "provas",
-   "repete",
-   "vitori"
-  ],
-  "video_id": "ZDFLX8PN0lI",
-  "fotos": [
-   "File:\"Javier Negre y su diario se está expandiendo gracias a Milei y la extrema derecha latinoamericana\".webm",
-   "File:CancillerQuirno.jpg",
-   "File:Juventud Peronista en Casa Rosada.ogv",
-   "File:Meeting with Secretary of Finance Pablo Quirno-3.jpg",
-   "File:Javier Milei VIVA 24 (5).jpg",
-   "File:Javier Milei VIVA 24.jpg"
-  ]
- },
- {
   "data": "2026-11-22T23:12:36.668409+00:00",
   "manchete": "PT articula comando de ministérios",
   "titulo": "PT busca manter Saúde e Educação e disputa pastas estratégicas no governo Lula",
@@ -13079,6 +13049,33 @@
    "File:Felipe Santa Cruz, Presidente da OAB, fala sobre Pinheirinho.webm",
    "File:Ordem dos Advogados do Brasil - Rio Grande do Sul 0.jpg",
    "File:Número de advogados Brasil.png"
+  ]
+ },
+ {
+  "data": "2026-12-05T02:39:43.797292+00:00",
+  "manchete": "Sete cidades voltam às urnas neste domingo",
+  "titulo": "Eleitores de sete cidades voltam às urnas para eleições suplementares",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/eleitores-de-7-cidades-vao-voltar-as-urnas-para-eleger-novos-prefeitos-no-domingo-6.ghtml"
+  ],
+  "tokens": [
+   "6",
+   "7",
+   "cidade",
+   "doming",
+   "eleger",
+   "eleito",
+   "novos",
+   "prefei",
+   "urnas",
+   "vao",
+   "voltar"
+  ],
+  "video_id": "suGjTDZOq6I",
+  "fotos": [
+   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg"
   ]
  }
 ]
