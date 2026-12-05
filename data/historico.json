@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-22T22:09:43.270306+00:00",
-  "manchete": "Flávio diz não ter provas de fraude eleitoral",
-  "titulo": "Flávio Bolsonaro diz não ter provas de fraude e segue nos Estados Unidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/mundo/flavio-admite-nao-ter-provas-de-fraude-eleitoral-proibido-de-investigar",
-   "https://www.poder360.com.br/poder-eleicoes-2026/flavio-diz-nao-ter-provas-de-fraude-por-ser-proibido-de-investigar/"
-  ],
-  "tokens": [
-   "admite",
-   "eleito",
-   "flavio",
-   "fraude",
-   "invest",
-   "nao",
-   "proibi",
-   "provas"
-  ],
-  "video_id": "jV5Q12ak80M",
-  "fotos": [
-   "File:Flávio Bolsonaro cita ministro ao aventar possibilidade de anulação do resultado das eleições.webm",
-   "File:Flávio Bolsonaro em entrevista (3x4).jpg",
-   "File:Artemis II Crew Discusses Mission with ABC and Fox News (jsc2026m000062).webm",
-   "File:Fox News 6th 48 jeh.JPG",
-   "File:WikiLeaks Truck at Fox News Channel (5954571754).jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg"
-  ]
- },
- {
   "data": "2026-11-22T22:39:35.726485+00:00",
   "manchete": "Chanceler argentino questiona eleição no Brasil",
   "titulo": "Chanceler argentino coloca em dúvida eleição no Brasil",
@@ -13083,6 +13054,31 @@
    "File:180505 Roger Waters Gdansk Konstytucja KOD.jpg",
    "File:14.11.2026 - Luiz Inácio Lula da Silva and Bongbong Marcos in Manila, Philippines 04.jpg",
    "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145454).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T02:09:32.291909+00:00",
+  "manchete": "OAB pede ao STF limite para sigilo de 100 anos",
+  "titulo": "OAB aciona STF para limitar o uso de sigilo de 100 anos pelo governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/oab-pede-que-stf-limite-uso-do-sigilo-de-100-anos-pelo-governo/"
+  ],
+  "tokens": [
+   "100",
+   "govern",
+   "limite",
+   "oab",
+   "pede",
+   "sigilo",
+   "stf",
+   "uso"
+  ],
+  "video_id": "hAAt1AC6nuc",
+  "fotos": [
+   "File:Felipe Santa Cruz, Presidente da OAB, fala sobre Pinheirinho.webm",
+   "File:Ordem dos Advogados do Brasil - Rio Grande do Sul 0.jpg",
+   "File:Número de advogados Brasil.png"
   ]
  }
 ]
