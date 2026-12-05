@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-22T21:40:07.899734+00:00",
-  "manchete": "Câmara discute ajuste fiscal e caso Master",
-  "titulo": "Camara dos Deputados discute ajuste fiscal e caso Master",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/mundo/agenda-camara-deputados-23-a-27-novembro/"
-  ],
-  "tokens": [
-   "abre",
-   "ajuste",
-   "camara",
-   "caso",
-   "debate",
-   "fiscal",
-   "master",
-   "semana"
-  ],
-  "video_id": "zPhT8kqm3uU",
-  "fotos": [
-   "File:Deputados pedem ao STF para suspender tramitação da Reforma da Previdência.webm",
-   "File:National Congress of Brazil in Brasília.jpg",
-   "File:Arquivo S - há 40 anos, ditadura fechava o Congresso.webm",
-   "File:Construção do Congresso Nacional 1959-1.jpg",
-   "File:Mauro Benevides Filho (8).jpg",
-   "File:Mauro Benevides Filho (3).jpg"
-  ]
- },
- {
   "data": "2026-11-22T22:09:43.270306+00:00",
   "manchete": "Flávio diz não ter provas de fraude eleitoral",
   "titulo": "Flávio Bolsonaro diz não ter provas de fraude e segue nos Estados Unidos",
@@ -13064,6 +13036,53 @@
    "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673610198.jpg",
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 1.jpg",
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 3.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T01:39:27.510037+00:00",
+  "manchete": "Planalto confirma show de Roger Waters na posse",
+  "titulo": "Planalto confirma show de Roger Waters na posse de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/conib-critica-show-de-roger-waters-na-posse-de-lula-e-cita-antissemitismo/",
+   "https://www.gazetadopovo.com.br/republica/planalto-confirma-show-de-roger-waters-na-posse-de-lula/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/planalto-confirma-show-de-roger-waters-ex-pink-floyd-na-posse-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/conib-condena-presenca-de-roger-waters-em-posse-de-lula-e-cita-historico-antissemita.shtml",
+   "https://www.cartacapital.com.br/politica/roger-waters-e-confirmado-na-cerimonia-de-posse-de-lula/",
+   "https://g1.globo.com/politica/noticia/2026/12/04/planalto-confirma-roger-waters-daniela-mercury-diogo-nogueira-na-posse-de-lula-veja-lista-dos-primeiros-nomes-da-posse.ghtml"
+  ],
+  "tokens": [
+   "ainda",
+   "antiss",
+   "artist",
+   "cerimo",
+   "cita",
+   "conden",
+   "confir",
+   "conib",
+   "critic",
+   "estao",
+   "floyd",
+   "histor",
+   "lista",
+   "lula",
+   "negoci",
+   "pink",
+   "planal",
+   "posse",
+   "presen",
+   "roger",
+   "show",
+   "waters"
+  ],
+  "video_id": "9RdNNmEx970",
+  "fotos": [
+   "File:Let's Talk It Over with Frank Barat, Yanis Varoufakis, Roger Waters, Noura Erakat - DiEM25.webm",
+   "File:Roger Waters, May 18 2008.jpg",
+   "File:-AoVivo- Presidente Lula fala sobre depredação de prédios dos Três Poderes.webm",
+   "File:180505 Roger Waters Gdansk Konstytucja KOD.jpg",
+   "File:14.11.2026 - Luiz Inácio Lula da Silva and Bongbong Marcos in Manila, Philippines 04.jpg",
+   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145454).jpg"
   ]
  }
 ]
