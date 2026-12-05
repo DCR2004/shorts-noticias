@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-24T01:39:47.952062+00:00",
-  "manchete": "Câmara aprova pacote fiscal em 1º turno",
-  "titulo": "Câmara aprova em primeiro turno o pacote de ajuste fiscal do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/camara-aprova-pacote-fiscal-proposto-pelo-governo-lula/",
-   "https://www.cartacapital.com.br/politica/lula-tenta-aproveitar-reta-final-da-atual-camara-para-aprovar-pacote-fiscal/"
-  ],
-  "tokens": [
-   "aprova",
-   "aprove",
-   "atual",
-   "camara",
-   "final",
-   "fiscal",
-   "govern",
-   "lula",
-   "pacote",
-   "propos",
-   "reta",
-   "tenta",
-   "turno"
-  ],
-  "video_id": "63B6TCASGVQ",
-  "fotos": [
-   "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg",
-   "File:Anuncio Rio2016.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg",
-   "File:Mauro Benevides Filho (1) IV.jpg"
-  ]
- },
- {
   "data": "2026-11-24T02:09:47.753946+00:00",
   "manchete": "Área econômica aconselha Lula sobre o Banco Central",
   "titulo": "Lula é aconselhado a indicar nomes moderados para o Banco Central",
@@ -12940,6 +12908,33 @@
    "File:Visitas oficiales de Milei a mayo de 2024.jpg",
    "File:Yamandú Orsi en Las Piedras.jpg",
    "File:20241204 Montevideo Bilateral con el Presidente electo Yamandu Orsi-Joel González4114.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T23:39:35.886228+00:00",
+  "manchete": "Fundação FHC critica projeto sobre agências",
+  "titulo": "Projeto no Senado facilita indicações políticas em agências reguladoras",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml"
+  ],
+  "tokens": [
+   "acomod",
+   "agenci",
+   "fhc",
+   "fundac",
+   "politi",
+   "preocu",
+   "projet",
+   "ver"
+  ],
+  "video_id": "Q_v19zIgYwA",
+  "fotos": [
+   "File:2014FHCvisitaDSC 0187.jpg",
+   "File:Secretária-Adjunta de Estado Kimberly Breier (46326720755).jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 010.jpg"
   ]
  }
 ]
