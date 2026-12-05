@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-22T21:12:05.739224+00:00",
-  "manchete": "Tornozeleira de Bolsonaro retirada em hospital",
-  "titulo": "Moraes autoriza retirada de tornozeleira de Bolsonaro durante internação",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/moraes-autorizou-retirada-de-tornozeleira-de-bolsonaro-durante-internacao/",
-   "https://www.cartacapital.com.br/politica/moraes-manda-retirar-tornozeleira-eletronica-de-bolsonaro-durante-a-internacao/"
-  ],
-  "tokens": [
-   "autori",
-   "bolson",
-   "eletro",
-   "intern",
-   "manda",
-   "moraes",
-   "retira",
-   "tornoz"
-  ],
-  "video_id": "SxNnf5pl_3E",
-  "fotos": [
-   "File:Alexandre de Moraes toma posse no STF.webm",
-   "File:Brasília Souvenir 01.jpg",
-   "File:Presidente Jair Bolsonaro participa de reuniões com presidentes Trump e Macron.webm"
-  ]
- },
- {
   "data": "2026-11-22T21:40:07.899734+00:00",
   "manchete": "Câmara discute ajuste fiscal e caso Master",
   "titulo": "Camara dos Deputados discute ajuste fiscal e caso Master",
@@ -13050,6 +13024,46 @@
    "File:Javier Milei VIVA 24 (2).jpg",
    "File:Yamandú Orsi conference.jpg",
    "File:Yamandú Orsi en el Consejo de Ministros del 11 de agosto de 2026.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T01:11:01.427385+00:00",
+  "manchete": "Lula defende responsabilidade fiscal no Uruguai",
+  "titulo": "Lula defende responsabilidade fiscal aliada à justiça social no Uruguai",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-lula-em-discurso-lido-por-mauro-vieira.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/os-fundamentos-por-tras-dos-numeros.shtml",
+   "https://www.cnnbrasil.com.br/politica/no-uruguai-brasil-defende-responsabilidade-fiscal-com-justica-social/"
+  ],
+  "tokens": [
+   "brasil",
+   "defend",
+   "democr",
+   "deve",
+   "discur",
+   "estar",
+   "fiscal",
+   "justic",
+   "lido",
+   "lula",
+   "mauro",
+   "politi",
+   "respon",
+   "servic",
+   "social",
+   "urugua",
+   "vieira"
+  ],
+  "video_id": "WOmawXua0lg",
+  "fotos": [
+   "File:Argentina- entrevista coletiva à imprensa.webm",
+   "File:Mauro Vieira e Julie Bishop.jpg",
+   "File:Dilma Rousseff recebe presidente da Guiana para reunião do Mercosul.webm",
+   "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673610198.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 1.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 3.jpg"
   ]
  }
 ]
