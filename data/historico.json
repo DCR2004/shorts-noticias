@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-23T00:39:34.283590+00:00",
-  "manchete": "Congresso vota arcabouço fiscal",
-  "titulo": "Congresso vota mudanças no arcabouço fiscal antes de fevereiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/congresso-corre-para-pagar-a-conta-da-reeleicao-de-lula/"
-  ],
-  "tokens": [
-   "congre",
-   "conta",
-   "corre",
-   "lula",
-   "pagar",
-   "reelei"
-  ],
-  "video_id": "Zmw5LkjvR9k",
-  "fotos": [
-   "File:Oito fatos no Senado em 2016.webm",
-   "File:Congresso Nacional (29018778513).jpg",
-   "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 081.jpg",
-   "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg"
-  ]
- },
- {
   "data": "2026-11-23T01:10:39.872801+00:00",
   "manchete": "PF veta entrevistas sobre livro de carcereiro de Lula",
   "titulo": "Polícia Federal proíbe carcereiro de Lula de dar entrevistas sobre livro",
@@ -13095,6 +13069,36 @@
    "File:Senado Federal do Brasil Plenário do Senado (15713212072).jpg",
    "File:Congresso Nacional do Brasil - Purple Day (3).jpg",
    "File:Congresso Nacional do Brasil - Purple Day (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T10:40:36.486530+00:00",
+  "manchete": "Nunes afasta fiscais de contratos de Natal em SP",
+  "titulo": "Gestão Nunes afasta fiscais de contratos da decoração de Natal em SP",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml"
+  ],
+  "tokens": [
+   "afasta",
+   "contra",
+   "decora",
+   "gestao",
+   "gestor",
+   "ligado",
+   "natal",
+   "nunes"
+  ],
+  "video_id": "SzkrrBQ3FMs",
+  "fotos": [
+   "File:Visit of Ricardo Lagos, President of Chile, to Romano Prodi and Christopher Patten (I-037271).webm",
+   "File:O Vice-governador Rodrigo Garcia e o prefeito de São Paulo Ricardo Nunes participam, neste sábado, 5, do Dia D para a aplicação da segunda dose da vacina contra Covid-19 que está atrasada - 51227655665.jpg",
+   "File:Domenica all' avenida Paulista - SP - BR.webm",
+   "File:Ricardo Nunes na Alesp.jpg",
+   "File:Reflection of Parque Cultural Paulista building in Avenida Paulista, Brazil.jpg",
+   "File:Protests opposing Venezuelan Bolivarian Revolution in Avenida Paulista, São Paulo, Brazil.jpg"
   ]
  }
 ]
