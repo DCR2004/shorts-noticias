@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-23T22:40:49.088326+00:00",
-  "manchete": "Câmara dos Deputados analisa ajuste fiscal",
-  "titulo": "Câmara analisa projeto de ajuste fiscal do governo com resistência do PL",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-camara-deputados.ghtml",
-   "https://www.infomoney.com.br/politica/lider-do-pl-anuncia-que-partido-votara-contra-projeto-de-ajuste-fiscal-do-governo/",
-   "https://www.infomoney.com.br/politica/lider-do-governo-na-camara-diz-que-pt-nao-apresentara-destaques-ao-ajuste-fiscal/",
-   "https://www.cnnbrasil.com.br/politica/camara-inicia-analise-do-projeto-que-trata-do-ajuste-fiscal-acompanhe/"
-  ],
-  "tokens": [
-   "acompa",
-   "ajuste",
-   "analis",
-   "anunci",
-   "aprese",
-   "assist",
-   "camara",
-   "destaq",
-   "discut",
-   "fiscal",
-   "govern",
-   "inicia",
-   "lider",
-   "nao",
-   "partid",
-   "projet",
-   "trata",
-   "votara"
-  ],
-  "video_id": "KbM353rzRxI",
-  "fotos": [
-   "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
-   "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
-  ]
- },
- {
   "data": "2026-11-23T23:43:36.962470+00:00",
   "manchete": "Tarcísio critica ajuste fiscal do governo",
   "titulo": "Tarcísio de Freitas critica proposta de ajuste fiscal do governo Lula",
@@ -12957,6 +12920,35 @@
    "File:Supreme Federal Court - Statue.jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803952).jpg",
    "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53538699332).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T21:10:12.646425+00:00",
+  "manchete": "PT de Minas anuncia oposição a Cleitinho",
+  "titulo": "PT de Minas Gerais anuncia oposição programática ao governo de Cleitinho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/pt-de-minas-anuncia-oposicao-programatica-ao-governo-de-cleitinho/",
+   "https://www.metropoles.com/minas-gerais/pt-de-minas-decide-manter-oposicao-ao-governo-cleitinho"
+  ],
+  "tokens": [
+   "anunci",
+   "cleiti",
+   "decide",
+   "govern",
+   "manter",
+   "minas",
+   "oposic",
+   "progra"
+  ],
+  "video_id": "FaWIXVyI3sM",
+  "fotos": [
+   "File:-AoVivo- Reunião no Palácio da Alvorada com chefes dos 3 Poderes.webm",
+   "File:Cleiton Gontijo de Azevedo - 2019.jpg",
+   "File:Belo Horizonte se prepara para receber a Tocha Olímpica.webm",
+   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273911).jpg",
+   "File:Palácio da Alvorada (5).jpg",
+   "File:Palácio da Alvorada (3).jpg"
   ]
  }
 ]
