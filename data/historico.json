@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-23T21:09:36.621389+00:00",
-  "manchete": "AGU pede ao STF fim de liminar de Dino",
-  "titulo": "AGU pede ao STF fim de liminar de Dino sobre escala 6x1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/agu-pede-ao-stf-que-derrube-liminar-de-dino-sobre-fim-da-escala-6x1/",
-   "https://www.cnnbrasil.com.br/politica/escala-6x1-agu-diz-que-intervencao-de-dino-perdeu-objeto-apos-decreto/",
-   "https://www.gazetadopovo.com.br/republica/agu-pede-ao-stf-que-derrube-mudancas-feitas-por-dino-na-transicao-do-fim-da-escala-6x1/"
-  ],
-  "tokens": [
-   "1",
-   "6",
-   "agu",
-   "apos",
-   "decret",
-   "derrub",
-   "dino",
-   "escala",
-   "feitas",
-   "fim",
-   "interv",
-   "limina",
-   "mudanc",
-   "objeto",
-   "pede",
-   "perdeu",
-   "stf",
-   "transi"
-  ],
-  "video_id": "IYOyOcOI0ck",
-  "fotos": [
-   "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
-   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm"
-  ]
- },
- {
   "data": "2026-11-23T21:39:34.219242+00:00",
   "manchete": "AGU pede dispensa de liminar sobre escala 5 por 2",
   "titulo": "AGU defende dispensa de liminar de Dino sobre nova escala 5 por 2",
@@ -12995,5 +12959,31 @@
   ],
   "video_id": "jEXBXWSYocA",
   "fotos": []
+ },
+ {
+  "data": "2026-12-05T19:39:39.847162+00:00",
+  "manchete": "Lula fará live neste domingo e deve anunciar ministros",
+  "titulo": "Lula fará transmissão ao vivo neste domingo com expectativa de anúncios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/"
+  ],
+  "tokens": [
+   "anunci",
+   "doming",
+   "expect",
+   "fara",
+   "live",
+   "lula",
+   "minist"
+  ],
+  "video_id": "8h94_saKfDE",
+  "fotos": [
+   "File:Arrival Honors for President Luiz Inácio Lula da Silva of Brazil in the Philippines - hosted by President Bongbong Marcos - 14 November 2026.webm",
+   "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg",
+   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635489875.jpg",
+   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069386.jpg",
+   "File:Camilo Santana 2023.jpg"
+  ]
  }
 ]
