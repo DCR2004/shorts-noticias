@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-23T01:39:50.222479+00:00",
-  "manchete": "Democratas alcançam maioria histórica na Câmara",
-  "titulo": "Democratas conquistam maioria histórica na Câmara dos EUA em 2026",
-  "categoria": "MUNDO",
-  "links": [
-   "https://www.cnnbrasil.com.br/internacional/analise-maioria-democrata-na-camara-dos-eua-e-historica/"
-  ],
-  "tokens": [
-   "analis",
-   "camara",
-   "democr",
-   "eua",
-   "histor",
-   "maiori"
-  ],
-  "video_id": "Fksl4DgaLQM",
-  "fotos": [
-   "File:Join the United States Capitol Police - Protective Services Bureau.webm",
-   "File:US Capitol west side.JPG",
-   "File:2017 Michigan Democratic Party Spring State Convention - video 03.ogv",
-   "File:US Capitol east side.JPG",
-   "File:Chicago Democratic Convention 1968.png",
-   "File:Milwaukee January 2025 12 (Democratic Party of Milwaukee County).jpg"
-  ]
- },
- {
   "data": "2026-11-23T02:10:17.681340+00:00",
   "manchete": "Estudantes pedem demissão de Esther Dweck a Lula",
   "titulo": "Estudantes pedem a Lula a demissão da ministra Esther Dweck",
@@ -13100,6 +13074,32 @@
    "File:Nikole Ferreira.jpg",
    "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
    "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil).JPG"
+  ]
+ },
+ {
+  "data": "2026-12-05T11:42:10.722456+00:00",
+  "manchete": "TRE-DF julga contas da campanha de Michelle",
+  "titulo": "TRE-DF marca julgamento das contas da campanha de Michelle Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/grande-angular/tre-df-marca-data-para-julgar-contas-da-campanha-de-michelle-bolsonaro"
+  ],
+  "tokens": [
+   "bolson",
+   "campan",
+   "contas",
+   "data",
+   "julgar",
+   "marca",
+   "michel",
+   "tre"
+  ],
+  "video_id": "vhOB7dHcs9o",
+  "fotos": [
+   "File:Michele Bolsonaro deseja um país mais inclusivo em mensagem de Natal (2019).webm",
+   "File:Tribunal Regional Eleitoral GO.jpg",
+   "File:Eleições 2026 - Amazonas organiza transporte gratuito para eleitores com deficiência.webm",
+   "File:Tribunal Regional Eleitoral BA.jpg"
   ]
  }
 ]
