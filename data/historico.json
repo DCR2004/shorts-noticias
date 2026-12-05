@@ -1,53 +1,5 @@
 [
  {
-  "data": "2026-11-23T19:39:44.935608+00:00",
-  "manchete": "Moraes manda notificar Flávio nos EUA",
-  "titulo": "Moraes manda notificar Flávio Bolsonaro nos EUA por calúnia contra Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/moraes-determina-que-flavio-seja-notificado-de-denuncia-por-calunia-contra-lula/",
-   "https://revistaoeste.com/politica/moraes-manda-notificar-flavio-por-suposta-calunia-contra-lula/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/moraes-determina-citacao-de-flavio-sobre-calunia-contra-lula",
-   "https://www.gazetadopovo.com.br/republica/moraes-volta-a-dispensar-carta-aos-eua-e-intima-flavio-por-edital-em-acao-por-critica-a-lula/",
-   "https://www.cartacapital.com.br/justica/moraes-manda-intimar-flavio-bolsonaro-por-edital-em-caso-de-suposta-calunia-contra-lula/",
-   "https://g1.globo.com/politica/noticia/2026/11/23/moraes-diz-que-flavio-esta-em-local-incerto-e-determina-citacao-por-edital-para-resposta-de-senador-a-denuncia-por-calunia-contra-lula.ghtml"
-  ],
-  "tokens": [
-   "acao",
-   "bolson",
-   "caluni",
-   "carta",
-   "caso",
-   "citaca",
-   "critic",
-   "denunc",
-   "determ",
-   "dispen",
-   "edital",
-   "eua",
-   "flavio",
-   "incert",
-   "intima",
-   "local",
-   "lula",
-   "manda",
-   "moraes",
-   "notifi",
-   "respos",
-   "seja",
-   "senado",
-   "supost",
-   "volta"
-  ],
-  "video_id": "TeBDvGIXMEU",
-  "fotos": [
-   "File:Michel Temer prestigia cerimônia de posse de Alexandre de Moraes no STF.webm",
-   "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
-   "File:Testemunho de empresário pode pôr em risco o governo de Jair Bolsonaro.webm",
-   "File:Alexandre de Moraes 02.jpg"
-  ]
- },
- {
   "data": "2026-11-23T21:09:36.621389+00:00",
   "manchete": "AGU pede ao STF fim de liminar de Dino",
   "titulo": "AGU pede ao STF fim de liminar de Dino sobre escala 6x1",
@@ -13024,5 +12976,24 @@
   "fotos": [
    "File:2025-11-06, Senado Federal do Brasil - 038.jpg"
   ]
+ },
+ {
+  "data": "2026-12-05T19:09:14.482258+00:00",
+  "manchete": "Governo articula mudança em agências reguladoras",
+  "titulo": "Governo articula mudança em regras de indicações para agências reguladoras",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/o-que-esta-por-tras-da-manobra-do-governo-para-flexibilizar-indicacoes-nas-agencias/"
+  ],
+  "tokens": [
+   "agenci",
+   "flexib",
+   "govern",
+   "indica",
+   "manobr",
+   "tras"
+  ],
+  "video_id": "jEXBXWSYocA",
+  "fotos": []
  }
 ]
