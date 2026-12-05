@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-22T20:10:07.360291+00:00",
-  "manchete": "Bolsonaro segue internado em Brasília",
-  "titulo": "Jair Bolsonaro segue internado em Brasília com obstrução intestinal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/politicos-de-direita-se-mobilizam-e-pedem-oracoes-pela-saude-de-bolsonaro/",
-   "https://www.poder360.com.br/poder-gente/flavio-damares-e-politicos-de-direita-pedem-oracoes-para-bolsonaro/"
-  ],
-  "tokens": [
-   "bolson",
-   "damare",
-   "direit",
-   "flavio",
-   "mobili",
-   "oracoe",
-   "pedem",
-   "politi",
-   "saude"
-  ],
-  "video_id": "DPnHo92cgaM",
-  "fotos": [
-   "File:Pronunciamento de Jair Bolsonaro em 23 de agosto de 2019.webm",
-   "File:Michelle Bolsonaro acena.jpg",
-   "File:Libras Gov - Pátria Voluntária - Presidente Michelle Bolsonaro.webm",
-   "File:Michelle Bolsonaro acena (cropped).jpg",
-   "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg",
-   "File:Exposição do plano piloto de Brasília (1).jpg"
-  ]
- },
- {
   "data": "2026-11-22T20:39:06.135222+00:00",
   "manchete": "Gilmar Mendes admite excesso de exposição no STF",
   "titulo": "Gilmar Mendes admite excesso de exposição no STF",
@@ -12998,6 +12968,48 @@
    "File:Ciro Gomes Ministro da Integração.jpg",
    "File:Sede TRE CE 01.jpg",
    "File:Flag of Iracema Municipality in the State of Ceará in Brazil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-05T00:11:21.928590+00:00",
+  "manchete": "Lula recebe prêmio José Pepe Mujica no Uruguai",
+  "titulo": "Lula recebe prêmio no Uruguai e discursa sobre extrema-direita e STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/lula-recebe-o-1o-premio-pepe-mujica-e-fala-em-derrotar-a-extrema-direita/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
+   "https://www.gazetadopovo.com.br/republica/lula-ficou-feliz-derrotar-o-que-classifica-extrema-direita-brasil/",
+   "https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml"
+  ],
+  "tokens": [
+   "brasil",
+   "classi",
+   "derrot",
+   "direit",
+   "eua",
+   "extrem",
+   "fala",
+   "feliz",
+   "ficou",
+   "israel",
+   "lula",
+   "mujica",
+   "netany",
+   "pepe",
+   "premio",
+   "recebe",
+   "trump",
+   "urugua"
+  ],
+  "video_id": "_CuE4IkBl2U",
+  "fotos": [
+   "File:Presidente do Uruguai, José Pepe Mujica, fala sobre os planos para o Mercosul.webm",
+   "File:Pepe Mujica 2024.jpg",
+   "File:Dilma Rousseff destaca papel fundamental do Mercosul durante Cúpula no Paraguai.webm",
+   "File:Parte del cortejo de José Pepe Mujica 14.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 47.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 41.jpg",
+   "File:Discurso do Ministro Mauro Vieira durante almoço com Embaixadores do Grupo Africano.webm"
   ]
  }
 ]
