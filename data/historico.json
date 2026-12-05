@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-23T02:39:47.805636+00:00",
-  "manchete": "Verba para reajuste de servidores em 2027",
-  "titulo": "Governo reserva 8,8 bilhões para reajuste de servidores em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/verba-para-reajustes-de-servidores-em-2027-e-insuficiente-para-repor-a-inflacao.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/verba-para-reajustes-de-servidores-em-2027-e-insuficiente-para-repor-a-inflacao.shtml"
-  ],
-  "tokens": [
-   "2027",
-   "inflac",
-   "insufi",
-   "reajus",
-   "repor",
-   "servid",
-   "verba"
-  ],
-  "video_id": "wwuWpQDYaDM",
-  "fotos": [
-   "File:SAIBA QUEM TEM DIREITO À ISENÇÃO NO CONCURSO NACIONAL UNIFICADO.webm",
-   "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267592703).jpg",
-   "File:Brasil em Dia - 18 de março de 2021.webm",
-   "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267311431).jpg",
-   "File:Livro do Banco Central do Brasil em 1978.jpg",
-   "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg"
-  ]
- },
- {
   "data": "2026-11-23T09:10:54.903582+00:00",
   "manchete": "José Guimarães deixa Relações Institucionais",
   "titulo": "Governo publica saída de José Guimarães das Relações Institucionais",
@@ -13101,6 +13073,33 @@
    "File:Geraldo Alckmin 2016 (cropped).jpg",
    "File:Geraldo Alckmin 2016.jpg",
    "File:Decreto sobre intervenção federal na segurança do DF.webm"
+  ]
+ },
+ {
+  "data": "2026-12-05T12:40:14.778047+00:00",
+  "manchete": "Parlamentares do PSOL avaliam migração ao PT",
+  "titulo": "Parlamentares do PSOL no Rio avaliam migração para o PT após saída de Boulos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/veja-quais-parlamentares-do-psol-do-rio-devem-seguir-boulos-rumo-ao-pt/"
+  ],
+  "tokens": [
+   "boulos",
+   "devem",
+   "parlam",
+   "psol",
+   "rio",
+   "rumo",
+   "seguir"
+  ],
+  "video_id": "dG7HeOlkMRw",
+  "fotos": [
+   "File:Guilherme Boulos- \"Bolsonaro passa, temos que ir para o embate de ideias\".webm",
+   "File:Proposições Remanescentes do Dia Anterior. Dep. Guilherme Boulos (PSOL - SP).jpg",
+   "File:Renata Souza 50007 é a nossa candidata a deputada estadual.webm",
+   "File:Guilherme Boulos (cropped).jpg",
+   "File:Renata Souza, deputada ALERJ.jpg",
+   "File:Renata Souza candidata a Deputada Estadual.jpg"
   ]
  }
 ]
