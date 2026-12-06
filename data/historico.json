@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-24T22:40:53.936559+00:00",
-  "manchete": "Petrobras descarta compra de distribuidora",
-  "titulo": "Petrobras descarta compra de distribuidora de combustiveis",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://c-level.folha.uol.com.br/negocios/2026/11/magda-descarta-compra-de-distribuidora-de-combustiveis-pela-petrobras-apesar-de-apelos-de-lula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/magda-descarta-compra-de-distribuidora-de-combustiveis-pela-petrobras-apesar-de-apelos-de-lula.shtml"
-  ],
-  "tokens": [
-   "apelos",
-   "apesar",
-   "combus",
-   "compra",
-   "descar",
-   "distri",
-   "lula",
-   "magda",
-   "petrob"
-  ],
-  "video_id": "Thc-HhZJux8",
-  "fotos": [
-   "File:Magda Chambriard é a nova diretora-geral da ANP.webm",
-   "File:Magda Chambriard Leilao Pre-Sal.jpg",
-   "File:Petrobras tem lucro de quase R$ 19 bi.webm",
-   "File:Entrevistas Diversas (19868243724).jpg",
-   "File:Laranjeiras Petrobras-9503.jpg",
-   "File:A Petrobras também na Baia da Guanabara - RJ (14813335772).jpg"
-  ]
- },
- {
   "data": "2026-11-24T23:09:58.492609+00:00",
   "manchete": "TSE adia decisão sobre federação do Avante",
   "titulo": "TSE adia decisão sobre inclusão do Avante em federação partidária",
@@ -12815,6 +12785,48 @@
    "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
    "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
    "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T16:39:56.583937+00:00",
+  "manchete": "Lula chama de asneira fala de Macron sobre carne",
+  "titulo": "Lula rebate Macron sobre carne brasileira e critica líderes do Mercosul",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17431430",
+   "https://www.poder360.com.br/poder-governo/lula-diz-que-macron-falou-asneira-sobre-carne-brasileira/",
+   "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
+   "https://www.gazetadopovo.com.br/vozes/paulo-briguet/nao-posso-reclamar-do-brasil/"
+  ],
+  "tokens": [
+   "asneir",
+   "botas",
+   "brasil",
+   "carne",
+   "chama",
+   "critic",
+   "defend",
+   "eua",
+   "fala",
+   "falou",
+   "lambe",
+   "lamber",
+   "lula",
+   "macron",
+   "mercos",
+   "nao",
+   "posso",
+   "rebate",
+   "reclam"
+  ],
+  "video_id": "FaxA_Iybi4Y",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
+   "File:Luiz Inácio Lula da Silva 03102008.jpg",
+   "File:Emmanuel Macron, President of France, at the 2026 World Economic Forum Annual Meeting.webm",
+   "File:Emmanuel Macron, 2017.06.22 (08).jpg",
+   "File:Brigitte Macron, Ursula von der Leyen and Emmanuel Macron in Nice, France - June 2025.jpg",
+   "File:EliseuVisconti-D738-Glorificação do Poder Legislativo – Cartão para o painel central do tríptico “Deveres da Cidade” do Palácio Pedro Ernesto – Rio de Janeiro.jpg"
   ]
  }
 ]
