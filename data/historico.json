@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-25T02:39:44.176168+00:00",
-  "manchete": "Senado atuará no STF no caso Marcel van Hattem",
-  "titulo": "Senado vai atuar no STF no caso do deputado Marcel van Hattem",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/alcolumbre-autoriza-advocacia-do-senado-a-atuar-no-caso-van-hattem/",
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/alcolumbre-autoriza-advocacia-do-senado-a-atuar-em-defesa-de-marcel-van-hattem/"
-  ],
-  "tokens": [
-   "advoca",
-   "alcolu",
-   "atuar",
-   "autori",
-   "caso",
-   "defesa",
-   "hattem",
-   "senado",
-   "van"
-  ],
-  "video_id": "rAT06LjZrEY",
-  "fotos": []
- },
- {
   "data": "2026-11-25T09:11:06.342076+00:00",
   "manchete": "Governo reduz contenção de gastos para R$ 12,6 bi",
   "titulo": "Governo reduz contenção de gastos no Orçamento para R$ 12,6 bilhões",
@@ -12803,6 +12780,46 @@
    "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
    "File:Brazilian National Congress.jpg",
    "File:Congresso Nacional.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T20:39:21.866919+00:00",
+  "manchete": "Milei ataca Lula após cúpula do Mercosul",
+  "titulo": "Milei acusa Lula de protecionismo e de abraçar responsáveis por bombas na Argentina",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/mundo/milei-acusa-lula-de-querer-impor-protecionismo-e-prejudicar-o-mercosul",
+   "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml"
+  ],
+  "tokens": [
+   "abraca",
+   "acusa",
+   "argent",
+   "bombas",
+   "critic",
+   "discur",
+   "duas",
+   "impor",
+   "lula",
+   "mercos",
+   "milei",
+   "petist",
+   "prejud",
+   "protec",
+   "provoc",
+   "pusera",
+   "querer",
+   "unir"
+  ],
+  "video_id": "HJvm8KsGMjE",
+  "fotos": [
+   "File:2024-09-24 FGR Tarek William Saab informó que fue solicitada alerta roja de Interpol contra Javier Milei.webm",
+   "File:Nayib Bukele with Javier Milei, September 2024.jpg",
+   "File:Sérgio Amadeu defende Ley dos Medios para todos os países do Mercosul.webm",
+   "File:Javier Milei VIVA 24 (4).jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 31.jpg",
+   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 43.jpg"
   ]
  }
 ]
