@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-24T10:12:22.585683+00:00",
-  "manchete": "Governador eleito do Pará tem multas ambientais",
-  "titulo": "Governador eleito do Para e vice acumulam multas ambientais do Ibama",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/governador-eleito-do-para-tem-multas-por-desmatamento-e-vice-foi-autuada-por-garimpo.shtml"
-  ],
-  "tokens": [
-   "autuad",
-   "desmat",
-   "eleito",
-   "garimp",
-   "govern",
-   "multas",
-   "vice"
-  ],
-  "video_id": "eUL8euJ2Z0E",
-  "fotos": [
-   "File:Madeira ilegal é apreendida em Chopinzinho.webm",
-   "File:Ibama 35 anos (53582106355).jpg",
-   "File:Neonazis doing the Nazi salute in Belem Lisbon.webm",
-   "File:Ibama 32 Anos (50969768191).jpg",
-   "File:Brazil Belém Las Docas 02.jpg",
-   "File:Torre Belém April 2009-4a.jpg"
-  ]
- },
- {
   "data": "2026-11-24T10:39:23.178070+00:00",
   "manchete": "Lula avalia indicar mulher para o STF",
   "titulo": "Lula avalia indicar mulher para vaga no STF",
@@ -12910,6 +12883,45 @@
   "video_id": "k9B8d-Sf9KQ",
   "fotos": [
    "File:2025-11-06, Senado Federal do Brasil - 064.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T02:10:56.961816+00:00",
+  "manchete": "Deputado federal desaparece em trilha na Bahia",
+  "titulo": "Deputado federal José Rocha desaparece durante trilha na Bahia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/deputado-desaparecido-bahia-trilha.ghtm",
+   "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml",
+   "https://revistaoeste.com/politica/deputado-jose-rocha-uniao-ba-desaparece-durante-trilha-no-oeste-baiano/",
+   "https://www.metropoles.com/brasil/deputado-federal-jose-rocha-desaparece-durante-trilha-no-interior-da-bahia",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml"
+  ],
+  "tokens": [
+   "assess",
+   "bahia",
+   "baiano",
+   "deputa",
+   "desapa",
+   "federa",
+   "interi",
+   "jose",
+   "oeste",
+   "polici",
+   "procur",
+   "rocha",
+   "trilha",
+   "uniao"
+  ],
+  "video_id": "DdtBw90bSmg",
+  "fotos": [
+   "File:Como mata a fome do gado durante a seca no sertão.webm",
+   "File:Deputado José Rocha (52764355455).jpg",
+   "File:Banda CBMSC.webm",
+   "File:Deputado José Rocha (52764438048).jpg",
+   "File:Centro de memórias do corpo de bombeiros 19.jpg",
+   "File:Centro de memórias do corpo de bombeiros 24.jpg"
   ]
  }
 ]
