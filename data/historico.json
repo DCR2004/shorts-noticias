@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-24T02:44:29.830939+00:00",
-  "manchete": "STF mantém recolhimento de livro sobre Cunha",
-  "titulo": "STF mantém ordem para recolher livro que usa pseudônimo de Eduardo Cunha",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/stf-mantem-ordem-para-recolher-livros-sobre-eduardo-cunha/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/stf-mantem-recolhimento-de-livro-assinado-sob-pseudonimo-eduardo-cunha",
-   "https://www.cnnbrasil.com.br/politica/stf-manda-recolher-exemplares-de-livro-sobre-eduardo-cunha/",
-   "https://www.cartacapital.com.br/politica/stf-manda-recolher-livro-assinado-sob-o-pseudonimo-eduardo-cunha/"
-  ],
-  "tokens": [
-   "assina",
-   "cunha",
-   "eduard",
-   "exempl",
-   "livro",
-   "livros",
-   "manda",
-   "mantem",
-   "ordem",
-   "pseudo",
-   "recolh",
-   "stf"
-  ],
-  "video_id": "D69SMz4PvK8",
-  "fotos": [
-   "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
-   "File:Alexandre de Moraes 03.jpg",
-   "File:Conversa com Roseann Kennedy - Ministra Cármen Lúcia.webm",
-   "File:Cármen Lúcia em 2016 01.jpg",
-   "File:Cármen Lúcia abre em novembro.jpg"
-  ]
- },
- {
   "data": "2026-11-24T09:10:01.288413+00:00",
   "manchete": "Defesa recorre de condenação de Eduardo Bolsonaro",
   "titulo": "Defesa de Eduardo Bolsonaro recorre de condenação por difamação contra Tabata Amaral",
@@ -12931,6 +12897,33 @@
    "File:SENADORA DANIELLA RIBEIRO PP PB (33) (49034821397).jpg",
    "File:2025-11-06, Senado Federal do Brasil - 012.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 148.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T00:39:05.668620+00:00",
+  "manchete": "Ex-sócio do Banco Master volta a ser preso",
+  "titulo": "Prisão de ex-sócio do Banco Master reacende investigações sobre o PT da Bahia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/prisao-de-ex-socio-de-vorcaro-reabre-elo-entre-banco-master-pt-da-bahia-e-governo-lula/"
+  ],
+  "tokens": [
+   "bahia",
+   "banco",
+   "elo",
+   "govern",
+   "lula",
+   "master",
+   "prisao",
+   "reabre",
+   "socio",
+   "vorcar"
+  ],
+  "video_id": "XCBLhcg0QF4",
+  "fotos": [
+   "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm",
+   "File:Estação do Caminho de Ferro de Maputo (1).jpg",
+   "File:Estação do Caminho de Ferro de Maputo.jpg"
   ]
  }
 ]
