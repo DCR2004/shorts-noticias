@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-24T23:09:58.492609+00:00",
-  "manchete": "TSE adia decisão sobre federação do Avante",
-  "titulo": "TSE adia decisão sobre inclusão do Avante em federação partidária",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/24/tse-federacao-avante-solidariedade-prd.ghtm",
-   "https://www.poder360.com.br/poder-justica/ao-vivo-tse-avalia-federacao-avante-prd-solidariedade/"
-  ],
-  "tokens": [
-   "adia",
-   "avalia",
-   "avante",
-   "decisa",
-   "federa",
-   "integr",
-   "mendon",
-   "pede",
-   "prd",
-   "solida",
-   "tse",
-   "vista"
-  ],
-  "video_id": "9UhOSAwkcYE",
-  "fotos": [
-   "File:Brasil em Dia - 28 de abril de 2020.webm",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 09.jpg",
-   "File:Avante!- PCP anuncia compra de mais sete hectares no Seixal por 950 mil euros.webm",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 44.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg"
-  ]
- },
- {
   "data": "2026-11-24T23:39:05.787912+00:00",
   "manchete": "Motta negocia verba para deputados",
   "titulo": "Hugo Motta promete verba de R$ 3 milhões para deputados atuais e novos",
@@ -12827,6 +12794,32 @@
    "File:Emmanuel Macron, 2017.06.22 (08).jpg",
    "File:Brigitte Macron, Ursula von der Leyen and Emmanuel Macron in Nice, France - June 2025.jpg",
    "File:EliseuVisconti-D738-Glorificação do Poder Legislativo – Cartão para o painel central do tríptico “Deveres da Cidade” do Palácio Pedro Ernesto – Rio de Janeiro.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T17:09:55.957314+00:00",
+  "manchete": "Sete cidades têm eleições suplementares hoje",
+  "titulo": "Sete municípios realizam eleições suplementares para prefeitos neste domingo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://tnonline.uol.com.br/noticias/cotidiano/sete-municipios-tem-eleicoes-suplementares-neste-domingo-1179675",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo"
+  ],
+  "tokens": [
+   "doming",
+   "eleico",
+   "munici",
+   "sete",
+   "suplem"
+  ],
+  "video_id": "LWAYrbom7g0",
+  "fotos": [
+   "File:PRIDE Sao Paulo - the largest in the world.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
+   "File:Wiki Loves Minas Gerais.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 27.jpg",
+   "File:Municipal Market of São Paulo city.jpg",
+   "File:Mural com referências a Lisboa e São Paulo no empório Arte Nata na Rua Frei Caneca, 1380 - bem perto da Avenida Paulista.jpg"
   ]
  }
 ]
