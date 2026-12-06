@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-25T10:40:23.367422+00:00",
-  "manchete": "CNI contesta regras da escala 5 por 2 no STF",
-  "titulo": "CNI aciona STF contra regras do governo para o fim da escala 6 por 1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/economia/cni-vai-ao-stf-contra-regras-do-governo-para-o-fim-da-escala-6x1/",
-   "https://www.gazetadopovo.com.br/economia/cni-pede-suspensao-de-regras-do-governo-lula-para-escala-5x2/",
-   "https://www.cartacapital.com.br/justica/cni-vai-ao-stf-contra-decreto-e-portaria-do-governo-sobre-escala-5x2/"
-  ],
-  "tokens": [
-   "1",
-   "2",
-   "5",
-   "6",
-   "cni",
-   "decret",
-   "escala",
-   "fim",
-   "govern",
-   "lula",
-   "pede",
-   "portar",
-   "regras",
-   "stf",
-   "suspen"
-  ],
-  "video_id": "daWSVE2eZfk",
-  "fotos": [
-   "File:Dilma indica juros e spread como entraves para crescimento do país.webm",
-   "File:Entrevistas Diversas (27542671944).jpg",
-   "File:Governador do Maranhão fala sobre processo de impedimento.webm",
-   "File:Entrevistas Diversas (28124108476).jpg",
-   "File:Luiz Marinho. CDH - Comissão de Direitos Humanos e Legislação Participativa (cropped).jpg",
-   "File:Luiz Marinho PT.png"
-  ]
- },
- {
   "data": "2026-11-25T11:09:48.341248+00:00",
   "manchete": "Governo libera R$ 3,4 bi do Orçamento",
   "titulo": "Governo libera R$ 3,4 bilhões do Orçamento após ajuste fiscal",
@@ -12811,5 +12774,25 @@
    "File:Congresso Nacional do Brasil - Purple Day (4).jpg",
    "File:Congresso Nacional do Brasil em noite de lua cheia.jpg"
   ]
+ },
+ {
+  "data": "2026-12-06T22:40:43.780633+00:00",
+  "manchete": "Familia Bolsonaro avalia criar novo partido politico",
+  "titulo": "Familia Bolsonaro avalia criar novo partido apos atritos com Valdemar Costa Neto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/familia-bolsonaro-criar-partido-proprio/"
+  ],
+  "tokens": [
+   "bolson",
+   "consid",
+   "deixar",
+   "famili",
+   "fundar",
+   "partid",
+   "propri"
+  ],
+  "video_id": "wC8dwFmJZ2E",
+  "fotos": []
  }
 ]
