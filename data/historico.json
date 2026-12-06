@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-24T17:11:41.104770+00:00",
-  "manchete": "Lula se reúne com ministros do STF",
-  "titulo": "Lula se reúne com ministros do STF e líderes para tratar de vagas na Corte",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/motta-alcolumbre-e-ministros-do-stf-falam-de-mendonca-em-jantar-com-lula/",
-   "https://www.gazetadopovo.com.br/republica/jantar-da-governabilidade-o-acordo-secreto-entre-lula-e-ministros/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/juventude-quer-canal-maior-com-governo-e-sucessor-de-lula-sera-o-pt-diz-secretaria-do-partido.shtml"
-  ],
-  "tokens": [
-   "acordo",
-   "alcolu",
-   "canal",
-   "falam",
-   "govern",
-   "jantar",
-   "juvent",
-   "lula",
-   "maior",
-   "mendon",
-   "minist",
-   "motta",
-   "partid",
-   "quer",
-   "secret",
-   "sera",
-   "stf",
-   "sucess"
-  ],
-  "video_id": "6WLOgNyeYfg",
-  "fotos": [
-   "File:Dilma Rousseff se reúne com líderes no Palácio da Alvorada.webm",
-   "File:Palácio da Alvorada - Capela (1).jpg",
-   "File:Palácio da Alvorada - Capela (2).jpg",
-   "File:Lembranças de Brasília em forma de souvenir.jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (3).jpg"
-  ]
- },
- {
   "data": "2026-11-24T17:40:28.693955+00:00",
   "manchete": "Fim da escala 6x1 gera debate sobre novos custos",
   "titulo": "Fim da escala 6x1: ministro critica empresários e estudo aponta aumento de custos",
@@ -12843,6 +12804,31 @@
    "File:Homenagem ao Dia do Combate à Corrupção. Dep. Adriana Ventura (NOVO-SP) 08.jpg",
    "File:Arthur Lira como presidente da Câmara.jpg",
    "File:Arthur Lira in 2021.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T12:11:27.525483+00:00",
+  "manchete": "Flávio Bolsonaro cobra lealdade e aponta racha no PL",
+  "titulo": "Flávio Bolsonaro cobra lealdade e critica racha no PL",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/flavio-bolsonaro-trairas-lealdade-racha-pl/"
+  ],
+  "tokens": [
+   "bolson",
+   "cobra",
+   "fala",
+   "flavio",
+   "lealda",
+   "meio",
+   "racha",
+   "traira"
+  ],
+  "video_id": "J8NHYhtK5Y8",
+  "fotos": [
+   "File:Valdemar131895.jpg",
+   "File:Dep. Valdemar Costa Neto.jpg",
+   "File:Logo alternativo Partido Liberal de Chile (2022 - ) 05.png"
   ]
  }
 ]
