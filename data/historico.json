@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-24T14:41:54.956714+00:00",
-  "manchete": "Oposicao quer convocar ministro da Justica",
-  "titulo": "Oposicao quer convocar ministro da Justica apos audiencia cancelada",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/oposicao-quer-convocar-ministro-da-justica-a-camara-para-falar-de-afastamento-de-delegados-da-pf.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/oposicao-quer-convocar-ministro-da-justica-a-camara-para-falar-de-afastamento-de-delegados-da-pf.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/oposicao-quer-convocar-ministro-da-justica-a-camara-para-falar-de-afastamento-de-delegados-da-pf.shtml"
-  ],
-  "tokens": [
-   "afasta",
-   "camara",
-   "convoc",
-   "delega",
-   "falar",
-   "justic",
-   "minist",
-   "oposic",
-   "quer"
-  ],
-  "video_id": "ulzEQCW80t0",
-  "fotos": [
-   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
-   "File:Policia Rodoviaria Federal.jpg",
-   "File:Policia-federal-arg.JPG"
-  ]
- },
- {
   "data": "2026-11-24T17:11:41.104770+00:00",
   "manchete": "Lula se reúne com ministros do STF",
   "titulo": "Lula se reúne com ministros do STF e líderes para tratar de vagas na Corte",
@@ -12844,6 +12816,33 @@
    "File:Gilberto Kassab (25000936617).jpg",
    "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg",
    "File:IBPA 137249 - Secretária Simone em reunião com o Ministério das Cidades - 2024-06-12 - Cindy Vitali-SMHARF-PMPA.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T11:43:43.452724+00:00",
+  "manchete": "PEC do fim do foro soma 77 pedidos na Câmara",
+  "titulo": "Deputada pede votacao da PEC do foro privilegiado na Camara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/gustavo-zucchi/deputada-pediu-57-vezes-para-se-votar-pec-do-fim-do-foro-na-camara"
+  ],
+  "tokens": [
+   "57",
+   "camara",
+   "deputa",
+   "fim",
+   "foro",
+   "pec",
+   "pediu",
+   "vezes",
+   "votar"
+  ],
+  "video_id": "myCQbbEvTuY",
+  "fotos": [
+   "File:Homenagem ao Dia do Combate à Corrupção. Dep. Adriana Ventura (NOVO-SP) 01.jpg",
+   "File:Homenagem ao Dia do Combate à Corrupção. Dep. Adriana Ventura (NOVO-SP) 08.jpg",
+   "File:Arthur Lira como presidente da Câmara.jpg",
+   "File:Arthur Lira in 2021.jpg"
   ]
  }
 ]
