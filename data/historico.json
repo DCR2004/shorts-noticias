@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-24T09:10:01.288413+00:00",
-  "manchete": "Defesa recorre de condenação de Eduardo Bolsonaro",
-  "titulo": "Defesa de Eduardo Bolsonaro recorre de condenação por difamação contra Tabata Amaral",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/eduardo-bolsonaro-recorre-de-condenacao-por-suposta-difamacao-a-tabata-amaral/",
-   "https://www.cnnbrasil.com.br/politica/eduardo-bolsonaro-recorre-de-condenacao-no-stf-por-difamacao-contra-tabata-amaral/"
-  ],
-  "tokens": [
-   "amaral",
-   "bolson",
-   "conden",
-   "difama",
-   "eduard",
-   "recorr",
-   "stf",
-   "supost",
-   "tabata"
-  ],
-  "video_id": "lbKifas2cCQ",
-  "fotos": [
-   "File:Eduardo Bolsonaro.ogg",
-   "File:Eduardo Bolsonaro em maio de 2019.jpg",
-   "File:Eduardo Bolsonaro em abril de 2019.jpg",
-   "File:Tabata Amaral (49092147656).jpg",
-   "File:Tabata Amaral em março de 2019.jpg"
-  ]
- },
- {
   "data": "2026-11-24T09:42:04.939068+00:00",
   "manchete": "Mendonça revoga prisões em fraude no INSS",
   "titulo": "STF revoga prisão de ex-secretário e outros investigados em fraude no INSS",
@@ -12924,6 +12895,32 @@
    "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm",
    "File:Estação do Caminho de Ferro de Maputo (1).jpg",
    "File:Estação do Caminho de Ferro de Maputo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T01:09:39.115624+00:00",
+  "manchete": "Sindicais pedem Marinho em 2027",
+  "titulo": "Centrais sindicais pedem permanência de Luiz Marinho no Ministério do Trabalho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/"
+  ],
+  "tokens": [
+   "4",
+   "centra",
+   "lula",
+   "marinh",
+   "pedem",
+   "perman",
+   "sindic"
+  ],
+  "video_id": "M0nNIhRVTRA",
+  "fotos": [
+   "File:Comissão da Verdade tem acesso a documentos inéditos do Ministério do Trabalho.webm",
+   "File:Luiz Marinho e Lula.jpg",
+   "File:Luiz Marinho e Manuela d'Ávila.jpg",
+   "File:Fotos produzidas pelo Senado (37029915031).jpg",
+   "File:Imagens de Brasília (52652560341).jpg"
   ]
  }
 ]
