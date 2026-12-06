@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-24T18:41:06.143236+00:00",
-  "manchete": "Congresso sinaliza apoio a novas medidas fiscais",
-  "titulo": "Congresso sinaliza disposição para novas medidas fiscais do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/cupula-do-congresso-sinaliza-ao-governo-disposicao-a-novas-medidas-fiscais/"
-  ],
-  "tokens": [
-   "congre",
-   "cupula",
-   "dispos",
-   "fiscai",
-   "govern",
-   "medida",
-   "novas",
-   "sinali"
-  ],
-  "video_id": "R9ty6mi4aGo",
-  "fotos": [
-   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg"
-  ]
- },
- {
   "data": "2026-11-24T19:42:06.502774+00:00",
   "manchete": "Brasil retira embaixador da Argentina",
   "titulo": "Brasil decide retirar embaixador da Argentina após novos ataques de Javier Milei",
@@ -12828,6 +12804,39 @@
    "File:Jair Bolsonaro (cropped).jpg",
    "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
    "File:Supremo Tribunal Federal2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T13:09:25.188888+00:00",
+  "manchete": "Nova regra no STF pode levar Caso Master ao plenário",
+  "titulo": "Gilmar Mendes propõe regra que pode levar Caso Master ao plenário do STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml"
+  ],
+  "tokens": [
+   "abre",
+   "caminh",
+   "caso",
+   "gilmar",
+   "levar",
+   "master",
+   "mudanc",
+   "nova",
+   "plenar",
+   "pode",
+   "propoe",
+   "regime",
+   "regra",
+   "stf"
+  ],
+  "video_id": "VWgRbzmsUGA",
+  "fotos": [
+   "File:Presidência do Senado - Gilmar Mendes, presidente do TSE, e senador Romero Jucá, 2016 (27386543423).jpg",
+   "File:Gilmar Mendes e Celso de Mello.jpg"
   ]
  }
 ]
