@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-25T09:11:06.342076+00:00",
-  "manchete": "Governo reduz contenção de gastos para R$ 12,6 bi",
-  "titulo": "Governo reduz contenção de gastos no Orçamento para R$ 12,6 bilhões",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.poder360.com.br/poder-economia/governo-reduz-contencao-de-gastos-no-orcamento-para-r-126-bi/",
-   "https://g1.globo.com/politica/noticia/2026/11/24/governo-reduz-contencao-no-orcamento-para-r-126-bilhoes.ghtml"
-  ],
-  "tokens": [
-   "12",
-   "6",
-   "bilhoe",
-   "conten",
-   "despes",
-   "gastos",
-   "govern",
-   "orcame",
-   "reduz"
-  ],
-  "video_id": "ymlyOlMi0cI",
-  "fotos": [
-   "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6008.jpg",
-   "File:Ministério do Planejamento projeta salário mínimo de R$ 667 em 2013.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6028.jpg",
-   "File:Ministries Esplanade Brasilia.jpg",
-   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (36585006606).jpg",
-   "File:Tribunal de Contas do Brasil pede eficiência ao Governo Lula nos gastos públicos.webm"
-  ]
- },
- {
   "data": "2026-11-25T09:41:23.735463+00:00",
   "manchete": "PL apoia João Jorge na Câmara de SP",
   "titulo": "PL recua e apoia João Jorge para presidir a Câmara de SP",
@@ -12820,6 +12789,30 @@
    "File:Javier Milei VIVA 24 (4).jpg",
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 31.jpg",
    "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 43.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T21:09:23.147727+00:00",
+  "manchete": "Governo quer zerar apostas on-line",
+  "titulo": "Lula diz que governo vai zerar apostas on-line no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://tnonline.uol.com.br/noticias/parana/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line-1179696",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line"
+  ],
+  "tokens": [
+   "aposta",
+   "brasil",
+   "line",
+   "lula",
+   "trabal",
+   "zerar"
+  ],
+  "video_id": "SdGS3M34gcc",
+  "fotos": [
+   "File:Abraham Weintraub solicita investigação da Polícia Federal sobre supostos ataques em páginas do MEC.webm",
+   "File:Congresso Nacional Brasil.jpg",
+   "File:Congresso celebra os 200 anos da Independência do Brasil.webm"
   ]
  }
 ]
