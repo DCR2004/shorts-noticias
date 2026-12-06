@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-25T01:09:08.899713+00:00",
-  "manchete": "PT diz que vontade popular está acima da economia",
-  "titulo": "PT divulga nova carta e afirma que vontade popular está acima do mercado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/em-carta-pt-diz-que-mercado-nao-pode-ficar-acima-da-vontade-popular/",
-   "https://www.poder360.com.br/poder-eleicoes-2026/em-carta-pt-defende-vontade-popular-acima-de-interesses-economicos/",
-   "https://g1.globo.com/politica/noticia/2026/11/24/em-carta-pt-diz-que-nenhum-interesse-economico-pode-ficar-acima-da-vontade-popular.ghtml"
-  ],
-  "tokens": [
-   "acima",
-   "carta",
-   "defend",
-   "econom",
-   "ficar",
-   "intere",
-   "mercad",
-   "nao",
-   "nenhum",
-   "pode",
-   "popula",
-   "vontad"
-  ],
-  "video_id": "zDYdqnx7630",
-  "fotos": [
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.2.jpg",
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.1.jpg",
-   "File:Memorial J Kubitschek Brasilia 2009.jpg",
-   "File:Memorial J Kubitschek Brasilia statue.jpg"
-  ]
- },
- {
   "data": "2026-11-25T01:39:17.468306+00:00",
   "manchete": "Lula sanciona lei de ajuste fiscal",
   "titulo": "Lula sanciona ajuste fiscal e indústria faz alertas",
@@ -12834,6 +12802,38 @@
   "fotos": [
    "File:Pronunciamento de Natal do Presidente Lula em 2023.webm",
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069381.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T19:09:48.252030+00:00",
+  "manchete": "Lula descarta cortes na saúde e educação",
+  "titulo": "Lula afasta cortes na saúde e educação antes de ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-rejeita-cortes-na-saude-e-educacao-as-vesperas-de-enviar-ajuste-fiscal",
+   "https://www.infomoney.com.br/politica/lula-diz-que-nao-havera-cortes-na-saude-e-na-educacao-as-vesperas-de-ajuste-fiscal/"
+  ],
+  "tokens": [
+   "ajuste",
+   "cortes",
+   "educac",
+   "enviar",
+   "fiscal",
+   "havera",
+   "lula",
+   "nao",
+   "rejeit",
+   "saude",
+   "vesper"
+  ],
+  "video_id": "b9qbZIZ9YNE",
+  "fotos": [
+   "File:Ministro Jaques Wagner comenta ações do governo sobre processo de impedimento.webm",
+   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3525619519.jpg",
+   "File:O palácio da Alvorada recebe escultura do instituto Amílcar de Castro.webm",
+   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel.jpg",
+   "File:Palácio da Alvorada (8).jpg",
+   "File:Palácio da Alvorada (4).jpg"
   ]
  }
 ]
