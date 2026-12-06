@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-24T21:10:24.355201+00:00",
-  "manchete": "Senado pode votar novo ajuste fiscal neste ano",
-  "titulo": "Senado pode votar novo ajuste fiscal neste ano se houver apoio, diz Alcolumbre",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/alcolumbre-diz-que-senado-pode-votar-novo-ajuste-fiscal-neste-ano-se-houver-apoio.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/alcolumbre-diz-que-senado-pode-votar-novo-ajuste-fiscal-neste-ano-se-houver-apoio.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "alcolu",
-   "apoio",
-   "fiscal",
-   "houver",
-   "novo",
-   "pode",
-   "senado",
-   "votar"
-  ],
-  "video_id": "8c6P6su4UM8",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 059.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 082.jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (2).jpg"
-  ]
- },
- {
   "data": "2026-11-24T21:39:37.847678+00:00",
   "manchete": "Moraes rejeita abater pena de Zambelli",
   "titulo": "Moraes rejeita pedido de Carla Zambelli para abater pena com tempo preso na Itália",
@@ -12827,6 +12800,33 @@
    "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992908275).jpg",
    "File:Luiz Inácio Lula da Silva transparent.png",
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T15:11:55.583763+00:00",
+  "manchete": "Orleans e Bragança lança candidatura à Câmara",
+  "titulo": "Orleans e Bragança disputa Câmara e critica apoio do PL a Hugo Motta",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/candidato-a-camara-orleans-ve-apoio-a-motta-como-traicao-ao-eleitor/"
+  ],
+  "tokens": [
+   "apoio",
+   "camara",
+   "candid",
+   "eleito",
+   "motta",
+   "orlean",
+   "traica"
+  ],
+  "video_id": "TEgQckhczOU",
+  "fotos": [
+   "File:Homenagem ao aniversário da Batalha Naval do Riachuelo - intervenção do ministro Ernesto Araújo.webm",
+   "File:Deputado Luiz Philippe de Orleans e Bragança.jpg",
+   "File:Dilma Rousseff se reúne com líderes no Palácio da Alvorada.webm",
+   "File:Luiz Philippe de Orléans e Bragança em março de 2019.jpg",
+   "File:Regimento Interno da Câmara dos Deputados do Brasil(exposição).JPG",
+   "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil)2.JPG"
   ]
  }
 ]
