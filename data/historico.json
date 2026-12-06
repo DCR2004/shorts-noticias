@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-24T20:42:23.202678+00:00",
-  "manchete": "Governo prepara PEC para controlar gastos",
-  "titulo": "Governo Lula estuda nova proposta para controlar gastos obrigatórios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/ministros-articulam-pec-para-frear-gastos-obrigatorios-diz-jornal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/ministros-vao-levar-a-lula-proposta-de-pec-para-conter-gastos-obrigatorios.shtml"
-  ],
-  "tokens": [
-   "articu",
-   "conter",
-   "frear",
-   "gastos",
-   "jornal",
-   "levar",
-   "lula",
-   "minist",
-   "obriga",
-   "pec",
-   "propos",
-   "vao"
-  ],
-  "video_id": "19_CRYUXBQQ",
-  "fotos": [
-   "File:Ministério da Fazenda e deputados discutem novo regime fiscal.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg"
-  ]
- },
- {
   "data": "2026-11-24T21:10:24.355201+00:00",
   "manchete": "Senado pode votar novo ajuste fiscal neste ano",
   "titulo": "Senado pode votar novo ajuste fiscal neste ano se houver apoio, diz Alcolumbre",
@@ -12829,5 +12799,34 @@
   ],
   "video_id": "KssrW4J0SrQ",
   "fotos": []
+ },
+ {
+  "data": "2026-12-06T14:41:45.515175+00:00",
+  "manchete": "MP junto ao TCU questiona sigilos do governo Lula",
+  "titulo": "Ministério Público pede que TCU investigue falta de transparência no governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/muralha-sigilos-falta-transparencia-colocam-lula-3-mira-tcu/"
+  ],
+  "tokens": [
+   "3",
+   "coloca",
+   "falta",
+   "lula",
+   "mira",
+   "muralh",
+   "sigilo",
+   "tcu",
+   "transp"
+  ],
+  "video_id": "pejr-4Kqk6s",
+  "fotos": [
+   "File:Terras indígenas (19-07-12).webm",
+   "File:Fachada Tribunal de Contas da União - TCU (40014115302).jpg",
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
+   "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992908275).jpg",
+   "File:Luiz Inácio Lula da Silva transparent.png",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg"
+  ]
  }
 ]
