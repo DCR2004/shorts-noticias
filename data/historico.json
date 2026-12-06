@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-24T11:10:31.129345+00:00",
-  "manchete": "PF quer comprar carros blindados",
-  "titulo": "Polícia Federal planeja comprar carros blindados para Lula",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.poder360.com.br/poder-economia/reacao-do-mercado-ao-lula-4-e-pior-do-que-foi-no-lula-3/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/pf-quer-comprar-3-carros-blindados-para-lula-por-r-114-mi-com-protecao-contra-tiro-de-fuzil.shtml"
-  ],
-  "tokens": [
-   "11",
-   "3",
-   "4",
-   "blinda",
-   "carros",
-   "compra",
-   "fuzil",
-   "lula",
-   "mercad",
-   "pior",
-   "protec",
-   "quer",
-   "reacao",
-   "tiro"
-  ],
-  "video_id": "-yWWPm9EQ-c",
-  "fotos": [
-   "File:Polícia Federal tem novo diretor-geral.webm",
-   "File:Mounted police of the Argentine Federal Police.JPG",
-   "File:Polícia Federal.png",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg"
-  ]
- },
- {
   "data": "2026-11-24T11:40:41.914024+00:00",
   "manchete": "PF mira lavagem de R$ 4,3 bilhões",
   "titulo": "Polícia Federal deflagra operação contra lavagem de dinheiro de R$ 4,3 bilhões",
@@ -12924,6 +12890,30 @@
    "File:Guilherme Boulos na Frente Povo Sem Medo (cropped).jpg",
    "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (2).jpg",
    "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (3).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T09:11:21.647077+00:00",
+  "manchete": "Sete cidades têm eleição para prefeito",
+  "titulo": "Eleições suplementares para prefeito em sete cidades neste domingo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/sete-cidades-tem-eleicao-suplementar-para-prefeito-neste-domingo-6.ghtm"
+  ],
+  "tokens": [
+   "4",
+   "7",
+   "cidade",
+   "doming",
+   "eleica",
+   "estado",
+   "prefei"
+  ],
+  "video_id": "TGGaILMk9rY",
+  "fotos": [
+   "File:Tribunal Superior Eleitoral in 28-08-2025 28.jpg",
+   "File:Tudo-o-que-voce-sempre-quis-saber-sobre-a-urna-eletronica-brasileira (page 92 crop).jpg",
+   "File:Tudo-o-que-voce-sempre-quis-saber-sobre-a-urna-eletronica-brasileira (page 146 crop).jpg"
   ]
  }
 ]
