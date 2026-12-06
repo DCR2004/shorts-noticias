@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-11-25T11:09:48.341248+00:00",
-  "manchete": "Governo libera R$ 3,4 bi do Orçamento",
-  "titulo": "Governo libera R$ 3,4 bilhões do Orçamento após ajuste fiscal",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-libera-r-343-bilhoes-do-orcamento-apos-ajuste-fiscal",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-lula-libera-r-34-bi-do-orcamento-apos-excluir-mais-despesas-da-meta-de-2026.shtml",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-libera-r-3-43-bilhoes-do-orcamento-de-2026/"
-  ],
-  "tokens": [
-   "10",
-   "2026",
-   "3",
-   "4",
-   "43",
-   "5",
-   "ajuste",
-   "apos",
-   "bilhoe",
-   "exclui",
-   "fiscal",
-   "fora",
-   "gastos",
-   "govern",
-   "libera",
-   "lula",
-   "mas",
-   "meta",
-   "orcame",
-   "piora",
-   "projec"
-  ],
-  "video_id": "0lEO9HrZ89Q",
-  "fotos": [
-   "File:Depoimento dos deputados após reunião com Ministério do Planejamento.webm",
-   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (15148339153).jpg",
-   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
-   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (36461277332).jpg"
-  ]
- },
- {
   "data": "2026-11-25T11:40:47.721630+00:00",
   "manchete": "Pai de Hugo Motta vai comandar Educação na PB",
   "titulo": "Pai do presidente da Câmara assumirá Secretaria de Educação na Paraíba",
@@ -12794,5 +12753,30 @@
   ],
   "video_id": "wC8dwFmJZ2E",
   "fotos": []
+ },
+ {
+  "data": "2026-12-06T23:12:48.865895+00:00",
+  "manchete": "Erika Hilton critica Lei da Dosimetria no STF",
+  "titulo": "Erika Hilton critica julgamento da Lei da Dosimetria no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/erika-hilton-stf-dosimetria.ghtm"
+  ],
+  "tokens": [
+   "bolson",
+   "dosime",
+   "erika",
+   "golpis",
+   "lei",
+   "maracu",
+   "soltar"
+  ],
+  "video_id": "AJhEi2S7N4w",
+  "fotos": [
+   "File:Conversatorio con Erika Hilton 07.jpg",
+   "File:Conversatorio con Erika Hilton 01.jpg",
+   "File:Supremo Tribunal Federal (1).jpg",
+   "File:Supreme Federal Court - Side.jpg"
+  ]
  }
 ]
