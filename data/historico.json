@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-25T11:40:47.721630+00:00",
-  "manchete": "Pai de Hugo Motta vai comandar Educação na PB",
-  "titulo": "Pai do presidente da Câmara assumirá Secretaria de Educação na Paraíba",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/pai-de-motta-e-anunciado-para-secretaria-bilionaria-na-pb/"
-  ],
-  "tokens": [
-   "anunci",
-   "bilion",
-   "motta",
-   "pai",
-   "secret"
-  ],
-  "video_id": "qy24tcQrc4s",
-  "fotos": [
-   "File:Aqui é Paraíba. É mais infraestrutura. Aqui é Brasil..webm",
-   "File:Palácio do Governo da Paraíba - panoramio.jpg",
-   "File:Washington Fora d’Horas João Lourenço em Brazzaville para falar do golpe no Gabão (1080p).webm",
-   "File:Palácio da Redenção - Sede do Governo da Paraíba - panoramio.jpg",
-   "File:João Pessoa (Paraíba).jpg",
-   "File:João Pessoa Airport Logo.jpg"
-  ]
- },
- {
   "data": "2026-11-25T12:12:57.479037+00:00",
   "manchete": "Alcolumbre busca apoio de senadoras",
   "titulo": "Davi Alcolumbre se reúne com senadoras em articulação para o Senado",
@@ -12777,6 +12752,36 @@
    "File:Conversatorio con Erika Hilton 01.jpg",
    "File:Supremo Tribunal Federal (1).jpg",
    "File:Supreme Federal Court - Side.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T23:39:32.050031+00:00",
+  "manchete": "Entidades cobram veto de Lula em projeto de animais",
+  "titulo": "Entidades pedem veto de Lula a trecho sobre agro em projeto de animais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-cobram-de-lula-veto-a-brecha-que-beneficia-o-agro-em-projeto-contra-trafico-e-maus-tratos-de-animais.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-cobram-de-lula-veto-a-brecha-que-beneficia-o-agro-em-projeto-contra-trafico-e-maus-tratos-de-animais.shtml"
+  ],
+  "tokens": [
+   "agro",
+   "animai",
+   "benefi",
+   "brecha",
+   "cobram",
+   "entida",
+   "lula",
+   "maus",
+   "projet",
+   "trafic",
+   "tratos",
+   "veto"
+  ],
+  "video_id": "P_HXz74askA",
+  "fotos": [
+   "File:Alerj Notícias - Com. Segurança Câmara Federal.webm",
+   "File:Pedro Lupion (45178901555).jpg",
+   "File:Reunião com o - Deputado Pedro Lupion DEM PR (51188107666).jpg"
   ]
  }
 ]
