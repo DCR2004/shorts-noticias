@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-11-24T17:40:28.693955+00:00",
-  "manchete": "Fim da escala 6x1 gera debate sobre novos custos",
-  "titulo": "Fim da escala 6x1: ministro critica empresários e estudo aponta aumento de custos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/marinho-critica-chororo-de-empresas-sobre-fim-da-escala-6-x-1/",
-   "https://revistaoeste.com/economia/fim-da-escala-6x1-pode-encarecer-servicos-em-ate-93-aponta-estudo/",
-   "https://www.gazetadopovo.com.br/economia/ministro-critica-chororo-empresarios-adocao-escala-5x2/"
-  ],
-  "tokens": [
-   "1",
-   "2",
-   "3",
-   "5",
-   "6",
-   "9",
-   "adocao",
-   "aponta",
-   "ate",
-   "choror",
-   "critic",
-   "empres",
-   "encare",
-   "escala",
-   "estudo",
-   "fim",
-   "marinh",
-   "minist",
-   "pode",
-   "servic"
-  ],
-  "video_id": "YtBSeAVVSrI",
-  "fotos": [
-   "File:Comissão da Verdade tem acesso a documentos inéditos do Ministério do Trabalho.webm",
-   "File:Luiz Marinho em ato contra a condenação do ex-presidente Lula.jpg",
-   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
-   "File:Recebe em audiência o prefeito de São Bernardo do Campo (SP), Luiz Marinho. (16502499301).jpg"
-  ]
- },
- {
   "data": "2026-11-24T18:41:06.143236+00:00",
   "manchete": "Congresso sinaliza apoio a novas medidas fiscais",
   "titulo": "Congresso sinaliza disposição para novas medidas fiscais do governo",
@@ -12829,6 +12789,45 @@
    "File:Valdemar131895.jpg",
    "File:Dep. Valdemar Costa Neto.jpg",
    "File:Logo alternativo Partido Liberal de Chile (2022 - ) 05.png"
+  ]
+ },
+ {
+  "data": "2026-12-06T12:42:36.144939+00:00",
+  "manchete": "Bolsonaro recebe alta de hospital em Brasília",
+  "titulo": "Jair Bolsonaro recebe alta hospitalar após internação em Brasília",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+   "https://www.gazetadopovo.com.br/republica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao/",
+   "https://www.cartacapital.com.br/carta-capital/bolsonaro-recebe-alta-apos-15-dias-internado/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+   "https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/"
+  ],
+  "tokens": [
+   "15",
+   "16",
+   "alta",
+   "apos",
+   "bolson",
+   "brasil",
+   "deixa",
+   "domici",
+   "hospit",
+   "intern",
+   "jair",
+   "prisao",
+   "recebe",
+   "volta"
+  ],
+  "video_id": "7ncNsFl877k",
+  "fotos": [
+   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm",
+   "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg",
+   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
+   "File:Jair Bolsonaro (cropped).jpg",
+   "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
+   "File:Supremo Tribunal Federal2.jpg"
   ]
  }
 ]
