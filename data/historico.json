@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-24T22:09:26.470276+00:00",
-  "manchete": "Alcolumbre defende Van Hattem no STF",
-  "titulo": "Alcolumbre autoriza Advocacia do Senado a atuar em defesa de Marcel van Hattem",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/congresso-vai-atuar-em-defesa-de-van-hattem-em-acao-no-stf-diz-alcolumbre/",
-   "https://www.poder360.com.br/poder-congresso/oposicao-cobra-reacao-de-alcolumbre-e-motta-em-acao-contra-van-hattem/",
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/oposicao-cobra-atuacao-de-motta-e-alcolumbre-em-defesa-de-marcel-van-hattem-stf/"
-  ],
-  "tokens": [
-   "acao",
-   "alcolu",
-   "atuaca",
-   "atuar",
-   "cobra",
-   "congre",
-   "defesa",
-   "hattem",
-   "marcel",
-   "motta",
-   "oposic",
-   "reacao",
-   "stf",
-   "van"
-  ],
-  "video_id": "qthecex-M6E",
-  "fotos": [
-   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 156.jpg"
-  ]
- },
- {
   "data": "2026-11-24T22:40:53.936559+00:00",
   "manchete": "Petrobras descarta compra de distribuidora",
   "titulo": "Petrobras descarta compra de distribuidora de combustiveis",
@@ -12823,6 +12791,30 @@
    "File:Geraldo Alckmin 2011-1.jpg",
    "File:André Janones, August 2022.jpg",
    "File:Governo - Posse presidencial.webm"
+  ]
+ },
+ {
+  "data": "2026-12-06T16:09:40.454895+00:00",
+  "manchete": "Novo ministério precisará de dinheiro extra",
+  "titulo": "Lula diz que novo Ministerio da Seguranca precisara de recursos extras",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-diz-que-novo-ministerio-da-seguranca-precisara-de-dinheiro-extra/"
+  ],
+  "tokens": [
+   "dinhei",
+   "extra",
+   "lula",
+   "minist",
+   "novo",
+   "precis",
+   "segura"
+  ],
+  "video_id": "PXc_vVr6-4Q",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
+   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
+   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg"
   ]
  }
 ]
