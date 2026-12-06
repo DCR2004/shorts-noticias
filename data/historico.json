@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-25T02:09:39.219163+00:00",
-  "manchete": "Alcolumbre quer anular voto aberto no Senado",
-  "titulo": "Alcolumbre planeja anular voto de senador que quebrar sigilo na eleição",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/alcolumbre-ameaca-anular-voto-do-senador-que-quebrar-sigilo-de-cedula-na-eleicao-do-senado.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/alcolumbre-ameaca-anular-voto-do-senador-que-quebrar-sigilo-de-cedula-na-eleicao-do-senado.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/alcolumbre-ameaca-anular-voto-do-senador-que-quebrar-sigilo-de-cedula-na-eleicao-do-senado.shtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "ameaca",
-   "anular",
-   "cedula",
-   "eleica",
-   "quebra",
-   "senado",
-   "sigilo",
-   "voto"
-  ],
-  "video_id": "QH4W1oJKTew",
-  "fotos": [
-   "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm",
-   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
-   "File:Ministra Tereza Cristina apresenta agronegócio brasileiro ao Oriente Médio.webm",
-   "File:Senadores da 57ª Legislatura (52689302344).jpg",
-   "File:Tereza Cristina (politician) in 2025 Plenário do Senado.jpg",
-   "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg"
-  ]
- },
- {
   "data": "2026-11-25T02:39:44.176168+00:00",
   "manchete": "Senado atuará no STF no caso Marcel van Hattem",
   "titulo": "Senado vai atuar no STF no caso do deputado Marcel van Hattem",
@@ -12802,6 +12771,38 @@
    "File:Luiz Inacio Lula da Silva and Juan Manuel Santos.jpg",
    "File:Esplanada dos Ministerios a noite.jpg",
    "File:Esplanada dos Ministérios - 50494787276.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T20:09:36.087560+00:00",
+  "manchete": "PSOL continua na base de Lula",
+  "titulo": "PSOL decide continuar na base de apoio ao governo Lula no Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/psol-decide-se-manter-na-base-aliada-de-lula/",
+   "https://www.cartacapital.com.br/politica/apos-embate-sobre-ajuste-fiscal-psol-decide-seguir-na-base-do-lula-4-e-diz-que-atuara-com-autonomia/"
+  ],
+  "tokens": [
+   "4",
+   "ajuste",
+   "aliada",
+   "apos",
+   "atuara",
+   "autono",
+   "base",
+   "decide",
+   "embate",
+   "fiscal",
+   "lula",
+   "manter",
+   "psol",
+   "seguir"
+  ],
+  "video_id": "os2wDYCNL8I",
+  "fotos": [
+   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
+   "File:Brazilian National Congress.jpg",
+   "File:Congresso Nacional.jpg"
   ]
  }
 ]
