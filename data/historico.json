@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-11-24T19:42:06.502774+00:00",
-  "manchete": "Brasil retira embaixador da Argentina",
-  "titulo": "Brasil decide retirar embaixador da Argentina após novos ataques de Javier Milei",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mundo/2026/11/governo-lula-decide-nao-enviar-embaixador-de-volta-a-argentina-apos-novo-ataque-de-milei.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/governo-lula-decide-nao-enviar-embaixador-de-volta-a-argentina-apos-novo-ataque-de-milei.shtml",
-   "https://www.cnnbrasil.com.br/internacional/lula-nao-convidara-milei-e-chanceler-da-argentina-para-cerimonia-de-posse/",
-   "https://g1.globo.com/mundo/noticia/2026/11/24/milei-desconvidado-posse-lula-diz-jornal.ghtml"
-  ],
-  "tokens": [
-   "apos",
-   "argent",
-   "ataque",
-   "cerimo",
-   "chance",
-   "convid",
-   "decide",
-   "descon",
-   "embaix",
-   "enviar",
-   "govern",
-   "jornal",
-   "lula",
-   "milei",
-   "nao",
-   "novo",
-   "posse",
-   "volta"
-  ],
-  "video_id": "Su1Y-HHawN0",
-  "fotos": [
-   "File:Incontro Meloni - Milei.webm",
-   "File:Javier Milei VIVA 24 (3).jpg",
-   "File:Discurso de posse do embaixador Ernesto Araújo, ministro de estado das Relações Exteriores.webm",
-   "File:Visitas oficiales de Milei a mayo de 2024.png",
-   "File:Palácio do Itamaraty 6.jpg",
-   "File:Palácio do Itamaraty - iluminado - LGBTQIA+.jpg"
-  ]
- },
- {
   "data": "2026-11-24T20:11:49.496894+00:00",
   "manchete": "Moraes autoriza visita a Bolsonaro",
   "titulo": "Moraes autoriza advogado a visitar Bolsonaro internado em hospital",
@@ -12837,6 +12796,33 @@
   "fotos": [
    "File:Presidência do Senado - Gilmar Mendes, presidente do TSE, e senador Romero Jucá, 2016 (27386543423).jpg",
    "File:Gilmar Mendes e Celso de Mello.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T13:39:41.933345+00:00",
+  "manchete": "Dino quer julgar escala no STF",
+  "titulo": "Flávio Dino quer julgamento conjunto sobre escala de trabalho no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/dino-sinaliza-julgamento-conjunto-sobre-escala-5x2-antes-de-transicao/"
+  ],
+  "tokens": [
+   "2",
+   "5",
+   "antes",
+   "conjun",
+   "dino",
+   "escala",
+   "julgam",
+   "sinali",
+   "transi"
+  ],
+  "video_id": "ZLZA42mPfUo",
+  "fotos": [
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792053).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626564889).jpg",
+   "File:Emblema da Sociedade Auxiliadora da Industria Nacional 1831.png",
+   "File:Entrevistas Diversas (27542671944).jpg"
   ]
  }
 ]
