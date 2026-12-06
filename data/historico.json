@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-24T02:09:47.753946+00:00",
-  "manchete": "Área econômica aconselha Lula sobre o Banco Central",
-  "titulo": "Lula é aconselhado a indicar nomes moderados para o Banco Central",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/lula-e-aconselhado-pela-area-economica-a-indicar-nomes-para-bc-que-nao-afrontem-o-mercado.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-e-aconselhado-pela-area-economica-a-indicar-nomes-para-bc-que-nao-afrontem-o-mercado.shtml"
-  ],
-  "tokens": [
-   "aconse",
-   "afront",
-   "area",
-   "econom",
-   "indica",
-   "lula",
-   "mercad",
-   "nao",
-   "nomes"
-  ],
-  "video_id": "VsuNLI80oeY",
-  "fotos": [
-   "File:Brasil em Dia - 22 de novembro de 2019.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg",
-   "File:BOLETIM REPÓRTER NBR 12h - 8 de novembro de 2017.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
-   "File:Banco Central do Brasil de Fortaleza 01.jpg",
-   "File:Banco Central do Brasil de Fortaleza 02.jpg"
-  ]
- },
- {
   "data": "2026-11-24T02:44:29.830939+00:00",
   "manchete": "STF mantém recolhimento de livro sobre Cunha",
   "titulo": "STF mantém ordem para recolher livro que usa pseudônimo de Eduardo Cunha",
@@ -12935,6 +12905,32 @@
    "File:2014FHCvisitaDSC 0187.jpg",
    "File:Secretária-Adjunta de Estado Kimberly Breier (46326720755).jpg",
    "File:2025-11-06, Senado Federal do Brasil - 010.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-06T00:09:18.164123+00:00",
+  "manchete": "PEC proíbe agressores em cargos públicos",
+  "titulo": "PEC quer proibir agressores de mulheres em cargos públicos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos/"
+  ],
+  "tokens": [
+   "agress",
+   "assumi",
+   "cargos",
+   "mulher",
+   "pec",
+   "proibi",
+   "public",
+   "quer"
+  ],
+  "video_id": "PzkwYC3I_LA",
+  "fotos": [
+   "File:SENADORA DANIELLA RIBEIRO PP PB (4) (49034598126).jpg",
+   "File:SENADORA DANIELLA RIBEIRO PP PB (33) (49034821397).jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 012.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 148.jpg"
   ]
  }
 ]
