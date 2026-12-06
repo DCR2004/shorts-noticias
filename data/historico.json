@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-25T09:41:23.735463+00:00",
-  "manchete": "PL apoia João Jorge na Câmara de SP",
-  "titulo": "PL recua e apoia João Jorge para presidir a Câmara de SP",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/pl-recua-de-candidatura-propria-e-deve-apoiar-emedebista-para-presidir-camara-paulistana.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pl-recua-de-candidatura-propria-e-deve-apoiar-emedebista-para-presidir-camara-paulistana.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/pl-recua-de-candidatura-propria-e-deve-apoiar-emedebista-para-presidir-camara-paulistana.shtml"
-  ],
-  "tokens": [
-   "apoiar",
-   "camara",
-   "candid",
-   "deve",
-   "emedeb",
-   "paulis",
-   "presid",
-   "propri",
-   "recua"
-  ],
-  "video_id": "Vjp3cA6FN9o",
-  "fotos": [
-   "File:Visit of Ricardo Lagos, President of Chile, to Romano Prodi and Christopher Patten (I-037271).webm",
-   "File:O Vice-governador Rodrigo Garcia e o prefeito de São Paulo Ricardo Nunes participam, neste sábado, 5, do Dia D para a aplicação da segunda dose da vacina contra Covid-19 que está atrasada - 51227655665.jpg",
-   "File:Explicação Pessoal do GCM Uelton - (21-06-2022) - Câmara Municipal de Arujá.webm",
-   "File:Ricardo Nunes na Alesp.jpg",
-   "File:Vereador Giannazi em Plenário da Câmara Municipal de São Paulo.jpg",
-   "File:Câmara Municipal de São Sebastião 01.jpg"
-  ]
- },
- {
   "data": "2026-11-25T10:10:05.377118+00:00",
   "manchete": "Brasil decide não mandar embaixador para Argentina",
   "titulo": "Brasil decide que embaixador não voltará para a Argentina após crise",
@@ -12813,6 +12782,37 @@
    "File:Abraham Weintraub solicita investigação da Polícia Federal sobre supostos ataques em páginas do MEC.webm",
    "File:Congresso Nacional Brasil.jpg",
    "File:Congresso celebra os 200 anos da Independência do Brasil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-06T21:39:41.100238+00:00",
+  "manchete": "STF forma maioria para validar Lei da Dosimetria",
+  "titulo": "STF forma maioria para validar Lei da Dosimetria no Supremo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml"
+  ],
+  "tokens": [
+   "ala",
+   "alcolu",
+   "bolson",
+   "cerco",
+   "dosime",
+   "enquan",
+   "ganho",
+   "manter",
+   "moraes"
+  ],
+  "video_id": "PffhZbDHQeU",
+  "fotos": [
+   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
+   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
+   "File:STF é depredado por manifestantes.webm",
+   "File:Supreme Federal Court of Brazil.jpg",
+   "File:Supremo Tribunal Federal (1091707775).jpg",
+   "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg"
   ]
  }
 ]
