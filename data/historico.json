@@ -1,55 +1,5 @@
 [
  {
-  "data": "2026-11-26T14:11:38.489063+00:00",
-  "manchete": "EUA propõem tarifa de 10% sobre aviões do Brasil",
-  "titulo": "EUA propõem taxa sobre aviões e Alckmin reage",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/alckmin-afirma-que-tarifas-dos-eua-contra-setor-aereo-sao-totalmente-descabidas/",
-   "https://www.poder360.com.br/poder-governo/tarifa-dos-eua-sobre-aeronaves-sao-descabidas-diz-alckmin/",
-   "https://www.cnnbrasil.com.br/politica/alckmin-diz-que-tarifa-ao-setor-aeronautico-e-totalmente-descabida/",
-   "https://g1.globo.com/economia/noticia/2026/11/26/alckimin-eua-tarias.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/tarifa-sobre-avioes-e-descabida-e-nao-existe-em-lugar-nenhum-do-mundo-diz-alckmin.shtml",
-   "https://www.cartacapital.com.br/politica/amcham-participara-de-consulta-dos-eua-sobre-tarifas-ao-brasil/"
-  ],
-  "tokens": [
-   "10",
-   "aereo",
-   "aerona",
-   "alckmi",
-   "amcham",
-   "avioes",
-   "brasil",
-   "chama",
-   "comple",
-   "consul",
-   "critic",
-   "descab",
-   "eua",
-   "existe",
-   "irrazo",
-   "lugar",
-   "medida",
-   "mundo",
-   "nao",
-   "nenhum",
-   "partic",
-   "sao",
-   "setor",
-   "tarifa",
-   "totalm"
-  ],
-  "video_id": "Nv-Fj4uAZWc",
-  "fotos": [
-   "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
-   "File:Geraldo Alckmin (8532349687).jpg",
-   "File:Donald Trump signs executive orders on January 30, 2025.webm",
-   "File:Geraldo Alckmin in 2006.jpg",
-   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
-   "File:Donald Trump swearing in ceremony.jpg"
-  ]
- },
- {
   "data": "2026-11-26T14:41:43.037905+00:00",
   "manchete": "Governo abre processo contra o Google",
   "titulo": "Governo abre processo contra o Google por transparência de anúncios",
@@ -12720,6 +12670,45 @@
    "File:ADPF 153 - Presidente do STF Cezar Peluso e ministro Gilmar Mendes.jpg",
    "File:Posse do Doutor Cristiano Zanin Martins no STF (53092177075).jpg",
    "File:17.06.2026 - Cristiano Zanin (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T23:09:53.703529+00:00",
+  "manchete": "Cleitinho propõe secretaria em MG",
+  "titulo": "Cleitinho Azevedo quer criar secretaria anticorrupção em Minas Gerais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/07/cleitinho-propoe-criar-secretaria-anticorrupcao-em-mg-e-sugere-irmao-para-chefiar-pasta.ghtml",
+   "https://revistaoeste.com/politica/cleitinho-quer-criar-secretaria-anticorrupcao-com-irmao-no-comando/",
+   "https://www.cnnbrasil.com.br/politica/cleitinho-planeja-secretaria-anticorrupcao-em-mg-e-convida-irmao/",
+   "https://www.cartacapital.com.br/politica/cleitinho-convida-irmao-gemeo-para-comandar-secretaria-anticorrupcao-em-minas/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cleitinho-convida-irmao-gemeo-para-chefiar-secretaria-anticorrupcao-em-minas-gerais.shtml"
+  ],
+  "tokens": [
+   "antico",
+   "chefia",
+   "cleiti",
+   "comand",
+   "convid",
+   "criar",
+   "gemeo",
+   "gerais",
+   "irmao",
+   "minas",
+   "pasta",
+   "planej",
+   "propoe",
+   "quer",
+   "secret",
+   "sugere"
+  ],
+  "video_id": "EG2ljqB96K8",
+  "fotos": [
+   "File:Ministério da Saúde monitora caso suspeito de ebola em Belo Horizonte.webm",
+   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675441664).jpg",
+   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273266).jpg",
+   "File:Brazil Minas Gerais Legislative Assembly 2027.png",
+   "File:Brazil Minas Gerais Legislative 2023.png"
   ]
  }
 ]
