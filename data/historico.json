@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-26T12:11:14.115537+00:00",
-  "manchete": "Moraes arquiva inquérito sobre Bolsonaro",
-  "titulo": "STF arquiva inquérito sobre postagens ligando Bolsonaro a canibalismo",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/26/moraes-arquiva-apuracao-sobre-posts-que-ligavam-bolsonaro-a-canibalismo.ghtm",
-   "https://www.gazetadopovo.com.br/republica/moraes-arquiva-investigacao-sobre-posts-que-associavam-bolsonaro-ao-canibalismo/"
-  ],
-  "tokens": [
-   "arquiv",
-   "associ",
-   "bolson",
-   "caniba",
-   "invest",
-   "ligava",
-   "moraes",
-   "posts"
-  ],
-  "video_id": "wYlfxYueCXc",
-  "fotos": [
-   "File:Eunício defende 'celeridade' na tramitação da indicação de Moraes ao STF.webm",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
-   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
-   "File:Presidente Jair Messias Bolsonaro.jpg"
-  ]
- },
- {
   "data": "2026-11-26T12:40:27.389333+00:00",
   "manchete": "Alckmin cotado para a Segurança Pública",
   "titulo": "Geraldo Alckmin é o favorito para o Ministério da Segurança Pública",
@@ -12690,6 +12663,39 @@
   "video_id": "nn_Kx5UWhwQ",
   "fotos": [
    "File:Dilma Rousseff e Geraldo Alckmin se encontram para falar sobre a crise de água em São Paulo.webm"
+  ]
+ },
+ {
+  "data": "2026-12-07T21:09:48.077280+00:00",
+  "manchete": "Diretor da Anvisa afastado",
+  "titulo": "Diretor da Anvisa é afastado após investigação da Polícia Federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/sociedade/diretor-da-anvisa-e-afastado-apos-denuncias-de-favorecimento-a-empresas/",
+   "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas",
+   "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml"
+  ],
+  "tokens": [
+   "afasta",
+   "anvisa",
+   "apos",
+   "comand",
+   "daniel",
+   "denunc",
+   "direto",
+   "empres",
+   "favore",
+   "fiscal",
+   "pereir"
+  ],
+  "video_id": "7u-71J12nyU",
+  "fotos": [
+   "File:Anvisa aprova vacina Coronavac para faixa etária de 6 a 17 anos.webm",
+   "File:Mapa Anvisa Vacinas Covid Nov 2020.png",
+   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
+   "File:Diretora da ANVISA Meiruze Freitas (52795736521).jpg",
+   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
+   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
   ]
  }
 ]
