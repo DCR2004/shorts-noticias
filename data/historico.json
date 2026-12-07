@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-26T09:39:42.541860+00:00",
-  "manchete": "PL pode romper com Hugo Motta e temer isolamento",
-  "titulo": "PL avalia romper com Hugo Motta e teme isolamento na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/sem-apoio-a-hugo-ala-pragmatica-do-pl-teme-risco-de-isolamento-na-camara/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ala-de-valdemar-admite-que-pl-deve-romper-com-hugo-motta-e-teme-anos-de-seca-na-camara.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ala-de-valdemar-admite-que-pl-deve-romper-com-hugo-motta-e-teme-anos-de-seca-na-camara.shtml"
-  ],
-  "tokens": [
-   "admite",
-   "ala",
-   "apoio",
-   "camara",
-   "deve",
-   "hugo",
-   "isolam",
-   "motta",
-   "pragma",
-   "risco",
-   "romper",
-   "seca",
-   "teme",
-   "valdem"
-  ],
-  "video_id": "UojyHBeOTSA",
-  "fotos": [
-   "File:PSD-Congresso- Reações dos partidos.webm",
-   "File:Fundadores del Partido Liberal Paraguayo.jpg",
-   "File:O Cristão e a Política Nikolas Ferreira.webm",
-   "File:Logo del Partido Liberal Colombiano.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg"
-  ]
- },
- {
   "data": "2026-11-26T10:17:45.875323+00:00",
   "manchete": "José Guimarães reassume ministério",
   "titulo": "Jose Guimaraes reassume ministerio apos votar ajuste fiscal",
@@ -12704,6 +12668,28 @@
    "File:Brasilia 58 Anos.webm",
    "File:Obras de construção de Brasília - Plano Piloto (1).jpg",
    "File:Souvenir de Brasília- Barco.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T18:39:33.952895+00:00",
+  "manchete": "Tarcísio critica polarização política",
+  "titulo": "Tarcisio critica polarizacao politica e questiona futuro em 2030",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/07/tarcisio-critica-polarizacao-ao-falar-de-2030-para-onde-esta-nos-levando.htm"
+  ],
+  "tokens": [
+   "2030",
+   "critic",
+   "falar",
+   "levand",
+   "polari",
+   "tarcis"
+  ],
+  "video_id": "bTrla5m5Zpg",
+  "fotos": [
+   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (46600211135).jpg",
+   "File:Palácio dos Bandeirantes 2018 052.jpg"
   ]
  }
 ]
