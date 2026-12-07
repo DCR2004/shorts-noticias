@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-26T00:09:54.035576+00:00",
-  "manchete": "TSE mapeia crime organizado nas eleições",
-  "titulo": "TSE cria grupo de trabalho para mapear crime organizado nas eleições",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/tse-vai-mapear-atuacao-do-crime-organizado-nas-eleicoes/",
-   "https://g1.globo.com/politica/noticia/2026/11/25/tse-vai-mapear-atuacao-do-crime-organizado-nas-eleicoes-para-ampliar-combate.ghtml"
-  ],
-  "tokens": [
-   "amplia",
-   "atuaca",
-   "combat",
-   "crime",
-   "eleico",
-   "mapear",
-   "organi",
-   "tse"
-  ],
-  "video_id": "_SwcFB89hiE",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 28-08-2025 17.jpg",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 07.jpg",
-   "File:2020 Solenidade de Posse do Senhor Kassio Nunes Marques, no cargo de Ministro do Supremo Tribunal Federal.jpg",
-   "File:Kássio Nunes se encontra com o vice-presidente Michel Temer.jpg"
-  ]
- },
- {
   "data": "2026-11-26T00:42:45.277774+00:00",
   "manchete": "Moraes rejeita crédito de R$ 324 mi para MPU",
   "titulo": "Moraes rejeita pedido de crédito para penduricalhos do MPU",
@@ -12709,6 +12682,40 @@
    "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
    "File:Renan diz a Lula que ajuste fiscal precisa ser ampliado.webm"
+  ]
+ },
+ {
+  "data": "2026-12-07T12:39:25.649292+00:00",
+  "manchete": "Governo detalha plano de ajuste fiscal",
+  "titulo": "Governo anuncia novo plano de ajuste fiscal nesta segunda-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/governo-reune-durigan-e-trabuco-para-detalhar-plano-fiscal-nesta-segunda",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-confirma-apresentacao-de-plano-fiscal-na-tarde-desta-segunda-7/"
+  ],
+  "tokens": [
+   "7",
+   "aprese",
+   "confir",
+   "desta",
+   "detalh",
+   "duriga",
+   "fiscal",
+   "govern",
+   "plano",
+   "reune",
+   "segund",
+   "tarde",
+   "trabuc"
+  ],
+  "video_id": "lZ5xZKZ7KBQ",
+  "fotos": [
+   "File:Nelson Barbosa recebe cargo de ministro do Planejamento, Orçamento e Gestão.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8742.jpg",
+   "File:Mulheres Indígenas vão à Brasília lutar por seus territórios.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6106.jpg",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181167929).jpg",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53180974816).jpg"
   ]
  }
 ]
