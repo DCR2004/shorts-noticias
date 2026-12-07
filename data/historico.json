@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-26T13:09:17.999325+00:00",
-  "manchete": "Lula avalia medidas fiscais e ministérios",
-  "titulo": "Lula negocia medidas fiscais com aliados antes de definir ministérios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/26/lula-precisa-negociar-com-aliados-novas-medidas-fiscais-antes-de-fazer-convites-para-ministerios.ghtml"
-  ],
-  "tokens": [
-   "aliado",
-   "antes",
-   "convit",
-   "fazer",
-   "fiscai",
-   "lula",
-   "medida",
-   "minist",
-   "negoci",
-   "novas",
-   "precis"
-  ],
-  "video_id": "uxBQSlu9-CI",
-  "fotos": [
-   "File:-AoVivo- Medidas de Fomento à Produção e ao Uso Sustentável do Biometano.webm",
-   "File:Palacio da Alvorada Restoration.JPG",
-   "File:Palácio da Alvorada (5).jpg"
-  ]
- },
- {
   "data": "2026-11-26T13:41:53.011802+00:00",
   "manchete": "Dino cobra Fachin sobre votos pró-aborto no STF",
   "titulo": "Flávio Dino cobra Fachin sobre votos pró-aborto no Supremo",
@@ -12705,6 +12677,44 @@
    "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg",
    "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
    "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T22:12:09.097636+00:00",
+  "manchete": "Bolsonaro pede Vitor Hugo na defesa no STF",
+  "titulo": "Bolsonaro pede inclusão de Major Vitor Hugo na defesa no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/bolsonaro-pede-que-deputado-do-pl-integre-sua-defesa-no-stf.ghtm",
+   "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-inclusao-do-deputado-eleito-major-vitor-hugo-na-sua-equipe-de-defesa-no-stf/",
+   "https://www.cartacapital.com.br/carta-capital/alem-da-dosimetria-a-proxima-cartada-da-defesa-de-bolsonaro-no-stf/"
+  ],
+  "tokens": [
+   "alem",
+   "bolson",
+   "cartad",
+   "defesa",
+   "deputa",
+   "dosime",
+   "eleito",
+   "equipe",
+   "hugo",
+   "inclus",
+   "integr",
+   "major",
+   "pede",
+   "proxim",
+   "stf",
+   "vitor"
+  ],
+  "video_id": "iO3_Iol5k3s",
+  "fotos": [
+   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
+   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
+   "File:Diário Oficial publica indicação de Alexandre de Moraes para ministro do STF.webm",
+   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg",
+   "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
+   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg"
   ]
  }
 ]
