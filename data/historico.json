@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-11-25T22:12:54.936288+00:00",
-  "manchete": "Governo Lula critica novas tarifas dos EUA",
-  "titulo": "Governo Lula critica novas tarifas dos Estados Unidos sobre aeronaves e acucar",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/governo-lula-diz-que-nao-cedera-a-ameacas-apos-tarifas-dos-eua-para-aeronaves-e-acucar.shtml",
-   "https://www.poder360.com.br/poder-governo/governo-lula-critica-eua-e-diz-que-nao-cedera-a-ameaca-tarifaria/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-lula-diz-que-nao-cedera-a-ameacas-apos-tarifas-dos-eua-para-aeronaves-e-acucar.shtml",
-   "https://www.metropoles.com/brasil/brasil-nao-cedera-leia-nota-do-governo-sobre-ameaca-de-tarifas-dos-eua",
-   "https://www.infomoney.com.br/mundo/governo-lula-reage-a-nova-tarifa-dos-eua-e-diz-que-brasil-nao-cedera-a-ameacas/",
-   "https://g1.globo.com/economia/noticia/2026/11/25/governo-lula-diz-estar-indignado-com-nova-proposta-de-tarifa-dos-eua-contra-o-brasil-e-que-nao-cedera-a-esse-tipo-de-ameaca.ghtml"
-  ],
-  "tokens": [
-   "acucar",
-   "aerona",
-   "ameaca",
-   "apos",
-   "brasil",
-   "cedera",
-   "critic",
-   "estar",
-   "eua",
-   "govern",
-   "indign",
-   "leia",
-   "lula",
-   "nao",
-   "nota",
-   "nova",
-   "propos",
-   "reage",
-   "tarifa",
-   "tipo"
-  ],
-  "video_id": "Iyh5ni1rSh0",
-  "fotos": [
-   "File:Flughafen BER 20260623 Abflug Embraer 190 Helvetic Airways.webm",
-   "File:Embraer E195-E2 Frontal shoot.jpg",
-   "File:Embraer E195-E2 cockpit.jpg",
-   "File:Lula responde a declarações do presidente dos EUA sobre taxação de produtos brasileiros.webm"
-  ]
- },
- {
   "data": "2026-11-25T22:39:26.278967+00:00",
   "manchete": "Trabuco cotado para a Fazenda",
   "titulo": "Luiz Carlos Trabuco ganha força para assumir o Ministério da Fazenda",
@@ -12745,6 +12702,30 @@
    "File:Marta Suplicy x Gilberto Kassab.jpg",
    "File:Baleia Rossi (PMDB-SP).jpg",
    "File:Ministro da Cultura recebe deputado Baleia Rossi (PMDB-SP) (23274635316).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T10:42:59.384508+00:00",
+  "manchete": "Governo envia PEC do ajuste fiscal ao Congresso",
+  "titulo": "Governo envia PEC do ajuste fiscal ao Congresso nesta segunda-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/"
+  ],
+  "tokens": [
+   "7",
+   "ajuste",
+   "congre",
+   "deve",
+   "enviar",
+   "fiscal",
+   "govern",
+   "pec",
+   "segund"
+  ],
+  "video_id": "OzSRh8SvyJU",
+  "fotos": [
+   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm"
   ]
  }
 ]
