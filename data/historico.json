@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-26T11:10:03.554681+00:00",
-  "manchete": "Flávio Bolsonaro indica R$ 79 milhões em emendas",
-  "titulo": "Flávio Bolsonaro indica R$ 79 milhões em emendas do exterior",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/fora-do-brasil-flavio-bolsonaro-indica-r-79-milhoes-em-emendas-para-2027",
-   "https://www.cnnbrasil.com.br/politica/dos-eua-flavio-bolsonaro-indica-r-79-milhoes-em-emendas-para-2027/"
-  ],
-  "tokens": [
-   "2027",
-   "79",
-   "bolson",
-   "brasil",
-   "emenda",
-   "eua",
-   "flavio",
-   "fora",
-   "indica",
-   "milhoe"
-  ],
-  "video_id": "QqGkZU0RkbU",
-  "fotos": [
-   "File:PDVSA negocia la venta de petróleo con los Estados Unidos (2026).webm",
-   "File:Ato pró-Flávio Bolsonaro em Campinas - 24.10.2026.6.jpg",
-   "File:Lago Pippin, Copper Center, Alaska, Estados Unidos, 2017-08-22, DD 115-118 PAN.jpg",
-   "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 05-07 PAN.jpg"
-  ]
- },
- {
   "data": "2026-11-26T11:42:31.529122+00:00",
   "manchete": "Provas fora de relatórios podem ser usadas",
   "titulo": "PGR pode usar provas fora de relatorios da PF contra ministros do STF",
@@ -12693,6 +12664,39 @@
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6101.jpg",
    "File:Fotos produzidas pelo Senado (37029925881).jpg",
    "File:Fotos produzidas pelo Senado (37029920781).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T20:11:43.617895+00:00",
+  "manchete": "Gilmar Mendes afasta obrigação de indicar mulher",
+  "titulo": "Gilmar Mendes descarta obrigatoriedade de Lula indicar mulher para o STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/07/gilmar-mendes-descarta-que-lula-seja-obrigado-a-indicar-mulher-para-vaga-no-stf-em-2027.htm",
+   "https://www.cartacapital.com.br/cartaexpressa/e-complexo-diz-gilmar-mendes-em-meio-a-cobrancas-para-lula-indicar-uma-mulher-ao-stf/"
+  ],
+  "tokens": [
+   "2027",
+   "cobran",
+   "comple",
+   "descar",
+   "gilmar",
+   "indica",
+   "lula",
+   "meio",
+   "mendes",
+   "mulher",
+   "obriga",
+   "seja",
+   "stf",
+   "vaga"
+  ],
+  "video_id": "y16QlmFPxw8",
+  "fotos": [
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, Gilmar Mendes 2.jpg",
+   "File:Roberto Irineu Marinho Gilmar Mendes.jpg",
+   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
+   "File:Supremo Tribunal Federal (5944394217).jpg"
   ]
  }
 ]
