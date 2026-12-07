@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-25T21:09:17.395149+00:00",
-  "manchete": "STF e governo miram emendas parlamentares",
-  "titulo": "STF julga emendas estaduais enquanto governo prepara novo ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/emendas-parlamentares-estaduais-entram-na-mira-do-stf/",
-   "https://www.gazetadopovo.com.br/republica/segunda-parte-ajuste-fiscal-lula-mira-emendas-parlamentares-supersalarios/"
-  ],
-  "tokens": [
-   "ajuste",
-   "emenda",
-   "entram",
-   "estadu",
-   "fiscal",
-   "lula",
-   "mira",
-   "parlam",
-   "parte",
-   "segund",
-   "stf",
-   "supers"
-  ],
-  "video_id": "QjMOMmB1EjA",
-  "fotos": [
-   "File:Boulos diz que fim da escala 6X1 é prioridade do Governo.webm",
-   "File:Proposições Remanescentes do Dia Anterior. Dep. Guilherme Boulos (PSOL - SP).jpg",
-   "File:Dias Toffoli, Nelson Jobim e Rafael Favetti comentam o cenário atual.webm",
-   "File:Guilherme Boulos (cropped).jpg",
-   "File:Toffoli aniversario da constituição.jpg",
-   "File:Dias Toffoli em setembro de 2018.jpg"
-  ]
- },
- {
   "data": "2026-11-25T21:39:58.689510+00:00",
   "manchete": "STF julgará ação do PSD sobre segundo turno no Rio",
   "titulo": "STF julgará em dezembro ação do PSD sobre segundo turno no Rio de Janeiro",
@@ -12767,6 +12734,31 @@
    "File:PalaciodoplanaltoFR.jpg",
    "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm",
    "File:Palácio do Planalto em 2020.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T09:39:17.559864+00:00",
+  "manchete": "Governo tenta acelerar pautas econômicas",
+  "titulo": "Governo tenta acelerar pautas econômicas no Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/para-evitar-congresso-oposicionista-lula-tenta-antecipar-agenda-economica"
+  ],
+  "tokens": [
+   "agenda",
+   "anteci",
+   "congre",
+   "econom",
+   "evitar",
+   "lula",
+   "oposic",
+   "tenta"
+  ],
+  "video_id": "L5JHFAXCRSY",
+  "fotos": [
+   "File:-AoVivo- Declaração no Palácio do Planalto.webm",
+   "File:Planalto panorama.jpg",
+   "File:Palácio do Planalto (8721928846).jpg"
   ]
  }
 ]
