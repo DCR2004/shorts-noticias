@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-26T10:42:34.818650+00:00",
-  "manchete": "Lula tenta acomodar aliados derrotados",
-  "titulo": "Lula busca acomodar aliados derrotados nas eleições para o novo governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/aliados-derrotados-nas-eleicoes-buscam-espaco-no-novo-governo-lula/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/mesmo-sem-haddad-no-governo-lula-tem-desafio-de-acomodar-outros-aliados-derrotados-veja-quem-sao.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/mesmo-sem-haddad-no-governo-lula-tem-desafio-de-acomodar-outros-aliados-derrotados-veja-quem-sao.shtml"
-  ],
-  "tokens": [
-   "acomod",
-   "aliado",
-   "buscam",
-   "derrot",
-   "desafi",
-   "eleico",
-   "espaco",
-   "govern",
-   "haddad",
-   "lula",
-   "mesmo",
-   "novo",
-   "outros",
-   "sao"
-  ],
-  "video_id": "4JW9p4fouEw",
-  "fotos": [
-   "File:Pesquisa de intenção BTG-FSB- Bolsonaro contra Haddad.webm",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52625795487).jpg",
-   "File:O Ambiente Político e Eleições de 2022 - ACM Neto, Bruno Araújo, Gilberto Kassab e Gleisi Hoffmann.webm",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626557229).jpg",
-   "File:Gleisi Hoffmann in 2024.jpg",
-   "File:Gleisi Hoffmann na 10 ª edição do Congresso Internacional Brasil Competitivo.JPG",
-   "File:GOVERNO QUER QUE PAÍS CRESÇA ACIMA DA META MUNDIAL.webm"
-  ]
- },
- {
   "data": "2026-11-26T11:10:03.554681+00:00",
   "manchete": "Flávio Bolsonaro indica R$ 79 milhões em emendas",
   "titulo": "Flávio Bolsonaro indica R$ 79 milhões em emendas do exterior",
@@ -12681,6 +12644,55 @@
    "File:Eduardo Bolsonaro CPAC 2022.jpg",
    "File:Jair Bolsonaro, Carlos Bolsonaro, Hamilton Mourão e Michelle Bolsonaro.jpg",
    "File:Carlos Bolsonaro durante Encontro Brasil-Rússia em 2022.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T19:40:00.551044+00:00",
+  "manchete": "Governo vai cobrar IOF de títulos isentos",
+  "titulo": "Governo vai cobrar IOF em títulos isentos de Imposto de Renda",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
+   "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-cobrar-iof-de-titulos-de-lci-e-lca/",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-revisao-de-beneficios-para-evitar-fraude/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "benefi",
+   "cobran",
+   "cobrar",
+   "confir",
+   "decret",
+   "evitar",
+   "fiscal",
+   "fraude",
+   "govern",
+   "impost",
+   "inclui",
+   "iof",
+   "isento",
+   "lca",
+   "lci",
+   "nova",
+   "novo",
+   "pacote",
+   "presid",
+   "preve",
+   "renda",
+   "revisa",
+   "rodada",
+   "taxar",
+   "titulo"
+  ],
+  "video_id": "Zf701twIvx4",
+  "fotos": [
+   "File:Secretaria Nacional do Consumidor oferece cursos on-line sobre mercado e planejamento financeiro.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6098.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6101.jpg",
+   "File:Fotos produzidas pelo Senado (37029925881).jpg",
+   "File:Fotos produzidas pelo Senado (37029920781).jpg"
   ]
  }
 ]
