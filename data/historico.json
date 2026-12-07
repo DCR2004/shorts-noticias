@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-11-25T20:39:56.332874+00:00",
-  "manchete": "STF julgará Lei da Dosimetria em dezembro",
-  "titulo": "Deputado diz que STF deve aprovar Lei da Dosimetria por unanimidade",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/paulinho-da-forca-espera-placar-unanime-do-stf-pela-lei-da-dosimetria/",
-   "https://www.gazetadopovo.com.br/republica/stf-deve-aprovar-lei-dosimetria-unanimidade-deputado/",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/25/paulinho-da-forca-dosimetria-moraes.ghtml"
-  ],
-  "tokens": [
-   "8",
-   "apoio",
-   "aprova",
-   "deputa",
-   "deve",
-   "dosime",
-   "espera",
-   "forca",
-   "janeir",
-   "lei",
-   "moraes",
-   "paulin",
-   "penas",
-   "placar",
-   "reduz",
-   "reuniu",
-   "stf",
-   "unanim"
-  ],
-  "video_id": "NELemjA0idU",
-  "fotos": [
-   "File:Parlamentares comentam a prisão de Eduardo Cunha.webm",
-   "File:Entrevistas Diversas (16953611284).jpg",
-   "File:Ministério da Justiça e Cidadania vistoria segurança em aeroportos.webm",
-   "File:São Paulo - SP (4578870334).jpg",
-   "File:20250731 091348 pagenumber-1.png",
-   "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg"
-  ]
- },
- {
   "data": "2026-11-25T21:09:17.395149+00:00",
   "manchete": "STF e governo miram emendas parlamentares",
   "titulo": "STF julga emendas estaduais enquanto governo prepara novo ajuste fiscal",
@@ -12780,6 +12740,33 @@
    "File:António Costa and Volodymyr Zelenskyy - 20241219.jpg",
    "File:Putin at Russian Chapel, Vršič.jpg",
    "File:Vladimir Putin with parents in 1985.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T09:10:43.315734+00:00",
+  "manchete": "Governo envia PEC de ajuste fiscal ao Congresso",
+  "titulo": "Governo envia PEC de ajuste fiscal ao Congresso Nacional",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/governo-envia-pec-fiscal-nesta-2a-e-quer-aprovacao-neste-ano-veja-pontos"
+  ],
+  "tokens": [
+   "2026",
+   "ainda",
+   "aprova",
+   "envia",
+   "fiscal",
+   "govern",
+   "pec",
+   "pontos",
+   "quer"
+  ],
+  "video_id": "ft2WQndK6m8",
+  "fotos": [
+   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
+   "File:PalaciodoplanaltoFR.jpg",
+   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm",
+   "File:Palácio do Planalto em 2020.jpg"
   ]
  }
 ]
