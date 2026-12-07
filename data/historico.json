@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-25T23:09:05.745239+00:00",
-  "manchete": "Alerta em tornozeleira de agressores",
-  "titulo": "Camara aprova alerta sonoro em tornozeleira de agressor",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/camara-aprova-alertas-sonoro-e-luminoso-para-tornozeleira-eletronica-de-agressores-de-mulheres.shtml",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-alerta-sonoro-em-tornozeleiras-de-agressores-de-mulheres/"
-  ],
-  "tokens": [
-   "agress",
-   "alerta",
-   "aprova",
-   "camara",
-   "eletro",
-   "lumino",
-   "mulher",
-   "sonoro",
-   "tornoz"
-  ],
-  "video_id": "1ZvTSef6Z8o",
-  "fotos": []
- },
- {
   "data": "2026-11-25T23:39:47.305431+00:00",
   "manchete": "PGR denuncia Gustavo Gayer ao STF",
   "titulo": "PGR denuncia deputado Gustavo Gayer ao STF por desvio de verba",
@@ -12705,6 +12682,32 @@
    "File:Entrega da medalha Roberto Lyra para a Senadora Tereza Leitão.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 244.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 145.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T11:41:57.342671+00:00",
+  "manchete": "Juíza nega indenização do PT contra Flávio Bolsonaro",
+  "titulo": "Juiza nega processo do PT contra Flavio Bolsonaro por apelido",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/colunas/grande-angular/juiza-nega-condenar-flavio-por-chamar-o-pt-de-partido-dos-traficantes"
+  ],
+  "tokens": [
+   "chamar",
+   "conden",
+   "flavio",
+   "juiza",
+   "nega",
+   "partid",
+   "trafic"
+  ],
+  "video_id": "XFMAjh12f5I",
+  "fotos": [
+   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
+   "File:Partido dos Trabalhadores - Diretório Estadual de Mato Grosso 2024-9426.jpg",
+   "File:Dilma discursando em congresso do Partido dos Trabalhadores, em junho de 2017.jpg",
+   "File:Brasilia DF Brasil - Tribunal de Justiça DF - panoramio.jpg",
+   "File:TJDFT 2012.jpg"
   ]
  }
 ]
