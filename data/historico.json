@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-26T14:41:43.037905+00:00",
-  "manchete": "Governo abre processo contra o Google",
-  "titulo": "Governo abre processo contra o Google por transparência de anúncios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/governo-abre-processo-contra-google-por-falta-de-transparencia-em-anuncios/"
-  ],
-  "tokens": [
-   "abre",
-   "anunci",
-   "falta",
-   "google",
-   "govern",
-   "proces",
-   "transp"
-  ],
-  "video_id": "CePYIliDR0o",
-  "fotos": [
-   "File:Justiça e Segurança Pública tem novo ministro.webm",
-   "File:08 06 2020 Posse do Secretário Nacional de Justiça do Ministério da Justiça e Segurança Pública, Claudio de Castro Panoeiro (49984409398).jpg",
-   "File:Lake Urmia Google Earth Timelapse 1984–2018.webm",
-   "File:Sede do Ministério da Justiça, Bissau, Guiné-Bissau (2).jpg",
-   "File:Googleplex HQ (cropped).jpg",
-   "File:Pieter Brueghel the Elder - The Dutch Proverbs - Google Art Project.jpg"
-  ]
- },
- {
   "data": "2026-11-26T15:10:02.608853+00:00",
   "manchete": "Justiça manda Google ampliar dados de anúncios",
   "titulo": "Ministério da Justiça determina que Google amplie dados sobre anúncios",
@@ -12709,6 +12682,36 @@
    "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273266).jpg",
    "File:Brazil Minas Gerais Legislative Assembly 2027.png",
    "File:Brazil Minas Gerais Legislative 2023.png"
+  ]
+ },
+ {
+  "data": "2026-12-07T23:39:08.520483+00:00",
+  "manchete": "PEC fiscal exige divulgação de salários públicos",
+  "titulo": "Nova PEC fiscal exige divulgação de salários de agentes públicos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-fiscal-exigira-que-vencimentos-salariais-de-todos-os-agentes-publicos-sejam-divulgados.shtml"
+  ],
+  "tokens": [
+   "agente",
+   "divulg",
+   "exigir",
+   "fiscal",
+   "pec",
+   "public",
+   "salari",
+   "sejam",
+   "todos",
+   "vencim"
+  ],
+  "video_id": "IWR9vOJoJHY",
+  "fotos": [
+   "File:Ministério do Planejamento projeta salário mínimo de R$ 667 em 2013.webm",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181414830).jpg",
+   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
+   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (15148339153).jpg",
+   "File:Supreme Federal Court - Justice Statue.jpg",
+   "File:National Congress of Brazil, Brasilia.jpg"
   ]
  }
 ]
