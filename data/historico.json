@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-25T12:41:32.233468+00:00",
-  "manchete": "Governo busca aprovar oito projetos econômicos",
-  "titulo": "Governo Lula corre para aprovar oito projetos econômicos no Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.redetv.uol.com.br/jornalismo/geral/orcamento-bets-e-imposto-seletivo-estao-entre-as-oito-prioridades-do-govern",
-   "https://g1.globo.com/politica/noticia/2026/11/25/governo-lula-tem-ao-menos-oito-projetos-economicos-para-aprovar-no-congresso-ate-o-fim-de-2026.ghtml"
-  ],
-  "tokens": [
-   "2026",
-   "aprova",
-   "ate",
-   "bets",
-   "congre",
-   "econom",
-   "estao",
-   "fim",
-   "govern",
-   "impost",
-   "lula",
-   "oito",
-   "orcame",
-   "priori",
-   "projet",
-   "seleti"
-  ],
-  "video_id": "QM7Kvvsan4o",
-  "fotos": []
- },
- {
   "data": "2026-11-25T13:10:21.871651+00:00",
   "manchete": "Haddad fora do novo governo",
   "titulo": "Fernando Haddad decide ficar fora do novo governo de Lula",
@@ -12784,6 +12754,39 @@
    "File:Danta in São Paulo Zoo.jpg",
    "File:Presidente da Assembléia Legislativa de Alagoas Marcelo Victor Correia dos Santos.jpg",
    "File:Palacete da Assembléia Legislativa do Estado de Alagoas, RELU (01).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T00:39:35.937045+00:00",
+  "manchete": "Prefeitura pede fim de ação sobre estátua da Havan",
+  "titulo": "Prefeitura de São Luís pede fim de ação contra estátua da Havan",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/prefeitura-de-sao-luis-pede-extincao-de-acao-contra-estatua-da-havan/",
+   "https://www.gazetadopovo.com.br/brasil/prefeitura-de-sao-luis-defende-estatua-da-havan-e-pede-fim-de-acao-do-ministerio-publico/"
+  ],
+  "tokens": [
+   "acao",
+   "defend",
+   "estatu",
+   "extinc",
+   "fim",
+   "havan",
+   "luis",
+   "minist",
+   "pede",
+   "prefei",
+   "public",
+   "sao"
+  ],
+  "video_id": "I-10mvYMV5A",
+  "fotos": [
+   "File:\"Nós estamos numa luta de resistência\", diz prefeita de Juiz de Fora no Alô Alô Brasil.webm",
+   "File:IBPA 11120 - Visita do presidente da Havan, Luciano Hang - 2018-01-31 - Joel Vargas-PMPA.jpg",
+   "File:Presidente Lula votou na manhã de domingo (6) em São Bernardo do Campo (SP).webm",
+   "File:IBPA 11123 - Visita do presidente da Havan, Luciano Hang - 2018-01-31 - Joel Vargas-PMPA.jpg",
+   "File:PALÁCIO LA RAVARDIÉRE - Prefeitura de São Luís (866993646).jpg",
+   "File:Prefeitura Municipal de São Luís - panoramio.jpg"
   ]
  }
 ]
