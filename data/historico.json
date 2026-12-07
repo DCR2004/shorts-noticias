@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-26T13:41:53.011802+00:00",
-  "manchete": "Dino cobra Fachin sobre votos pró-aborto no STF",
-  "titulo": "Flávio Dino cobra Fachin sobre votos pró-aborto no Supremo",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/dino-volta-a-cobrar-fachin-para-decidir-se-anula-votos-pro-aborto-de-barroso-e-rosa-weber/"
-  ],
-  "tokens": [
-   "aborto",
-   "anula",
-   "barros",
-   "cobrar",
-   "decidi",
-   "dino",
-   "fachin",
-   "pro",
-   "rosa",
-   "volta",
-   "votos",
-   "weber"
-  ],
-  "video_id": "JJ407mh4wZg",
-  "fotos": [
-   "File:Governador do Maranhão afirma que impedimento vai atrapalhar retomada do crescimento do país.webm",
-   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53538699332).jpg",
-   "File:Ministro Luís Roberto Barroso propõe reformas contra impunidade.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803952).jpg",
-   "File:Edson Fachin (3x4).jpg",
-   "File:Luiz Edson Fachin sabatina.jpg"
-  ]
- },
- {
   "data": "2026-11-26T14:11:38.489063+00:00",
   "manchete": "EUA propõem tarifa de 10% sobre aviões do Brasil",
   "titulo": "EUA propõem taxa sobre aviões e Alckmin reage",
@@ -12715,6 +12683,43 @@
    "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg",
    "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
    "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T22:41:07.173611+00:00",
+  "manchete": "Gilmar diverge sobre 2º turno no Rio",
+  "titulo": "STF divide votos sobre segundo turno no Rio de Janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/gilmar-mendes-diverge-de-zanin-e-defende-analise-de-pedido-por-2o-turno-no-rio/",
+   "https://www.poder360.com.br/poder-justica/gilmar-diverge-e-vota-para-analisar-pedido-de-2o-turno-no-rj/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diverge-e-vota-pela-continuidade-de-acao-no-stf-por-2o-turno-no-rj-placar-esta-2-a-1.shtml",
+   "https://www.cartacapital.com.br/politica/gilmar-mendes-diverge-de-zanin-e-vota-pela-analise-de-acao-sobre-2o-turno-no-rio/"
+  ],
+  "tokens": [
+   "1",
+   "2",
+   "acao",
+   "analis",
+   "contin",
+   "defend",
+   "diverg",
+   "gilmar",
+   "mendes",
+   "pedido",
+   "placar",
+   "rio",
+   "stf",
+   "turno",
+   "vota",
+   "zanin"
+  ],
+  "video_id": "S_LYxIdEalQ",
+  "fotos": [
+   "File:Gilmar Mendes 2016.jpg",
+   "File:ADPF 153 - Presidente do STF Cezar Peluso e ministro Gilmar Mendes.jpg",
+   "File:Posse do Doutor Cristiano Zanin Martins no STF (53092177075).jpg",
+   "File:17.06.2026 - Cristiano Zanin (cropped).jpg"
   ]
  }
 ]
