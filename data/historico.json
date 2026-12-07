@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-25T14:10:49.633086+00:00",
-  "manchete": "Governo Lula cogita recesso no Congresso",
-  "titulo": "Governo Lula estuda convocar Congresso no recesso para votar ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/25/equipe-de-lula-nao-descarta-convocacao-do-congresso-em-janeiro-no-recesso-para-aprovar-pec-da-2a-etapa-do-ajuste-fiscal.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "aprova",
-   "congre",
-   "convoc",
-   "descar",
-   "equipe",
-   "etapa",
-   "fiscal",
-   "janeir",
-   "lula",
-   "nao",
-   "pec",
-   "recess"
-  ],
-  "video_id": "ElUWAPw33Ow",
-  "fotos": [
-   "File:Senador Davi Alcolumbre (52757789270).jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg"
-  ]
- },
- {
   "data": "2026-11-25T20:17:01.761724+00:00",
   "manchete": "Ex-ministros cobram foco no crime organizado",
   "titulo": "Lula discute nova pasta da Segurança Pública com ex-ministros",
@@ -12788,6 +12758,36 @@
   "video_id": "7Ip6SWtM5Nw",
   "fotos": [
    "File:Valdemar Costa Neto 7 de Junho de 2005.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T02:10:06.601773+00:00",
+  "manchete": "Pressão sobre bets no Congresso",
+  "titulo": "Congresso é pressionado a votar medida provisória sobre jogos de azar",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://c-level.folha.uol.com.br/negocios/2026/12/bets-e-movimentos-contra-apostas-pressionam-congresso-a-votar-proibicao-de-jogo-online.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/bets-e-movimentos-contra-apostas-pressionam-congresso-a-votar-proibicao-de-jogo-online.shtml"
+  ],
+  "tokens": [
+   "aposta",
+   "bets",
+   "congre",
+   "jogo",
+   "movime",
+   "online",
+   "pressi",
+   "proibi",
+   "votar"
+  ],
+  "video_id": "ymBX1FyzNL8",
+  "fotos": [
+   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
+   "File:Congresso Nacional Brasília.jpg",
+   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
+   "File:Bancada Feminina do Congresso Nacional.jpg",
+   "File:Posse do Senador Portinho em 2020.jpg",
+   "File:2024-06-06 CPIMJAE - CPI da Manipulação de Jogos e Apostas Esportivas (Maria Eduarda e Carlos).jpg"
   ]
  }
 ]
