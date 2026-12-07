@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-26T01:39:26.004851+00:00",
-  "manchete": "Senado aprova urgência para quarentena em estatais",
-  "titulo": "Senado aprova urgência para reduzir quarentena em estatais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/25/senado-acelera-projeto-que-corta-quarentena-de-36-meses-para-30-dias.ghtm"
-  ],
-  "tokens": [
-   "aprova",
-   "estata",
-   "quaren",
-   "reduz",
-   "senado",
-   "texto",
-   "urgenc",
-   "votaca"
-  ],
-  "video_id": "lSRVKkTKMao",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 185.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 072.jpg"
-  ]
- },
- {
   "data": "2026-11-26T02:09:56.322525+00:00",
   "manchete": "Comissão da MP do Imposto Seletivo na terça",
   "titulo": "Comissão da MP do Imposto Seletivo será instalada na terça-feira",
@@ -12703,6 +12679,44 @@
    "File:Eduardo Bolsonaro (SP).jpg",
    "File:20250404 crowd waiting for Nikolas Ferreira in Fórum da Liberdade in 2025.jpg",
    "File:21.05.2025 - Nikolas Ferreira.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T15:40:32.836476+00:00",
+  "manchete": "Mercado reduz previsão do PIB para 2027",
+  "titulo": "Mercado reduz PIB de 2027 e Tarcisio projeta cenario dificil",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.infomoney.com.br/politica/tarcisio-preve-crescimento-do-pib-perto-de-zero-em-2027-e-inflacao-de-55-a-6/",
+   "https://www.cartacapital.com.br/economia/mercado-eleva-inflacao-e-reduz-previsao-de-crescimento-do-pib-em-2027/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026"
+  ],
+  "tokens": [
+   "18",
+   "2026",
+   "2027",
+   "5",
+   "6",
+   "cresci",
+   "eleva",
+   "inflac",
+   "mercad",
+   "perto",
+   "pib",
+   "preve",
+   "previs",
+   "reduz",
+   "tarcis",
+   "zero"
+  ],
+  "video_id": "zSEMbD2416U",
+  "fotos": [
+   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
+   "File:Banco Central do Brasil 1966.jpg",
+   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm",
+   "File:Edifício sede do Banco Central do Brasil (16607833736).jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 08.jpg",
+   "File:Catedral da Sé, São Paulo, Brasil.jpg"
   ]
  }
 ]
