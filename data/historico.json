@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-26T01:09:15.150252+00:00",
-  "manchete": "Câmara aprova marco da educação integral",
-  "titulo": "Câmara aprova regras para o ensino em tempo integral",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/camara-aprova-diretrizes-para-guiar-expansao-da-educacao-em-tempo-integral-texto-vai-ao-senado.shtml",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-regras-para-escolas-publicas-em-tempo-integral/",
-   "https://g1.globo.com/politica/noticia/2026/11/25/camara-aprova-criacao-de-marco-nacional-da-educacao-em-tempo-integral.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "camara",
-   "criaca",
-   "diretr",
-   "educac",
-   "escola",
-   "expans",
-   "guiar",
-   "integr",
-   "marco",
-   "nacion",
-   "public",
-   "regras",
-   "senado",
-   "tempo",
-   "texto"
-  ],
-  "video_id": "uaRSMlDvLYM",
-  "fotos": [
-   "File:Plenário do Senado Federal.jpg",
-   "File:Brasilia, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-11-26T01:39:26.004851+00:00",
   "manchete": "Senado aprova urgência para quarentena em estatais",
   "titulo": "Senado aprova urgência para reduzir quarentena em estatais",
@@ -12709,6 +12675,34 @@
   "fotos": [
    "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
    "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T14:39:36.518270+00:00",
+  "manchete": "Racha na direita bolsonarista",
+  "titulo": "Eduardo Bolsonaro critica Nikolas Ferreira e questiona liderança de Tarcísio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-tarcisio-de-freitas.ghtm"
+  ],
+  "tokens": [
+   "ataca",
+   "eduard",
+   "guerra",
+   "lidera",
+   "nikola",
+   "questi",
+   "tarcis",
+   "tempos"
+  ],
+  "video_id": "37uE1JZljuY",
+  "fotos": [
+   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
+   "File:Eduardo Bolsonaro Green Card.jpg",
+   "File:Dr Seth Thévoz on The Life Story of David Lloyd George at the National Liberal Club.webm",
+   "File:Eduardo Bolsonaro (SP).jpg",
+   "File:20250404 crowd waiting for Nikolas Ferreira in Fórum da Liberdade in 2025.jpg",
+   "File:21.05.2025 - Nikolas Ferreira.jpg"
   ]
  }
 ]
