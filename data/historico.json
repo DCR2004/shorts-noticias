@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-25T21:39:58.689510+00:00",
-  "manchete": "STF julgará ação do PSD sobre segundo turno no Rio",
-  "titulo": "STF julgará em dezembro ação do PSD sobre segundo turno no Rio de Janeiro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/zanin-leva-ao-plenario-virtual-acao-do-psd-por-2o-turno-no-rio/",
-   "https://www.cartacapital.com.br/justica/stf-marca-julgamento-de-acao-do-psd-que-pede-2o-turno-no-rio/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-julgamento-sobre-eleicoes-no-rio-para-4-de-dezembro",
-   "https://www.cnnbrasil.com.br/politica/stf-marca-inicio-de-julgamento-sobre-2o-turno-no-rj-para-4-de-dezembro/"
-  ],
-  "tokens": [
-   "4",
-   "acao",
-   "dezemb",
-   "eleico",
-   "inicio",
-   "julgam",
-   "leva",
-   "marca",
-   "pede",
-   "plenar",
-   "psd",
-   "rio",
-   "stf",
-   "turno",
-   "virtua",
-   "zanin"
-  ],
-  "video_id": "pcHau4dHm-s",
-  "fotos": [
-   "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757212731).jpg",
-   "File:Chuvas no Rio de Janeiro 2021 - Dilúvio em Quintino e Cascadura.webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
-   "File:Eduardo Paes BID.jpg",
-   "File:Eduardo Paes de cadeira de rodas inaugura a Arena Carioca 1.jpg"
-  ]
- },
- {
   "data": "2026-11-25T22:12:54.936288+00:00",
   "manchete": "Governo Lula critica novas tarifas dos EUA",
   "titulo": "Governo Lula critica novas tarifas dos Estados Unidos sobre aeronaves e acucar",
@@ -12759,6 +12720,31 @@
    "File:-AoVivo- Declaração no Palácio do Planalto.webm",
    "File:Planalto panorama.jpg",
    "File:Palácio do Planalto (8721928846).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T10:10:04.710237+00:00",
+  "manchete": "Lula negocia ministérios de 2027 com PSD e MDB",
+  "titulo": "Lula negocia ministérios de 2027 com PSD e MDB no Palácio do Planalto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/lula-negocia-ministerios-de-2027-com-cupulas-do-psd-e-do-mdb/"
+  ],
+  "tokens": [
+   "2027",
+   "cupula",
+   "lula",
+   "mdb",
+   "minist",
+   "negoci",
+   "psd"
+  ],
+  "video_id": "haQyYXX_7VM",
+  "fotos": [
+   "File:Gilberto Kassab (38973112205).jpg",
+   "File:Marta Suplicy x Gilberto Kassab.jpg",
+   "File:Baleia Rossi (PMDB-SP).jpg",
+   "File:Ministro da Cultura recebe deputado Baleia Rossi (PMDB-SP) (23274635316).jpg"
   ]
  }
 ]
