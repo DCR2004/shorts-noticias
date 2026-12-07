@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-25T13:42:49.183819+00:00",
-  "manchete": "Governo Lula discute novo pacote econômico",
-  "titulo": "Governo Lula prepara novo pacote de medidas econômicas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/novo-pacote-de-lula-vai-mirar-emendas-gastos-tributarios-e-supersalarios-diz-chefe-da-secretaria-geral.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/novo-pacote-de-lula-vai-mirar-emendas-gastos-tributarios-e-supersalarios-diz-chefe-da-secretaria-geral.shtml"
-  ],
-  "tokens": [
-   "chefe",
-   "emenda",
-   "gastos",
-   "geral",
-   "lula",
-   "mirar",
-   "novo",
-   "pacote",
-   "secret",
-   "supers",
-   "tribut"
-  ],
-  "video_id": "lTjdoBhV0ko",
-  "fotos": [
-   "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm",
-   "File:Guilherme Boulos - Housing the Majority 02.jpg",
-   "File:Guilherme Boulos - Housing the Majority 01.jpg"
-  ]
- },
- {
   "data": "2026-11-25T14:10:49.633086+00:00",
   "manchete": "Governo Lula cogita recesso no Congresso",
   "titulo": "Governo Lula estuda convocar Congresso no recesso para votar ajuste fiscal",
@@ -12798,6 +12769,25 @@
    "File:Map of countries visited by Benjamin Netanyahu from 2017 to 2020.png",
    "File:Benjamin Netanyahu, January 2024.jpg",
    "File:Gadi Eizenkot.webm"
+  ]
+ },
+ {
+  "data": "2026-12-07T01:40:56.823426+00:00",
+  "manchete": "PT e PL ensaiam aproximação na Câmara",
+  "titulo": "PT e PL ensaiam aproximação nos bastidores da Câmara dos Deputados",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/pt-e-pl-ensaiam-um-flerte-inusitado-na-camara.shtml"
+  ],
+  "tokens": [
+   "camara",
+   "ensaia",
+   "flerte",
+   "inusit"
+  ],
+  "video_id": "7Ip6SWtM5Nw",
+  "fotos": [
+   "File:Valdemar Costa Neto 7 de Junho de 2005.jpg"
   ]
  }
 ]
