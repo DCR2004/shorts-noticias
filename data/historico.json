@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-26T02:09:56.322525+00:00",
-  "manchete": "Comissão da MP do Imposto Seletivo na terça",
-  "titulo": "Comissão da MP do Imposto Seletivo será instalada na terça-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/comissao-do-imposto-do-pecado-sera-instalada-na-terca-feira-diz-randolfe/",
-   "https://www.metropoles.com/brasil/congresso-deve-instalar-comissao-da-mp-do-imposto-seletivo-na-terca-feira"
-  ],
-  "tokens": [
-   "comiss",
-   "congre",
-   "deve",
-   "feira",
-   "impost",
-   "instal",
-   "pecado",
-   "randol",
-   "seleti",
-   "sera",
-   "terca"
-  ],
-  "video_id": "UweFI7jq31c",
-  "fotos": [
-   "File:Bicentenário da Independência- Congresso fará sessão solene com presença do presidente de Portugal.webm",
-   "File:Duas pessoas, Randolfe, LeandroRocha e IvanValente.jpg",
-   "File:Entrevista FPA com Reginaldo Lopes.webm",
-   "File:Senador Randolfe Rodrigues mostra imagens via satélite.jpg",
-   "File:Eliziane Gama durante reunião no Senado.jpg",
-   "File:Senadora Eliziane Gama.jpg"
-  ]
- },
- {
   "data": "2026-11-26T02:39:16.783984+00:00",
   "manchete": "Governo prepara prorrogação de subsídio ao diesel",
   "titulo": "Governo deve prorrogar subsídio ao diesel por mais 30 dias, diz ministro",
@@ -12717,6 +12685,35 @@
    "File:Edifício sede do Banco Central do Brasil (16607833736).jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 08.jpg",
    "File:Catedral da Sé, São Paulo, Brasil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T16:10:25.763791+00:00",
+  "manchete": "Tarcísio defende consenso em reforma do Judiciário",
+  "titulo": "Tarcísio diz que direita pode apoiar reforma do Judiciário proposta pelo PT",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-que-direita-provavelmente-apoiaria-reforma-do-judiciario-proposta-pelo-pt.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-que-direita-provavelmente-apoiaria-reforma-do-judiciario-proposta-pelo-pt.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-que-direita-provavelmente-apoiaria-reforma-do-judiciario-proposta-pelo-pt.shtml"
+  ],
+  "tokens": [
+   "apoiar",
+   "direit",
+   "judici",
+   "propos",
+   "provav",
+   "reform",
+   "tarcis"
+  ],
+  "video_id": "mKB_CexX36A",
+  "fotos": [
+   "File:Julgamentos STF (10-04-13).webm",
+   "File:Supreme Federal Court.jpg",
+   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
+   "File:Supreme Federal Court Azul.jpg",
+   "File:Teatro Municipal de São Paulo 8.jpg",
+   "File:Palácio das Indústrias (São Paulo city).jpg"
   ]
  }
 ]
