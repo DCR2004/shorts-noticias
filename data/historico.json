@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-26T12:40:27.389333+00:00",
-  "manchete": "Alckmin cotado para a Segurança Pública",
-  "titulo": "Geraldo Alckmin é o favorito para o Ministério da Segurança Pública",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/alckmin-e-favorito-para-comandar-ministerio-da-seguranca-publica/",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/26/alckmin-seguranca-publica.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "aliado",
-   "comand",
-   "defend",
-   "favori",
-   "minist",
-   "public",
-   "segura"
-  ],
-  "video_id": "kFXbslVRzCY",
-  "fotos": [
-   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
-   "File:Geraldo Alckmin TV A Crítica.jpg",
-   "File:Geraldo Alckmin (8533456890).jpg"
-  ]
- },
- {
   "data": "2026-11-26T13:09:17.999325+00:00",
   "manchete": "Lula avalia medidas fiscais e ministérios",
   "titulo": "Lula negocia medidas fiscais com aliados antes de definir ministérios",
@@ -12696,6 +12670,41 @@
    "File:Diretora da ANVISA Meiruze Freitas (52795736521).jpg",
    "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
    "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T21:40:13.168037+00:00",
+  "manchete": "Governo anuncia novo pacote fiscal",
+  "titulo": "Governo anuncia pacote fiscal com corte de gastos e limite em emendas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+   "https://www.cartacapital.com.br/economia/com-cortes-em-emendas-e-gastos-publicos-governo-lula-apresenta-novo-pacote-fiscal/"
+  ],
+  "tokens": [
+   "100",
+   "ajuste",
+   "aprese",
+   "bilhoe",
+   "cortes",
+   "emenda",
+   "fiscal",
+   "gastos",
+   "govern",
+   "lula",
+   "novo",
+   "pacote",
+   "public",
+   "reduzi"
+  ],
+  "video_id": "5ZOVXi9RfMY",
+  "fotos": [
+   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
+   "File:Palácio do Planalto - 2 (8726935114).jpg",
+   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
+   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg",
+   "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
+   "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
   ]
  }
 ]
