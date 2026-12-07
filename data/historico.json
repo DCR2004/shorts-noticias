@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-26T02:39:16.783984+00:00",
-  "manchete": "Governo prepara prorrogação de subsídio ao diesel",
-  "titulo": "Governo deve prorrogar subsídio ao diesel por mais 30 dias, diz ministro",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.cartacapital.com.br/economia/governo-prepara-renovacao-de-subsidio-ao-diesel-por-mais-30-dias/",
-   "https://g1.globo.com/economia/noticia/2026/11/25/em-meio-a-alta-do-petroleo-governo-deve-prorrogar-subvencao-ao-diesel-por-mais-30-dias-diz-ministro.ghtml"
-  ],
-  "tokens": [
-   "30",
-   "alta",
-   "deve",
-   "diesel",
-   "govern",
-   "meio",
-   "minist",
-   "petrol",
-   "prepar",
-   "prorro",
-   "renova",
-   "subsid",
-   "subven"
-  ],
-  "video_id": "wiy_yYof-yU",
-  "fotos": [
-   "File:Governo do Brasil fornece apoio para que o Rio de Janeiro supere crise na segurança pública.webm",
-   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (15767754215).jpg",
-   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (36492542451).jpg",
-   "File:30 03 2022 - Cerimônia Alusiva ao 5g no agro e a entregas do Governo Federal, em Baixa Grande do Ribeiro-PI (51972147593).jpg",
-   "File:30 03 2022 - Cerimônia Alusiva ao 5g no agro e a entregas do Governo Federal, em Baixa Grande do Ribeiro-PI (51971076247).jpg"
-  ]
- },
- {
   "data": "2026-11-26T09:13:18.275165+00:00",
   "manchete": "TCU afasta multas a Dilma por pedaladas de 2014",
   "titulo": "TCU afasta multas a Dilma e ex-ministros por pedaladas fiscais de 2014",
@@ -12714,6 +12681,38 @@
    "File:Supreme Federal Court Azul.jpg",
    "File:Teatro Municipal de São Paulo 8.jpg",
    "File:Palácio das Indústrias (São Paulo city).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T17:47:18.136228+00:00",
+  "manchete": "Atrito entre Nikolas e filhos de Bolsonaro",
+  "titulo": "Crise no PL: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/o-que-explica-a-nova-briga-entre-nikolas-ferreira-e-eduardo-bolsonaro/",
+   "https://www.infomoney.com.br/politica/unfollow-e-cobrancas-entenda-a-briga-entre-nikolas-ferreira-e-os-filhos-de-bolsonaro/"
+  ],
+  "tokens": [
+   "bolson",
+   "briga",
+   "cobran",
+   "eduard",
+   "entend",
+   "explic",
+   "ferrei",
+   "filhos",
+   "nikola",
+   "nova",
+   "unfoll"
+  ],
+  "video_id": "ShEuDRr26JE",
+  "fotos": [
+   "File:FINALISTA DO PRÊMIO VLADIMIR HERZOG- Parou por quê? A reforma agrária no governo Bolsonaro.webm",
+   "File:10.07.2024 - Nikolas Ferreira.jpg",
+   "File:Caso Queiroz pode derrubar o clã Bolsonaro? -ContaTudoQueiroz.webm",
+   "File:14.07.2026 - Nikolas Ferreira.jpg",
+   "File:Eduardo Bolsonaro 2019.jpg",
+   "File:Eduardo Bolsonaro (54346294147).jpg"
   ]
  }
 ]
