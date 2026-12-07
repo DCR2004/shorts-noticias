@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-25T23:39:47.305431+00:00",
-  "manchete": "PGR denuncia Gustavo Gayer ao STF",
-  "titulo": "PGR denuncia deputado Gustavo Gayer ao STF por desvio de verba",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/manoela-alcantara/pgr-denuncia-gustavo-gayer-por-esquema-de-desvio-de-dinheiro-publico",
-   "https://g1.globo.com/politica/noticia/2026/11/25/pgr-denuncia-deputado-gustavo-gayer-ao-stf-por-esquema-de-desvio-de-cota-parlamentar-na-camara.ghtml"
-  ],
-  "tokens": [
-   "camara",
-   "cota",
-   "denunc",
-   "deputa",
-   "desvio",
-   "dinhei",
-   "esquem",
-   "gayer",
-   "gustav",
-   "parlam",
-   "pgr",
-   "public",
-   "stf"
-  ],
-  "video_id": "wHkzfMcPExM",
-  "fotos": [
-   "File:Gustavo Gayer.jpg",
-   "File:Florismar Júnior junto com os deputados Gustavo Gayer e Igor Franco.jpg"
-  ]
- },
- {
   "data": "2026-11-26T00:09:54.035576+00:00",
   "manchete": "TSE mapeia crime organizado nas eleições",
   "titulo": "TSE cria grupo de trabalho para mapear crime organizado nas eleições",
@@ -12708,6 +12678,37 @@
    "File:Dilma discursando em congresso do Partido dos Trabalhadores, em junho de 2017.jpg",
    "File:Brasilia DF Brasil - Tribunal de Justiça DF - panoramio.jpg",
    "File:TJDFT 2012.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T12:10:54.330556+00:00",
+  "manchete": "Governo anuncia novas medidas de ajuste fiscal",
+  "titulo": "Governo Lula anuncia novas medidas de ajuste fiscal nesta segunda-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml"
+  ],
+  "tokens": [
+   "anunci",
+   "convoc",
+   "desta",
+   "fiscai",
+   "govern",
+   "lula",
+   "medida",
+   "novas",
+   "segund",
+   "tarde"
+  ],
+  "video_id": "rbMcDG9msUs",
+  "fotos": [
+   "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg",
+   "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
+   "File:Renan diz a Lula que ajuste fiscal precisa ser ampliado.webm"
   ]
  }
 ]
