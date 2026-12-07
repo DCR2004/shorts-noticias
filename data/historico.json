@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-11-26T10:17:45.875323+00:00",
-  "manchete": "José Guimarães reassume ministério",
-  "titulo": "Jose Guimaraes reassume ministerio apos votar ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/jose-guimaraes-volta-ao-cargo-de-ministro-apos-votar-ajuste-fiscal/",
-   "https://www.metropoles.com/blog-do-noblat/enquetes/o-ajuste-e-o-seu-tamanho",
-   "https://www.cartacapital.com.br/cartaexpressa/plano-de-ajuste-fiscal-nao-e-estelionato-eleitoral-diz-presidente-da-federacao-psol-rede/"
-  ],
-  "tokens": [
-   "ajuste",
-   "apos",
-   "cargo",
-   "eleito",
-   "esteli",
-   "federa",
-   "fiscal",
-   "guimar",
-   "jose",
-   "minist",
-   "nao",
-   "plano",
-   "presid",
-   "psol",
-   "rede",
-   "tamanh",
-   "volta",
-   "votar"
-  ],
-  "video_id": "zHq5JwY1JjI",
-  "fotos": [
-   "File:Moreno quer ganhar alento para o resto do campeonato frente ao Sporting.webm",
-   "File:2026-05-21 Reunião com José Nobre Guimarães 04.jpg",
-   "File:BOLETIM REPÓRTER NBR 11h - 3 de janeiro de 2018.webm",
-   "File:2026-05-21 Reunião com José Nobre Guimarães 03.jpg",
-   "File:Diário Oficial da União (Brazil).jpg",
-   "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg"
-  ]
- },
- {
   "data": "2026-11-26T10:42:34.818650+00:00",
   "manchete": "Lula tenta acomodar aliados derrotados",
   "titulo": "Lula busca acomodar aliados derrotados nas eleições para o novo governo",
@@ -12690,6 +12650,37 @@
   "fotos": [
    "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (46600211135).jpg",
    "File:Palácio dos Bandeirantes 2018 052.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T19:09:43.938814+00:00",
+  "manchete": "Valdemar viaja aos EUA para encontrar Eduardo",
+  "titulo": "Valdemar Costa Neto viaja aos EUA para encontrar Eduardo Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/valdemar-vai-aos-eua-para-encontrar-eduardo-em-meio-a-crise-no-pl.ghtm",
+   "https://www.cnnbrasil.com.br/politica/valdemar-viaja-aos-eua-nesta-semana-e-deve-encontrar-eduardo-bolsonaro/"
+  ],
+  "tokens": [
+   "bolson",
+   "crise",
+   "deve",
+   "eduard",
+   "encont",
+   "eua",
+   "meio",
+   "semana",
+   "valdem",
+   "viaja"
+  ],
+  "video_id": "Iy55-ERhn94",
+  "fotos": [
+   "File:BOLSONARO E A POLÍTICA NOS EXTREMOS - Vladimir Safatle.webm",
+   "File:Eduardo Bolsonaro (54347602810).jpg",
+   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm",
+   "File:Eduardo Bolsonaro CPAC 2022.jpg",
+   "File:Jair Bolsonaro, Carlos Bolsonaro, Hamilton Mourão e Michelle Bolsonaro.jpg",
+   "File:Carlos Bolsonaro durante Encontro Brasil-Rússia em 2022.jpg"
   ]
  }
 ]
