@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-25T12:12:57.479037+00:00",
-  "manchete": "Alcolumbre busca apoio de senadoras",
-  "titulo": "Davi Alcolumbre se reúne com senadoras em articulação para o Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/alcolumbre-se-reune-com-senadoras-da-atual-legislatura-e-recem-eleitas/"
-  ],
-  "tokens": [
-   "alcolu",
-   "atual",
-   "eleita",
-   "legisl",
-   "recem",
-   "reune",
-   "senado"
-  ],
-  "video_id": "oMuXMSG9104",
-  "fotos": [
-   "File:Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
-   "File:2022 Cerimônia alusiva a Regularização Fundiária.jpg",
-   "File:Tereza Cristina - 2019.jpg",
-   "File:Senador Rogerio Marinho (PL-RN) (52795763830).jpg",
-   "File:Senador Rogerio Marinho (PL-RN) (52795372591).jpg"
-  ]
- },
- {
   "data": "2026-11-25T12:41:32.233468+00:00",
   "manchete": "Governo busca aprovar oito projetos econômicos",
   "titulo": "Governo Lula corre para aprovar oito projetos econômicos no Congresso",
@@ -12782,6 +12756,34 @@
    "File:Alerj Notícias - Com. Segurança Câmara Federal.webm",
    "File:Pedro Lupion (45178901555).jpg",
    "File:Reunião com o - Deputado Pedro Lupion DEM PR (51188107666).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T00:09:02.584364+00:00",
+  "manchete": "Paulo Dantas renuncia ao governo de Alagoas",
+  "titulo": "Paulo Dantas renuncia ao governo de Alagoas para assumir vaga no TCE",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/governador-de-alagoas-renuncia.ghtm"
+  ],
+  "tokens": [
+   "alagoa",
+   "assumi",
+   "dantas",
+   "govern",
+   "paulo",
+   "renunc",
+   "tce",
+   "vaga"
+  ],
+  "video_id": "OoQ0xU_LVbI",
+  "fotos": [
+   "File:Relator revoga prisão de motoboy investigado por atear fogo em estátua de Borba Gato 05.08.21.webm",
+   "File:Paulo dantas, governador de Alagoas.jpg",
+   "File:Wiki Convida Adriana Capretz (13 07 2022) - Afundamentos de solo em Maceió (1080p).webm",
+   "File:Danta in São Paulo Zoo.jpg",
+   "File:Presidente da Assembléia Legislativa de Alagoas Marcelo Victor Correia dos Santos.jpg",
+   "File:Palacete da Assembléia Legislativa do Estado de Alagoas, RELU (01).jpg"
   ]
  }
 ]
