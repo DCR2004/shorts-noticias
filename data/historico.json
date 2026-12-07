@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-26T11:42:31.529122+00:00",
-  "manchete": "Provas fora de relatórios podem ser usadas",
-  "titulo": "PGR pode usar provas fora de relatorios da PF contra ministros do STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/pgr-pode-usar-provas-nao-incluidas-em-relatorios-contra-ministros-do-stf-diz-andrei/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/chefe-da-pf-diz-que-pgr-pode-usar-provas-fora-de-relatorios-contra-ministros-do-stf-no-caso-master.shtml"
-  ],
-  "tokens": [
-   "andrei",
-   "caso",
-   "chefe",
-   "fora",
-   "inclui",
-   "master",
-   "minist",
-   "nao",
-   "pgr",
-   "pode",
-   "provas",
-   "relato",
-   "stf",
-   "usar"
-  ],
-  "video_id": "ptpEadx6NV8",
-  "fotos": [
-   "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
-   "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm",
-   "File:Ministro Edson Fachin (3x4).jpg"
-  ]
- },
- {
   "data": "2026-11-26T12:11:14.115537+00:00",
   "manchete": "Moraes arquiva inquérito sobre Bolsonaro",
   "titulo": "STF arquiva inquérito sobre postagens ligando Bolsonaro a canibalismo",
@@ -12697,6 +12664,32 @@
    "File:Roberto Irineu Marinho Gilmar Mendes.jpg",
    "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
    "File:Supremo Tribunal Federal (5944394217).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-07T20:52:23.921344+00:00",
+  "manchete": "Alckmin estuda novas secretarias de segurança",
+  "titulo": "Geraldo Alckmin estuda novas secretarias para o Ministério da Segurança",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "articu",
+   "combat",
+   "criar",
+   "estado",
+   "estuda",
+   "faccoe",
+   "munici",
+   "secret"
+  ],
+  "video_id": "nn_Kx5UWhwQ",
+  "fotos": [
+   "File:Dilma Rousseff e Geraldo Alckmin se encontram para falar sobre a crise de água em São Paulo.webm"
   ]
  }
 ]
