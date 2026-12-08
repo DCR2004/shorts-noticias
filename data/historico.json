@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-26T15:41:45.164690+00:00",
-  "manchete": "Setor produtivo pede adiamento da reforma",
-  "titulo": "Entidades pedem ao STF adiamento da reforma tributaria",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-preve-aumento-de-acoes-contra-reforma-tributaria/",
-   "https://www.gazetadopovo.com.br/economia/entidades-do-setor-produtivo-pedem-ao-stf-adiamento-da-reforma-tributaria/"
-  ],
-  "tokens": [
-   "acoes",
-   "adie",
-   "aument",
-   "entida",
-   "pedem",
-   "preve",
-   "produt",
-   "reform",
-   "setor",
-   "stf",
-   "tribut"
-  ],
-  "video_id": "9rhzR5qCAH4",
-  "fotos": [
-   "File:Suspensa ordem para que TV Record revele editores do Cidade Alerta em inquérito sobre calúnia.webm",
-   "File:Superior Tribunal de Justiça (51178085712).jpg",
-   "File:Brasilia DF Brasil - STJ - Superior Tribunal de Justiça - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-11-26T16:10:15.419757+00:00",
   "manchete": "Maioria nas federais pela 1ª vez",
   "titulo": "Pretos, pardos e indigenas sao maioria nas federais pela primeira vez",
@@ -12710,6 +12681,41 @@
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg",
    "File:Palacio do Planalto.jpeg",
    "File:Palácio do Planalto reflexcao em Rosa.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T00:41:30.207634+00:00",
+  "manchete": "Vice de SP se afasta após atritos com Nunes",
+  "titulo": "Vice-prefeito de SP pede afastamento em meio a tensão com Nunes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/vice-prefeito-de-sp-se-afastara-por-duas-semanas-em-meio-a-tensao-com-nunes/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mello-araujo-pede-afastamento-por-duas-semanas-e-diz-que-dara-ferias-para-nunes.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mello-araujo-pede-afastamento-por-duas-semanas-e-diz-que-dara-ferias-para-nunes.shtml"
+  ],
+  "tokens": [
+   "afasta",
+   "araujo",
+   "dara",
+   "duas",
+   "ferias",
+   "meio",
+   "mello",
+   "nunes",
+   "pede",
+   "prefei",
+   "semana",
+   "tensao",
+   "vice"
+  ],
+  "video_id": "y6RgVIvyBKY",
+  "fotos": [
+   "File:Prefeitura de SP terá hospitais de campanha contra -coronavírus.webm",
+   "File:Ricardo Mello Araújo, presidente da Caegesp.jpg",
+   "File:Sao Paulo, Brazil.webm",
+   "File:Segurança - Ceagesp ganha reforço na segurança (Ricardo Mello Araújo, presidente da Ceagesp).png",
+   "File:Reunião com o Senhor Ricardo Nunes, Prefeito do Município de São Paulo e Secretários.jpg",
+   "File:Ricardo Nunes, prefeito de São Paulo.jpg"
   ]
  }
 ]
