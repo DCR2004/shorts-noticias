@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-27T09:12:56.549433+00:00",
-  "manchete": "Centrão cobra cargos e Lula estuda ministério",
-  "titulo": "Governo Lula negocia com o Centrão e avalia criar ministério digital",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/centrao-quer-mais-poder-no-governo-lula-e-disputa-ministerios-estrategicos",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-avalia-criar-ministerio-com-foco-em-governo-digital-para-centralizar-politicas-de-tecnologia.shtml"
-  ],
-  "tokens": [
-   "avalia",
-   "centra",
-   "criar",
-   "digita",
-   "disput",
-   "estrat",
-   "foco",
-   "govern",
-   "lula",
-   "minist",
-   "poder",
-   "politi",
-   "quer",
-   "tecnol"
-  ],
-  "video_id": "pW4by87ie34",
-  "fotos": [
-   "File:Transmissão de cargo no Ministério da Gestão e Inovação em Serviços Públicos.webm"
-  ]
- },
- {
   "data": "2026-11-27T09:39:53.875966+00:00",
   "manchete": "Congresso argentino aprova reforma do Banco Central",
   "titulo": "Congresso da Argentina aprova reforma que proíbe Banco Central de emitir dinheiro",
@@ -12624,6 +12594,32 @@
    "File:Jair Bolsonaro paz e amor.jpg",
    "File:Dep. Major Vitor Hugo no plenário.jpg",
    "File:EB - 48382174436.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T18:10:31.296838+00:00",
+  "manchete": "Governo Lula define nova equipe",
+  "titulo": "Novos nomes definem rumo do governo Lula e debate sobre centro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml"
+  ],
+  "tokens": [
+   "caminh",
+   "centro",
+   "defini",
+   "govern",
+   "lula",
+   "nomes",
+   "novos"
+  ],
+  "video_id": "k9JqDiQqhb0",
+  "fotos": [
+   "File:Governo - Segurança reforçada em Brasília.webm",
+   "File:Esplanada dos Ministérios (52232498374).jpg",
+   "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG"
   ]
  }
 ]
