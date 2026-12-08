@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-27T11:41:08.723131+00:00",
-  "manchete": "Trabuco no Ministerio da Fazenda",
-  "titulo": "Lula escolhe Luiz Carlos Trabuco para o Ministerio da Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/27/lula-escolha-trabuco-blinda-ministerio-fazenda.ghtml",
-   "https://www.gazetadopovo.com.br/opiniao/artigos/e-hora-de-o-pt-e-o-governo-lula-ampliarem-o-dialogo-com-os-evangelicos/"
-  ],
-  "tokens": [
-   "amplia",
-   "blinda",
-   "contro",
-   "debate",
-   "dialog",
-   "evange",
-   "fazend",
-   "govern",
-   "hora",
-   "lula",
-   "mantem",
-   "sucess",
-   "trabuc"
-  ],
-  "video_id": "qyJUICLU0LA",
-  "fotos": [
-   "File:Em nota, Ministério da Fazenda nega confisco da poupança.webm",
-   "File:Ministerio da Fazenda.jpg",
-   "File:Ministerio da fazenda-7519.jpg"
-  ]
- },
- {
   "data": "2026-11-27T12:12:13.719462+00:00",
   "manchete": "Nikolas elogia escolha de Trabuco",
   "titulo": "Nikolas Ferreira vê coragem em Trabuco na Fazenda",
@@ -12621,6 +12590,32 @@
    "File:Deputado Federal Veneziano Vital.jpg",
    "File:Davi Alcolumbre e Paulo Guedes.jpg",
    "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T20:11:02.376429+00:00",
+  "manchete": "Lula deve manter Jorge Messias na AGU",
+  "titulo": "Lula deve manter Jorge Messias na AGU antes de definir vaga no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-deve-manter-messias-na-agu-enquanto-nao-define-indicacao-ao-supremo/"
+  ],
+  "tokens": [
+   "agu",
+   "define",
+   "deve",
+   "enquan",
+   "indica",
+   "lula",
+   "manter",
+   "messia",
+   "nao",
+   "suprem"
+  ],
+  "video_id": "26dSrEKKvKc",
+  "fotos": [
+   "File:Ministro da Advocacia-Geral da União, José Levi.webm",
+   "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg"
   ]
  }
 ]
