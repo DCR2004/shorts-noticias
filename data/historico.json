@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-27T14:14:20.745250+00:00",
-  "manchete": "Lula afasta guinada e diz que não pode repetir Dilma",
-  "titulo": "Lula diz a aliados que nao pode repetir Dilma na economia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/lula-diz-que-nao-pode-repetir-dilma-e-descarta-guinada-em-conversas-com-aliados.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/lula-diz-que-nao-pode-repetir-dilma-e-descarta-guinada-em-conversas-com-aliados.shtml"
-  ],
-  "tokens": [
-   "aliado",
-   "conver",
-   "descar",
-   "dilma",
-   "guinad",
-   "lula",
-   "nao",
-   "pode",
-   "repeti"
-  ],
-  "video_id": "oFxEyUfrIds",
-  "fotos": [
-   "File:Presidenta Dilma Rousseff discursa na 21ª Conferência do Clima.webm",
-   "File:Dilma Rousseff and Cristina Kirchner at 48th Mercosur Summit (2).jpg",
-   "File:Dilma Rousseff and Barack Obama.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6106.jpg"
-  ]
- },
- {
   "data": "2026-11-27T14:39:59.420875+00:00",
   "manchete": "Governo tem superavit de R$ 52,2 bi em outubro",
   "titulo": "Governo registra superavit de R$ 52 bi em outubro",
@@ -12627,6 +12598,38 @@
    "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
    "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 9.jpg",
    "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 7.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T23:11:07.631309+00:00",
+  "manchete": "Marinho critica novo pacote fiscal do governo",
+  "titulo": "Rogério Marinho critica pacote fiscal de Lula e mudanças em emendas parlamentares",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/rogerio-marinho-acusa-lula-de-poupar-judiciario-e-penalizar-congresso-em-pacote-fiscal/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/lula-passa-a-bola-para-o-congresso.shtml"
+  ],
+  "tokens": [
+   "acusa",
+   "bola",
+   "congre",
+   "fiscal",
+   "judici",
+   "lula",
+   "marinh",
+   "pacote",
+   "passa",
+   "penali",
+   "poupar"
+  ],
+  "video_id": "tpazLeS3HX0",
+  "fotos": [
+   "File:Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
+   "File:Senador Rogerio Marinho (PL-RN) (52795763830).jpg",
+   "File:CPMF será um tributo momentâneo para retomar o crescimento no Brasil, afirma Edinho Silva.webm",
+   "File:Senador Rogerio Marinho (PL-RN) (52795372591).jpg",
+   "File:Congresso nacional do Brasil (Termo de Posse presidencial e vice-presiencial de 2019).jpg",
+   "File:Diário do Congresso Nacional (ANO LXXIV N° 1, QUARTA-FEIRA, 2 DE JANEIRO DE 2019).jpg"
   ]
  }
 ]
