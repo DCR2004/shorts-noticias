@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-26T22:39:30.370909+00:00",
-  "manchete": "Líder do PT faz ressalvas a Trabuco na Fazenda",
-  "titulo": "Líder do PT critica possível escolha de Trabuco para a Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lider-do-pt-na-camara-faz-ressalvas-a-escolha-de-trabuco-para-a-fazenda/"
-  ],
-  "tokens": [
-   "camara",
-   "escolh",
-   "faz",
-   "fazend",
-   "lider",
-   "ressal",
-   "trabuc"
-  ],
-  "video_id": "LARUNHdY2Tw",
-  "fotos": [
-   "File:Uczai e Haddad 2009.jpg",
-   "File:Pedro Uczai em 2026 - Reuniao de lideres.jpg"
-  ]
- },
- {
   "data": "2026-11-26T23:12:14.953513+00:00",
   "manchete": "Lindbergh compara Trabuco a Levy",
   "titulo": "Lindbergh Farias compara escolha de Luiz Carlos Trabuco para a Fazenda a Joaquim Levy",
@@ -12646,6 +12623,32 @@
    "File:Aécio Neves, Aécio, Conselho Nacional de Justiça, Comissão de Constituição e Justiça, Senado Federal, Senado, Brasília, Brasil (19538848948).jpg",
    "File:Vozes ancestrais- justiça e povos originários.webm",
    "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T13:40:09.903543+00:00",
+  "manchete": "Governo negocia cargos com o Centrão",
+  "titulo": "Governo negocia cargos em agências reguladoras com o Centrão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/governo-costura-com-o-pp-e-tem-duas-cotadas-para-a-anm-e-a-anatel.shtml"
+  ],
+  "tokens": [
+   "anatel",
+   "anm",
+   "costur",
+   "cotada",
+   "duas",
+   "govern"
+  ],
+  "video_id": "Ys-CKkXUlg0",
+  "fotos": [
+   "File:Lula dá posse ao general Amaro no GSI.webm",
+   "File:Luiz Inácio Lula da Silva speaking.jpg",
+   "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
+   "File:Senador Ciro Nogueira foto oficial 2.jpg",
+   "File:Senador Ciro Nogueira foto oficial 2 (cropped).jpg",
+   "File:Marco Maia Gilberto Kassab.jpg"
   ]
  }
 ]
