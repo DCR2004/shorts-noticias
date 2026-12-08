@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-27T12:40:02.603359+00:00",
-  "manchete": "Lula e Alcolumbre discutem vaga no STF",
-  "titulo": "Lula e Alcolumbre se reunem para definir ministro do STF e ministérios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.redetv.uol.com.br/jornalismo/geral/davi-alcolumbre-e-lula-se-reunem-para-definir-novo-ministro-do-supremo-trib"
-  ],
-  "tokens": [
-   "alcolu",
-   "davi",
-   "defini",
-   "federa",
-   "lula",
-   "minist",
-   "novo",
-   "reunem",
-   "suprem",
-   "tribun"
-  ],
-  "video_id": "rC1SdeZcqvM",
-  "fotos": [
-   "File:Pacheco não vai ao 7 de setembro e participa de solenidade no Congresso.webm",
-   "File:Ronaldo Caiado e Rodrigo Pacheco em julho de 2024.jpg",
-   "File:24.09.2024 - Encontro com o Secretário-Geral das Nações Unidas, António Guterres (54018352041) (Rodrigo Pacheco).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 202.jpg"
-  ]
- },
- {
   "data": "2026-11-27T13:11:09.614086+00:00",
   "manchete": "Desemprego cai para 5,1% até outubro, diz IBGE",
   "titulo": "Desemprego no Brasil cai para 5,1% no trimestre até outubro, aponta IBGE",
@@ -12621,6 +12593,39 @@
    "File:CRA - Comissão de Agricultura e Reforma Agrária (26667737676).jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6026.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220411-8739.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T21:39:23.617077+00:00",
+  "manchete": "Agro critica pacote fiscal do governo federal",
+  "titulo": "Bancada do agro articula oposicao contra pacote fiscal do governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/bancada-do-agro-articula-reacao-contra-tarifaco-fiscal-do-governo/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml"
+  ],
+  "tokens": [
+   "agro",
+   "articu",
+   "bancad",
+   "chama",
+   "fiscal",
+   "govern",
+   "lula",
+   "mobili",
+   "oposic",
+   "pacote",
+   "reacao",
+   "tarifa",
+   "tenta"
+  ],
+  "video_id": "8nZXp_IJgPQ",
+  "fotos": [
+   "File:Ministra Tereza Cristina apresenta agronegócio brasileiro ao Oriente Médio.webm",
+   "File:Reunião com o - Deputado Pedro Lupion DEM PR (51188107361).jpg",
+   "File:Reunião com o - Deputado Pedro Lupion DEM PR (51189169055).jpg",
+   "File:2022 Cerimônia alusiva a Regularização Fundiária.jpg",
+   "File:Tereza Cristina - 2019.jpg"
   ]
  }
 ]
