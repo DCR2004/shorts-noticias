@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-26T18:11:40.489730+00:00",
-  "manchete": "Governo estuda novas medidas fiscais",
-  "titulo": "Governo Lula estuda mudanças em aposentadoria de militares e combate a supersalários",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.cartacapital.com.br/economia/durigan-diz-que-governo-discute-supersalarios-e-aposentadoria-de-militares-em-novo-pacote-fiscal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/durigan-fala-em-combater-supersalarios-e-mudar-aposentadoria-de-militares-em-novo-pacote-fiscal.shtml"
-  ],
-  "tokens": [
-   "aposen",
-   "combat",
-   "discut",
-   "duriga",
-   "fala",
-   "fiscal",
-   "govern",
-   "milita",
-   "mudar",
-   "novo",
-   "pacote",
-   "supers"
-  ],
-  "video_id": "RXDYWnW59W8",
-  "fotos": [
-   "File:Dario Durigan.jpg",
-   "File:Luiz Inácio Lula da Silva speaking.jpg",
-   "File:Luiz Inácio Lula da Silva (cropped).jpg"
-  ]
- },
- {
   "data": "2026-11-26T18:40:24.687308+00:00",
   "manchete": "Messias participa de jantar em meio a articulação",
   "titulo": "Jorge Messias participa de jantar em Brasília em meio a articulações para o STF",
@@ -12681,6 +12651,37 @@
    "File:Paulo Dantas Foto Oficial.jpg",
    "File:Palacete da Assembléia Legislativa do Estado de Alagoas, RELU (02).jpg",
    "File:Deputado Estadual de Alagoas Antonio Ribeiro de Albuquerque.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T09:11:53.891608+00:00",
+  "manchete": "Lula define dois ministros para novo mandato",
+  "titulo": "Lula define dois ministros e negocia Esplanada para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-2/",
+   "https://www.cnnbrasil.com.br/politica/a-menos-de-um-mes-da-posse-lula-definiu-apenas-dois-ministros-da-esplanada/"
+  ],
+  "tokens": [
+   "apenas",
+   "defini",
+   "dois",
+   "esplan",
+   "foram",
+   "lula",
+   "mandat",
+   "mes",
+   "minist",
+   "posse"
+  ],
+  "video_id": "G74OXs6cdLc",
+  "fotos": [
+   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
+   "File:Palácio do Planalto (14091328829).jpg",
+   "File:Arquivo S - há 40 anos, ditadura fechava o Congresso.webm",
+   "File:Palácio do Planalto (14277980235).jpg",
+   "File:National Congress of Brazil.jpg",
+   "File:Congresso do Brasil.jpg"
   ]
  }
 ]
