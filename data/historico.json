@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-26T17:10:00.734408+00:00",
-  "manchete": "Cleitinho e Lula debatem dívida de MG",
-  "titulo": "Governo Lula e Cleitinho discutem dívida de Minas Gerais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/governo-lula-e-cleitinho-retomam-negociacao-sobre-divida-de-mg/",
-   "https://www.cnnbrasil.com.br/politica/cleitinho-primeira-reuniao-lula-brasilia/"
-  ],
-  "tokens": [
-   "brasil",
-   "cleiti",
-   "debate",
-   "divida",
-   "duriga",
-   "govern",
-   "lula",
-   "negoci",
-   "retoma"
-  ],
-  "video_id": "KpuxDeQhrxU",
-  "fotos": [
-   "File:-AoVivo- Reunião no Palácio da Alvorada com chefes dos 3 Poderes.webm",
-   "File:Cleiton Gontijo de Azevedo - 2019.jpg",
-   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm",
-   "File:Senador Cleitinho (Republicanos-MG) (54473767999).jpg",
-   "File:Palacio da Alvorada Exterior.jpg",
-   "File:Palácio da Alvorada (4).jpg"
-  ]
- },
- {
   "data": "2026-11-26T17:39:39.990043+00:00",
   "manchete": "Tarcisio mantem Feder e mais dois secretarios",
   "titulo": "Tarcisio de Freitas mantem Renato Feder e secretarios em Sao Paulo",
@@ -12685,6 +12655,34 @@
    "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
    "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
    "File:Senadores da 57ª Legislatura (52689302344).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T02:09:44.072161+00:00",
+  "manchete": "Senado vota projeto sobre contas de políticos",
+  "titulo": "Senado vota projeto que pune recusa de banco a políticos e investigados",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/senado-vota-nesta-terca-feira-projeto-que-pune-discriminacao-contra-politicos/"
+  ],
+  "tokens": [
+   "discri",
+   "feira",
+   "politi",
+   "projet",
+   "pune",
+   "senado",
+   "terca",
+   "vota"
+  ],
+  "video_id": "Qdnfajuoz5Q",
+  "fotos": [
+   "File:Presidente do parlamento português visita Senado para tratar do bicentenário da Independência.webm",
+   "File:Senado2006.jpg",
+   "File:STF decide manter Eduardo Cunha na prisão.webm",
+   "File:Dep. Dani Cunha.jpg",
+   "File:Eduardo Cunha.jpg",
+   "File:Eduardo Cunha e Claudia Cruz (crop).jpg"
   ]
  }
 ]
