@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-26T19:42:00.874284+00:00",
-  "manchete": "Senado aprova fim da fiança por embriaguez",
-  "titulo": "Senado aprova fim da fiança para motorista bêbado que causar morte",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/senado-aprova-fim-da-fianca-para-acidente-de-transito-provocado-por-embriaguez/",
-   "https://g1.globo.com/politica/noticia/2026/11/26/senado-aprova-projeto-que-proibe-fianca-em-caso-de-morte-no-transito-causada-por-embriaguez-ao-volante.ghtml"
-  ],
-  "tokens": [
-   "aciden",
-   "aprova",
-   "caso",
-   "causad",
-   "embria",
-   "fianca",
-   "fim",
-   "morte",
-   "proibe",
-   "projet",
-   "provoc",
-   "senado",
-   "transi",
-   "volant"
-  ],
-  "video_id": "Xs-Z6BlxENw",
-  "fotos": [
-   "File:Google Earth Timelapse- Brasilia, Brazil.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 124.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 010.jpg",
-   "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 01.jpg",
-   "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 04.jpg"
-  ]
- },
- {
   "data": "2026-11-26T20:09:25.000055+00:00",
   "manchete": "PT descarta segunda etapa de ajuste fiscal",
   "titulo": "Líder do PT na Câmara descarta segunda etapa de ajuste fiscal do governo",
@@ -12697,6 +12663,39 @@
    "File:National Congress of Brazil in Brasília.jpg",
    "File:Construção do Congresso Nacional 1959-1.jpg",
    "File:Reflexos do Planalto.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T10:44:51.853160+00:00",
+  "manchete": "Valdemar defende Nikolas no PL",
+  "titulo": "Valdemar Costa Neto defende Nikolas Ferreira após críticas de filhos de Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-partidos-politicos/valdemar-sai-em-defesa-de-nikolas-apos-criticas-de-filhos-de-bolsonaro/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/valdemar-defende-nikolas-e-diz-que-ele-e-fiel-a-bolsonaro-em-meio-a-atrito-com-filhos-do-ex-presidente.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/valdemar-defende-nikolas-e-diz-que-ele-e-fiel-a-bolsonaro-em-meio-a-atrito-com-filhos-do-ex-presidente.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "atrito",
+   "bolson",
+   "critic",
+   "defend",
+   "defesa",
+   "fiel",
+   "filhos",
+   "meio",
+   "nikola",
+   "presid",
+   "sai",
+   "valdem"
+  ],
+  "video_id": "EAhdwCFZGJs",
+  "fotos": [
+   "File:02.08.2023 - Nikolas Ferreira.jpg",
+   "File:Nikolas Ferreira in 2023 (cropped).jpg",
+   "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg",
+   "File:Logo cian Partido Liberal de Chile.png"
   ]
  }
 ]
