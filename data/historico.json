@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-27T00:40:04.414660+00:00",
-  "manchete": "STF julgará recurso sobre eleição no Rio",
-  "titulo": "STF julga em dezembro recurso sobre impasse eleitoral no Rio de Janeiro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/stf-decidira-sobre-impasse-eleitoral-no-rio-antes-da-diplomacao-de-ruas/"
-  ],
-  "tokens": [
-   "antes",
-   "decidi",
-   "diplom",
-   "eleito",
-   "impass",
-   "rio",
-   "ruas",
-   "stf"
-  ],
-  "video_id": "2es26LTHMuw",
-  "fotos": [
-   "File:Praia Grumari Plage de Grumari Rio de Janeiro Brésil Mavic 2 Pro 4k.webm",
-   "File:Posse do Doutor Cristiano Zanin Martins no STF (53091775296).jpg",
-   "File:President Obama Speaks to the People of Brazil.webm",
-   "File:Eduardo Paes e Michel Temer em 2016.jpg",
-   "File:Eduardo Paes de cadeira de rodas inaugura a Arena Carioca 1 (foto 2).jpg",
-   "File:Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-11-27T01:09:53.181201+00:00",
   "manchete": "Governo brasileiro rebate críticas de Macron",
   "titulo": "Governo brasileiro repudia fala de Macron sobre carne dopada",
@@ -12651,6 +12623,56 @@
    "File:Lobbe Neto - Camara dos Deputados 01.jpg",
    "File:Pedro Uczai 03.jpg",
    "File:Pedro Uczai 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T15:39:22.902967+00:00",
+  "manchete": "Homem ameaça explodir carro no Itamaraty",
+  "titulo": "Homem ameaça explodir carro em frente ao Itamaraty em Brasilia",
+  "categoria": "SEGURANÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/homem-ameaca-explodir-carro-em-frente-ao-itamaraty/",
+   "https://www.infomoney.com.br/politica/pm-fecha-esplanada-dos-ministerios-apos-homem-ameacar-atear-fogo-ao-corpo-em-carro/",
+   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/df-homem-ameaca-explodir-veiculo-e-policia-fecha-vias-na-esplanada",
+   "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado",
+   "https://www.cartacapital.com.br/politica/homem-ameaca-explodir-carro-em-frente-ao-itamaraty-em-brasilia/",
+   "https://www.cnnbrasil.com.br/politica/pm-interdita-via-em-frente-ao-itamaraty-apos-homem-ameacar-explodir-carro/",
+   "https://www.poder360.com.br/poder-flash/homem-ameaca-explosao-em-carro-na-frente-do-itamaraty/",
+   "https://revistaoeste.com/politica/homem-ameaca-explodir-veiculo-diante-do-itamaraty/"
+  ],
+  "tokens": [
+   "ameaca",
+   "apos",
+   "atear",
+   "brasil",
+   "carro",
+   "corpo",
+   "deputa",
+   "diante",
+   "esplan",
+   "explod",
+   "falar",
+   "fecha",
+   "fogo",
+   "frente",
+   "homem",
+   "interd",
+   "itamar",
+   "minist",
+   "pediu",
+   "polici",
+   "veicul",
+   "via",
+   "vias"
+  ],
+  "video_id": "MxT66nzkF04",
+  "fotos": [
+   "File:Abertura da exposição \"Centenário Mandela\" no palácio Itamaraty.webm",
+   "File:Palácio do Itamaraty 4.jpg",
+   "File:Invasões na Esplanada dos Ministérios (DF).webm",
+   "File:Palácio do Itamaraty 3.jpg",
+   "File:Esplanada dos Ministérios (52232232753).jpg",
+   "File:Esplanada dos Ministérios (48205132557).jpg"
   ]
  }
 ]
