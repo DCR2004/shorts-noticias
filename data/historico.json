@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-26T17:39:39.990043+00:00",
-  "manchete": "Tarcisio mantem Feder e mais dois secretarios",
-  "titulo": "Tarcisio de Freitas mantem Renato Feder e secretarios em Sao Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/tarcisio-mantem-secretario-da-educacao-para-o-proximo-mandato/",
-   "https://www.metropoles.com/sao-paulo/tarcisio-anuncia-nomes-para-educacao-esportes-e-cge-do-proximo-mandato",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/tarcisio-mantem-no-cargo-secretaria-de-esportes-para-o-segundo-mandato.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/tarcisio-mantem-no-cargo-secretaria-de-esportes-para-o-segundo-mandato.shtml"
-  ],
-  "tokens": [
-   "anunci",
-   "cargo",
-   "cge",
-   "educac",
-   "esport",
-   "mandat",
-   "mantem",
-   "nomes",
-   "proxim",
-   "secret",
-   "segund",
-   "tarcis"
-  ],
-  "video_id": "ypIuRiH2q58",
-  "fotos": [
-   "File:Governo não vai aceitar obras em estradas com baixa qualidade.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg",
-   "File:PRIMEIRA FILMAGEM- 1943 São Paulo a Poços de Caldas.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg",
-   "File:Sessão Plenária com pronunciamento do secretário de estado da Educação e do Esporte, Renato Feder 27-04-2020 (49827284276).jpg",
-   "File:Sessão Plenária com pronunciamento do secretário de estado da Educação e do Esporte, Renato Feder 27-04-2020 (49826732143).jpg"
-  ]
- },
- {
   "data": "2026-11-26T18:11:40.489730+00:00",
   "manchete": "Governo estuda novas medidas fiscais",
   "titulo": "Governo Lula estuda mudanças em aposentadoria de militares e combate a supersalários",
@@ -12683,6 +12648,39 @@
    "File:Dep. Dani Cunha.jpg",
    "File:Eduardo Cunha.jpg",
    "File:Eduardo Cunha e Claudia Cruz (crop).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T02:39:14.385144+00:00",
+  "manchete": "Paulo Dantas vai para o Tribunal de Contas",
+  "titulo": "Ex-governador de Alagoas Paulo Dantas e aprovado para o Tribunal de Contas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/ex-governador-e-aprovado-para-o-tribunal-de-contas-de-alagoas/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml"
+  ],
+  "tokens": [
+   "alagoa",
+   "apos",
+   "aprova",
+   "contas",
+   "ganha",
+   "govern",
+   "jato",
+   "renunc",
+   "tramit",
+   "tribun",
+   "vaga"
+  ],
+  "video_id": "u8AjM-DSMao",
+  "fotos": [
+   "File:Policiais acusados da morte de ambulante em São Paulo serão julgados pelo tribunal do júri 28.09.webm",
+   "File:Paulo dantas, governador de Alagoas (cropped).jpg",
+   "File:-AoVivo- Entrega de unidades habitacionais no Residencial Oiticica I, em Maceió (AL).webm",
+   "File:Paulo Dantas Foto Oficial.jpg",
+   "File:Palacete da Assembléia Legislativa do Estado de Alagoas, RELU (02).jpg",
+   "File:Deputado Estadual de Alagoas Antonio Ribeiro de Albuquerque.jpg"
   ]
  }
 ]
