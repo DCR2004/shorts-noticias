@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-26T15:10:02.608853+00:00",
-  "manchete": "Justiça manda Google ampliar dados de anúncios",
-  "titulo": "Ministério da Justiça determina que Google amplie dados sobre anúncios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://c-level.folha.uol.com.br/negocios/2026/11/ministerio-da-justica-manda-google-ampliar-dados-sobre-anuncios-no-brasil.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/ministerio-da-justica-manda-google-ampliar-dados-sobre-anuncios-no-brasil.shtml"
-  ],
-  "tokens": [
-   "amplia",
-   "anunci",
-   "brasil",
-   "dados",
-   "google",
-   "justic",
-   "manda",
-   "minist",
-   "public"
-  ],
-  "video_id": "MaFIpfo1Tz0",
-  "fotos": [
-   "File:Here to help- Unlimited cute with Google Photos.webm",
-   "File:Google (23806136120).jpg",
-   "File:Ministério da Justiça lança plataforma com dados oficiais de segurança pública.webm",
-   "File:Google (5879010443).jpg",
-   "File:Ministério da justiça (47946741981).jpg",
-   "File:Sede do Ministério da Justiça, Bissau, Guiné-Bissau (1).jpg"
-  ]
- },
- {
   "data": "2026-11-26T15:41:45.164690+00:00",
   "manchete": "Setor produtivo pede adiamento da reforma",
   "titulo": "Entidades pedem ao STF adiamento da reforma tributaria",
@@ -12712,6 +12682,34 @@
    "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (15148339153).jpg",
    "File:Supreme Federal Court - Justice Statue.jpg",
    "File:National Congress of Brazil, Brasilia.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T00:12:21.751886+00:00",
+  "manchete": "Governo propõe PEC para limitar gastos públicos",
+  "titulo": "Governo envia PEC que limita gastos se dívida subir",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-economia/pec-limita-crescimento-real-dos-gastos-a-menos-de-18-se-divida-subir/"
+  ],
+  "tokens": [
+   "1",
+   "8",
+   "cresci",
+   "divida",
+   "gastos",
+   "limita",
+   "pec",
+   "real",
+   "subir"
+  ],
+  "video_id": "800ZTHMhwFo",
+  "fotos": [
+   "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6020.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg",
+   "File:Palacio do Planalto.jpeg",
+   "File:Palácio do Planalto reflexcao em Rosa.jpg"
   ]
  }
 ]
