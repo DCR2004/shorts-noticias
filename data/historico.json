@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-27T12:12:13.719462+00:00",
-  "manchete": "Nikolas elogia escolha de Trabuco",
-  "titulo": "Nikolas Ferreira vê coragem em Trabuco na Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/27/nikolas-ve-coragem-em-trabuco-e-diz-que-lula-reconhece-excesso-de-gastos.ghtm",
-   "https://www.poder360.com.br/poder-congresso/nikolas-diz-que-lula-reconhece-excesso-de-gastos-e-ve-coragem-em-trabuco/",
-   "https://www.gazetadopovo.com.br/vozes/alan-ghani/para-onde-vai-o-dolar-com-trabuco/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/governo-ve-resistencia-a-trabuco-na-fazenda-menor-que-a-enfrentada-por-levy-em-2014.shtml"
-  ],
-  "tokens": [
-   "2014",
-   "corage",
-   "dolar",
-   "enfren",
-   "excess",
-   "fazend",
-   "gastos",
-   "govern",
-   "levy",
-   "lula",
-   "menor",
-   "nikola",
-   "reconh",
-   "resist",
-   "trabuc"
-  ],
-  "video_id": "_GVkUGSZjXo",
-  "fotos": [
-   "File:Nikolas Ferreira, vereador.jpg",
-   "File:Nikole Ferreira.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg"
-  ]
- },
- {
   "data": "2026-11-27T12:40:02.603359+00:00",
   "manchete": "Lula e Alcolumbre discutem vaga no STF",
   "titulo": "Lula e Alcolumbre se reunem para definir ministro do STF e ministérios",
@@ -12616,6 +12580,47 @@
   "fotos": [
    "File:Ministro da Advocacia-Geral da União, José Levi.webm",
    "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T21:10:03.000122+00:00",
+  "manchete": "Pacote fiscal pode atingir 55% do agro, diz CNA",
+  "titulo": "Pacote fiscal pode afetar 55% dos produtores rurais, diz CNA",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+   "https://www.cnnbrasil.com.br/agro/pacote-fiscal-deve-prejudicar-55-de-produtores-rurais-do-brasil-preve-cna/",
+   "https://www.gazetadopovo.com.br/parana/pacote-fiscal-do-governo-lula-preocupa-produtores-rurais-do-parana/"
+  ],
+  "tokens": [
+   "537",
+   "55",
+   "afetar",
+   "brasil",
+   "cna",
+   "declar",
+   "deve",
+   "equiva",
+   "fiscal",
+   "govern",
+   "lula",
+   "mil",
+   "novo",
+   "pacote",
+   "parana",
+   "prejud",
+   "preocu",
+   "preve",
+   "produt",
+   "rurais"
+  ],
+  "video_id": "0HQdVRQUrI8",
+  "fotos": [
+   "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm",
+   "File:CRA - Comissão de Agricultura e Reforma Agrária (36754059002).jpg",
+   "File:CRA - Comissão de Agricultura e Reforma Agrária (26667737676).jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6026.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8739.jpg"
   ]
  }
 ]
