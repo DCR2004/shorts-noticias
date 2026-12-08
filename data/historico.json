@@ -1,47 +1,5 @@
 [
  {
-  "data": "2026-11-26T16:39:31.247031+00:00",
-  "manchete": "Ministra do TSE relata ataques e cobra apoio",
-  "titulo": "Ministra do TSE relata ataques e cobra apoio de colegas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/26/ministra-relata-ameacas-e-falta-de-apoio-de-colegas-do-tse.ghtm",
-   "https://g1.globo.com/politica/noticia/2026/11/26/tse-estela-aranha-relata-ataques-misoginos-e-cobra-solidariedade-de-colegas-ministros-rebatem.ghtml",
-   "https://www.metropoles.com/colunas/manoela-alcantara/ministra-do-tse-diz-que-sofreu-ataques-misoginos-e-ministros-silenciaram",
-   "https://www.cartacapital.com.br/justica/estela-aranha-expoe-ataques-misoginos-e-cobra-resposta-de-nunes-marques-no-tse/"
-  ],
-  "tokens": [
-   "ameaca",
-   "apoiar",
-   "aranha",
-   "ataque",
-   "cobra",
-   "colega",
-   "eleico",
-   "estela",
-   "expoe",
-   "marque",
-   "minist",
-   "misogi",
-   "nao",
-   "nunes",
-   "rebate",
-   "relata",
-   "respos",
-   "silenc",
-   "sofreu",
-   "solida",
-   "tse"
-  ],
-  "video_id": "judk4e2ctBg",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg",
-   "File:Solenidade pela posse dos Ministros Estela Aranha e Floriano Marques 65.jpg",
-   "File:Solenidade pela posse dos Ministros Estela Aranha e Floriano Marques 83.jpg"
-  ]
- },
- {
   "data": "2026-11-26T17:10:00.734408+00:00",
   "manchete": "Cleitinho e Lula debatem dívida de MG",
   "titulo": "Governo Lula e Cleitinho discutem dívida de Minas Gerais",
@@ -12699,6 +12657,34 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
    "File:Lobbe Neto - Camara dos Deputados 03.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T01:40:09.642772+00:00",
+  "manchete": "Crise no PL após aceno a Lula",
+  "titulo": "Crise no PL após aceno de Valdemar Costa Neto a Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/aceno-do-presidente-do-pl-a-lula-cria-embaracos-a-candidatura-de-marinho-para-o-senado/"
+  ],
+  "tokens": [
+   "aceno",
+   "candid",
+   "cria",
+   "embara",
+   "lula",
+   "marinh",
+   "presid",
+   "senado"
+  ],
+  "video_id": "_dJ1Ym8FmDY",
+  "fotos": [
+   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
+   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
+   "File:África Agora- Cobertura Editorial em tempo de eleições com Luísa Rogério - VOA Português.webm",
+   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
+   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
+   "File:Senadores da 57ª Legislatura (52689302344).jpg"
   ]
  }
 ]
