@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-26T20:09:25.000055+00:00",
-  "manchete": "PT descarta segunda etapa de ajuste fiscal",
-  "titulo": "Líder do PT na Câmara descarta segunda etapa de ajuste fiscal do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lider-do-pt-na-camara-nega-haver-segunda-etapa-para-ajuste-fiscal/",
-   "https://www.metropoles.com/brasil/lider-do-pt-descarta-2a-etapa-de-ajuste-fiscal-apos-reuniao-com-moretti"
-  ],
-  "tokens": [
-   "ajuste",
-   "apos",
-   "camara",
-   "descar",
-   "etapa",
-   "fiscal",
-   "haver",
-   "lider",
-   "morett",
-   "nega",
-   "reunia",
-   "segund"
-  ],
-  "video_id": "-ud4hhNPBRU",
-  "fotos": [
-   "File:Pedro Uczai 02.jpg",
-   "File:Pedro Uczai 03.jpg"
-  ]
- },
- {
   "data": "2026-11-26T20:39:33.664824+00:00",
   "manchete": "Orleans e Bragança quer acordo na Câmara",
   "titulo": "Orleans e Bragança condiciona apoio na Câmara",
@@ -12696,6 +12667,33 @@
    "File:Nikolas Ferreira in 2023 (cropped).jpg",
    "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg",
    "File:Logo cian Partido Liberal de Chile.png"
+  ]
+ },
+ {
+  "data": "2026-12-08T11:11:57.546398+00:00",
+  "manchete": "Ministro da Justiça presta depoimento na Câmara",
+  "titulo": "Ministro da Justiça presta depoimento na Câmara sobre trocas na Polícia Federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/ministro-da-justica-presta-depoimento-hoje-na-camara-sobre-trocas-na-pf/",
+   "https://www.cnnbrasil.com.br/politica/ministro-da-justica-e-esperado-hoje-na-camara-para-explicar-trocas-na-pf/"
+  ],
+  "tokens": [
+   "camara",
+   "depoim",
+   "espera",
+   "explic",
+   "justic",
+   "minist",
+   "presta",
+   "trocas"
+  ],
+  "video_id": "McRUZRKZ8SE",
+  "fotos": [
+   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
+   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
+   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg"
   ]
  }
 ]
