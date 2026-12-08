@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-27T13:41:29.089667+00:00",
-  "manchete": "STF prorroga inquérito sobre filme de Bolsonaro",
-  "titulo": "STF prorroga inquerito sobre financiamento de filme de Jair Bolsonaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/fachin-prorroga-inquerito-sobre-financiamento-do-dark-horse-por-60-dias/",
-   "https://www.metropoles.com/brasil/fachin-prorroga-inquerito-que-investiga-flavio-por-filme-dark-horse",
-   "https://g1.globo.com/politica/noticia/2026/11/27/fachin-prorroga-inquerito-sobre-dark-horse-por-60-dias.ghtml"
-  ],
-  "tokens": [
-   "60",
-   "bolson",
-   "dark",
-   "fachin",
-   "financ",
-   "flavio",
-   "horse",
-   "inquer",
-   "invest",
-   "prorro"
-  ],
-  "video_id": "_1BbpgXh4cU",
-  "fotos": [
-   "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm"
-  ]
- },
- {
   "data": "2026-11-27T14:14:20.745250+00:00",
   "manchete": "Lula afasta guinada e diz que não pode repetir Dilma",
   "titulo": "Lula diz a aliados que nao pode repetir Dilma na economia",
@@ -12625,6 +12598,35 @@
    "File:Celina Leão recebe viaturas para reforçar o combate ao feminicídio (52749286536).jpg",
    "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, julho de 2021.jpg",
    "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T22:40:01.936631+00:00",
+  "manchete": "TRE aprova contas de Michelle Bolsonaro",
+  "titulo": "TRE aprova contas de campanha de Michelle Bolsonaro com ressalvas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/tre-aprova-com-ressalvas-contas-da-campanha-de-michelle-bolsonaro/",
+   "https://g1.globo.com/politica/noticia/2026/12/08/tre-aprova-com-ressalvas-contas-da-campanha-de-michelle-bolsonaro-ao-senado.ghtml"
+  ],
+  "tokens": [
+   "aprova",
+   "bolson",
+   "campan",
+   "contas",
+   "michel",
+   "ressal",
+   "senado",
+   "tre"
+  ],
+  "video_id": "nvrLkCf2-IM",
+  "fotos": [
+   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
+   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
+   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm",
+   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
+   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 9.jpg",
+   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 7.jpg"
   ]
  }
 ]
