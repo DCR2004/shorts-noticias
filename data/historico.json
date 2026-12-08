@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-26T23:12:14.953513+00:00",
-  "manchete": "Lindbergh compara Trabuco a Levy",
-  "titulo": "Lindbergh Farias compara escolha de Luiz Carlos Trabuco para a Fazenda a Joaquim Levy",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/lindbergh-compara-escolha-de-trabuco-para-a-fazenda-a-de-levy-no-governo-dilma.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/lindbergh-compara-escolha-de-trabuco-para-a-fazenda-a-de-levy-no-governo-dilma.shtml"
-  ],
-  "tokens": [
-   "compar",
-   "dilma",
-   "escolh",
-   "fazend",
-   "govern",
-   "levy",
-   "lindbe",
-   "trabuc"
-  ],
-  "video_id": "dFfJE3D3uaQ",
-  "fotos": [
-   "File:DIA DO TRABALHADOR - Entrevista com Lindbergh Farias e Jandira Feghali.webm",
-   "File:Lindbergh Farias 2011.jpg",
-   "File:Dilma Rousseff se defende no julgamento de impeachment.webm",
-   "File:Lindberg Farias.JPG",
-   "File:Dilma Rousseff and David Granger at 48th Mercosur Summit.jpg",
-   "File:Dilma Rousseff and Nicolás Maduro at 48th Mercosur Summit (2).jpg"
-  ]
- },
- {
   "data": "2026-11-26T23:39:29.423227+00:00",
   "manchete": "Orçamento prevê corte de R$ 2 bi e emendas",
   "titulo": "Orcamento de 2027 prevê corte de 2 bilhões e emendas de comissão",
@@ -12649,6 +12620,40 @@
    "File:Senador Ciro Nogueira foto oficial 2.jpg",
    "File:Senador Ciro Nogueira foto oficial 2 (cropped).jpg",
    "File:Marco Maia Gilberto Kassab.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T14:09:35.818813+00:00",
+  "manchete": "Rossano Maranhão deve presidir o Banco do Brasil",
+  "titulo": "Lula deve escolher Rossano Maranhão para presidir o Banco do Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-deve-escolher-rossano-maranhao-para-presidir-banco-do-brasil-diante-de-crise.shtml",
+   "https://www.metropoles.com/colunas/matheus-leitao/tarciana-medeiros-vai-deixar-a-presidencia-do-banco-do-brasil",
+   "https://www.metropoles.com/brasil/lula-escolhe-o-economista-rossano-maranhao-para-presidir-o-banco-do-brasil"
+  ],
+  "tokens": [
+   "banco",
+   "brasil",
+   "crise",
+   "deixar",
+   "deve",
+   "diante",
+   "econom",
+   "escolh",
+   "lula",
+   "maranh",
+   "medeir",
+   "presid",
+   "rossan",
+   "tarcia"
+  ],
+  "video_id": "S06o457wR1s",
+  "fotos": [
+   "File:Presidente Jair Bolsonaro sanciona Lei que garante a autonomia do Banco Central.webm",
+   "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (1).jpg",
+   "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (3).jpg",
+   "File:Brasília Souvenir 01.jpg"
   ]
  }
 ]
