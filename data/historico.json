@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-26T19:09:56.021163+00:00",
-  "manchete": "Master aceita repasse ao BRB",
-  "titulo": "Liquidante do Banco Master diz ao STF que não se opõe a repasse ao BRB",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/df/distrito-federal/noticia/2026/11/26/liquidante-do-banco-master-diz-ao-stf-que-nao-se-opoe-a-repasse-de-r-316-milhoes-ao-brb.ghtml",
-   "https://www.cartacapital.com.br/justica/liquidante-do-master-pede-aval-do-stf-para-repassar-r-3165-milhoes-ao-brb/"
-  ],
-  "tokens": [
-   "316",
-   "5",
-   "aval",
-   "banco",
-   "brb",
-   "liquid",
-   "master",
-   "milhoe",
-   "nao",
-   "opoe",
-   "pede",
-   "repass",
-   "stf"
-  ],
-  "video_id": "J7mzxKpEoiY",
-  "fotos": [
-   "File:Documentação apresenta dois curtas-metragens clássicos de Brasília.webm",
-   "File:Agência do BRB (48991028416).jpg",
-   "File:Banco Central reduz taxa Selic para 9,25% ao ano.webm",
-   "File:Banco de Brasília - panoramio.jpg",
-   "File:Banco Central do Brasil de Fortaleza 03.jpg"
-  ]
- },
- {
   "data": "2026-11-26T19:42:00.874284+00:00",
   "manchete": "Senado aprova fim da fiança por embriaguez",
   "titulo": "Senado aprova fim da fiança para motorista bêbado que causar morte",
@@ -12695,6 +12662,41 @@
    "File:Kleber Mendonça Filho-6499.jpg",
    "File:Kleber Mendonça Filho-6484.jpg",
    "File:Exposição do plano piloto de Brasília (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T10:10:07.774111+00:00",
+  "manchete": "Centrão quer cortes no Judiciário",
+  "titulo": "Centrão quer incluir Judiciário em cortes de gastos do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
+   "https://www.gazetadopovo.com.br/economia/governo-lula-tenta-novamente-taxar-lci-lca-novo-pacote-ajuste-fiscal/"
+  ],
+  "tokens": [
+   "ajuste",
+   "articu",
+   "centra",
+   "fiscal",
+   "govern",
+   "inclui",
+   "judici",
+   "lca",
+   "lci",
+   "lula",
+   "novame",
+   "novo",
+   "pacote",
+   "resist",
+   "taxar",
+   "tenta",
+   "tribut"
+  ],
+  "video_id": "mzgx9MUBdew",
+  "fotos": [
+   "File:National Congress of Brazil in Brasília.jpg",
+   "File:Construção do Congresso Nacional 1959-1.jpg",
+   "File:Reflexos do Planalto.jpg"
   ]
  }
 ]
