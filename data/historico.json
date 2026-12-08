@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-11-27T09:39:53.875966+00:00",
-  "manchete": "Congresso argentino aprova reforma do Banco Central",
-  "titulo": "Congresso da Argentina aprova reforma que proíbe Banco Central de emitir dinheiro",
-  "categoria": "MUNDO",
-  "links": [
-   "https://www.gazetadopovo.com.br/mundo/argentina-aprova-reforma-de-milei-que-proibe-banco-central-de-emitir-dinheiro-para-financiar-o-governo/",
-   "https://www.cartacapital.com.br/mundo/congresso-argentino-aprova-reforma-que-impede-banco-central-de-financiar-setor-publico/"
-  ],
-  "tokens": [
-   "aprova",
-   "argent",
-   "banco",
-   "centra",
-   "congre",
-   "dinhei",
-   "emitir",
-   "financ",
-   "govern",
-   "impede",
-   "milei",
-   "proibe",
-   "public",
-   "reform",
-   "setor"
-  ],
-  "video_id": "3Q7-JXfUZpw",
-  "fotos": [
-   "File:2024-09-18 FGR Tarek William Saab anunció orden de aprehensión contra presidente Javier Milei por robo de avión.webm",
-   "File:Javier Milei VIVA 24 (6).jpg",
-   "File:Buenos Aires - Argentina.webm",
-   "File:Nayib Bukele with Javier Milei, September 2024.jpg",
-   "File:Banco Central argentina.JPG",
-   "File:Banco Central de la Nación Argentina 01.JPG"
-  ]
- },
- {
   "data": "2026-11-27T10:11:27.779204+00:00",
   "manchete": "Pedido ao STF barra emendas de Flávio Bolsonaro",
   "titulo": "Deputado pede ao STF bloqueio de emendas de Flávio Bolsonaro",
@@ -12620,6 +12584,34 @@
    "File:Governo - Segurança reforçada em Brasília.webm",
    "File:Esplanada dos Ministérios (52232498374).jpg",
    "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-08T18:40:49.102453+00:00",
+  "manchete": "Ajuste fiscal tem relator definido na Câmara",
+  "titulo": "Câmara define relator de projeto de ajuste fiscal e votação na quarta",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "define",
+   "deve",
+   "fiscal",
+   "motta",
+   "ocorre",
+   "projet",
+   "quarta",
+   "relato",
+   "texto",
+   "votaca"
+  ],
+  "video_id": "mVnfLDET3dI",
+  "fotos": [
+   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
+   "File:Claudio Cajado.jpg",
+   "File:Depclaudiocajado.jpg"
   ]
  }
 ]
