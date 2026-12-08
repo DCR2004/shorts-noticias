@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-26T18:40:24.687308+00:00",
-  "manchete": "Messias participa de jantar em meio a articulação",
-  "titulo": "Jorge Messias participa de jantar em Brasília em meio a articulações para o STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/vinicius-passarelli/de-olho-no-stf-messias-participa-de-jantar-com-alckmin-e-advogados-do-pt"
-  ],
-  "tokens": [
-   "advoga",
-   "alckmi",
-   "jantar",
-   "messia",
-   "olho",
-   "partic",
-   "stf"
-  ],
-  "video_id": "-3iI02T31tI",
-  "fotos": [
-   "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
-   "File:11.06.2024 - Advogado-Geral da União, Jorge Messias, Governadora de Pernambuco, Raquel Lyra, e Presidente da Caixa Econômica Federal, Carlos Vieira (53785021561).jpg",
-   "File:Brasilia, Brazil.webm",
-   "File:11.06.2024 - Advogado-Geral da União, Jorge Messias, Governadora de Pernambuco, Raquel Lyra, e Presidente da Caixa Econômica Federal, Carlos Vieira (53785346209).jpg",
-   "File:Geraldo Alckmin (8533452842).jpg",
-   "File:Geraldo Alckmin novos Trens.jpg"
-  ]
- },
- {
   "data": "2026-11-26T19:09:56.021163+00:00",
   "manchete": "Master aceita repasse ao BRB",
   "titulo": "Liquidante do Banco Master diz ao STF que não se opõe a repasse ao BRB",
@@ -12682,6 +12655,46 @@
    "File:Palácio do Planalto (14277980235).jpg",
    "File:National Congress of Brazil.jpg",
    "File:Congresso do Brasil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T09:39:27.574405+00:00",
+  "manchete": "Câmara vota PEC da maioridade penal nesta terça",
+  "titulo": "Comissão da Câmara vota PEC que reduz maioridade penal para dezesseis anos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/comissao-vota-nesta-3a-pec-que-reduz-maioridade-penal-para-todos-os-crimes",
+   "https://www.cnnbrasil.com.br/politica/comissao-da-camara-retoma-hoje-votacao-de-pec-que-reduz-maioridade-penal/",
+   "https://g1.globo.com/politica/noticia/2026/12/08/camara-dos-deputados-deve-votar-reducao-maioridade-penal-para-todos-os-crimes-nesta-terca.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/08/deputados-do-pt-sao-contra-reducao-da-maioridade-penal-e-querem-negociar-alternativa.ghtml"
+  ],
+  "tokens": [
+   "altern",
+   "camara",
+   "comiss",
+   "crimes",
+   "deputa",
+   "deve",
+   "maiori",
+   "negoci",
+   "pec",
+   "penal",
+   "querem",
+   "reduca",
+   "reduz",
+   "retoma",
+   "sao",
+   "terca",
+   "todos",
+   "vota",
+   "votaca",
+   "votar"
+  ],
+  "video_id": "b82rNXExFcE",
+  "fotos": [
+   "File:Kleber Mendonça Filho-6499.jpg",
+   "File:Kleber Mendonça Filho-6484.jpg",
+   "File:Exposição do plano piloto de Brasília (1).jpg"
   ]
  }
 ]
