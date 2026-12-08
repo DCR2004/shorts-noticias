@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-27T02:10:03.775714+00:00",
-  "manchete": "PSD quer três ministérios no governo Lula",
-  "titulo": "PSD quer três ministérios no governo Lula e disputa Cidades com MDB",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/partidos-politicos/psd-quer-manter-agricultura-retomar-pesca-e-ficar-com-cidades-no-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "agricu",
-   "cidade",
-   "ficar",
-   "lula",
-   "manter",
-   "pesca",
-   "psd",
-   "quer",
-   "retoma"
-  ],
-  "video_id": "GtYVJXMmJDU",
-  "fotos": [
-   "File:Inércia de Kassab suja calçada em frente à UBS.webm",
-   "File:Gilberto Kassab (2007).jpg",
-   "File:Gilberto Kassab (25000936617).jpg"
-  ]
- },
- {
   "data": "2026-11-27T02:40:51.505309+00:00",
   "manchete": "Trabuco é indicado para o Ministério da Fazenda",
   "titulo": "Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027",
@@ -12677,5 +12650,33 @@
   ],
   "video_id": "L0Ve16diqlY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-08T17:10:16.488396+00:00",
+  "manchete": "TSE não deve avançar em ações contra Lula e Flávio",
+  "titulo": "TSE avalia que ações contra Lula e Flavio Bolsonaro nao devem avancar",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/tse-acumula-32-acoes-contra-lula-e-flavio-mas-casos-nao-devem-avancar/"
+  ],
+  "tokens": [
+   "32",
+   "acoes",
+   "acumul",
+   "avanca",
+   "casos",
+   "devem",
+   "flavio",
+   "lula",
+   "mas",
+   "nao",
+   "tse"
+  ],
+  "video_id": "OHAEruuOPQA",
+  "fotos": [
+   "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm",
+   "File:Tribunal Superior Eleitoral.png",
+   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
+  ]
  }
 ]
