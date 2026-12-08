@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-27T01:42:41.537008+00:00",
-  "manchete": "Bolsonaro melhora, mas segue na UTI",
-  "titulo": "Jair Bolsonaro apresenta melhora clinica mas segue na UTI sem previsao de alta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/jair-bolsonaro-tem-melhora-mas-ainda-sem-previsao-de-sair-da-uti-informa-hospital/",
-   "https://www.cartacapital.com.br/politica/bolsonaro-apresenta-melhora-mas-segue-na-uti-e-sem-previsao-de-alta/"
-  ],
-  "tokens": [
-   "ainda",
-   "alta",
-   "aprese",
-   "bolson",
-   "hospit",
-   "inform",
-   "jair",
-   "mas",
-   "melhor",
-   "previs",
-   "sair",
-   "segue",
-   "uti"
-  ],
-  "video_id": "uAo3PhaELj0",
-  "fotos": [
-   "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (cropped).jpg",
-   "File:2020-03-24 Pronunciamento do Presidente da República, Jair Bolsonaro em Rede Nacional de Rádio e Televisão - 49695919452 (cropped 2).jpg"
-  ]
- },
- {
   "data": "2026-11-27T02:10:03.775714+00:00",
   "manchete": "PSD quer três ministérios no governo Lula",
   "titulo": "PSD quer três ministérios no governo Lula e disputa Cidades com MDB",
@@ -12682,5 +12651,31 @@
    "File:Palácio do Planalto (14091329059).jpg",
    "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
   ]
+ },
+ {
+  "data": "2026-12-08T16:42:50.017267+00:00",
+  "manchete": "Lula veta projeto sobre síndrome de Tourette",
+  "titulo": "Lula veta projeto que equiparava síndrome de Tourette a deficiência",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/lula-veta-integralmente-projeto-que-equiparava-sindrome-de-tourette-a-deficiencia/",
+   "https://www.gazetadopovo.com.br/republica/lula-veta-reconhecimento-automatico-de-pessoas-com-sindrome-de-tourette-como-pcd/"
+  ],
+  "tokens": [
+   "automa",
+   "defici",
+   "equipa",
+   "integr",
+   "lula",
+   "pcd",
+   "pessoa",
+   "projet",
+   "reconh",
+   "sindro",
+   "touret",
+   "veta"
+  ],
+  "video_id": "L0Ve16diqlY",
+  "fotos": []
  }
 ]
