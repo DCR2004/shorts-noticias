@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-26T21:39:40.945136+00:00",
-  "manchete": "STF define regras sobre piso de professores",
-  "titulo": "STF decide aplicação do piso dos professores",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/stf-obriga-estados-e-municipios-a-aplicar-piso-atualizado-a-professores/",
-   "https://g1.globo.com/politica/noticia/2026/11/26/stf-decide-que-aplicacao-piso-nacional-de-professores-depende-de-lei-aprovada-em-estados-e-municipios.ghtml"
-  ],
-  "tokens": [
-   "aplica",
-   "aprova",
-   "atuali",
-   "decide",
-   "depend",
-   "estado",
-   "lei",
-   "munici",
-   "nacion",
-   "obriga",
-   "piso",
-   "profes",
-   "stf"
-  ],
-  "video_id": "q8vOjrydE7I",
-  "fotos": [
-   "File:Gilmar Mendes confia em diálogo para resolver a questão do financiamento.webm",
-   "File:Hamilton Mourão e Dias Toffoli.jpg",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Antonio Dias Toffoli.jpg",
-   "File:Gilmar-Mender.jpg",
-   "File:Gilmar Mendes 2016.jpg"
-  ]
- },
- {
   "data": "2026-11-26T22:11:57.787626+00:00",
   "manchete": "Clubes pedem ao STF mediação para bets",
   "titulo": "Clubes pedem ao STF mediação para retomada de patrocínios de bets",
@@ -12637,6 +12604,45 @@
    "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm",
    "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg",
    "File:Cachoeira de Brasília 1959-3.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T12:39:33.560751+00:00",
+  "manchete": "Secretários reagem à PEC do ajuste fiscal",
+  "titulo": "Secretários de Educação criticam PEC do governo e apontam riscos na merenda",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/secretarios-de-educacao-preparam-reacao-contra-pec-do-ajuste-fiscal/",
+   "https://g1.globo.com/economia/noticia/2026/12/08/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude.ghtml",
+   "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
+  ],
+  "tokens": [
+   "3",
+   "ajuste",
+   "benefi",
+   "cortar",
+   "defend",
+   "dez",
+   "educac",
+   "faria",
+   "fiscal",
+   "lima",
+   "mudanc",
+   "pec",
+   "pedem",
+   "preve",
+   "quer",
+   "reagem",
+   "revisa",
+   "saude",
+   "secret",
+   "trilho"
+  ],
+  "video_id": "99TDMUxDcRU",
+  "fotos": [
+   "File:Fenprof vai apresentar parecer ao Ministério da Educação.webm",
+   "File:Fachada do Ministério da Educação (MEC) (15837724253).jpg",
+   "File:Fachada do Ministério da Educação (MEC) (15835268074).jpg"
   ]
  }
 ]
