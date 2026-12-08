@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-27T01:09:53.181201+00:00",
-  "manchete": "Governo brasileiro rebate críticas de Macron",
-  "titulo": "Governo brasileiro repudia fala de Macron sobre carne dopada",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/governo-e-produtores-repudiam-critica-de-macron-carne-brasileira",
-   "https://www.cnnbrasil.com.br/agro/ministerio-da-agricultura-rebate-macron-por-criticas-a-carne-do-brasil/"
-  ],
-  "tokens": [
-   "agricu",
-   "brasil",
-   "carne",
-   "critic",
-   "govern",
-   "macron",
-   "minist",
-   "produt",
-   "rebate",
-   "repudi"
-  ],
-  "video_id": "8j-n60RrxDQ",
-  "fotos": [
-   "File:Emmanuel Macron, President of France, at the 2026 World Economic Forum Annual Meeting.webm",
-   "File:Emmanuel Macron, 2017.06.22 (08).jpg",
-   "File:Segurança no Agronegócio durante a pandemia do novo coronavírus.webm",
-   "File:Brigitte Macron, Ursula von der Leyen and Emmanuel Macron in Nice, France - June 2025.jpg",
-   "File:Ministério da Agricultura e Pecuária (Brasil).png",
-   "File:Esplanada dos Ministérios (fachada ministérios).jpg"
-  ]
- },
- {
   "data": "2026-11-27T01:42:41.537008+00:00",
   "manchete": "Bolsonaro melhora, mas segue na UTI",
   "titulo": "Jair Bolsonaro apresenta melhora clinica mas segue na UTI sem previsao de alta",
@@ -12673,6 +12642,45 @@
    "File:Palácio do Itamaraty 3.jpg",
    "File:Esplanada dos Ministérios (52232232753).jpg",
    "File:Esplanada dos Ministérios (48205132557).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-08T16:12:30.126729+00:00",
+  "manchete": "Câmara resiste a corte de emendas",
+  "titulo": "Câmara resiste a corte de emendas e cobra Judiciário no pacote fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/camara-questiona-corte-de-emendas-e-cobra-judiciario-no-pacote-fiscal/",
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/congresso-deve-resistir-a-corte-de-emendas-e-aumento-de-impostos-mas-governo-aposta-na-montagem-da-esplanada-para-aprovar-pacote-fiscal.ghtml"
+  ],
+  "tokens": [
+   "aposta",
+   "aprova",
+   "aument",
+   "camara",
+   "cobra",
+   "congre",
+   "corte",
+   "deve",
+   "emenda",
+   "esplan",
+   "fiscal",
+   "govern",
+   "impost",
+   "judici",
+   "mas",
+   "montag",
+   "pacote",
+   "questi",
+   "resist"
+  ],
+  "video_id": "5cJtjxi5TW4",
+  "fotos": [
+   "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
+   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
+   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg",
+   "File:Palácio do Planalto (14091329059).jpg",
+   "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
   ]
  }
 ]
