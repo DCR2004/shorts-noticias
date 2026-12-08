@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-27T11:10:11.855286+00:00",
-  "manchete": "Alcolumbre e Lula tratam de STF",
-  "titulo": "Alcolumbre e Lula devem se reunir para definir ministro do STF e ministérios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/27/alcolumbre-deve-se-reunir-com-lula-para-bater-martelo-sobre-ministro-do-stf.ghtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "bater",
-   "deve",
-   "lula",
-   "martel",
-   "minist",
-   "reunir",
-   "stf"
-  ],
-  "video_id": "wd41rA5PpqA",
-  "fotos": [
-   "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg"
-  ]
- },
- {
   "data": "2026-11-27T11:41:08.723131+00:00",
   "manchete": "Trabuco no Ministerio da Fazenda",
   "titulo": "Lula escolhe Luiz Carlos Trabuco para o Ministerio da Fazenda",
@@ -12614,6 +12591,36 @@
    "File:Salão Branco do Congresso recebe painel 'Alumbramento' de Marianne Peretti.webm",
    "File:ImgNoticia-1541105351563-SergioMoro-Portal-Camara-dos-Deputados-2018.jpg",
    "File:Brasília foi inaugurada em 21 de abril de 1960.webm"
+  ]
+ },
+ {
+  "data": "2026-12-08T19:40:03.658910+00:00",
+  "manchete": "Veneziano é favorito para relatar PL das big techs",
+  "titulo": "Governo articula Veneziano Vital do Rêgo para relatar PL das big techs",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/senaador-veneziano-e-o-favorito-do-planalto-para-ser-relator-do-pl-das-big-techs.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senaador-veneziano-e-o-favorito-do-planalto-para-ser-relator-do-pl-das-big-techs.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senaador-veneziano-e-o-favorito-do-planalto-para-ser-relator-do-pl-das-big-techs.shtml"
+  ],
+  "tokens": [
+   "big",
+   "favori",
+   "planal",
+   "relato",
+   "senaad",
+   "senado",
+   "techs",
+   "venezi"
+  ],
+  "video_id": "maXRUnrIHz8",
+  "fotos": [
+   "File:Senado Federal promove debate sobre a segurança pública no país.webm",
+   "File:Dep. Veneziano Vital do Rego (16864173325).jpg",
+   "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
+   "File:Deputado Federal Veneziano Vital.jpg",
+   "File:Davi Alcolumbre e Paulo Guedes.jpg",
+   "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg"
   ]
  }
 ]
