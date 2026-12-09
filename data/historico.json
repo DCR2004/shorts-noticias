@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-27T20:39:17.637554+00:00",
-  "manchete": "Governo bloqueia 86 mil sites e perfis de bets",
-  "titulo": "Governo bloqueia mais de oitenta e seis mil sites e perfis de bets ilegais",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/governo-lula-mira-86-mil-sites-perfis-apostas-apos-proibicao-bets/",
-   "https://g1.globo.com/politica/noticia/2026/11/27/ministerio-da-justica-tirou-do-ar-86-mil-sites-e-perfis-com-publicidade-ilegal-de-bets-desde-proibicao.ghtml"
-  ],
-  "tokens": [
-   "86",
-   "apos",
-   "aposta",
-   "bets",
-   "desde",
-   "govern",
-   "ilegal",
-   "justic",
-   "lula",
-   "mil",
-   "minist",
-   "mira",
-   "perfis",
-   "proibi",
-   "public",
-   "sites",
-   "tirou"
-  ],
-  "video_id": "lN9odBsHOvg",
-  "fotos": [
-   "File:Ministério da Justiça coordena operação integrada entre as policias do estados no combate ao crime.webm",
-   "File:DSCI2814 Ministerio da Justica.jpg",
-   "File:Ministerio da Justiça, Bissau.jpg"
-  ]
- },
- {
   "data": "2026-11-27T21:11:24.652274+00:00",
   "manchete": "Moraes usou aviões da FAB 241 vezes",
   "titulo": "Alexandre de Moraes usou jatos da FAB 241 vezes desde 2023",
@@ -12629,6 +12594,39 @@
    "File:Magnífica Reitora da UnB, Professora Márcia Abrahão recebe o Conselheiro Político da África do Sul, Solly Sebola (39968600954).jpg",
    "File:Praça Aécio Múcio Mansur localizada no bairro do Green Valley em Rio Bonito Rio de Janeiro.jpg",
    "File:Tornado Rio Bonito do Iguaçu satelite.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T11:39:41.226355+00:00",
+  "manchete": "PF afasta dirigentes da Santa Casa de Londrina",
+  "titulo": "Operação da PF afasta dirigentes da Santa Casa de Londrina",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/09/pf-investiga-desvio-na-saude-e-afasta-dirigentes-de-santa-casa.ghtm",
+   "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-apura-desvio-de-r-16-milhoes-do-ministerio-da-saude-e-afasta-dirigentes"
+  ],
+  "tokens": [
+   "16",
+   "afasta",
+   "apura",
+   "casa",
+   "desvio",
+   "dirige",
+   "invest",
+   "londri",
+   "milhoe",
+   "minist",
+   "santa",
+   "saude"
+  ],
+  "video_id": "WSvwAk4Kxk4",
+  "fotos": [
+   "File:Polícia Federal terá novo Diretor-Geral.webm",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg",
+   "File:Ministério da Saúde fará balanço das ações no Amazonas.webm",
+   "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg",
+   "File:Ministério da Saúde (49702074706).jpg",
+   "File:Ministério da Saúde (49702074856).jpg"
   ]
  }
 ]
