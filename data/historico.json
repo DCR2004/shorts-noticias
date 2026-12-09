@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-27T17:09:48.300884+00:00",
-  "manchete": "Trabuco assume a Fazenda no governo Lula",
-  "titulo": "Luiz Carlos Trabuco é escolhido para o Ministério da Fazenda no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/trabuco-no-lula-4-deve-distensionar-relacao-de-conflito-com-bc-dizem-aliados.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-no-lula-4-deve-distensionar-relacao-de-conflito-com-bc-dizem-aliados.shtml",
-   "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/11/27/com-escolha-de-trabuco-grupo-de-haddad-deve-ficar-fora-do-lula-4.ghtml"
-  ],
-  "tokens": [
-   "4",
-   "aliado",
-   "confli",
-   "deve",
-   "disten",
-   "escolh",
-   "ficar",
-   "fora",
-   "grupo",
-   "haddad",
-   "lula",
-   "relaca",
-   "trabuc"
-  ],
-  "video_id": "DP8zKyGttt4",
-  "fotos": [
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626309381).jpg",
-   "File:Lula e Fernando Haddad na Universidade Estadual de Campinas em 2022.jpg",
-   "File:Banco Central do Brasil de Fortaleza 08.jpg"
-  ]
- },
- {
   "data": "2026-11-27T17:40:44.588110+00:00",
   "manchete": "Cármen Lúcia nega consulta de Lula sobre STF",
   "titulo": "Cármen Lúcia nega consulta de Lula sobre STF",
@@ -12599,6 +12567,33 @@
    "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta (cropped).jpg",
    "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
    "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T02:09:23.645102+00:00",
+  "manchete": "Ala de Boulos deixa o PSOL rumo ao PT",
+  "titulo": "Corrente interna do PSOL ligada a Guilherme Boulos anuncia saída para o PT",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml",
+   "https://revistaoeste.com/politica/mulher-de-boulos-anuncia-saida-de-grupo-do-psol-para-o-pt/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml"
+  ],
+  "tokens": [
+   "anunci",
+   "boulos",
+   "grupo",
+   "ida",
+   "mulher",
+   "psol",
+   "saida"
+  ],
+  "video_id": "wIS6cUx2GxQ",
+  "fotos": [
+   "File:Aula pública- Estudantes pela Democracia - Guilherme Boulos.webm",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.1.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.2.jpg"
   ]
  }
 ]
