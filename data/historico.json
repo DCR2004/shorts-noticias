@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-27T18:10:06.768933+00:00",
-  "manchete": "Fachin mantém prisão de ex-presidente do BRB",
-  "titulo": "STF Mantém Prisão de Ex-Presidente do BRB Paulo Henrique Costa",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-mantem-prisao-de-paulo-henrique-costa-ex-presidente-do-brb",
-   "https://www.cartacapital.com.br/justica/fachin-mantem-prisao-preventiva-de-ex-presidente-do-brb/",
-   "https://www.gazetadopovo.com.br/republica/fachin-mantem-prisao-do-ex-presidente-do-brb/"
-  ],
-  "tokens": [
-   "brb",
-   "costa",
-   "fachin",
-   "henriq",
-   "mantem",
-   "paulo",
-   "presid",
-   "preven",
-   "prisao"
-  ],
-  "video_id": "yCzKcuXj5Z8",
-  "fotos": [
-   "File:Abraham Weintraub solicita investigação da Polícia Federal sobre supostos ataques em páginas do MEC.webm",
-   "File:Biblioteca Nacional de Brasília, Banco do Brasil , Brasilia DF, Brasil (32447405835).jpg",
-   "File:Presidente Juscelino Kubitschek de Oliveira (1956-1961) fora do Palácio da Alvorada - visita a sede do Banco do Brasil, Brasília, DF (2).jpg"
-  ]
- },
- {
   "data": "2026-11-27T18:39:55.500053+00:00",
   "manchete": "60% querem mudanças em políticas de Lula",
   "titulo": "Pesquisa Nexus aponta que 60% querem mudanças no governo Lula",
@@ -12591,6 +12563,64 @@
    "File:Coletiva Cansipam Ministério da Defesa (49884515001).jpg",
    "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (1).jpg",
    "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (10).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T09:12:56.280960+00:00",
+  "manchete": "Congresso vota pacote de ajuste fiscal nesta quarta",
+  "titulo": "Congresso vota pacote de ajuste fiscal nesta quarta-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/senado-vota-pec-do-ajuste-fiscal-nesta-4a-feira/",
+   "https://www.poder360.com.br/poder-congresso/senado-vota-nesta-4a-feira-limite-de-10-para-descontos-em-livros/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mauricio-portugal-ribeiro/2026/12/a-frase-que-faltava-entrou-na-pec-do-ajuste-fiscal.shtml",
+   "https://www.cnnbrasil.com.br/politica/todos-pela-educacao-critica-uso-de-verba-do-fundeb-em-pec-do-ajuste-fiscal/",
+   "https://www.cartacapital.com.br/economia/dolar-subiu-e-bolsa-caiu-apos-pec-do-ajuste-fiscal-porque-o-mercado-queria-ganhar-por-7-a-1-avalia-professor/"
+  ],
+  "tokens": [
+   "1",
+   "10",
+   "7",
+   "ajuste",
+   "apos",
+   "avalia",
+   "bolsa",
+   "caiu",
+   "camara",
+   "critic",
+   "descon",
+   "devem",
+   "dolar",
+   "educac",
+   "entrou",
+   "faltav",
+   "feira",
+   "fiscal",
+   "frase",
+   "fundeb",
+   "ganhar",
+   "limite",
+   "livros",
+   "mercad",
+   "pacote",
+   "pec",
+   "profes",
+   "quarta",
+   "queria",
+   "senado",
+   "subiu",
+   "todos",
+   "uso",
+   "verba",
+   "vota",
+   "votar"
+  ],
+  "video_id": "ng-pVp0sykY",
+  "fotos": [
+   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 395.jpg"
   ]
  }
 ]
