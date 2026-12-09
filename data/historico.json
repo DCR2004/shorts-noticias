@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-27T19:39:23.612602+00:00",
-  "manchete": "Mauro Cid vai cumprir pena no Rio de Janeiro",
-  "titulo": "Alexandre de Moraes autoriza Mauro Cid a cumprir pena em Niterói no RJ",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/27/moraes-autoriza-a-transferencia-do-cumprimento-de-pena-de-mauro-cid-para-niteroi-no-rj.htm",
-   "https://www.poder360.com.br/poder-justica/moraes-autoriza-mauro-cid-a-cumprir-pena-no-rj/"
-  ],
-  "tokens": [
-   "autori",
-   "cid",
-   "cumpri",
-   "mauro",
-   "moraes",
-   "nitero",
-   "pena",
-   "transf"
-  ],
-  "video_id": "MXL_4hQcPsk",
-  "fotos": [
-   "File:Academia Niterói de Samba - 2023.webm",
-   "File:Mauro Cid, 2023.jpg",
-   "File:Mauro Cid, 2022.jpg",
-   "File:Pallière Niterói 1819 RJ37.jpg",
-   "File:Parque de Niterói 02.jpg"
-  ]
- },
- {
   "data": "2026-11-27T20:09:54.006158+00:00",
   "manchete": "Disputa acirrada pelo comando do Senado",
   "titulo": "Disputa pela presidência do Senado acende alerta no PL",
@@ -12619,6 +12591,41 @@
    "File:Floriano Peixoto Vieira Neto, Jair Bolsonaro e Jorge Antonio de Oliveira Francisco.jpg",
    "File:Antonio Anastasia (Medalha Santos Dumont).jpg",
    "File:Antonio Anastasia Odelmo Leão (49614586758).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T10:39:21.915856+00:00",
+  "manchete": "Câmara aprova urgência de pacote fiscal",
+  "titulo": "Camara aprova urgencia para projeto do pacote fiscal que taxa big techs",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
+   "https://www.gazetadopovo.com.br/economia/camara-aprova-urgencia-de-projeto-de-ajuste-fiscal-que-taxa-big-techs-e-bancos/",
+   "https://www.cartacapital.com.br/politica/camara-aprova-urgencia-para-projeto-do-pacote-fiscal-do-governo-lula/",
+   "https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "aprova",
+   "bancos",
+   "big",
+   "camara",
+   "congre",
+   "fiscal",
+   "govern",
+   "lula",
+   "pacote",
+   "projet",
+   "semana",
+   "taxa",
+   "techs",
+   "tentar",
+   "urgenc"
+  ],
+  "video_id": "RnkBmGHFcEY",
+  "fotos": [
+   "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
+   "File:Deputado Federal Hugo Motta.jpg"
   ]
  }
 ]
