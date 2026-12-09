@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-28T09:41:59.604701+00:00",
-  "manchete": "Tarcísio articula governadores de direita",
-  "titulo": "Tarcísio vira articulação para governadores de direita",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/andreza-matais/principal-nome-da-oposicao-tarcisio-vira-hub-de-governadores-de-direita"
-  ],
-  "tokens": [
-   "direit",
-   "govern",
-   "hub",
-   "nome",
-   "oposic",
-   "princi",
-   "tarcis",
-   "vira"
-  ],
-  "video_id": "GpxFyBoXVrQ",
-  "fotos": [
-   "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm",
-   "File:Reunião de Secretariado em São Sebastião Local São Sebastião Data 23 02 23 Crédito Vinicius Freitas Governo do Estado de São Paulo (52706747788).jpg",
-   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 14.webm",
-   "File:Transmissão de cargo no Palácio dos Bandeirantes - Tarcísio e Garcia.jpg",
-   "File:La Madone de São Paulo painting by Alexis Diaz and INTI in São Paulo downtown.jpg",
-   "File:Pinacoteca de São Paulo 6.jpg"
-  ]
- },
- {
   "data": "2026-11-28T10:10:57.194921+00:00",
   "manchete": "Dino suspende R$ 79,3 milhões em emendas de Flávio",
   "titulo": "STF: Dino suspende emendas de Flávio Bolsonaro",
@@ -12627,6 +12599,39 @@
    "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg",
    "File:Lembranças de Brasília em forma de souvenir.jpg",
    "File:Obras de construção de Brasília - Plano Piloto (3).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T18:41:43.110856+00:00",
+  "manchete": "Senado vota projeto sobre contas de políticos",
+  "titulo": "Senado vota projeto que pune recusa de bancos a políticos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/no-dia-de-combate-a-corrupcao-senado-retoma-votacao-de-projeto-que-protege-politicos-de-restricoes-bancarias/",
+   "https://www.gazetadopovo.com.br/economia/bancos-discriminacao-bancaria-senado-projeto-protege-politicos-investigados/"
+  ],
+  "tokens": [
+   "aceler",
+   "alcolu",
+   "bancar",
+   "combat",
+   "corrup",
+   "discri",
+   "invest",
+   "politi",
+   "projet",
+   "proteg",
+   "restri",
+   "retoma",
+   "senado",
+   "votaca"
+  ],
+  "video_id": "jsL8m67_nM4",
+  "fotos": [
+   "File:Senador Davi Alcolumbre (52757382146).jpg",
+   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53511568787).jpg",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512894985).jpg"
   ]
  }
 ]
