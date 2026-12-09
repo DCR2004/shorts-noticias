@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-27T22:12:33.014101+00:00",
-  "manchete": "Padilha fica na Saúde",
-  "titulo": "Alexandre Padilha sera mantido na Saude no quarto mandato de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/27/padilha-sera-mantido-a-frente-da-saude-no-quarto-mandato-de-lula.htm",
-   "https://www.infomoney.com.br/politica/padilha-sera-mantido-a-frente-da-saude-no-quarto-mandato-de-lula/"
-  ],
-  "tokens": [
-   "frente",
-   "lula",
-   "mandat",
-   "mantid",
-   "padilh",
-   "quarto",
-   "saude",
-   "sera"
-  ],
-  "video_id": "steMNs1NiSs",
-  "fotos": [
-   "File:Mais de 80 mil usuários já se declararam doadores de órgãos no Facebook.webm",
-   "File:COP30 - Alexandre Padilha 03.jpg",
-   "File:Alexandre Padilha (2013).jpg",
-   "File:Confira a mensagem de final de ano do ministro da Saúde.webm"
-  ]
- },
- {
   "data": "2026-11-27T22:39:50.810870+00:00",
   "manchete": "Lula diz que entrou de salto alto no 1 turno",
   "titulo": "Lula diz que salto alto levou a derrota no primeiro turno contra Flavio Bolsonaro",
@@ -12618,6 +12591,41 @@
    "File:Foto oficial do senador Flávio Bolsonaro (v. AgSen).jpg",
    "File:Hamilton Mourão (49691934901).jpg",
    "File:Hamilton Mourão (julho de 2020).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T13:11:35.959321+00:00",
+  "manchete": "Relator propoe CBS de 10,5%",
+  "titulo": "Relator propoe aliquota de 10,5% para imposto sobre consumo",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml"
+  ],
+  "tokens": [
+   "10",
+   "5",
+   "aliquo",
+   "comiss",
+   "consum",
+   "deve",
+   "govern",
+   "impost",
+   "novo",
+   "propoe",
+   "quarta",
+   "reduzi",
+   "relato",
+   "senado",
+   "votar"
+  ],
+  "video_id": "GoAXY2efMYE",
+  "fotos": [
+   "File:Anunciadas medidas para fortalecer sistema de geração de energia no país.webm",
+   "File:Eduardo Braga (8185771012).jpg",
+   "File:Esquecida pela história, Guerra do Contestado terminou há 100 anos - Senado Federal.webm",
+   "File:Eduardo Braga (2) (8185771426).jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 407.jpg"
   ]
  }
 ]
