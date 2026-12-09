@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-28T13:09:13.115056+00:00",
-  "manchete": "STF analisa proposta para barrar pautas-bomba",
-  "titulo": "STF vai analisar proposta para barrar pautas-bomba no Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/stf-marca-analise-de-proposta-de-gilmar-para-barrar-pautas-bomba/"
-  ],
-  "tokens": [
-   "analis",
-   "barrar",
-   "bomba",
-   "gilmar",
-   "marca",
-   "pautas",
-   "propos",
-   "stf"
-  ],
-  "video_id": "N1tLA9C1cOw",
-  "fotos": [
-   "File:Plenárias - Voto impresso nas eleições de 2014 (3-4).webm",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Gilmar Mendes 1.jpg",
-   "File:ADPF 153 - Presidente do STF Cezar Peluso e ministro Gilmar Mendes.jpg"
-  ]
- },
- {
   "data": "2026-11-28T13:39:46.988294+00:00",
   "manchete": "Trabuco no comando da Fazenda",
   "titulo": "Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazenda",
@@ -12682,6 +12657,55 @@
    "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
    "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
    "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T22:11:04.921103+00:00",
+  "manchete": "Relator propõe liberar vapes para arrecadar",
+  "titulo": "Relator inclui liberação de cigarros eletrônicos em pacote fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto.shtml",
+   "https://www.poder360.com.br/poder-congresso/relator-taxa-lci-e-lca-e-libera-vapes-em-pl-de-ajuste-fiscal/",
+   "https://www.infomoney.com.br/politica/relator-inclui-liberacao-de-cigarros-eletronicos-em-projeto-do-pacote-fiscal/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto.shtml",
+   "https://www.cnnbrasil.com.br/politica/relator-do-ajuste-fiscal-propoe-tributar-lci-e-lca-e-liberar-vapes/",
+   "https://www.metropoles.com/brasil/relator-do-ajuste-fiscal-propoe-liberar-venda-de-cigarros-eletronicos",
+   "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-legaliza-cigarro-eletronico-e-retira-ir-sobre-alta-renda-do-agronegocio.ghtml"
+  ],
+  "tokens": [
+   "agrone",
+   "ajuste",
+   "alta",
+   "arreca",
+   "big",
+   "cigarr",
+   "eletro",
+   "fiscal",
+   "impost",
+   "inclui",
+   "lca",
+   "lci",
+   "legali",
+   "libera",
+   "nicoti",
+   "pacote",
+   "projet",
+   "propoe",
+   "relato",
+   "renda",
+   "retira",
+   "saches",
+   "taxa",
+   "taxaca",
+   "techs",
+   "tribut",
+   "vapes",
+   "venda"
+  ],
+  "video_id": "zqdb5on2Seg",
+  "fotos": [
+   "File:Anvisa faz comunicado sobre a vacina Sputnik V - 29-04-2021.webm"
   ]
  }
 ]
