@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-28T14:10:21.458403+00:00",
-  "manchete": "PT aposta em Lula para conter crise sobre Trabuco",
-  "titulo": "Cúpula do PT aposta em Lula para conter resistência a Luiz Carlos Trabuco",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/cupula-do-pt-aposta-em-lula-para-conter-fogo-amigo-contra-trabuco-mas-teme-congresso-hostil-em-2027.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/cupula-do-pt-aposta-em-lula-para-conter-fogo-amigo-contra-trabuco-mas-teme-congresso-hostil-em-2027.shtml"
-  ],
-  "tokens": [
-   "2027",
-   "amigo",
-   "aposta",
-   "congre",
-   "conter",
-   "cupula",
-   "fogo",
-   "hostil",
-   "lula",
-   "mas",
-   "teme",
-   "trabuc"
-  ],
-  "video_id": "qG041TkDEvo",
-  "fotos": []
- },
- {
   "data": "2026-11-28T14:42:22.930997+00:00",
   "manchete": "Governo prorroga subvenção ao diesel",
   "titulo": "Governo renova subvencao ao diesel por mais trinta dias",
@@ -12712,6 +12686,36 @@
   "fotos": [
    "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
    "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T23:09:53.947791+00:00",
+  "manchete": "Câmara aprova CNH para jovens de 16 anos",
+  "titulo": "Comissão da Câmara aprova projeto que permite jovens de 16 anos dirigirem",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-permissao-para-que-maiores-de-16-anos-dirijam/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/comissao-na-camara-aprova-projeto-que-autoriza-jovens-de-16-anos-a-dirigir-com-permissao-especial-entenda.ghtml"
+  ],
+  "tokens": [
+   "16",
+   "aprova",
+   "autori",
+   "camara",
+   "comiss",
+   "dirigi",
+   "dirija",
+   "entend",
+   "especi",
+   "jovens",
+   "maiore",
+   "permis",
+   "projet"
+  ],
+  "video_id": "cNCHHAqrakk",
+  "fotos": [
+   "File:Capilla Aureo Bis.jpg",
+   "File:Euonymus japonica Aureo Marginata 0zz.jpg"
   ]
  }
 ]
