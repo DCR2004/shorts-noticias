@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-27T15:11:34.936964+00:00",
-  "manchete": "Haddad deseja sorte a Trabuco na Fazenda",
-  "titulo": "Fernando Haddad parabeniza Luiz Carlos Trabuco na Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/haddad-deseja-sorte-e-serenidade-a-trabuco-e-diz-que-fazenda-deve-mirar-programa-eleito-nas-ruas.shtml",
-   "https://www.cnnbrasil.com.br/politica/haddad-parabeniza-trabuco-fazenda-deve-mirar-programa-eleito-pelas-ruas/"
-  ],
-  "tokens": [
-   "deseja",
-   "deve",
-   "eleito",
-   "fazend",
-   "haddad",
-   "mirar",
-   "parabe",
-   "progra",
-   "ruas",
-   "sereni",
-   "sorte",
-   "trabuc"
-  ],
-  "video_id": "RXksJZLqp6U",
-  "fotos": [
-   "File:Haddad (PT) ignora calçada molhada 24h-dia.webm",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626557684).jpg",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626557519).jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8742.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6101.jpg"
-  ]
- },
- {
   "data": "2026-11-27T15:40:04.927165+00:00",
   "manchete": "Alckmin na Segurança Pública",
   "titulo": "Geraldo Alckmin deve assumir Ministério da Segurança Pública",
@@ -12614,6 +12582,34 @@
    "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
    "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
    "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T00:10:22.284950+00:00",
+  "manchete": "Senado aprova projeto que criminaliza celular em presídios",
+  "titulo": "Senado aprova projeto que criminaliza uso de celular em presídios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/senado-aprova-projeto-que-torna-crime-o-uso-de-celular-por-presos"
+  ],
+  "tokens": [
+   "aprova",
+   "celula",
+   "crime",
+   "presos",
+   "projet",
+   "senado",
+   "torna",
+   "uso"
+  ],
+  "video_id": "VehywuFK0mA",
+  "fotos": [
+   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm",
+   "File:200 anos do Senado Federal (53454234104).jpg",
+   "File:BRASIL EM PAUTA - Hamilton Mourão, vice-presidente da República.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 399.jpg",
+   "File:O Vice-Presidente, General Antônio Hamilton Martins Mourão, visita os estandes (52087671218).jpg",
+   "File:O Vice-Presidente, General Antônio Hamilton Martins Mourão, visita os estandes (52087620516).jpg"
   ]
  }
 ]
