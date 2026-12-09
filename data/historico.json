@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-28T11:45:16.438620+00:00",
-  "manchete": "Lula articula ministérios para aliados",
-  "titulo": "Lula articula ministérios e negocia vagas para aliados derrotados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lula-negocia-espaco-para-aliados-derrotados-e-pode-chegar-a-40-ministerios/"
-  ],
-  "tokens": [
-   "40",
-   "aliado",
-   "chegar",
-   "derrot",
-   "espaco",
-   "lula",
-   "minist",
-   "negoci",
-   "pode"
-  ],
-  "video_id": "xjQ0rv5jYjc",
-  "fotos": [
-   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
-   "File:Metrô BH Vila Oeste Station.jpg",
-   "File:Recorrido por el oeste de Caracas evidencia daños de consideración.webm",
-   "File:Delírio da Zona Oeste - 2019 (17).jpg"
-  ]
- },
- {
   "data": "2026-11-28T12:11:07.331747+00:00",
   "manchete": "Fachin libera R$ 316 mi do Master para o BRB",
   "titulo": "STF libera R$ 316 milhões do Banco Master para o Banco de Brasília",
@@ -12660,6 +12633,39 @@
    "File:Policia-federal-arg-2.JPG",
    "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm",
    "File:Policia Federal Indec.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T20:40:57.840487+00:00",
+  "manchete": "Brasil não espera declaração conjunta no G20",
+  "titulo": "Brasil não vê acordo no G20 em Miami e Lula fará críticas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/09/brasil-esta-disposto-a-contrariar-eua-e-barrar-declaracao-conjunta-do-g-20.htm",
+   "https://www.poder360.com.br/poder-governo/brasil-nao-ve-declaracao-conjunta-no-g20-e-lula-levara-criticas/"
+  ],
+  "tokens": [
+   "barrar",
+   "brasil",
+   "conjun",
+   "contra",
+   "critic",
+   "declar",
+   "dispos",
+   "eua",
+   "fara",
+   "g20",
+   "lula",
+   "nao"
+  ],
+  "video_id": "r47mvRVfMTo",
+  "fotos": [
+   "File:PDVSA negocia la venta de petróleo con los Estados Unidos (2026).webm",
+   "File:Lago Pippin, Copper Center, Alaska, Estados Unidos, 2017-08-22, DD 115-118 PAN.jpg",
+   "File:G20ヨハネスブルグ・サミット 高市総理.webm",
+   "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 05-07 PAN.jpg",
+   "File:G20 ACWG Rome, 2014.jpeg",
+   "File:2024 Alpina B3 (G20) IMG 0707.jpg"
   ]
  }
 ]
