@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-28T10:40:59.413272+00:00",
-  "manchete": "Trabuco e Congresso divergem sobre gastos",
-  "titulo": "Trabuco defende revisão de gastos enquanto Congresso articula emendas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/trabuco-defende-rever-gastos-mas-congresso-articula-mais-emendas-para-2027"
-  ],
-  "tokens": [
-   "2027",
-   "articu",
-   "congre",
-   "defend",
-   "emenda",
-   "gastos",
-   "mas",
-   "rever",
-   "trabuc"
-  ],
-  "video_id": "tJKP8Nw7s9k",
-  "fotos": [
-   "File:Marcha da Maconha (Brasilia 2013).jpg"
-  ]
- },
- {
   "data": "2026-11-28T11:10:43.796178+00:00",
   "manchete": "Câmara aprova regras contra bullying",
   "titulo": "Comissão da Câmara aprova regras de enfrentamento ao bullying",
@@ -12635,6 +12611,47 @@
    "File:Mauro Cid, 2022.jpg",
    "File:Obras de construção de Brasília - Plano Piloto (2).jpg",
    "File:Vista Geral do Museu de Arte Contemporânea de Niterói... MAC.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T19:39:56.223919+00:00",
+  "manchete": "STF valida consulta a indígenas em obras",
+  "titulo": "STF mantém exigência de consulta prévia a indígenas em obras públicas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/stf-mantem-exigencia-de-consulta-previa-a-indigenas-em-obras-publicas/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/stf-decide-que-e-constitucional-convencao-que-exige-consulta-previa-a-indigenas-sobre-obras-em-seus-territorios.ghtml",
+   "https://www.poder360.com.br/poder-justica/stf-valida-exigencia-de-consulta-a-indigenas-para-obras/",
+   "https://www.cartacapital.com.br/justica/stf-retoma-julgamento-sobre-consulta-a-indigenas-e-quilombolas-em-grandes-obras/"
+  ],
+  "tokens": [
+   "consti",
+   "consul",
+   "conven",
+   "decide",
+   "exige",
+   "exigen",
+   "grande",
+   "indige",
+   "julgam",
+   "mantem",
+   "obras",
+   "previa",
+   "public",
+   "quilom",
+   "retoma",
+   "stf",
+   "territ",
+   "valida"
+  ],
+  "video_id": "qzq_D_B24yE",
+  "fotos": [
+   "File:Luiz Fux destaca que devemos aprender com a história para superar nossos problemas.webm",
+   "File:Luiz Fux-2012.jpg",
+   "File:Eunício defende 'celeridade' na tramitação da indicação de Moraes ao STF.webm",
+   "File:Posse Fux 1.jpg",
+   "File:Kukenan Roraima GS.jpg",
+   "File:Roraima3 (79).JPG"
   ]
  }
 ]
