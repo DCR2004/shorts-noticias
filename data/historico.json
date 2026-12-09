@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-11-28T09:12:55.314746+00:00",
-  "manchete": "Flávio Bolsonaro vota no Senado dos EUA",
-  "titulo": "Flávio Bolsonaro segue votando no Senado e recebendo salário dos EUA",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/nos-eua-ha-um-mes-flavio-segue-votando-e-recebendo-salario-de-senador/"
-  ],
-  "tokens": [
-   "eua",
-   "flavio",
-   "mes",
-   "recebe",
-   "salari",
-   "segue",
-   "senado",
-   "votand"
-  ],
-  "video_id": "9xUaeNdnlZI",
-  "fotos": []
- },
- {
   "data": "2026-11-28T09:41:59.604701+00:00",
   "manchete": "Tarcísio articula governadores de direita",
   "titulo": "Tarcísio vira articulação para governadores de direita",
@@ -12608,6 +12587,46 @@
    "File:Ricardo Nunes em Coletiva de Imprensa.jpg",
    "File:Homless selling flowers in São Paulo downtown.jpg",
    "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T18:11:30.119551+00:00",
+  "manchete": "Senado diz ao STF que Flávio não avisou viagem",
+  "titulo": "Senado informa ao STF que Flavio Bolsonaro nao comunicou viagem aos Estados Unidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/senado-diz-ao-stf-que-flavio-foi-aos-eua-sem-autorizacao-e-confirma-suspensao-de-emendas/",
+   "https://www.poder360.com.br/poder-congresso/senado-diz-que-flavio-nao-pediu-autorizacao-para-sair-do-pais/",
+   "https://www.cnnbrasil.com.br/politica/senado-diz-ao-stf-que-flavio-nao-comunicou-saida-do-pais-e-bloqueia-emendas/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml"
+  ],
+  "tokens": [
+   "autori",
+   "bloque",
+   "bolson",
+   "comuni",
+   "confir",
+   "deixar",
+   "emenda",
+   "eua",
+   "flavio",
+   "nao",
+   "pais",
+   "pediu",
+   "saida",
+   "sair",
+   "senado",
+   "stf",
+   "suspen"
+  ],
+  "video_id": "IGTWS0Z2m54",
+  "fotos": [
+   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
+   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm",
+   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg",
+   "File:Lembranças de Brasília em forma de souvenir.jpg",
+   "File:Obras de construção de Brasília - Plano Piloto (3).jpg"
   ]
  }
 ]
