@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-28T10:10:57.194921+00:00",
-  "manchete": "Dino suspende R$ 79,3 milhões em emendas de Flávio",
-  "titulo": "STF: Dino suspende emendas de Flávio Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/flavio-manda-dino-tirar-a-veste-de-militante-apos-suspensao-de-emendas/",
-   "https://www.gazetadopovo.com.br/republica/dino-suspende-r-793-milhoes-em-emendas-de-flavio-bolsonaro/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro"
-  ],
-  "tokens": [
-   "3",
-   "79",
-   "apos",
-   "bolson",
-   "dino",
-   "emenda",
-   "flavio",
-   "manda",
-   "milhoe",
-   "milita",
-   "parlam",
-   "stf",
-   "suspen",
-   "tirar",
-   "veste"
-  ],
-  "video_id": "_s6Z8W7Y1aE",
-  "fotos": []
- },
- {
   "data": "2026-11-28T10:40:59.413272+00:00",
   "manchete": "Trabuco e Congresso divergem sobre gastos",
   "titulo": "Trabuco defende revisão de gastos enquanto Congresso articula emendas",
@@ -12632,6 +12602,39 @@
    "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
    "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53511568787).jpg",
    "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512894985).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T19:11:06.753093+00:00",
+  "manchete": "Moraes manda Cid devolver passaportes",
+  "titulo": "Moraes manda Mauro Cid devolver passaportes entregues por engano",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/moraes-manda-cid-devolver-passaportes-entregues-por-equivoco/",
+   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/moraes-aponta-erro-da-justica-do-df-e-manda-mauro-cid-devolver-passaportes-a-justica-do-rio.ghtml"
+  ],
+  "tokens": [
+   "aponta",
+   "cid",
+   "devolv",
+   "entreg",
+   "equivo",
+   "erro",
+   "justic",
+   "manda",
+   "mauro",
+   "moraes",
+   "passap",
+   "rio"
+  ],
+  "video_id": "w3XtyzlvyqI",
+  "fotos": [
+   "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm",
+   "File:Mauro Cid, 2023.jpg",
+   "File:Valquiria Niterói, Tatiana dos Santos, Criola.webm",
+   "File:Mauro Cid, 2022.jpg",
+   "File:Obras de construção de Brasília - Plano Piloto (2).jpg",
+   "File:Vista Geral do Museu de Arte Contemporânea de Niterói... MAC.jpg"
   ]
  }
 ]
