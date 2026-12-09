@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-27T23:39:21.996082+00:00",
-  "manchete": "Zucco cria conselho econômico no RS",
-  "titulo": "Luciano Zucco cria conselho econômico no Rio Grande do Sul",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/rs-zucco-anuncia-daniella-marques-e-ex-ministro-de-bolsonaro-para-conselho",
-   "https://www.poder360.com.br/poder-brasil/zucco-anuncia-sachsida-e-daniella-marques-para-conselho-no-rs/"
-  ],
-  "tokens": [
-   "anunci",
-   "bolson",
-   "consel",
-   "daniel",
-   "marque",
-   "minist",
-   "sachsi",
-   "zucco"
-  ],
-  "video_id": "snwvPZO0wdo",
-  "fotos": [
-   "File:-AoVivo- A Voz do Brasil – 07-10-2022.webm",
-   "File:Deputado Zucco em 2025.jpg",
-   "File:Economia - nova presidência na Caixa.webm",
-   "File:Deputado Zucco em CPI do MST.jpg",
-   "File:Daniella Marques e Augusto Aras 07.jpg",
-   "File:Daniella Marques e Augusto Aras 02.jpg"
-  ]
- },
- {
   "data": "2026-11-28T00:09:19.363531+00:00",
   "manchete": "Lula sanciona lei com crédito para juízes",
   "titulo": "Lula sanciona lei com credito de R$ 21 milhoes para aposentadoria de juizes",
@@ -12607,6 +12578,39 @@
    "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T14:41:10.950651+00:00",
+  "manchete": "Janja defende mulheres no STF",
+  "titulo": "Janja defende mulheres no STF e secretaria contra violência de gênero",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/janja-defende-mulheres-no-stf-e-secretaria-contra-violencia-de-genero/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/janja-defende-que-mulheres-ocupem-vagas-no-stf.ghtml"
+  ],
+  "tokens": [
+   "cadeir",
+   "defend",
+   "evento",
+   "femini",
+   "genero",
+   "janja",
+   "mulher",
+   "ocupem",
+   "secret",
+   "stf",
+   "violen"
+  ],
+  "video_id": "dNkXOcKTwv4",
+  "fotos": [
+   "File:V ambulanti z dr Orlom- Prof. Dr. Janja Ocvirk.webm",
+   "File:15.11.2026 - Luiz Inácio Lula da Silva, Bongbong Marcos, Liza Araneta Marcos, and Rosângela Lula da Silva at the 49th ASEAN Summit in Manila, Philippines.jpg",
+   "File:Marcha das Mulheres Negras em Brasília 2015.webm",
+   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859197040).jpg",
+   "File:Exposição do plano piloto de Brasília (5).jpg",
+   "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg",
+   "File:Janja e Ministério das Mulheres- Campanha Ligue 180.webm"
   ]
  }
 ]
