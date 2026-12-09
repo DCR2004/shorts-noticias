@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-27T21:39:32.520643+00:00",
-  "manchete": "Trabuco na Fazenda divide centrais sindicais",
-  "titulo": "Trabuco na Fazenda divide centrais sindicais sem CUT e CTB",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/centrais-sindicais-esquerda-recusam-apoio-trabuco/",
-   "https://www.cartacapital.com.br/economia/cinco-centrais-sindicais-saudam-o-anuncio-de-trabuco-para-ministro-da-fazenda/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/sem-cut-centrais-sindicais-saudam-nomeacao-de-trabuco-para-fazenda.shtml"
-  ],
-  "tokens": [
-   "anunci",
-   "apoio",
-   "centra",
-   "cinco",
-   "cut",
-   "esquer",
-   "fazend",
-   "minist",
-   "nomeac",
-   "recusa",
-   "saudam",
-   "sindic",
-   "trabuc"
-  ],
-  "video_id": "Ooldz91Zpcg",
-  "fotos": [
-   "File:Bradesco em Caetité, frente.jpg",
-   "File:Agência do Bradesco em Caetité Bahia.jpg"
-  ]
- },
- {
   "data": "2026-11-27T22:12:33.014101+00:00",
   "manchete": "Padilha fica na Saúde",
   "titulo": "Alexandre Padilha sera mantido na Saude no quarto mandato de Lula",
@@ -12622,6 +12591,33 @@
    "File:Sergio Moro Judas2.jpg",
    "File:Dep. Rosângela Moro.jpg",
    "File:VIN06948.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T12:38:57.155154+00:00",
+  "manchete": "Flávio consta como presente em sessão do Senado",
+  "titulo": "Flávio Bolsonaro consta como presente em sessão do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/flavio-consta-como-presente-em-sessao-na-qual-mourao-relata-ausencia.ghtm"
+  ],
+  "tokens": [
+   "ausenc",
+   "consta",
+   "flavio",
+   "mourao",
+   "presen",
+   "relata",
+   "sessao"
+  ],
+  "video_id": "LfvBtaTaum8",
+  "fotos": [
+   "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
+   "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
+   "File:Hamilton Mourão visita instalações de operação de acolhimento em Roraima.webm",
+   "File:Foto oficial do senador Flávio Bolsonaro (v. AgSen).jpg",
+   "File:Hamilton Mourão (49691934901).jpg",
+   "File:Hamilton Mourão (julho de 2020).jpg"
   ]
  }
 ]
