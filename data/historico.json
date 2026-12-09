@@ -1,53 +1,5 @@
 [
  {
-  "data": "2026-11-27T16:40:54.402647+00:00",
-  "manchete": "Lula defende ajustes, mas descarta corte",
-  "titulo": "Lula defende ajustes fiscais, mas afasta corte de benefícios sociais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-descarta-corte-em-beneficios-e-na-educacao-mas-defende-ajustes",
-   "https://www.infomoney.com.br/politica/lula-diz-que-tera-de-fazer-ajustes-porque-governo-nao-pode-gastar-a-toa/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-fala-em-ajustes-diz-que-nao-pode-gastar-dinheiro-a-toa-mas-nega-corte-de-beneficios.shtml",
-   "https://www.cnnbrasil.com.br/politica/nao-podemos-gastar-dinheiro-a-toa-diz-lula-ao-defender-ajuste-fiscal/",
-   "https://g1.globo.com/politica/noticia/2026/11/27/lula-defende-ajuste-fiscal-e-diz-que-para-pais-crescer-nao-se-pode-gastar-dinheiro-a-toa.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "benefi",
-   "cita",
-   "cortar",
-   "corte",
-   "cresce",
-   "defend",
-   "descar",
-   "dinhei",
-   "fala",
-   "fazer",
-   "fiscal",
-   "gastar",
-   "govern",
-   "lula",
-   "mas",
-   "nao",
-   "nega",
-   "pais",
-   "pode",
-   "podemo",
-   "tera",
-   "toa"
-  ],
-  "video_id": "RySzq2MX6sY",
-  "fotos": [
-   "File:Depoimentos WikiConecta - Elisa Frühauf Garcia 1.webm",
-   "File:UFF by Diego Baravelli 02.jpg",
-   "File:Valquiria Niterói, Tatiana dos Santos, Criola.webm",
-   "File:Prédio em construção na Universidade Federal Fluminense.jpg",
-   "File:Boa Viagem Niterói.JPG",
-   "File:Vista Geral do Museu de Arte Contemporânea de Niterói... MAC.jpg",
-   "File:Renan diz a Lula que ajuste fiscal precisa ser ampliado.webm"
-  ]
- },
- {
   "data": "2026-11-27T17:09:48.300884+00:00",
   "manchete": "Trabuco assume a Fazenda no governo Lula",
   "titulo": "Luiz Carlos Trabuco é escolhido para o Ministério da Fazenda no governo Lula",
@@ -12613,6 +12565,40 @@
    "File:16-11-2014 - Palácio do Planalto (15210645243).jpg",
    "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta.jpg",
    "File:Entrevistas Diversas (15951862226).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T01:39:56.496776+00:00",
+  "manchete": "Governo propõe taxa de 5% sobre big techs",
+  "titulo": "Governo propõe taxa de 5% sobre big techs para financiar jornalismo e SUS",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/proposta-do-governo-destina-parte-da-taxacao-das-big-techs-a-sustentabilidade-do-jornalismo.shtml",
+   "https://www.cartacapital.com.br/politica/governo-propoe-taxar-big-techs-em-5-e-destinar-parte-dos-recursos-ao-jornalismo/"
+  ],
+  "tokens": [
+   "5",
+   "big",
+   "destin",
+   "govern",
+   "jornal",
+   "parte",
+   "propoe",
+   "propos",
+   "recurs",
+   "susten",
+   "taxaca",
+   "taxar",
+   "techs"
+  ],
+  "video_id": "PumibPlY4YI",
+  "fotos": [
+   "File:Antivacinismo é um tipo de conspiração- - Pedro Pimenta.webm",
+   "File:Entrevistas Diversas (15980955311).jpg",
+   "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
+   "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta (cropped).jpg",
+   "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
+   "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg"
   ]
  }
 ]
