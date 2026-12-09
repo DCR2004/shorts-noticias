@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-28T14:42:22.930997+00:00",
-  "manchete": "Governo prorroga subvenção ao diesel",
-  "titulo": "Governo renova subvencao ao diesel por mais trinta dias",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml",
-   "https://www.infomoney.com.br/brasil/governo-renova-subsidio-do-diesel-por-mais-um-mes-a-custo-de-r-105-bilhoes/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-federal-renova-subvencao-ao-diesel-por-mais-30-dias-com-custo-de-ate-r-105-bi.shtml",
-   "https://www.poder360.com.br/poder-economia/governo-publica-portaria-que-renova-auxilio-ao-diesel/"
-  ],
-  "tokens": [
-   "10",
-   "30",
-   "5",
-   "ate",
-   "auxili",
-   "bilhoe",
-   "custo",
-   "diesel",
-   "federa",
-   "govern",
-   "mes",
-   "portar",
-   "public",
-   "renova",
-   "subsid",
-   "subven"
-  ],
-  "video_id": "n7idtzyff7o",
-  "fotos": [
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg"
-  ]
- },
- {
   "data": "2026-11-28T15:11:40.526448+00:00",
   "manchete": "Inquérito contra Jaques Wagner prorrogado",
   "titulo": "STF prorroga inquérito contra senador Jaques Wagner por 60 dias",
@@ -12716,6 +12682,45 @@
   "fotos": [
    "File:Capilla Aureo Bis.jpg",
    "File:Euonymus japonica Aureo Marginata 0zz.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T23:39:35.564099+00:00",
+  "manchete": "Senado aprova tributação de streaming e cota",
+  "titulo": "Senado aprova tributacao de streaming e cota para filmes brasileiros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/ilustrada/2026/12/senado-aprova-pl-de-regulacao-das-plataformas-de-streaming-no-pais.shtml",
+   "https://www.metropoles.com/brasil/senado-aprova-tributacao-de-streaming-e-cota-para-producoes-brasileiras",
+   "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/senado-aprova-pl-de-regulacao-das-plataformas-de-streaming-no-pais.shtml",
+   "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-regulamenta-e-tributa-plataformas-de-streaming/"
+  ],
+  "tokens": [
+   "3",
+   "aprova",
+   "ate",
+   "brasil",
+   "conteu",
+   "contri",
+   "cota",
+   "nacion",
+   "pais",
+   "plataf",
+   "produc",
+   "projet",
+   "regula",
+   "senado",
+   "stream",
+   "tribut"
+  ],
+  "video_id": "qwW5-8RATgk",
+  "fotos": [
+   "File:Na Semana Nacional de Museus, conheça tesouros em exposição no Senado.webm",
+   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
+   "File:Margareth Menezes - Show de Cidadania 2000.jpg",
+   "File:Margareth Menezes at 2025 Cannes Red Carpet for O Agente Secreto.jpg"
   ]
  }
 ]
