@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-28T00:09:19.363531+00:00",
-  "manchete": "Lula sanciona lei com crédito para juízes",
-  "titulo": "Lula sanciona lei com credito de R$ 21 milhoes para aposentadoria de juizes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lula-sanciona-lei-que-destina-credito-especial-de-r-21-milhoes-a-aposentadoria-compulsoria-de-juizes/"
-  ],
-  "tokens": [
-   "21",
-   "aposen",
-   "compul",
-   "credit",
-   "destin",
-   "especi",
-   "juizes",
-   "lei",
-   "lula",
-   "milhoe",
-   "sancio"
-  ],
-  "video_id": "_ZjMiBfw2nI",
-  "fotos": []
- },
- {
   "data": "2026-11-28T00:39:27.852296+00:00",
   "manchete": "Moraes autoriza visita a Bolsonaro no hospital",
   "titulo": "Moraes autoriza Jorge Oliveira a visitar Bolsonaro internado",
@@ -12611,6 +12587,31 @@
    "File:Exposição do plano piloto de Brasília (5).jpg",
    "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg",
    "File:Janja e Ministério das Mulheres- Campanha Ligue 180.webm"
+  ]
+ },
+ {
+  "data": "2026-12-09T15:16:20.331067+00:00",
+  "manchete": "Governo negocia limite de despesas no Congresso",
+  "titulo": "Governo Lula aceita negociar limite de despesas públicas no Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/governo-lula-aceita-discutir-limite-de-18-para-despesas/"
+  ],
+  "tokens": [
+   "1",
+   "8",
+   "aceita",
+   "despes",
+   "discut",
+   "govern",
+   "limite",
+   "lula"
+  ],
+  "video_id": "KLs_1xyQrF8",
+  "fotos": [
+   "File:Bicentenário da Independência- Randolfe defende democracia e diz que país tem \"sede de futuro\".webm",
+   "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
+   "File:Randolfe Rodrigues Ideli Salvatti e artistas.JPG"
   ]
  }
 ]
