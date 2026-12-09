@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-28T12:11:07.331747+00:00",
-  "manchete": "Fachin libera R$ 316 mi do Master para o BRB",
-  "titulo": "STF libera R$ 316 milhões do Banco Master para o Banco de Brasília",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cartacapital.com.br/economia/fachin-libera-o-pagamento-de-r-3165-milhoes-da-liquidacao-do-banco-master-ao-brb/",
-   "https://www.gazetadopovo.com.br/economia/fachin-libera-r-316-milhoes-do-master-ao-brb/",
-   "https://www.cnnbrasil.com.br/politica/fachin-libera-r-316-milhoes-da-liquidacao-do-master-para-socorrer-brb/"
-  ],
-  "tokens": [
-   "316",
-   "5",
-   "banco",
-   "bloque",
-   "brb",
-   "fachin",
-   "libera",
-   "liquid",
-   "mantem",
-   "mas",
-   "master",
-   "milhoe",
-   "outros",
-   "pagame",
-   "socorr",
-   "valore"
-  ],
-  "video_id": "sU8NB27ZNYc",
-  "fotos": [
-   "File:Novo presidente do Banco Central toma posse.webm"
-  ]
- },
- {
   "data": "2026-11-28T12:40:29.869961+00:00",
   "manchete": "Fundação FHC desmente Lula",
   "titulo": "Fundacao FHC desmente Lula apos declaracoes sobre saude do ex-presidente",
@@ -12666,6 +12633,46 @@
    "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 05-07 PAN.jpg",
    "File:G20 ACWG Rome, 2014.jpeg",
    "File:2024 Alpina B3 (G20) IMG 0707.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T21:09:13.222671+00:00",
+  "manchete": "Relator da LDO recua sobre emendas",
+  "titulo": "Relator da LDO recua e permite congelamento de emendas em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/economia/relator-da-ldo-recua-de-tentativa-de-blindar-emendas-contra-congelamento-em-2027/",
+   "https://www.poder360.com.br/poder-congresso/ao-vivo-cmo-vota-relatorio-final-da-ldo-de-2027/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/relator-recua-e-permite-que-governo-contingencie-emendas-na-ldo-de-2027.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "blinda",
+   "cmo",
+   "congel",
+   "contin",
+   "emenda",
+   "final",
+   "govern",
+   "ldo",
+   "pagame",
+   "permit",
+   "proibi",
+   "propoe",
+   "recua",
+   "relato",
+   "tentat",
+   "vota"
+  ],
+  "video_id": "IZ7PBJUehgo",
+  "fotos": [
+   "File:Washington Fora d’Horas- Restos mortais do general Bakalof, vítima do 27 de Maio entregues à familia.webm",
+   "File:Stamp of Brazil - 1982 - Colnect 261398 - Tribute to Brigadeiros Eduardo Gomes.jpeg",
+   "File:Sérgio Moro e Lindberg Farias debatem sobre Lava Jato.webm",
+   "File:Tenente de Artilharia Eduardo Gomes com o distintivo de Observador Aéreo da E Av M.jpg",
+   "File:Dep. Lindbergh Farias.jpg",
+   "File:Senador Lindbergh por Lula 2018.jpg"
   ]
  }
 ]
