@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-28T00:39:27.852296+00:00",
-  "manchete": "Moraes autoriza visita a Bolsonaro no hospital",
-  "titulo": "Moraes autoriza Jorge Oliveira a visitar Bolsonaro internado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/moraes-autoriza-ministro-do-tcu-a-visitar-bolsonaro-no-hospital/",
-   "https://www.gazetadopovo.com.br/republica/vice-presidente-do-tcu-visitara-bolsonaro-no-hospital/"
-  ],
-  "tokens": [
-   "autori",
-   "bolson",
-   "hospit",
-   "minist",
-   "moraes",
-   "presid",
-   "tcu",
-   "vice",
-   "visita"
-  ],
-  "video_id": "ZMmK-EhRs00",
-  "fotos": [
-   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS.jpg",
-   "File:Jair Bolsonaro S2.jpg"
-  ]
- },
- {
   "data": "2026-11-28T01:09:05.771859+00:00",
   "manchete": "Projeto reduz quarentena em agências reguladoras",
   "titulo": "Senado vota projeto que reduz quarentena para agências reguladoras",
@@ -12612,6 +12585,38 @@
    "File:Bicentenário da Independência- Randolfe defende democracia e diz que país tem \"sede de futuro\".webm",
    "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
    "File:Randolfe Rodrigues Ideli Salvatti e artistas.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-09T15:41:27.045529+00:00",
+  "manchete": "Fim da prescrição para estupro e feminicídio",
+  "titulo": "Senado aprova fim do prazo para punir estupro e feminicidio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml",
+   "https://www.cnnbrasil.com.br/politica/projeto-que-acaba-com-prescricao-para-crime-de-estupro-avanca-no-senado/"
+  ],
+  "tokens": [
+   "acaba",
+   "aprova",
+   "avanca",
+   "crime",
+   "crimes",
+   "estupr",
+   "femini",
+   "prazo",
+   "prescr",
+   "projet",
+   "punir",
+   "senado"
+  ],
+  "video_id": "PG0Bg5-J-kg",
+  "fotos": [
+   "File:Em 190 anos de história, Senado teve papel decisivo na solução das grandes crises do Brasil.webm",
+   "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 13.jpg",
+   "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 04.jpg",
+   "File:Senadora Leila Barros (2022).jpg",
+   "File:Rodrigo Rollemberg and Leila Barros (26457601381).jpg"
   ]
  }
 ]
