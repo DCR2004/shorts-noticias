@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-11-28T11:10:43.796178+00:00",
-  "manchete": "Câmara aprova regras contra bullying",
-  "titulo": "Comissão da Câmara aprova regras de enfrentamento ao bullying",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/comissao-da-camara-aprova-regras-de-enfrentamento-ao-bullying/"
-  ],
-  "tokens": [
-   "aprova",
-   "bullyi",
-   "camara",
-   "comiss",
-   "enfren",
-   "regras"
-  ],
-  "video_id": "8nAj8MAkhfg",
-  "fotos": [
-   "File:Discurso de Nikolas Ferreira (PL-MG) sobre mulheres trans no Dia Internacional da Mulher - Plenário da Câmara dos Deputados - 2023-03-08.webm"
-  ]
- },
- {
   "data": "2026-11-28T11:45:16.438620+00:00",
   "manchete": "Lula articula ministérios para aliados",
   "titulo": "Lula articula ministérios e negocia vagas para aliados derrotados",
@@ -12652,6 +12631,35 @@
    "File:Posse Fux 1.jpg",
    "File:Kukenan Roraima GS.jpg",
    "File:Roraima3 (79).JPG"
+  ]
+ },
+ {
+  "data": "2026-12-09T20:10:09.769361+00:00",
+  "manchete": "PF envia ao STF relatorios sobre ministros",
+  "titulo": "Delegados da PF enviam ao STF relatorios com indicios de crimes de ministros",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/pf-envia-ao-stf-relatorios-rejeitados-por-andrei-e-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-envia-ao-stf-relatorios-rejeitados-por-andrei-e-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio.shtml"
+  ],
+  "tokens": [
+   "andrei",
+   "crimes",
+   "envia",
+   "indici",
+   "kassio",
+   "moraes",
+   "rejeit",
+   "relato",
+   "stf",
+   "toffol"
+  ],
+  "video_id": "fIDX5ngsxpg",
+  "fotos": [
+   "File:Polícia Federal tem novo diretor-geral.webm",
+   "File:Policia-federal-arg-2.JPG",
+   "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm",
+   "File:Policia Federal Indec.jpg"
   ]
  }
 ]
