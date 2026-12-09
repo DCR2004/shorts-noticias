@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-28T13:39:46.988294+00:00",
-  "manchete": "Trabuco no comando da Fazenda",
-  "titulo": "Lula escolhe Luiz Carlos Trabuco para o Ministério da Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/manoela-alcantara/gilmar-elogia-escolha-de-trabuco-para-a-fazenda-muito-respeitado",
-   "https://www.cnnbrasil.com.br/politica/escolha-de-trabuco-para-a-fazenda-remete-ao-1o-mandato-de-lula-entenda/"
-  ],
-  "tokens": [
-   "elogia",
-   "entend",
-   "escolh",
-   "fazend",
-   "gilmar",
-   "lula",
-   "mandat",
-   "remete",
-   "respei",
-   "trabuc"
-  ],
-  "video_id": "1I_l3umsPGc",
-  "fotos": [
-   "File:Arrival Honors for President Luiz Inácio Lula da Silva of Brazil in the Philippines - hosted by President Bongbong Marcos - 14 November 2026.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6090.jpg"
-  ]
- },
- {
   "data": "2026-11-28T14:10:21.458403+00:00",
   "manchete": "PT aposta em Lula para conter crise sobre Trabuco",
   "titulo": "Cúpula do PT aposta em Lula para conter resistência a Luiz Carlos Trabuco",
@@ -12706,6 +12679,39 @@
   "video_id": "zqdb5on2Seg",
   "fotos": [
    "File:Anvisa faz comunicado sobre a vacina Sputnik V - 29-04-2021.webm"
+  ]
+ },
+ {
+  "data": "2026-12-09T22:39:38.479117+00:00",
+  "manchete": "Governo formaliza acordo para o trem-bala",
+  "titulo": "Governo formaliza acordo para tentar tirar trem-bala do papel",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/sao-paulo/governo-formaliza-acordo-para-tirar-do-papel-trem-bala-do-rio-a-sao-paulo",
+   "https://g1.globo.com/politica/noticia/2026/12/09/governo-federal-quer-desengavetar-projeto-de-trem-bala-que-liga-sao-paulo-e-rio-de-janeiro.ghtml"
+  ],
+  "tokens": [
+   "acordo",
+   "bala",
+   "deseng",
+   "federa",
+   "formal",
+   "govern",
+   "janeir",
+   "liga",
+   "papel",
+   "paulo",
+   "projet",
+   "quer",
+   "rio",
+   "sao",
+   "tirar",
+   "trem"
+  ],
+  "video_id": "ZfasDxZYXMI",
+  "fotos": [
+   "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
+   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg"
   ]
  }
 ]
