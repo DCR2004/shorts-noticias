@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-27T19:11:01.709515+00:00",
-  "manchete": "Bruno Moretti segue no Planejamento",
-  "titulo": "Lula acerta permanência de Bruno Moretti no Ministério do Planejamento",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-acerta-permanencia-de-bruno-moretti-no-ministerio-do-planejamento-dizem-aliados.shtml",
-   "https://www.poder360.com.br/poder-governo/magico-do-orcamento-bruno-moretti-vai-seguir-como-ministro/",
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/27/manutencao-de-moretti-no-ministerio-do-planejamento-e-vista-como-praticamente-certa-em-um-aceno-de-lula-ao-pt.ghtml"
-  ],
-  "tokens": [
-   "aceno",
-   "acerta",
-   "aliado",
-   "bruno",
-   "certa",
-   "lula",
-   "magico",
-   "manute",
-   "minist",
-   "morett",
-   "orcame",
-   "perman",
-   "planej",
-   "pratic",
-   "seguir",
-   "vista"
-  ],
-  "video_id": "1MnaSBKrJ9w",
-  "fotos": [
-   "File:Secretaria Nacional do Consumidor oferece cursos on-line sobre mercado e planejamento financeiro.webm",
-   "File:Fotos produzidas pelo Senado (37029925881).jpg",
-   "File:Fotos produzidas pelo Senado (37029920781).jpg"
-  ]
- },
- {
   "data": "2026-11-27T19:39:23.612602+00:00",
   "manchete": "Mauro Cid vai cumprir pena no Rio de Janeiro",
   "titulo": "Alexandre de Moraes autoriza Mauro Cid a cumprir pena em Niterói no RJ",
@@ -12623,6 +12588,37 @@
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg",
    "File:Caixa Econômica Federal do SCS.jpg",
    "File:Caixa Econômica Araçatuba.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T10:16:23.988197+00:00",
+  "manchete": "Jorge Oliveira assume a presidência do TCU",
+  "titulo": "Jorge Oliveira assume a presidência do TCU em Brasília",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/jorge-oliveira-assume-presidencia-do-tcu-nesta-quarta-feira-9/",
+   "https://www.cnnbrasil.com.br/politica/jorge-oliveira-toma-posse-como-presidente-do-tcu-nesta-quarta-feira-9/"
+  ],
+  "tokens": [
+   "9",
+   "assume",
+   "feira",
+   "jorge",
+   "olivei",
+   "posse",
+   "presid",
+   "quarta",
+   "tcu",
+   "toma"
+  ],
+  "video_id": "bKI6gMjJreY",
+  "fotos": [
+   "File:Antonio Anastasia 45- Confiança nos mineiros e mineiras.webm",
+   "File:Jorge Oliveira em 24 de junho de 2019.jpg",
+   "File:Pronunciamento oficial do Presidente Jair Bolsonaro sobre COVID-19.webm",
+   "File:Floriano Peixoto Vieira Neto, Jair Bolsonaro e Jorge Antonio de Oliveira Francisco.jpg",
+   "File:Antonio Anastasia (Medalha Santos Dumont).jpg",
+   "File:Antonio Anastasia Odelmo Leão (49614586758).jpg"
   ]
  }
 ]
