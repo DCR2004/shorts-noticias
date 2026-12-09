@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-27T20:09:54.006158+00:00",
-  "manchete": "Disputa acirrada pelo comando do Senado",
-  "titulo": "Disputa pela presidência do Senado acende alerta no PL",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/tereza-cristina-promete-independencia-na-presidencia-do-senado/",
-   "https://www.gazetadopovo.com.br/republica/encontro-de-tereza-cristina-com-alcolumbre-acende-alerta-no-pl-sobre-disputa-no-senado/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/coordenador-da-campanha-de-marinho-sugere-revezamento-com-tereza-na-presidencia-do-senado.shtml"
-  ],
-  "tokens": [
-   "acende",
-   "alcolu",
-   "alerta",
-   "campan",
-   "coorde",
-   "cristi",
-   "disput",
-   "encont",
-   "indepe",
-   "marinh",
-   "presid",
-   "promet",
-   "reveza",
-   "senado",
-   "sugere",
-   "tereza"
-  ],
-  "video_id": "_6PvBCI1wMw",
-  "fotos": [
-   "File:Entrevista com o novo Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
-   "File:Tereza Cristina Corrêa da Costa Dias.jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50955828058).jpg",
-   "File:Senador Rogerio Marinho (PL-RN) (52794804177).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 038.jpg"
-  ]
- },
- {
   "data": "2026-11-27T20:39:17.637554+00:00",
   "manchete": "Governo bloqueia 86 mil sites e perfis de bets",
   "titulo": "Governo bloqueia mais de oitenta e seis mil sites e perfis de bets ilegais",
@@ -12626,6 +12589,46 @@
   "fotos": [
    "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
    "File:Deputado Federal Hugo Motta.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T11:12:22.266069+00:00",
+  "manchete": "Prefeito de Rio Bonito é morto a tiros no RJ",
+  "titulo": "Prefeito de Rio Bonito, Marcos Abrahão, é morto a tiros no RJ",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/marcos-abrahao-prefeito-de-rio-bonito-rj-e-morto-a-tiros.shtml",
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/assassinato-prefeito-rio-bonito.ghtm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/marcos-abrahao-prefeito-de-rio-bonito-rj-e-morto-a-tiros.shtml",
+   "https://www.metropoles.com/colunas/mirelle-pinheiro/prefeito-de-rio-bonito-e-assassinado-a-tiros-no-rio",
+   "https://www.cartacapital.com.br/politica/prefeito-de-rio-bonito-e-assassinado-a-tiros-enquanto-caminhava-por-ciclovia/",
+   "https://www.cnnbrasil.com.br/nacional/sudeste/rj/prefeito-de-rio-bonito-e-morto-a-tiros-em-meio-a-processo-de-impeachment/",
+   "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/09/quem-era-marcos-abrahao-prefeito-de-rio-bonito-foi-morto-a-tiros.ghtml"
+  ],
+  "tokens": [
+   "abraha",
+   "assass",
+   "bonito",
+   "caminh",
+   "ciclov",
+   "enquan",
+   "impeac",
+   "marcos",
+   "meio",
+   "morto",
+   "prefei",
+   "proces",
+   "rio",
+   "tiros"
+  ],
+  "video_id": "0axqnTkVJ6o",
+  "fotos": [
+   "File:ESPECIAL DE 370 INSCRITOS FERROVIA DE PELOTAS - O LOCOTROL MAIS BONITO QUE JA PASSOU POR PELOTAS..webm",
+   "File:Magnífica Reitora da UnB, Professora Márcia Abrahão recebe o Conselheiro Político da África do Sul, Solly Sebola (26807420968).jpg",
+   "File:Estado Novo — Governo Getúlio Vargas- Dia da Bandeira (1939)..webm",
+   "File:Magnífica Reitora da UnB, Professora Márcia Abrahão recebe o Conselheiro Político da África do Sul, Solly Sebola (39968600954).jpg",
+   "File:Praça Aécio Múcio Mansur localizada no bairro do Green Valley em Rio Bonito Rio de Janeiro.jpg",
+   "File:Tornado Rio Bonito do Iguaçu satelite.jpg"
   ]
  }
 ]
