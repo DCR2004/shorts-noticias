@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-28T02:39:33.680170+00:00",
-  "manchete": "Lula enfrenta atritos na base aliada",
-  "titulo": "Lula acumula atritos na base aliada com escolha para o Ministerio da Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-acumula-atritos-na-base-um-mes-apos-virada-historica-mas-mantem-voto-de-confianca.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-acumula-atritos-na-base-um-mes-apos-virada-historica-mas-mantem-voto-de-confianca.shtml"
-  ],
-  "tokens": [
-   "acumul",
-   "apos",
-   "atrito",
-   "base",
-   "confia",
-   "histor",
-   "lula",
-   "mantem",
-   "mas",
-   "mes",
-   "virada",
-   "voto"
-  ],
-  "video_id": "Y7AzygRNHLA",
-  "fotos": []
- },
- {
   "data": "2026-11-28T09:12:55.314746+00:00",
   "manchete": "Flávio Bolsonaro vota no Senado dos EUA",
   "titulo": "Flávio Bolsonaro segue votando no Senado e recebendo salário dos EUA",
@@ -12602,6 +12576,38 @@
   "video_id": "eLVggCk7Xos",
   "fotos": [
    "File:AGU cria grupo para combater latifundiários que desmatam ilegalmente a Floresta Amazônica.webm"
+  ]
+ },
+ {
+  "data": "2026-12-09T17:39:58.995920+00:00",
+  "manchete": "Nunes pede reunião com Lula por empréstimos",
+  "titulo": "Prefeito Ricardo Nunes pede reunião com Lula para destravar empréstimos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/nunes-pede-audiencia-com-lula-para-destravar-r-2-bilhoes-em-emprestimos-e-acusa-governo-federal-de-boicote.ghtml"
+  ],
+  "tokens": [
+   "2",
+   "acusa",
+   "audien",
+   "bilhoe",
+   "boicot",
+   "destra",
+   "empres",
+   "federa",
+   "govern",
+   "lula",
+   "nunes",
+   "pede"
+  ],
+  "video_id": "ncgOC_xvTsU",
+  "fotos": [
+   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
+   "File:Reunião com Prefeito Municipal de São Paulo, Ricardo Nunes mais participantes.jpg",
+   "File:Monorail switch moving (São Paulo Metro).webm",
+   "File:Ricardo Nunes em Coletiva de Imprensa.jpg",
+   "File:Homless selling flowers in São Paulo downtown.jpg",
+   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
   ]
  }
 ]
