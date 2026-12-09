@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-28T01:09:05.771859+00:00",
-  "manchete": "Projeto reduz quarentena em agências reguladoras",
-  "titulo": "Senado vota projeto que reduz quarentena para agências reguladoras",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/jornal-nacional/noticia/2026/11/27/mais-de-100-entidades-empresariais-rejeitam-projeto-de-lei-ja-aprovado-pela-camara-que-diminui-quarentena-para-indicados-as-agencias-reguladoras.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/11/27/entidades-manifestam-preocupacao-com-projeto-que-flexibiliza-regras-para-indicacao-de-dirigentes-de-agencias-reguladoras.ghtml"
-  ],
-  "tokens": [
-   "100",
-   "agenci",
-   "aprova",
-   "camara",
-   "diminu",
-   "dirige",
-   "empres",
-   "entida",
-   "flexib",
-   "indica",
-   "lei",
-   "manife",
-   "preocu",
-   "projet",
-   "quaren",
-   "regras",
-   "regula",
-   "rejeit"
-  ],
-  "video_id": "IgekzxQybOc",
-  "fotos": [
-   "File:Andre Esteves Painel com André Jakurski e Rogério Xavier.webm"
-  ]
- },
- {
   "data": "2026-11-28T01:39:33.319809+00:00",
   "manchete": "PGR é contra União avalizar empréstimo do BRB",
   "titulo": "PGR é contra obrigar União a dar aval para empréstimo do BRB",
@@ -12617,6 +12583,43 @@
    "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 04.jpg",
    "File:Senadora Leila Barros (2022).jpg",
    "File:Rodrigo Rollemberg and Leila Barros (26457601381).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-09T16:10:56.340738+00:00",
+  "manchete": "Acordo reduz corte de emendas no ajuste fiscal",
+  "titulo": "Acordo entre governo e Congresso reduz corte de emendas em pacote fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/governo-acena-com-liberacao-de-emendas-para-aprovar-ajuste/",
+   "https://www.gazetadopovo.com.br/republica/congresso-governo-acordo-reduzir-corte-emendas-ajuste-fiscal/",
+   "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/09/analise-emendas-congresso.ghtml"
+  ],
+  "tokens": [
+   "acena",
+   "acordo",
+   "ajuste",
+   "analis",
+   "aprova",
+   "congre",
+   "corte",
+   "deve",
+   "emenda",
+   "espera",
+   "fecham",
+   "fiscal",
+   "govern",
+   "libera",
+   "menor",
+   "reduzi"
+  ],
+  "video_id": "QCo44y7lg6g",
+  "fotos": [
+   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489969.jpg",
+   "File:Deputado Federal Hugo Motta (cropped).jpg"
   ]
  }
 ]
