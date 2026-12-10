@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-11-28T22:09:03.444936+00:00",
-  "manchete": "Valdemar e Lula se reúnem na terça-feira",
-  "titulo": "Valdemar Costa Neto anuncia reunião com Lula no Palácio do Planalto",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/28/valdemar-diz-que-falara-terca-com-lula-sobre-anistia-aos-condenados-no-81.ghtm"
-  ],
-  "tokens": [
-   "1",
-   "8",
-   "conden",
-   "falara",
-   "indult",
-   "lula",
-   "terca",
-   "valdem"
-  ],
-  "video_id": "rRgwM2T_3Q8",
-  "fotos": [
-   "File:Dep. Valdemar Costa Neto.jpg"
-  ]
- },
- {
   "data": "2026-11-28T22:39:03.426958+00:00",
   "manchete": "Governo e Congresso articulam mudança em lei",
   "titulo": "Governo e Congresso articulam mudanças na Lei das Estatais",
@@ -12780,6 +12757,37 @@
    "File:Presidential review of Mexican Federal Police, on 2018 Federal Police Day.jpg",
    "File:Superior Tribunal de Justiça (51178085712).jpg",
    "File:Brasilia DF Brasil - STJ - Superior Tribunal de Justiça - panoramio.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T13:39:51.740026+00:00",
+  "manchete": "Câmara rejeita legalização de cigarros eletrônicos",
+  "titulo": "Câmara retira liberação de cigarros eletrônicos do ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/apos-pressao-camara-retira-liberacao-de-cigarros-eletronicos-do-ajuste-fiscal/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "apos",
+   "camara",
+   "cigarr",
+   "eletro",
+   "fiscal",
+   "legali",
+   "libera",
+   "partid",
+   "pressa",
+   "rejeit",
+   "resist",
+   "retira"
+  ],
+  "video_id": "IcAtRoDt0_M",
+  "fotos": [
+   "File:Anvisa nega autorização para importação da Sputnik V.webm",
+   "File:Tabata Amaral (49092147656).jpg",
+   "File:Tabata Amaral em março de 2019.jpg"
   ]
  }
 ]
