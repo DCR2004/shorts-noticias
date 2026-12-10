@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-29T02:38:49.479513+00:00",
-  "manchete": "Governo e STF discutem reforma do Judiciario",
-  "titulo": "Governo e STF discutem propostas preliminares para reforma do Judiciario",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-reforma-do-judiciario-e-stf-mira-lentidao.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-reforma-do-judiciario-e-stf-mira-lentidao.shtml"
-  ],
-  "tokens": [
-   "confli",
-   "freio",
-   "govern",
-   "idade",
-   "intere",
-   "judici",
-   "lentid",
-   "minima",
-   "mira",
-   "quer",
-   "reform",
-   "stf"
-  ],
-  "video_id": "il8RepRJrR8",
-  "fotos": [
-   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
-   "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
-   "File:Supremo Tribunal Federal2.jpg"
-  ]
- },
- {
   "data": "2026-11-29T12:44:18.757047+00:00",
   "manchete": "ABRAz reage a fala de Lula sobre FHC",
   "titulo": "Associacao de Alzheimer reage a fala de Lula sobre FHC",
@@ -12763,6 +12733,36 @@
    "File:Agência do BRB (48991028416).jpg",
    "File:Câmara Legislativa do Distrito Federal 2012.jpg",
    "File:2025-03-13 Câmara Legislativa do Distrito Federal, Sessão Ordinária, 04.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T21:11:27.332770+00:00",
+  "manchete": "Alerj adia reajuste de salário do governador",
+  "titulo": "Alerj adia votacao de projeto que aumenta salario do governador do Rio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/alerj-adia-votacao-de-projeto-que-aumenta-em-r-15-mil-o-salario-do-governador/",
+   "https://www.cnnbrasil.com.br/politica/alerj-adia-votacao-de-projeto-que-reajusta-salario-do-governador/"
+  ],
+  "tokens": [
+   "15",
+   "adia",
+   "alerj",
+   "aument",
+   "govern",
+   "mil",
+   "projet",
+   "reajus",
+   "salari",
+   "votaca"
+  ],
+  "video_id": "VpWvg-1_wBY",
+  "fotos": [
+   "File:Audiência sobre o Caso Mário Alves- Depoimento do ex-major Jacarandá.webm",
+   "File:Assembléia Legislativa do Rio de Janeiro.jpg",
+   "File:Assembléia Legislativa da cidade do Rio de Janeiro.jpg",
+   "File:Douglas Ruas 2023.png",
+   "File:Secretário Estadual RJ Douglas Ruas (2).jpg"
   ]
  }
 ]
