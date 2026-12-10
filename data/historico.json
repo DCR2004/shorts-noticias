@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-28T21:09:48.429852+00:00",
-  "manchete": "Podemos negocia espaço no governo Lula",
-  "titulo": "Podemos negocia espaço e quer indicar deputado para governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo.shtml"
-  ],
-  "tokens": [
-   "conver",
-   "deputa",
-   "emissa",
-   "govern",
-   "indica",
-   "lula",
-   "podemo",
-   "quer"
-  ],
-  "video_id": "oIpb5BJaREk",
-  "fotos": [
-   "File:Irene Montero- “Unidas Podemos gobernando es una garantía para Catalunya”.webm",
-   "File:Unidos Podemos, 2016.jpg",
-   "File:-AoVivo- Lançamento do Crédito CAIXA Tem.webm",
-   "File:Podemos logo DDC1888.jpg",
-   "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
-   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
-  ]
- },
- {
   "data": "2026-11-28T21:39:23.789334+00:00",
   "manchete": "Ministro Waldez Góes passa por cirurgia",
   "titulo": "Ministro Waldez Góes passa por cirurgia de urgência no Amapá",
@@ -12777,6 +12747,34 @@
    "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T12:39:33.763728+00:00",
+  "manchete": "Ciro Nogueira assume secretaria em Teresina",
+  "titulo": "Ciro Nogueira é nomeado secretário em Teresina",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/pi/piaui/noticia/2026/12/10/ciro-secretario-de-relacoes.ghtml"
+  ],
+  "tokens": [
+   "ciro",
+   "instit",
+   "noguei",
+   "nomead",
+   "prefei",
+   "relaco",
+   "secret",
+   "teresi"
+  ],
+  "video_id": "qGYrv_ShaWI",
+  "fotos": [
+   "File:Chuvas no Piauí.webm",
+   "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
+   "File:De Teresina à São Luís (Estação Ferroviária de Caxias será restaurada e readequada).webm",
+   "File:Ciro Nogueira Filho 2013.jpg",
+   "File:Palacete da Fundação Wall Ferraz.JPG",
+   "File:Biblioteca Municipal de Teresina.JPG"
   ]
  }
 ]
