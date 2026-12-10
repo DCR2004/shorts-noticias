@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-28T18:09:56.066045+00:00",
-  "manchete": "Lula deve anunciar Alckmin na Segurança",
-  "titulo": "Lula deve anunciar Alckmin para o Ministério da Segurança Pública",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-deve-anunciar-alckmin-na-seguranca-na-proxima-semana/"
-  ],
-  "tokens": [
-   "alckmi",
-   "anunci",
-   "deve",
-   "lula",
-   "proxim",
-   "segura",
-   "semana"
-  ],
-  "video_id": "lplrKJ2RPms",
-  "fotos": [
-   "File:Vem Comigo - Visita Alckmin.webm",
-   "File:Geraldo Alckmin 2016 foto 2.jpg",
-   "File:Geraldo Alckmin 2011-1.jpg"
-  ]
- },
- {
   "data": "2026-11-28T18:39:43.454620+00:00",
   "manchete": "Nova lei pode anistiar cursos de Medicina",
   "titulo": "Governo sanciona lei que pode anistiar cursos de Medicina com nota baixa",
@@ -12732,6 +12708,43 @@
    "File:Camilo Santana PT.jpg",
    "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
    "File:Foto oficial 2 de Davi Alcolumbre (recorte II).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T09:10:21.332497+00:00",
+  "manchete": "Câmara aprova pacote fiscal com novos impostos",
+  "titulo": "Câmara aprova pacote fiscal com aumento de impostos para bancos e big techs",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/camara-aprova-pacote-que-aumenta-cobranca-sobre-bancos-e-servicos-digitais/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+   "https://revistaoeste.com/politica/camara-aprova-novo-pacote-fiscal-de-lula-texto-vai-ao-senado/",
+   "https://www.cartacapital.com.br/politica/camara-do-rio-aprova-em-1o-turno-projeto-que-preve-cobranca-de-taxa-a-turistas/"
+  ],
+  "tokens": [
+   "aprova",
+   "aument",
+   "bancos",
+   "camara",
+   "cobran",
+   "digita",
+   "fiscal",
+   "govern",
+   "lula",
+   "pacote",
+   "preve",
+   "projet",
+   "rio",
+   "senado",
+   "servic",
+   "taxa",
+   "texto",
+   "turist",
+   "turno"
+  ],
+  "video_id": "fdWcaM5E-cU",
+  "fotos": [
+   "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg"
   ]
  }
 ]
