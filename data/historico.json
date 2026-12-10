@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-28T23:39:40.940505+00:00",
-  "manchete": "Trabuco e Durigan se reúnem na terça",
-  "titulo": "Trabuco e Durigan se reúnem na terça para transição na Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml"
-  ],
-  "tokens": [
-   "ainda",
-   "defini",
-   "duriga",
-   "equipe",
-   "futuro",
-   "minist",
-   "nao",
-   "nomes",
-   "reunem",
-   "terca",
-   "trabuc",
-   "transi"
-  ],
-  "video_id": "UsmTekqV0OU",
-  "fotos": [
-   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg"
-  ]
- },
- {
   "data": "2026-11-29T00:09:34.346643+00:00",
   "manchete": "Alcolumbre sugere Salomão para o STF",
   "titulo": "Alcolumbre sugere Luis Felipe Salomão para vaga no STF",
@@ -12788,6 +12760,38 @@
   "video_id": "mSf9BSlPqAk",
   "fotos": [
    "File:Plenário do Senado Federal.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T17:42:15.060570+00:00",
+  "manchete": "Camilo retira trecho sobre escala 6 por 1",
+  "titulo": "Camilo Santana retira mudança na escala 6 por 1 do pacote fiscal no Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/camilo-diz-ter-incluido-mudanca-na-escala-6-x-1-de-boa-fe/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/planalto-ve-ruido-de-comunicacao-em-mudanca-na-escala-5x2-incluida-por-camilo-no-ajuste-fiscal.shtml"
+  ],
+  "tokens": [
+   "1",
+   "5x2",
+   "6",
+   "ajuste",
+   "boa",
+   "camilo",
+   "comuni",
+   "escala",
+   "fiscal",
+   "inclui",
+   "mudanc",
+   "planal",
+   "ruido"
+  ],
+  "video_id": "cW1nHKvWMQc",
+  "fotos": [
+   "File:Eduardo Braga-SEI (7678701900).jpg",
+   "File:Eduardo Braga (1) (8185731537).jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 161.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 233.jpg"
   ]
  }
 ]
