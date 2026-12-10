@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-28T23:09:16.092976+00:00",
-  "manchete": "PF prende Augusto Lima, ex-sócio do Banco Master",
-  "titulo": "Policial Federal prende Augusto Lima ex-sócio do Banco Master",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
-   "https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
-   "https://revistaoeste.com/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/",
-   "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-preso-pela-pf/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/pf-prende-ex-socio-de-vorcaro-em-nova-fase-da-compliance-zero",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml"
-  ],
-  "tokens": [
-   "11a",
-   "august",
-   "banco",
-   "caso",
-   "compli",
-   "daniel",
-   "fase",
-   "lima",
-   "master",
-   "prende",
-   "preso",
-   "socio",
-   "vorcar",
-   "zero"
-  ],
-  "video_id": "wH_5jsX7BDw",
-  "fotos": [
-   "File:Entrevista 2 bien chevere.webm",
-   "File:Visit of Manuel Augusto Lima Amante da Rosa, Cape Verdean Minister for Foreign Affairs, Communities and National Defence, to the EC (P-070636-00-06).jpg",
-   "File:Polícia Federal envia equipe para conflito agrário no Maranhão.webm",
-   "File:Visit of Manuel Augusto Lima Amante da Rosa, Cape Verdean Minister for Foreign Affairs, Communities and National Defence, to the EC (P-070636-00-03).jpg",
-   "File:Protestos contra o Banco Master 2.png",
-   "File:Revelando - Infográfico de conexões políticas e empresariais.png"
-  ]
- },
- {
   "data": "2026-11-28T23:39:40.940505+00:00",
   "manchete": "Trabuco e Durigan se reúnem na terça",
   "titulo": "Trabuco e Durigan se reúnem na terça para transição na Fazenda",
@@ -12795,6 +12756,38 @@
    "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54119348579).jpg",
    "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54119286018).jpg",
    "File:Fachada do Ministério da Educação (MEC) (16271551659).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T15:39:18.657920+00:00",
+  "manchete": "Câmara aprova ajuste fiscal",
+  "titulo": "Camara aprova projeto que eleva impostos sobre bancos e titulos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-de-lula-que-eleva-impostos-sobre-bancos-titulos-do-agro-e-big-techs/",
+   "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/09/camara-aprova-texto-base-de-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-como-votaram-os-deputados.ghtml"
+  ],
+  "tokens": [
+   "agro",
+   "aprova",
+   "aument",
+   "bancos",
+   "big",
+   "camara",
+   "deputa",
+   "eleva",
+   "impost",
+   "lula",
+   "projet",
+   "taxa",
+   "techs",
+   "titulo",
+   "votara"
+  ],
+  "video_id": "mSf9BSlPqAk",
+  "fotos": [
+   "File:Plenário do Senado Federal.jpg"
   ]
  }
 ]
