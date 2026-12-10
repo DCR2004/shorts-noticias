@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-29T12:44:18.757047+00:00",
-  "manchete": "ABRAz reage a fala de Lula sobre FHC",
-  "titulo": "Associacao de Alzheimer reage a fala de Lula sobre FHC",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml"
-  ],
-  "tokens": [
-   "alzhei",
-   "associ",
-   "brasil",
-   "demenc",
-   "dignid",
-   "fala",
-   "fhc",
-   "lula",
-   "merece",
-   "pessoa",
-   "reage",
-   "vive",
-   "viver"
-  ],
-  "video_id": "JFr2ARgD7Lk",
-  "fotos": [
-   "File:Ipanema and Leblon as seen from Morro Dois Irmãos, with Lagoa and Cantagalo in the background, Rio de Janeiro, Brazil.jpg",
-   "File:Bell 206L-4 LongRanger IV over Botafogo Bay, Rio de Janeiro.jpg"
-  ]
- },
- {
   "data": "2026-11-29T13:09:35.307122+00:00",
   "manchete": "MDB tenta evitar perda do Ministério das Cidades",
   "titulo": "MDB tenta evitar perda do Ministerio das Cidades para o PSD",
@@ -12764,5 +12735,31 @@
    "File:Douglas Ruas 2023.png",
    "File:Secretário Estadual RJ Douglas Ruas (2).jpg"
   ]
+ },
+ {
+  "data": "2026-12-10T21:39:35.708941+00:00",
+  "manchete": "Senado aprova pacote fiscal e PEC de ajuste",
+  "titulo": "Senado aprova texto-base do pacote fiscal e PEC de ajuste",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/saiba-como-cada-senador-votou-no-pl-do-pacote-fiscal/",
+   "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-senador-nos-2-turnos-da-pec-do-pacote-fiscal/",
+   "https://www.gazetadopovo.com.br/republica/como-cada-senador-votou-na-pec-de-ajuste-fiscal-de-lula/",
+   "https://www.cartacapital.com.br/economia/saiba-como-votou-cada-senador-na-pec-do-ajuste-fiscal/"
+  ],
+  "tokens": [
+   "2",
+   "ajuste",
+   "cada",
+   "fiscal",
+   "lula",
+   "pacote",
+   "pec",
+   "senado",
+   "turnos",
+   "votou"
+  ],
+  "video_id": "YGrPPDakF3I",
+  "fotos": []
  }
 ]
