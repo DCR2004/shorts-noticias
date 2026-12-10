@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-28T16:39:50.152570+00:00",
-  "manchete": "Lula elogia Cleitinho e cita divida de Minas",
-  "titulo": "Lula elogia Cleitinho Azevedo e fala sobre divida de Minas Gerais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/mg/minas-gerais/noticia/2026/11/28/lula-elogia-cleitinho-e-diz-que-brasil-precisa-de-gente-do-povo-no-governo-figura-especial.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/cleitinho-e-figura-especial-e-fenomeno-na-politica-de-mg-diz-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/cleitinho-e-figura-especial-e-fenomeno-na-politica-de-mg-diz-lula.shtml"
-  ],
-  "tokens": [
-   "brasil",
-   "cleiti",
-   "elogia",
-   "especi",
-   "fenome",
-   "figura",
-   "gente",
-   "govern",
-   "lula",
-   "politi",
-   "povo",
-   "precis"
-  ],
-  "video_id": "5GVvS5GRVas",
-  "fotos": [
-   "File:Wiki Loves Minas Gerais.webm",
-   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675441664).jpg",
-   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273786).jpg",
-   "File:Kunzite, Minas Gerais, Brazil-8801.jpg",
-   "File:Titanite, Albite, Epidote, Minas Gerais, Brazil-8799.jpg"
-  ]
- },
- {
   "data": "2026-11-28T17:09:20.242851+00:00",
   "manchete": "Dino suspende emendas de Flávio Bolsonaro",
   "titulo": "STF suspende emendas parlamentares de Flavio Bolsonaro",
@@ -12739,6 +12706,29 @@
    "File:2025-11-06, Senado Federal do Brasil - 156.jpg",
    "File:Senador Davi Alcolumbre (52756845272).jpg",
    "File:Davi Alcolumbre (3x4).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T01:39:14.125898+00:00",
+  "manchete": "STF julgará denúncia contra Juscelino Filho",
+  "titulo": "STF vai julgar denúncia contra Juscelino Filho na próxima terça",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/stf-marca-julgamento-de-ex-ministro-das-comunicacoes-de-lula-por-corrupcao.ghtm"
+  ],
+  "tokens": [
+   "denunc",
+   "desvio",
+   "emenda",
+   "filho",
+   "julgar",
+   "juscel",
+   "stf"
+  ],
+  "video_id": "1_Io8oN-6zU",
+  "fotos": [
+   "File:Deputado Federal visita o MCTIC (49653154056).jpg",
+   "File:Fotos oficiais do Ministro de Estado das Comunicações Juscelino Filho (52682904289).jpg"
   ]
  }
 ]
