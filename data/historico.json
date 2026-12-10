@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-28T16:09:31.118959+00:00",
-  "manchete": "Governo anuncia Pé-de-Meia Universitário",
-  "titulo": "Governo anuncia Pé-de-Meia Universitário de R$ 700 por mês a partir de março",
-  "categoria": "BRASIL",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/ao-custo-4-6-bilhoes-pe-de-meia-universitario-comeca-marco/",
-   "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml"
-  ],
-  "tokens": [
-   "4",
-   "6",
-   "bilhoe",
-   "comeca",
-   "custo",
-   "educac",
-   "marco",
-   "meia",
-   "minist",
-   "univer"
-  ],
-  "video_id": "_meRcs0I3dQ",
-  "fotos": [
-   "File:Professores do ensino artístico protestam junto ao Ministério da Educação.webm",
-   "File:Fachada do Ministério da Educação (MEC) (16271551659).jpg"
-  ]
- },
- {
   "data": "2026-11-28T16:39:50.152570+00:00",
   "manchete": "Lula elogia Cleitinho e cita divida de Minas",
   "titulo": "Lula elogia Cleitinho Azevedo e fala sobre divida de Minas Gerais",
@@ -12739,6 +12712,33 @@
    "File:Deputado Vermelho.jpg",
    "File:Camilo Santana Governador (recorte).jpg",
    "File:Camilo Santana Governador.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T01:09:51.249798+00:00",
+  "manchete": "Congresso articula aumento para servidores",
+  "titulo": "Congresso articula aumento para servidores e vota novo ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/congresso-articula-aumento-para-servidores-enquanto-discute-ajuste-fiscal.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-articula-aumento-para-servidores-enquanto-discute-ajuste-fiscal.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "articu",
+   "aument",
+   "congre",
+   "discut",
+   "enquan",
+   "fiscal",
+   "servid"
+  ],
+  "video_id": "eZ8fDh6LZjk",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 009.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 156.jpg",
+   "File:Senador Davi Alcolumbre (52756845272).jpg",
+   "File:Davi Alcolumbre (3x4).jpg"
   ]
  }
 ]
