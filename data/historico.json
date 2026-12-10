@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-29T01:09:09.844075+00:00",
-  "manchete": "Michelle Bolsonaro define rumo da direita no Senado",
-  "titulo": "Michelle Bolsonaro pode decidir candidatura da direita ao Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/michelle-sera-decisiva-na-escolha-de-candidatura-da-direita-a-chefia-do-senado/"
-  ],
-  "tokens": [
-   "candid",
-   "chefia",
-   "decisi",
-   "direit",
-   "escolh",
-   "michel",
-   "senado",
-   "sera"
-  ],
-  "video_id": "Pnj6Ca6VymI",
-  "fotos": [
-   "File:Cerimônia no Planalto comemora o Dia Internacional da Mulher.webm",
-   "File:Michelle Bolsonaro no Senado durante Posse Presidencial.jpg",
-   "File:África Agora- Cobertura Editorial em tempo de eleições com Luísa Rogério - VOA Português.webm",
-   "File:Michelle Bolsonaro (49615327948) (cropped).jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50955826868).jpg"
-  ]
- },
- {
   "data": "2026-11-29T01:39:26.252477+00:00",
   "manchete": "Lula defende escolha de Trabuco para a Fazenda",
   "titulo": "Lula defende escolha de Trabuco para a Fazenda e minimiza criticas",
@@ -12802,6 +12774,32 @@
    "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 03.jpg",
    "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 02.jpg",
    "File:Lula celebra a vitória e agradece o apoio do povo brasileiro e das mulheres.webm"
+  ]
+ },
+ {
+  "data": "2026-12-10T19:39:46.461715+00:00",
+  "manchete": "PT será oposição ao governo Cleitinho em MG",
+  "titulo": "PT oficializa oposição ao governo de Cleitinho Azevedo em Minas Gerais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/pt-veta-cargos-em-minas-e-sera-oposicao-ao-governo-cleitinho.ghtm"
+  ],
+  "tokens": [
+   "cargos",
+   "cleiti",
+   "govern",
+   "minas",
+   "oposic",
+   "sera",
+   "veta"
+  ],
+  "video_id": "ZnK9X7SfXOU",
+  "fotos": [
+   "File:Presidente Bolsonaro sobrevoa Belo Horizonte após enchentes.webm",
+   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675684240).jpg",
+   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273786).jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.4.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.3.jpg"
   ]
  }
 ]
