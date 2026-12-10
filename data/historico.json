@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-29T02:09:43.868650+00:00",
-  "manchete": "Bolsonaro avança para dieta cremosa na UTI",
-  "titulo": "Bolsonaro segue em melhora clínica na UTI sem previsão de alta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/bolsonaro-segue-em-melhora-clinica-mas-sem-previsao-de-alta-hospitalar/",
-   "https://www.infomoney.com.br/politica/bolsonaro-segue-em-melhora-clinica-e-passou-a-dieta-cremosa-diz-boletim-medico/",
-   "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/",
-   "https://www.metropoles.com/brasil/bolsonaro-apresenta-melhora-em-novo-boletim-medico"
-  ],
-  "tokens": [
-   "alta",
-   "avanca",
-   "boleti",
-   "bolson",
-   "clinic",
-   "cremos",
-   "dieta",
-   "hospit",
-   "mas",
-   "medico",
-   "melhor",
-   "novo",
-   "passou",
-   "previs",
-   "segue",
-   "segund"
-  ],
-  "video_id": "Oxgo-FAnjfU",
-  "fotos": [
-   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm",
-   "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg",
-   "File:Parque da Serra da Capivara terá recursos do programa Investe Turismo.webm",
-   "File:Jair Bolsonaro (cropped).jpg",
-   "File:Michelle Bolsonaro (49628166816) (cropped).jpg",
-   "File:Surgeons operate on a patient at the 363rd Tactical Hospital during the multinational joint service Exercise Bright Star '85 DF-ST-86-07989.jpg"
-  ]
- },
- {
   "data": "2026-11-29T02:38:49.479513+00:00",
   "manchete": "Governo e STF discutem reforma do Judiciario",
   "titulo": "Governo e STF discutem propostas preliminares para reforma do Judiciario",
@@ -12774,6 +12735,34 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
    "File:Nikole Ferreira (cropped).jpg",
    "File:Nikolas Ferreira, vereador (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T20:40:05.368796+00:00",
+  "manchete": "Câmara do DF aprova venda ou federalização do BRB",
+  "titulo": "Camara do DF aprova venda ou federalizacao do BRB apos crise",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/economia/camara-do-df-autoriza-venda-ou-federalizacao-do-brb/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb"
+  ],
+  "tokens": [
+   "aprova",
+   "autori",
+   "brb",
+   "camara",
+   "federa",
+   "projet",
+   "venda",
+   "vender"
+  ],
+  "video_id": "Dypij7nDjjU",
+  "fotos": [
+   "File:Justiça e Polícia Federal reafirmam compromisso com a modernização e capacitação de profissionais.webm",
+   "File:Banco de Brasília - panoramio.jpg",
+   "File:Agência do BRB (48991028416).jpg",
+   "File:Câmara Legislativa do Distrito Federal 2012.jpg",
+   "File:2025-03-13 Câmara Legislativa do Distrito Federal, Sessão Ordinária, 04.jpg"
   ]
  }
 ]
