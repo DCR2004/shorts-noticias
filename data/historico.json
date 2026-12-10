@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-11-28T20:42:57.066025+00:00",
-  "manchete": "Eleição na Espanha gera apreensão entre brasileiros",
-  "titulo": "Eleicao na Espanha pode colocar direita radical no governo e afetar imigrantes",
-  "categoria": "MUNDO",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/11/28/espanha-vai-as-urnas-em-eleicao-legislativa-que-pode-fortalecer-a-guinada-a-direita-na-europa.htm",
-   "https://g1.globo.com/mundo/noticia/2026/11/28/saiba-o-que-esta-em-jogo-para-brasileiros-na-eleicao-da-espanha.ghtml",
-   "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss"
-  ],
-  "tokens": [
-   "brasil",
-   "direit",
-   "eleica",
-   "entrar",
-   "espanh",
-   "europa",
-   "fortal",
-   "govern",
-   "guinad",
-   "jogo",
-   "legisl",
-   "muda",
-   "pode",
-   "primei",
-   "radica",
-   "urnas",
-   "vez"
-  ],
-  "video_id": "EqV53nfHpGk",
-  "fotos": [
-   "File:2026-09-23 Mayor Mamdani Joins the “Building an Economy for the Many” Breakfast.webm",
-   "File:Pedro Sánchez Pérez-Castejón (Oficial).jpg",
-   "File:Visita dos Reis de Espanha a Angola.webm",
-   "File:Pedro Sánchez Pérez-Castejón 2021.jpg",
-   "File:Madrid snowbound.jpg",
-   "File:Madrid (38624991251).jpg",
-   "File:Pedro Sánchez anuncia la convocatoria de elecciones generales para el 29 de noviembre.webm"
-  ]
- },
- {
   "data": "2026-11-28T21:09:48.429852+00:00",
   "manchete": "Podemos negocia espaço no governo Lula",
   "titulo": "Podemos negocia espaço e quer indicar deputado para governo Lula",
@@ -12785,6 +12745,38 @@
    "File:Ministério da Fazenda 2017 03 15 1.jpg",
    "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
    "File:Delegacia do Ministério da Fazenda de Aracaju.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T12:10:04.370818+00:00",
+  "manchete": "Fux retira pedido sobre escala cinco por dois",
+  "titulo": "Fux cancela pedido e julgamento da escala cinco por dois volta ao plenário virtual",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-5x2-ao-plenario-fisico-do-stf.htm",
+   "https://www.metropoles.com/brasil/fux-cancela-pedido-para-julgar-escala-5x2-no-plenario-fisico-do-stf",
+   "https://g1.globo.com/politica/noticia/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-escala-5x2-ao-plenario-fisico-do-stf.ghtml"
+  ],
+  "tokens": [
+   "5x2",
+   "cancel",
+   "escala",
+   "fisico",
+   "fux",
+   "julgam",
+   "julgar",
+   "levar",
+   "pedido",
+   "plenar",
+   "retira",
+   "stf"
+  ],
+  "video_id": "NaPyUzJ94JI",
+  "fotos": [
+   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 1.jpg",
+   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg"
   ]
  }
 ]
