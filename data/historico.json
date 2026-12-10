@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-28T17:09:20.242851+00:00",
-  "manchete": "Dino suspende emendas de Flávio Bolsonaro",
-  "titulo": "STF suspende emendas parlamentares de Flavio Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/flavio-critica-dino-e-diz-que-suspensao-de-emendas-e-malandragem-juridica/",
-   "https://www.cartacapital.com.br/politica/em-fuga-nos-eua-flavio-bolsonaro-ataca-dino-por-suspender-suas-emendas/"
-  ],
-  "tokens": [
-   "ataca",
-   "bolson",
-   "critic",
-   "dino",
-   "emenda",
-   "eua",
-   "flavio",
-   "fuga",
-   "juridi",
-   "maland",
-   "suspen"
-  ],
-  "video_id": "s0I-G4kLxB0",
-  "fotos": [
-   "File:África Agora- \"O Tribunal Supremo parece uma casa de gangsters\", diz Rafael Marques.webm",
-   "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
-   "File:Supreme Federal Court - Statue.jpg"
-  ]
- },
- {
   "data": "2026-11-28T17:39:15.101476+00:00",
   "manchete": "Governo estuda ampliar Pé-de-Meia até 29 anos",
   "titulo": "Governo estuda ampliar programa Pé-de-Meia para estudantes de até 29 anos",
@@ -12729,6 +12700,39 @@
   "fotos": [
    "File:Deputado Federal visita o MCTIC (49653154056).jpg",
    "File:Fotos oficiais do Ministro de Estado das Comunicações Juscelino Filho (52682904289).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T02:09:52.100449+00:00",
+  "manchete": "Lula se reúne com presidente do União Brasil",
+  "titulo": "Lula recebe Antonio Rueda e sela aproximação com o União Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml"
+  ],
+  "tokens": [
+   "brasil",
+   "fala",
+   "govern",
+   "havia",
+   "lula",
+   "presid",
+   "recebe",
+   "relaca",
+   "rompid",
+   "sigla",
+   "uniao",
+   "zerar"
+  ],
+  "video_id": "LKV5i4G7GhE",
+  "fotos": [
+   "File:Livros da biblioteca do Palácio da Alvorada passam por processo de preservação 4 vezes por ano.webm",
+   "File:Álex Márquez, Ángel Piqueras, Diogo Moreira, and José Antonio Rueda at Estrella Galicia pavilion during 2025 Dutch TT (cropped).jpg",
+   "File:José Antonio Rueda. FIM CEV Repsol Albacete 2019.jpg",
+   "File:Palácio da Alvorada (6).jpg",
+   "File:Palácio da Alvorada - Capela (1).jpg"
   ]
  }
 ]
