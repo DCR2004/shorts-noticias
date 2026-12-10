@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-28T18:39:43.454620+00:00",
-  "manchete": "Nova lei pode anistiar cursos de Medicina",
-  "titulo": "Governo sanciona lei que pode anistiar cursos de Medicina com nota baixa",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/governo-lula-sanciona-lei-que-favorece-cursos-de-medicina-com-baixa-qualidade/"
-  ],
-  "tokens": [
-   "baixa",
-   "cursos",
-   "favore",
-   "govern",
-   "lei",
-   "lula",
-   "medici",
-   "qualid",
-   "sancio"
-  ],
-  "video_id": "uuX9dFP12_U",
-  "fotos": [
-   "File:-AoVivo- MEC e Ministério da Saúde assinam portaria para retorno às aulas presenciais.webm"
-  ]
- },
- {
   "data": "2026-11-28T19:09:03.090014+00:00",
   "manchete": "Projeto prevê plebiscito para salário no Congresso",
   "titulo": "Kim Kataguiri projeta plebiscito para aumento de salário de parlamentares",
@@ -12745,6 +12721,49 @@
   "video_id": "fdWcaM5E-cU",
   "fotos": [
    "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T10:09:46.938213+00:00",
+  "manchete": "Senado adia votação da PEC do ajuste fiscal",
+  "titulo": "Senado adia votacao da PEC do ajuste fiscal apos impasse",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-apos-divergencias/",
+   "https://www.cartacapital.com.br/politica/senado-adia-votacao-da-pec-que-limita-crescimento-dos-gastos-publicos/",
+   "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-senado-adia-votacao-de-pec-com-acoes-de-contencao-de-gastos/",
+   "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml"
+  ],
+  "tokens": [
+   "10h",
+   "acordo",
+   "adia",
+   "ajuste",
+   "apos",
+   "corte",
+   "cresci",
+   "despes",
+   "diverg",
+   "emenda",
+   "fiscal",
+   "fundeb",
+   "gastos",
+   "limita",
+   "limite",
+   "menor",
+   "parlam",
+   "pec",
+   "preve",
+   "public",
+   "reduca",
+   "senado",
+   "votaca"
+  ],
+  "video_id": "rE_-CwRgmyo",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 168.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 177.jpg"
   ]
  }
 ]
