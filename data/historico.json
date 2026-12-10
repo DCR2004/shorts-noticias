@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-28T19:39:09.309273+00:00",
-  "manchete": "Valdemar Costa Neto se reúne com Lula",
-  "titulo": "Valdemar Costa Neto vai se reunir com Lula na terça-feira no Planalto",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml"
-  ],
-  "tokens": [
-   "feira",
-   "lula",
-   "presid",
-   "reunir",
-   "terca"
-  ],
-  "video_id": "e_-2StIRYgs",
-  "fotos": [
-   "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm",
-   "File:Valdemar131895.jpg",
-   "File:Valdemar Costa Neto 7 de Junho de 2005.jpg",
-   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
-   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg"
-  ]
- },
- {
   "data": "2026-11-28T20:09:20.003330+00:00",
   "manchete": "Projeto proíbe ministros do STF em voos da FAB",
   "titulo": "Nikolas Ferreira apresenta projeto para proibir ministros do STF em voos da FAB",
@@ -12770,5 +12746,39 @@
   ],
   "video_id": "loqvHIqA_Q0",
   "fotos": []
+ },
+ {
+  "data": "2026-12-10T11:10:09.853887+00:00",
+  "manchete": "Leo Moraes tem 82% de aprovação em Porto Velho",
+  "titulo": "Prefeito de Porto Velho Leo Moraes tem 82 porcento de aprovacao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-pesquisas/prefeito-de-porto-velho-leo-moraes-e-aprovado-por-821/",
+   "https://revistaoeste.com/politica/administracao-de-leo-moraes-em-porto-velho-ro-tem-82-de-aprovacao-mostra-pesquisa/",
+   "https://www.cartacapital.com.br/politica/pesquisa-aponta-82-de-aprovacao-ao-prefeito-leo-moraes-em-porto-velho/"
+  ],
+  "tokens": [
+   "1",
+   "82",
+   "admini",
+   "aponta",
+   "aprova",
+   "leo",
+   "moraes",
+   "mostra",
+   "pesqui",
+   "porto",
+   "prefei",
+   "velho"
+  ],
+  "video_id": "mbBQFYf0xq0",
+  "fotos": [
+   "File:'Metrobus' do Porto levanta velhos carris e uniformiza Avenida da Boavista.webm",
+   "File:Leo de Brito.jpg",
+   "File:Boletim UFPR (30-05-22).webm",
+   "File:IV EPETH - @leo zanini-245.jpg",
+   "File:Porto Velho, Rondônia, Brasil.jpg",
+   "File:50 - ESTAÇÃO TURISMO 2ª EDIÇÃO - PORTO VELHO SHOPPING 2023.jpg"
+  ]
  }
 ]
