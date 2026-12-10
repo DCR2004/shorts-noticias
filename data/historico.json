@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-11-28T21:39:23.789334+00:00",
-  "manchete": "Ministro Waldez Góes passa por cirurgia",
-  "titulo": "Ministro Waldez Góes passa por cirurgia de urgência no Amapá",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/28/ministro-waldez-goes-passa-por-cirurgia-de-urgencia-no-amapa.ghtm",
-   "https://www.metropoles.com/brasil/ministro-waldez-goes-passa-por-cirurgia-de-urgencia-no-amapa",
-   "https://g1.globo.com/ap/amapa/noticia/2026/11/28/ministro-waldez-goes-passa-por-cirurgia-de-urgencia-no-amapa.ghtml",
-   "https://www.cnnbrasil.com.br/politica/ministro-waldez-goes-passa-por-cirurgia-de-urgencia-em-macapa/"
-  ],
-  "tokens": [
-   "amapa",
-   "cirurg",
-   "goes",
-   "macapa",
-   "minist",
-   "passa",
-   "urgenc",
-   "waldez"
-  ],
-  "video_id": "pnGzUhrcl14",
-  "fotos": [
-   "File:Integração do Rio São Francisco.webm",
-   "File:2019 Reunião com Governador do Amapá, Waldez Góes.jpg",
-   "File:Apagão Macapá.webm",
-   "File:2023 - Reunião com o Ministro Waldez Góes - MDR.jpg",
-   "File:11.03.2026 – Governador Eduardo Leite participa de audiência no Ministério da Integração e do Desenvolvimento Regional - 55141885246.jpg",
-   "File:11.03.2026 – Governador Eduardo Leite participa de audiência no Ministério da Integração e do Desenvolvimento Regional - 55140991222.jpg"
-  ]
- },
- {
   "data": "2026-11-28T22:09:03.444936+00:00",
   "manchete": "Valdemar e Lula se reúnem na terça-feira",
   "titulo": "Valdemar Costa Neto anuncia reunião com Lula no Palácio do Planalto",
@@ -12775,6 +12744,42 @@
    "File:Ciro Nogueira Filho 2013.jpg",
    "File:Palacete da Fundação Wall Ferraz.JPG",
    "File:Biblioteca Municipal de Teresina.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-10T13:10:01.956650+00:00",
+  "manchete": "PF faz nova fase de operação contra venda de sentenças",
+  "titulo": "PF cumpre mandados em operação que investiga venda de sentenças",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-seguranca-publica/pf-realiza-nova-fase-de-operacao-contra-venda-de-sentencas/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-alvo-de-buscas-em-nova-operacao-da-pf-sobre-venda-de-decisoes.shtml",
+   "https://www.cnnbrasil.com.br/politica/pf-faz-operacao-contra-suspeita-de-corrupcao-no-caso-de-vendas-de-sentencas/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-alvo-de-buscas-em-nova-operacao-da-pf-sobre-venda-de-decisoes.shtml"
+  ],
+  "tokens": [
+   "alvo",
+   "buscas",
+   "deciso",
+   "esquem",
+   "fase",
+   "faz",
+   "nova",
+   "operac",
+   "realiz",
+   "senten",
+   "servid",
+   "stf",
+   "venda"
+  ],
+  "video_id": "1Iwy-uo5VYg",
+  "fotos": [
+   "File:Novo diretor-geral da Polícia Federal ressalta trabalho em conjunto para combater crime organizado.webm",
+   "File:Federal Reserve Police car.jpg",
+   "File:Suspensa ordem para que TV Record revele editores do Cidade Alerta em inquérito sobre calúnia.webm",
+   "File:Presidential review of Mexican Federal Police, on 2018 Federal Police Day.jpg",
+   "File:Superior Tribunal de Justiça (51178085712).jpg",
+   "File:Brasilia DF Brasil - STJ - Superior Tribunal de Justiça - panoramio.jpg"
   ]
  }
 ]
