@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-29T00:39:38.544779+00:00",
-  "manchete": "MPAM investiga contratos de R$ 54,3 milhões",
-  "titulo": "MP do Amazonas investiga contratos de R$ 54 milhões com empresa ligada à família do governador",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/am/amazonas/noticia/2026/11/28/mpam-investiga-contratos-de-r-543-milhoes-entre-seguranca-publica-e-empresa-ligada-a-familia-do-governador-roberto-cidade.ghtml"
-  ],
-  "tokens": [
-   "3",
-   "54",
-   "cidade",
-   "contra",
-   "empres",
-   "famili",
-   "govern",
-   "invest",
-   "ligada",
-   "milhoe",
-   "mpam",
-   "public",
-   "robert",
-   "segura"
-  ],
-  "video_id": "0Ds7YDXQqv4",
-  "fotos": [
-   "File:Manaus tem ala exclusiva para tratar a comunidade indígena.webm",
-   "File:Presidente da ALEAM.jpg",
-   "File:Wie der Amazonas seine Richtung wechselte.webm",
-   "File:Roberto Cidade (PV) (1) (51561023217).jpg",
-   "File:Architecture in Manaus, Brazil. March 2024 01.jpg",
-   "File:Manaus commercial port, Brazil 13.jpg"
-  ]
- },
- {
   "data": "2026-11-29T01:09:09.844075+00:00",
   "manchete": "Michelle Bolsonaro define rumo da direita no Senado",
   "titulo": "Michelle Bolsonaro pode decidir candidatura da direita ao Senado",
@@ -12800,6 +12766,42 @@
    "File:Polícia Federal envia equipe para conflito agrário no Maranhão.webm",
    "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg",
    "File:Mounted police of the Argentine Federal Police.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-10T19:11:57.813246+00:00",
+  "manchete": "Lula e Alckmin são diplomados pelo TSE",
+  "titulo": "Lula e Alckmin recebem diploma do TSE nesta quinta-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/ao-vivo-tse-realiza-diplomacao-da-chapa-lula-alckmin/",
+   "https://www.bbc.com/portuguese/articles/cv62ywnkw6xyo?at_medium=RSS&at_campaign=rss",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-diploma-de-eleito-no-tse-entenda-cerimonia-e-significado-do-ato.shtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "ato",
+   "cerimo",
+   "chapa",
+   "diplom",
+   "eleito",
+   "entend",
+   "lula",
+   "posse",
+   "presid",
+   "realiz",
+   "recebe",
+   "signif",
+   "tse"
+  ],
+  "video_id": "QoaoWXQX-dE",
+  "fotos": [
+   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
+   "File:Tribunal Superior Eleitoral in 11-09-2025 07.jpg",
+   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 03.jpg",
+   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 02.jpg",
+   "File:Lula celebra a vitória e agradece o apoio do povo brasileiro e das mulheres.webm"
   ]
  }
 ]
