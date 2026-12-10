@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-28T15:11:40.526448+00:00",
-  "manchete": "Inquérito contra Jaques Wagner prorrogado",
-  "titulo": "STF prorroga inquérito contra senador Jaques Wagner por 60 dias",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/jaques-wagner-fachin-prorroga-inquerito-caso-master/"
-  ],
-  "tokens": [
-   "60",
-   "caso",
-   "fachin",
-   "invest",
-   "jaques",
-   "master",
-   "wagner"
-  ],
-  "video_id": "x-Vm6tLM_BE",
-  "fotos": [
-   "File:Ministro Jaques Wagner comenta ações do governo sobre processo de impedimento.webm",
-   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3525619519.jpg",
-   "File:Novo diretor-geral da Polícia Federal ressalta trabalho em conjunto para combater crime organizado.webm",
-   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel.jpg"
-  ]
- },
- {
   "data": "2026-11-28T15:40:08.091340+00:00",
   "manchete": "Milei volta a criticar Lula e rejeita convite",
   "titulo": "Milei volta a atacar Lula e diz que nao quer convite para posse em Brasilia",
@@ -12721,6 +12696,43 @@
    "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
    "File:Margareth Menezes - Show de Cidadania 2000.jpg",
    "File:Margareth Menezes at 2025 Cannes Red Carpet for O Agente Secreto.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T00:09:41.389377+00:00",
+  "manchete": "PEC do ajuste fiscal avança no Congresso",
+  "titulo": "PEC do Ajuste Fiscal prevê corte de gastos e debate doações de empresas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/pec-do-ajuste-fiscal-relator-propoe-retomar-doacoes-eleitorais-de-empresas",
+   "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-fiscal-precisa-chegar-redonda-para-votacao-diz-relator/",
+   "https://www.cartacapital.com.br/politica/ajuste-fiscal-retoma-desejo-do-centrao-de-liberar-doacoes-de-empresas-a-campanhas/"
+  ],
+  "tokens": [
+   "ajuste",
+   "campan",
+   "centra",
+   "chegar",
+   "desejo",
+   "doacoe",
+   "eleito",
+   "empres",
+   "fiscal",
+   "libera",
+   "pec",
+   "precis",
+   "propoe",
+   "redond",
+   "relato",
+   "retoma",
+   "votaca"
+  ],
+  "video_id": "i6USvX4DVW0",
+  "fotos": [
+   "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa.jpg",
+   "File:Ministro Camilo Santana perante a Comissão de Constituição, Justiça e Cidadania.jpg",
+   "File:Deputado Federal Davi Alcolumbre.jpg",
+   "File:Foto oficial de Davi Alcolumbre (v. Flickr).jpg"
   ]
  }
 ]
