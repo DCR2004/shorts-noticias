@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-28T17:39:15.101476+00:00",
-  "manchete": "Governo estuda ampliar Pé-de-Meia até 29 anos",
-  "titulo": "Governo estuda ampliar programa Pé-de-Meia para estudantes de até 29 anos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/ministro-da-educacao-diz-estudar-ampliacao-do-pe-de-meia-para-alunos-de-ate-29-anos-da-eja.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/ministro-da-educacao-diz-estudar-ampliacao-do-pe-de-meia-para-alunos-de-ate-29-anos-da-eja.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/ministro-da-educacao-diz-estudar-ampliacao-do-pe-de-meia-para-alunos-de-ate-29-anos-da-eja.shtml",
-   "https://www.poder360.com.br/poder-governo/ministro-anuncia-estudo-para-ampliar-pe-de-meia-ate-29-anos/"
-  ],
-  "tokens": [
-   "29",
-   "alunos",
-   "amplia",
-   "ate",
-   "educac",
-   "eja",
-   "estuda",
-   "meia",
-   "minist"
-  ],
-  "video_id": "IuJeQCRy82o",
-  "fotos": [
-   "File:Manifestação de profissionais da educação em 28 de janeiro.webm"
-  ]
- },
- {
   "data": "2026-11-28T18:09:56.066045+00:00",
   "manchete": "Lula deve anunciar Alckmin na Segurança",
   "titulo": "Lula deve anunciar Alckmin para o Ministério da Segurança Pública",
@@ -12733,6 +12706,32 @@
    "File:José Antonio Rueda. FIM CEV Repsol Albacete 2019.jpg",
    "File:Palácio da Alvorada (6).jpg",
    "File:Palácio da Alvorada - Capela (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T02:39:32.545290+00:00",
+  "manchete": "Relator da PEC do ajuste altera cortes",
+  "titulo": "Relator da PEC retira corte no fundo partidário e prevê doação de PJ",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/"
+  ],
+  "tokens": [
+   "ajuste",
+   "campan",
+   "doacao",
+   "fundo",
+   "partid",
+   "pec",
+   "poupa",
+   "preve",
+   "relato"
+  ],
+  "video_id": "1nxtr5IqCF0",
+  "fotos": [
+   "File:Camilo Santana PT.jpg",
+   "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
+   "File:Foto oficial 2 de Davi Alcolumbre (recorte II).jpg"
   ]
  }
 ]
