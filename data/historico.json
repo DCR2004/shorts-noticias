@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-28T15:40:08.091340+00:00",
-  "manchete": "Milei volta a criticar Lula e rejeita convite",
-  "titulo": "Milei volta a atacar Lula e diz que nao quer convite para posse em Brasilia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/mundo/milei-volta-a-chamar-lula-de-ladrao-e-diz-nao-querer-convite-para-posse",
-   "https://www.cnnbrasil.com.br/internacional/a-cnn-milei-volta-a-criticar-lula-e-diz-nao-querer-convite-para-posse/"
-  ],
-  "tokens": [
-   "chamar",
-   "cnn",
-   "convit",
-   "critic",
-   "ladrao",
-   "lula",
-   "milei",
-   "nao",
-   "posse",
-   "querer",
-   "volta"
-  ],
-  "video_id": "CHIoDDozVoM",
-  "fotos": [
-   "File:2024-09-24 FGR Tarek William Saab informó que fue solicitada alerta roja de Interpol contra Javier Milei.webm",
-   "File:Visitas oficiales de Milei a mayo de 2024.jpg",
-   "File:Vladimir Putin and Cristina Kirchner - conference in Casa Rosada.ogv",
-   "File:Javier Milei VIVA 24 (4).jpg",
-   "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg",
-   "File:Casa Rosada, Buenos Aires, Argentina.jpg"
-  ]
- },
- {
   "data": "2026-11-28T16:09:31.118959+00:00",
   "manchete": "Governo anuncia Pé-de-Meia Universitário",
   "titulo": "Governo anuncia Pé-de-Meia Universitário de R$ 700 por mês a partir de março",
@@ -12733,6 +12701,44 @@
    "File:Ministro Camilo Santana perante a Comissão de Constituição, Justiça e Cidadania.jpg",
    "File:Deputado Federal Davi Alcolumbre.jpg",
    "File:Foto oficial de Davi Alcolumbre (v. Flickr).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T00:39:38.722638+00:00",
+  "manchete": "Congresso analisa propostas de ajuste fiscal",
+  "titulo": "Câmara e Senado analisam propostas de ajuste fiscal do governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/pacote-de-ajuste-fiscal-entenda-discussao-na-camara-e-no-senado.ghtml",
+   "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira/"
+  ],
+  "tokens": [
+   "agora",
+   "ajuste",
+   "analis",
+   "cada",
+   "camara",
+   "devem",
+   "entend",
+   "feira",
+   "fiscal",
+   "lula",
+   "pacote",
+   "propos",
+   "quarta",
+   "senado",
+   "textos",
+   "tramit",
+   "vao",
+   "votar"
+  ],
+  "video_id": "-errAwd_5Jw",
+  "fotos": [
+   "File:Projeto Anticrime é aprovado na Câmara.webm",
+   "File:Deputado Vermelho.jpg",
+   "File:Camilo Santana Governador (recorte).jpg",
+   "File:Camilo Santana Governador.jpg"
   ]
  }
 ]
