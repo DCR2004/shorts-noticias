@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-29T13:39:38.017520+00:00",
-  "manchete": "Lula quer investimentos acima de 20 por cento do PIB",
-  "titulo": "Lula defende taxa de investimento acima de 20 por cento do PIB",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/29/apos-caminhada-lula-diz-que-investimento-precisa-estar-acima-de-20-do-pib.htm",
-   "https://www.infomoney.com.br/politica/lula-diz-que-quer-elevar-taxa-de-investimento-do-pais-a-mais-de-20-do-pib/",
-   "https://www.poder360.com.br/poder-governo/lula-quer-elevar-investimentos-para-mais-de-20-do-pib/"
-  ],
-  "tokens": [
-   "20",
-   "acima",
-   "apos",
-   "caminh",
-   "elevar",
-   "estar",
-   "invest",
-   "lula",
-   "pais",
-   "pib",
-   "precis",
-   "quer",
-   "taxa"
-  ],
-  "video_id": "S_6BQIyuqM4",
-  "fotos": [
-   "File:Segurança - Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:Luiz Inácio Lula da Silva transparent.png",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg",
-   "File:Esplanada dos Ministerios a noite.jpg",
-   "File:Esplanada dos Ministérios (52232232753).jpg"
-  ]
- },
- {
   "data": "2026-11-29T14:11:21.955904+00:00",
   "manchete": "Anistia a golpistas é inegociável, diz Edinho",
   "titulo": "PT afirma que anistia a condenados por golpe é inegociável",
@@ -12767,6 +12733,38 @@
    "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg",
    "File:Agência da Receita Federal de Sousa (PB).jpg",
    "File:Agência da Receita Federal de Campo Maior, Piauí, Brasil.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-10T22:39:19.068596+00:00",
+  "manchete": "Lula anuncia projeto sobre supersalários",
+  "titulo": "Lula anuncia envio de projeto sobre supersalarios ao Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-promete-enviar-proposta-sobre-supersalarios-e-critica-fundo-eleitoral/",
+   "https://www.metropoles.com/brasil/lula-diz-que-enviara-ao-congresso-nesta-semana-projeto-sobre-supersalarios",
+   "https://www.cnnbrasil.com.br/politica/lula-anuncia-envio-de-projeto-sobre-supersalarios-ao-congresso-nesta-semana/"
+  ],
+  "tokens": [
+   "anunci",
+   "congre",
+   "critic",
+   "eleito",
+   "enviar",
+   "envio",
+   "fundo",
+   "lula",
+   "projet",
+   "promet",
+   "propos",
+   "semana",
+   "supers"
+  ],
+  "video_id": "gPnn5i1cMjg",
+  "fotos": [
+   "File:Vem Comigo - Posse TSE (09-02-2018).webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 18.jpg",
+   "File:Tribunal Superior Eleitoral in 28-08-2025 20.jpg"
   ]
  }
 ]
