@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-29T14:41:25.601548+00:00",
-  "manchete": "Governo investe 3 bi em data centers",
-  "titulo": "Governo vai gastar 3 bilhões de reais em data centers para a reforma tributária",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml",
-   "https://www.gazetadopovo.com.br/economia/governo-preve-gastar-3-bilhoes-data-centers-reforma-tributaria/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/serpro-vai-construir-dois-data-centers-a-r-3-bi-para-processar-informacoes-da-reforma-tributaria-diz-presidente.shtml"
-  ],
-  "tokens": [
-   "3",
-   "bilhoe",
-   "center",
-   "constr",
-   "data",
-   "dois",
-   "gastar",
-   "govern",
-   "inform",
-   "presid",
-   "preve",
-   "proces",
-   "reform",
-   "serpro",
-   "tribut"
-  ],
-  "video_id": "HDgRe42uMUI",
-  "fotos": [
-   "File:Mazoni explica por que software livre é mais seguro que software proprietário.webm",
-   "File:Serpro-POA.jpg",
-   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
-   "File:Serpro-entrance.jpg",
-   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
-   "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
-  ]
- },
- {
   "data": "2026-11-29T15:09:28.115378+00:00",
   "manchete": "TSE julga deputado acusado de ligação com o PCC",
   "titulo": "TSE julga candidatura de Ney Santos e debate punição a partidos",
@@ -12768,6 +12731,34 @@
    "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm",
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 04.jpg",
    "File:Polícia Federal.png"
+  ]
+ },
+ {
+  "data": "2026-12-10T23:39:08.563970+00:00",
+  "manchete": "STF pode ter código de ética em 2027",
+  "titulo": "STF deve discutir proposta de código de ética para ministros em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/carmen-lucia-deve-entregar-proposta-de-codigo-de-etica-do-stf-ainda-este-ano/"
+  ],
+  "tokens": [
+   "ainda",
+   "carmen",
+   "codigo",
+   "deve",
+   "entreg",
+   "etica",
+   "lucia",
+   "propos",
+   "stf"
+  ],
+  "video_id": "bpUAR9wURZE",
+  "fotos": [
+   "File:Conversa com Roseann Kennedy - Ministra Cármen Lúcia.webm",
+   "File:Cármen Lúcia em 2016 01.jpg",
+   "File:Cármen Lúcia abre em novembro.jpg",
+   "File:Luiz Edson Fachin-12-05.2015.jpg",
+   "File:Edson Fachin.jpg"
   ]
  }
 ]
