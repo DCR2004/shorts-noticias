@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-28T20:09:20.003330+00:00",
-  "manchete": "Projeto proíbe ministros do STF em voos da FAB",
-  "titulo": "Nikolas Ferreira apresenta projeto para proibir ministros do STF em voos da FAB",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/cartaexpressa/a-ofensiva-de-nikolas-ferreira-para-proibir-ministros-do-stf-em-voos-da-fab/"
-  ],
-  "tokens": [
-   "fab",
-   "ferrei",
-   "minist",
-   "nikola",
-   "ofensi",
-   "proibi",
-   "stf",
-   "voos"
-  ],
-  "video_id": "AkspSM1Nfho",
-  "fotos": [
-   "File:O Segredo das Asas (1944)- A Força da Aviação Brasileira.webm",
-   "File:20250404 crowd waiting for Nikolas Ferreira in Fórum da Liberdade in 2025.jpg",
-   "File:21.05.2025 - Nikolas Ferreira.jpg",
-   "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (17).jpg",
-   "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (22).jpg"
-  ]
- },
- {
   "data": "2026-11-28T20:42:57.066025+00:00",
   "manchete": "Eleição na Espanha gera apreensão entre brasileiros",
   "titulo": "Eleicao na Espanha pode colocar direita radical no governo e afetar imigrantes",
@@ -12779,6 +12752,39 @@
    "File:IV EPETH - @leo zanini-245.jpg",
    "File:Porto Velho, Rondônia, Brasil.jpg",
    "File:50 - ESTAÇÃO TURISMO 2ª EDIÇÃO - PORTO VELHO SHOPPING 2023.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T11:39:54.249324+00:00",
+  "manchete": "Governo prorroga desoneração de combustíveis",
+  "titulo": "Governo prorroga desoneração da gasolina e do etanol até o final de 2026",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol.htm",
+   "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/",
+   "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
+   "https://www.poder360.com.br/poder-economia/governo-federal-prorroga-desoneracao-de-gasolina-e-etanol-para-o-fim-do-ano/"
+  ],
+  "tokens": [
+   "2026",
+   "31",
+   "ate",
+   "desone",
+   "dezemb",
+   "etanol",
+   "federa",
+   "fim",
+   "final",
+   "gasoli",
+   "govern",
+   "prorro"
+  ],
+  "video_id": "uzEI5Fbbm3U",
+  "fotos": [
+   "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm",
+   "File:Ministério da Fazenda 2017 03 15 1.jpg",
+   "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
+   "File:Delegacia do Ministério da Fazenda de Aracaju.jpg"
   ]
  }
 ]
