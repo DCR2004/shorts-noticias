@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-29T13:09:35.307122+00:00",
-  "manchete": "MDB tenta evitar perda do Ministério das Cidades",
-  "titulo": "MDB tenta evitar perda do Ministerio das Cidades para o PSD",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml"
-  ],
-  "tokens": [
-   "cidade",
-   "evitar",
-   "mdb",
-   "pasta",
-   "psd",
-   "tenta"
-  ],
-  "video_id": "91TlqxHD7ds",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
-   "File:Gilberto Kassab (38973112205).jpg",
-   "File:Em Bangladesh, ONU realiza uma das maiores operações de sua história contra o cólera.webm",
-   "File:Marta Suplicy x Gilberto Kassab.jpg",
-   "File:01.01.2023 - Posse de Jader Filho, Ministro de Estado das Cidades (52626809658).jpg",
-   "File:01.01.2023 - Posse de Jader Filho, Ministro de Estado das Cidades (52626771790).jpg"
-  ]
- },
- {
   "data": "2026-11-29T13:39:38.017520+00:00",
   "manchete": "Lula quer investimentos acima de 20 por cento do PIB",
   "titulo": "Lula defende taxa de investimento acima de 20 por cento do PIB",
@@ -12761,5 +12733,40 @@
   ],
   "video_id": "YGrPPDakF3I",
   "fotos": []
+ },
+ {
+  "data": "2026-12-10T22:10:08.373987+00:00",
+  "manchete": "Chefes da Receita e PGFN mantidos por Trabuco",
+  "titulo": "Fazenda confirma permanência na Receita e PGFN para gestão Trabuco",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.poder360.com.br/poder-economia/trabuco-mantera-chefes-da-receita-e-da-pgfn-confirma-fazenda/",
+   "https://g1.globo.com/politica/noticia/2026/12/10/ministerio-da-fazenda-confirma-permanencia-de-chefes-da-receita-federal-e-da-pgfn-na-gestao-trabuco.ghtml",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-mantera-barreirinhas-e-anelize-na-fazenda/"
+  ],
+  "tokens": [
+   "aneliz",
+   "barrei",
+   "chefes",
+   "confir",
+   "fazend",
+   "federa",
+   "gestao",
+   "manter",
+   "minist",
+   "perman",
+   "pgfn",
+   "receit",
+   "trabuc"
+  ],
+  "video_id": "EWov-lEF8Hk",
+  "fotos": [
+   "File:BOLETIM REPÓRTER NBR 12h - 8 de novembro de 2017.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
+   "File:Imposto de Renda.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg",
+   "File:Agência da Receita Federal de Sousa (PB).jpg",
+   "File:Agência da Receita Federal de Campo Maior, Piauí, Brasil.JPG"
+  ]
  }
 ]
