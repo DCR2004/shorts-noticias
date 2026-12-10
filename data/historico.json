@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-28T19:09:03.090014+00:00",
-  "manchete": "Projeto prevê plebiscito para salário no Congresso",
-  "titulo": "Kim Kataguiri projeta plebiscito para aumento de salário de parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/kim-propoe-plebiscito-para-aumento-de-salario-de-deputados-e-senadores.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/kim-propoe-plebiscito-para-aumento-de-salario-de-deputados-e-senadores.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/kim-propoe-plebiscito-para-aumento-de-salario-de-deputados-e-senadores.shtml"
-  ],
-  "tokens": [
-   "aument",
-   "deputa",
-   "kim",
-   "plebis",
-   "propoe",
-   "salari",
-   "senado"
-  ],
-  "video_id": "KWc1OKZwDiA",
-  "fotos": [
-   "File:Kim Kataguiri - Allan dos Santos e Olavo de Carvalho são infiltrados comunistas.webm",
-   "File:Dilma faz sua defesa no plenário do Senado 1040836-29-08-2016 dsc1228.jpg",
-   "File:Renan Santos e Kim Kataguiri em Live.png"
-  ]
- },
- {
   "data": "2026-11-28T19:39:09.309273+00:00",
   "manchete": "Valdemar Costa Neto se reúne com Lula",
   "titulo": "Valdemar Costa Neto vai se reunir com Lula na terça-feira no Planalto",
@@ -12765,5 +12739,36 @@
    "File:2025-11-06, Senado Federal do Brasil - 168.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 177.jpg"
   ]
+ },
+ {
+  "data": "2026-12-10T10:39:15.198821+00:00",
+  "manchete": "Flávio Bolsonaro quer acordo com PGR e notificação nos EUA",
+  "titulo": "Flávio Bolsonaro pede acordo com PGR e intimação nos Estados Unidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-pede-a-moraes-suspensao-de-processo-por-suposta-calunia-contra-lula/",
+   "https://g1.globo.com/politica/noticia/2026/12/09/defesa-de-flavio-negocia-acordo-com-pgr-sobre-calunia-contra-lula-e-pede-que-senador-seja-notificado-em-miami.ghtml"
+  ],
+  "tokens": [
+   "acordo",
+   "bolson",
+   "caluni",
+   "defesa",
+   "envolv",
+   "flavio",
+   "lula",
+   "miami",
+   "moraes",
+   "negoci",
+   "notifi",
+   "pede",
+   "pgr",
+   "proces",
+   "seja",
+   "senado",
+   "suspen"
+  ],
+  "video_id": "loqvHIqA_Q0",
+  "fotos": []
  }
 ]
