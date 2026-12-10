@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-29T14:11:21.955904+00:00",
-  "manchete": "Anistia a golpistas é inegociável, diz Edinho",
-  "titulo": "PT afirma que anistia a condenados por golpe é inegociável",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/presidente-do-pt-anistia-inegociavel-lula-valdemar",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml"
-  ],
-  "tokens": [
-   "anisti",
-   "antes",
-   "dialog",
-   "edinho",
-   "golpis",
-   "inegoc",
-   "lula",
-   "mas",
-   "reunia",
-   "todos",
-   "valdem"
-  ],
-  "video_id": "qAvwId7p98Q",
-  "fotos": [
-   "File:Edinho Silva prefeito de Araraquara é Jorge Roque.webm",
-   "File:Edinho Silva-2015 05 06.jpg",
-   "File:Prefeito de Araraquara Edinho Silva (52813046673).jpg"
-  ]
- },
- {
   "data": "2026-11-29T14:41:25.601548+00:00",
   "manchete": "Governo investe 3 bi em data centers",
   "titulo": "Governo vai gastar 3 bilhões de reais em data centers para a reforma tributária",
@@ -12765,6 +12736,38 @@
    "File:Vem Comigo - Posse TSE (09-02-2018).webm",
    "File:Tribunal Superior Eleitoral in 04-09-2025 18.jpg",
    "File:Tribunal Superior Eleitoral in 28-08-2025 20.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-10T23:12:28.372838+00:00",
+  "manchete": "STF mantém prisões em esquema do INSS",
+  "titulo": "STF nega soltura de Careca do INSS e ex-presidente",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/mendonca-nega-pedido-de-revogacao-da-prisao-preventiva-do-careca-do-inss/",
+   "https://www.gazetadopovo.com.br/brasil/mendonca-nega-prisao-domiciliar-careca-inss-ex-presidente-orgao/",
+   "https://g1.globo.com/politica/noticia/2026/12/10/mendonca-nega-prisao-domiciliar-ao-careca-do-inss-e-a-ex-presidente-do-orgao.ghtml"
+  ],
+  "tokens": [
+   "careca",
+   "domici",
+   "inss",
+   "mendon",
+   "nega",
+   "orgao",
+   "pedido",
+   "presid",
+   "preven",
+   "prisao",
+   "revoga"
+  ],
+  "video_id": "xSqVAttetbc",
+  "fotos": [
+   "File:Ministro da Justiça, André Mendonça.webm",
+   "File:André Luiz de Almeida Mendonça.jpg",
+   "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm",
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 04.jpg",
+   "File:Polícia Federal.png"
   ]
  }
 ]
