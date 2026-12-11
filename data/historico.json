@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-11-29T16:13:28.739543+00:00",
-  "manchete": "Lula participa de corrida do MEC em Brasília",
-  "titulo": "Lula participa de corrida do MEC e defende investimento superior a 20% do PIB",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-participa-de-corrida-do-mec-e-fala-em-investimento-acima-de-20-do-pib/",
-   "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-participa-de-corrida-do-mec-em-brasilia",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml"
-  ],
-  "tokens": [
-   "20",
-   "acima",
-   "brasil",
-   "corrid",
-   "fala",
-   "invest",
-   "janja",
-   "janone",
-   "lado",
-   "lula",
-   "mec",
-   "minist",
-   "partic",
-   "pib"
-  ],
-  "video_id": "70MKWTjKrYQ",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
-   "File:Luiz Inácio Lula da Silva 03102008.jpg",
-   "File:V ambulanti z dr Orlom- Prof. Dr. Janja Ocvirk.webm",
-   "File:15.11.2026 - Luiz Inácio Lula da Silva, Bongbong Marcos, Liza Araneta Marcos, and Rosângela Lula da Silva at the 49th ASEAN Summit in Manila, Philippines.jpg",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859197040).jpg",
-   "File:Esplanada dos Ministérios (48205132557).jpg",
-   "File:Presidente fala com a imprensa.webm"
-  ]
- },
- {
   "data": "2026-11-29T16:40:48.757957+00:00",
   "manchete": "Padilha defende ajuste fiscal na Saúde",
   "titulo": "Alexandre Padilha defende ajuste fiscal e cargo no Ministério da Saúde",
@@ -12835,6 +12797,53 @@
    "File:Javier Milei VIVA 24.jpg",
    "File:Casa Rosada, Buenos Aires, Argentina.jpg",
    "File:Casa Rosada façade.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T01:09:04.421520+00:00",
+  "manchete": "Ministro critica trecho sobre escala 6x1 em PEC",
+  "titulo": "Ministro critica alteracao da escala 6 por 1 na PEC do ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/ministro-critica-jabuti-da-6x1-na-pec-do-ajuste-fiscal-era-elefante.ghtm",
+   "https://www.cnnbrasil.com.br/politica/ministro-diz-que-nao-foi-consultado-sobre-jabuti-da-6x1-em-pec-do-ajuste/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
+   "https://www.cnnbrasil.com.br/politica/transparencia-internacional-critica-doacoes-na-pec-do-ajuste-fiscal/",
+   "https://www.gazetadopovo.com.br/republica/camilo-santana-recua-de-jabuti-na-pec-do-ajuste-fiscal-que-restringia-folgas-remuneradas/"
+  ],
+  "tokens": [
+   "1",
+   "6",
+   "6x1",
+   "ajuste",
+   "altera",
+   "camilo",
+   "consul",
+   "critic",
+   "doacoe",
+   "elefan",
+   "fiscal",
+   "folgas",
+   "intern",
+   "jabuti",
+   "lider",
+   "lula",
+   "minist",
+   "nao",
+   "pec",
+   "recua",
+   "remune",
+   "restri",
+   "santan",
+   "tentat",
+   "transp"
+  ],
+  "video_id": "nKA3t4imvPs",
+  "fotos": [
+   "File:Luiz Marinho e Rui Falcão 2017.jpg",
+   "File:Luiz Marinho em Esquenta para Greve Geral na Praça da Sé.jpg",
+   "File:Passarela (2) (10461348483).jpg",
+   "File:Eduardo Souto de Moura - Braga Stadium 13 (6010597138).jpg"
   ]
  }
 ]
