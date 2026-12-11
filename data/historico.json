@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-29T18:39:43.609761+00:00",
-  "manchete": "Avanço do PL pode empurrar o centrão para Lula",
-  "titulo": "Crescimento do PL pode empurrar centrão para apoiar governo de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/dois-tercos-do-centrao-votaram-com-o-governo-ao-longo-de-lula-3.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/dois-tercos-do-centrao-votaram-com-o-governo-ao-longo-de-lula-3.shtml"
-  ],
-  "tokens": [
-   "3",
-   "centra",
-   "dois",
-   "empurr",
-   "govern",
-   "longo",
-   "lula",
-   "tercos",
-   "votara"
-  ],
-  "video_id": "92m6KhMYc1Q",
-  "fotos": [
-   "File:Pronunciamento de Natal do Presidente Lula em 2023.webm",
-   "File:Brazilian National Congress.jpg",
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm"
-  ]
- },
- {
   "data": "2026-11-29T19:09:17.978477+00:00",
   "manchete": "PL debate candidatura na Câmara",
   "titulo": "PL avalia candidatura própria para a presidência da Câmara em 2027",
@@ -12875,5 +12845,39 @@
   ],
   "video_id": "k2wufDiJiEQ",
   "fotos": []
+ },
+ {
+  "data": "2026-12-11T09:41:57.539959+00:00",
+  "manchete": "Reginaldo Lopes cotado para a Secom",
+  "titulo": "Lula deve nomear Reginaldo Lopes para a Secom e Gleisi para o Desenvolvimento Social",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/reginaldo-lopes-e-cotado-para-assumir-a-secom-no-lula-4/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml"
+  ],
+  "tokens": [
+   "4",
+   "aliado",
+   "assumi",
+   "bolsa",
+   "cotado",
+   "famili",
+   "gleisi",
+   "lopes",
+   "lula",
+   "minist",
+   "nomear",
+   "regina",
+   "secom"
+  ],
+  "video_id": "1GP0vgfQVIY",
+  "fotos": [
+   "File:Entrevista FPA com Reginaldo Lopes.webm",
+   "File:Reginaldo Lopes em junho de 2018.jpg",
+   "File:O Ambiente Político e Eleições de 2022 - ACM Neto, Bruno Araújo, Gilberto Kassab e Gleisi Hoffmann.webm",
+   "File:2023-06-15 FRENTE PARLAMENTAR, Reginaldo Lopes 02.jpg",
+   "File:Presidente-interino-André-Fufuca-Rodrigo-Maia-Gleisi-Hoffmann-Foto -Lula-Marques-agência-PT-4.jpg",
+   "File:Dilma Rousseff, Michel Temer, Gleisi Hoffmann e Aldo Rebelo 2011.jpg"
+  ]
  }
 ]
