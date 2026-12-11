@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-30T10:11:17.998136+00:00",
-  "manchete": "Lula avalia ir à promulgação da PEC da Segurança",
-  "titulo": "Lula avalia ir à promulgação da PEC da Segurança no Congresso Nacional",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml"
-  ],
-  "tokens": [
-   "avalia",
-   "congre",
-   "lula",
-   "pec",
-   "promul",
-   "segura"
-  ],
-  "video_id": "aHiUa95er0o",
-  "fotos": [
-   "File:LEWANDOWSKI VAI A MOSSORÓ ACOMPANHAR BUSCA POR FUGITIVOS.webm",
-   "File:Senador Davi Alcolumbre (52757382146).jpg",
-   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm",
-   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
-   "File:Ricardo Lewandowski 2012.JPG",
-   "File:Ricardo Lewandowski em novembro de 2016.jpg"
-  ]
- },
- {
   "data": "2026-11-30T10:39:45.725764+00:00",
   "manchete": "Justiça nega pedido da família de Moraes",
   "titulo": "Familia de Alexandre de Moraes sofre revés em ação contra senador",
@@ -12936,6 +12908,41 @@
    "File:Palácio da Alvorada - Capela (2).jpg",
    "File:Convenção MDB Nacional 2022.jpg",
    "File:Pedro Moraes.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T19:12:38.350443+00:00",
+  "manchete": "Governo define regras da escala 5x2",
+  "titulo": "Fim da escala 6x1: governo define regras de salários e folgas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/governo-altera-novamente-regras-5x2-manter-salarios-compensar-folgas/",
+   "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml"
+  ],
+  "tokens": [
+   "2",
+   "5",
+   "6x1",
+   "altera",
+   "compen",
+   "define",
+   "escala",
+   "fim",
+   "folgas",
+   "govern",
+   "manter",
+   "novame",
+   "portar",
+   "regras",
+   "salari"
+  ],
+  "video_id": "R0sRz15RWLg",
+  "fotos": [
+   "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm",
+   "File:Luiz Marinho em ato contra a condenação do ex-presidente Lula.jpg",
+   "File:Trabalho em Revista, edição 303.webm",
+   "File:Recebe em audiência o prefeito de São Bernardo do Campo (SP), Luiz Marinho. (16502499301).jpg",
+   "File:Ministério do Trabalho e Emprego de Araripina.jpg"
   ]
  }
 ]
