@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-30T02:39:37.699858+00:00",
-  "manchete": "Crédito direcionado chega a 240 bilhões de reais",
-  "titulo": "Governo direciona duzentos e quarenta bilhões em créditos e afeta juros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/11/lula-despeja-r-240-bi-em-creditos-por-reeleicao-limita-bc-contra-inflacao-e-dificulta-queda-de-juros.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/lula-despeja-r-240-bi-em-creditos-por-reeleicao-limita-bc-contra-inflacao-e-dificulta-queda-de-juros.shtml"
-  ],
-  "tokens": [
-   "240",
-   "credit",
-   "despej",
-   "dificu",
-   "inflac",
-   "juros",
-   "limita",
-   "lula",
-   "queda",
-   "reelei"
-  ],
-  "video_id": "PHPwR547K5E",
-  "fotos": [
-   "File:Banco Central mantém Selic em 2% ao ano.webm",
-   "File:Edificio Sede del Banco Central de Brasil en São Paulo.jpg",
-   "File:BSB-BancoCentralDoBrasil.jpg"
-  ]
- },
- {
   "data": "2026-11-30T09:09:37.308772+00:00",
   "manchete": "Caso Van Hattem pressiona STF e Congresso",
   "titulo": "STF investiga discursos de Marcel Van Hattem e pressiona o Congresso",
@@ -12929,6 +12901,40 @@
    "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52889973395).jpg",
    "File:Benedita da Silva e Marco Maia.jpg",
    "File:Benedita da Silva em novembro de 2015.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T17:50:15.012830+00:00",
+  "manchete": "Tarcísio pede desculpas por falta de água no litoral",
+  "titulo": "Tarcisio pede desculpas por falta de agua na Baixada Santista",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/tarcisio-pede-desculpas-a-populacao-por-problemas-no-abastecimento-de-agua-na-baixada-santista-coragem-para-enfrentar-isso.ghtml",
+   "https://www.metropoles.com/sao-paulo/tarcisio-admite-problema-no-abastecimento-da-baixada-no-verao-e-se-desculpa"
+  ],
+  "tokens": [
+   "abaste",
+   "admite",
+   "agua",
+   "baixad",
+   "corage",
+   "descul",
+   "enfren",
+   "pede",
+   "popula",
+   "proble",
+   "santis",
+   "tarcis",
+   "verao"
+  ],
+  "video_id": "J9mDkXgL-lk",
+  "fotos": [
+   "File:Viaduto que liga ponte Rio-Niterói a Linha Vermelha fica pronto em fevereiro.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg",
+   "File:360° Parque Sabesp por Tiê.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg",
+   "File:Caminhão Sabesp abastece hospital em Porto Alegre.png",
+   "File:Sabesp - Unidade de Negócio Oeste 02.jpg"
   ]
  }
 ]
