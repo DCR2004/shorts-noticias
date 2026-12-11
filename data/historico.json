@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-29T21:09:57.962975+00:00",
-  "manchete": "Fachin vê indicação do STF a Lula como inadequada",
-  "titulo": "Fachin diz que presidente do STF indicar nomes a Lula é inadequado",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/29/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula.htm",
-   "https://www.cnnbrasil.com.br/politica/presidente-do-stf-sugerir-nome-de-ministro-e-inadequado-diz-fachin/",
-   "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml"
-  ],
-  "tokens": [
-   "chama",
-   "compor",
-   "corte",
-   "fachin",
-   "inadeq",
-   "indica",
-   "indiqu",
-   "lula",
-   "minist",
-   "nome",
-   "nomes",
-   "possib",
-   "presid",
-   "stf",
-   "sugeri"
-  ],
-  "video_id": "UOrxXJ9e26I",
-  "fotos": [
-   "File:Julgamentos STF (10-04-13).webm",
-   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
-   "File:Supreme Federal Court Azul.jpg",
-   "File:Supreme Federal Court - Side.jpg"
-  ]
- },
- {
   "data": "2026-11-29T21:43:26.654337+00:00",
   "manchete": "Bancada do PT na Câmara deve ter líder moderado",
   "titulo": "Bancada do PT na Câmara deve ter líder moderado",
@@ -12895,6 +12860,31 @@
    "File:Reimont presidindo sessão na Câmara Municipal do Rio de Janeiro.jpg",
    "File:No Dia do Taxista, motoristas recebem mais 150 autonomias - Prefeitura do Rio de Janeiro.jpg",
    "File:Predio da Prefeitura do Rio de Janeiro. Cidade Nova. - panoramio.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T12:09:50.059367+00:00",
+  "manchete": "Valdemar viaja aos EUA para reunião com Bolsonaros",
+  "titulo": "Valdemar Costa Neto viaja aos EUA para reunião com Bolsonaros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/sob-artilharia-valdemar-viaja-aos-eua-para-falar-com-bolsonaros-sobre-sucessao-e-cargos-no-pl.htm"
+  ],
+  "tokens": [
+   "artilh",
+   "bolson",
+   "cargos",
+   "eua",
+   "falar",
+   "sucess",
+   "valdem",
+   "viaja"
+  ],
+  "video_id": "YbOcE33HkIs",
+  "fotos": [
+   "File:EDUARDO BOLSONARO DESABAFA APÓS DEPUTADOS FORJAREM GOLPE DENTRO DO PSL.webm",
+   "File:Eduardo Bolsonaro by Gage Skidmore.jpg",
+   "File:Eduardo Bolsonaro 2019 (cropped).jpg"
   ]
  }
 ]
