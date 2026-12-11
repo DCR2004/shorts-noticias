@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-11-30T00:40:48.171338+00:00",
-  "manchete": "Trabuco diz que juro alto é central no Custo Brasil",
-  "titulo": "Trabuco aponta juro alto como central para reduzir o Custo Brasil",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.infomoney.com.br/economia/trabuco-diz-que-enfrentar-juro-alto-e-central-para-reduzir-o-custo-brasil/",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reduzir-custo-brasil-exige-paciencia-dialogo-e-perseveranca-diz-trabuco/"
-  ],
-  "tokens": [
-   "alto",
-   "brasil",
-   "centra",
-   "custo",
-   "dialog",
-   "enfren",
-   "exige",
-   "juro",
-   "pacien",
-   "persev",
-   "reduzi",
-   "trabuc"
-  ],
-  "video_id": "goN7B0w5qE4",
-  "fotos": [
-   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
-   "File:Banco Central do Brasil 1966.jpg",
-   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm",
-   "File:Edifício sede do Banco Central do Brasil (16011634694).jpg",
-   "File:Catedral da Sé, São Paulo, Brasil.jpg",
-   "File:Teatro Municipal de São Paulo 8.jpg"
-  ]
- },
- {
   "data": "2026-11-30T01:09:25.529767+00:00",
   "manchete": "Morre Eunício Oliveira, ex-presidente do Senado",
   "titulo": "Morre aos 74 anos o deputado federal e ex-presidente do Senado Eunício Oliveira",
@@ -12907,5 +12874,37 @@
    "File:Webysther 20180212170217 - STF - Supremo Tribunal Federal.jpg",
    "File:Webysther 20180212170405 - STF - Supremo Tribunal Federal.jpg"
   ]
+ },
+ {
+  "data": "2026-12-11T15:40:42.902273+00:00",
+  "manchete": "STF vota sobre exigência de impacto financeiro",
+  "titulo": "STF vota para barrar pautas-bomba e exigir impacto orçamentário em novas leis",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/fachin-e-gilmar-votam-para-barrar-leis-que-criem-gastos-sem-estimar-impacto",
+   "https://www.gazetadopovo.com.br/republica/fachin-vota-a-favor-de-sumula-vinculante-de-gilmar-mendes-contra-pautas-bomba/"
+  ],
+  "tokens": [
+   "barrar",
+   "bomba",
+   "criem",
+   "estima",
+   "fachin",
+   "favor",
+   "gastos",
+   "gilmar",
+   "impact",
+   "leis",
+   "mendes",
+   "pautas",
+   "propos",
+   "sumula",
+   "vincul",
+   "vota",
+   "votam"
+  ],
+  "video_id": "yv668Dl8Qo4",
+  "fotos": []
  }
 ]
