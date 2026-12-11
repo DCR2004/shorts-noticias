@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-30T11:10:05.482048+00:00",
-  "manchete": "STF julga Lei da Dosimetria em dezembro",
-  "titulo": "STF inicia julgamento da Lei da Dosimetria em dezembro de 2026",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/lei-da-dosimetria-e-eleicoes-no-rj-sao-destaques-da-agenda-do-stf-nesta-semana/"
-  ],
-  "tokens": [
-   "agenda",
-   "destaq",
-   "dosime",
-   "eleico",
-   "lei",
-   "sao",
-   "semana",
-   "stf"
-  ],
-  "video_id": "O7ghYl97VRc",
-  "fotos": [
-   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
-   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
-  ]
- },
- {
   "data": "2026-11-30T11:39:32.715226+00:00",
   "manchete": "Diálogo com PL jamais envolveu Lula, diz PT",
   "titulo": "Presidente do PT diz que diálogo com PL jamais envolveu Lula",
@@ -12960,6 +12935,47 @@
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 20.jpg",
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 13.jpg",
    "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15849283636).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T20:09:44.959233+00:00",
+  "manchete": "Cármen nega depoimento oral de Gilmar Mendes",
+  "titulo": "STF: Cármen Lúcia nega depoimento presencial de Gilmar Mendes pedido por Moro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/carmen-nega-pedido-de-moro-para-ouvir-gilmar-em-audiencia-no-stf/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/carmen-nega-pedido-de-moro-para-ouvir-gilmar-em-audiencia-no-stf",
+   "https://www.cartacapital.com.br/politica/carmen-lucia-rejeita-pedido-de-moro-para-depoimento-de-gilmar-mendes-em-acao-por-calunia/",
+   "https://revistaoeste.com/politica/sergio-moro-carmen-gilmar/"
+  ],
+  "tokens": [
+   "acao",
+   "audien",
+   "caluni",
+   "carmen",
+   "depoim",
+   "escrit",
+   "facult",
+   "frustr",
+   "gilmar",
+   "lucia",
+   "mendes",
+   "moro",
+   "nega",
+   "ouvir",
+   "pedido",
+   "rejeit",
+   "stf",
+   "torna"
+  ],
+  "video_id": "CLRbET4b5XM",
+  "fotos": [
+   "File:Cármen Lúcia assume presidência do STF para mandato de dois anos.webm",
+   "File:Cármen Lúcia em 2016 02.jpg",
+   "File:Ministro Sergio Moro fala sobre operação Luz na Infância.webm",
+   "File:STF - Julgamento das algemas, 7-8-2008 - Carmem Lúcia, Eros Grau, Ayres Britto e Ellen Gracie.jpg",
+   "File:Sérgio Moro cerimônia Medalha Honra ao Mérito.jpg",
+   "File:Dr Moro do Brazil.png"
   ]
  }
 ]
