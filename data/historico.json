@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-29T19:09:17.978477+00:00",
-  "manchete": "PL debate candidatura na Câmara",
-  "titulo": "PL avalia candidatura própria para a presidência da Câmara em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/pl-enfrenta-obstaculos-para-desafiar-favoritismo-de-hugo-motta-na-camara/"
-  ],
-  "tokens": [
-   "camara",
-   "desafi",
-   "enfren",
-   "favori",
-   "hugo",
-   "motta",
-   "obstac"
-  ],
-  "video_id": "ASvpSMuipok",
-  "fotos": [
-   "File:Alerj Notícias - Com. Segurança Câmara Federal.webm",
-   "File:10.07.2024 - Nikolas Ferreira.jpg",
-   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
-   "File:14.07.2026 - Nikolas Ferreira.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg"
-  ]
- },
- {
   "data": "2026-11-29T19:39:37.676993+00:00",
   "manchete": "MPE pede rejeição de contas de Michelle Bolsonaro",
   "titulo": "Ministério Público Eleitoral pede rejeição das contas de Michelle Bolsonaro",
@@ -12878,6 +12851,38 @@
    "File:2023-06-15 FRENTE PARLAMENTAR, Reginaldo Lopes 02.jpg",
    "File:Presidente-interino-André-Fufuca-Rodrigo-Maia-Gleisi-Hoffmann-Foto -Lula-Marques-agência-PT-4.jpg",
    "File:Dilma Rousseff, Michel Temer, Gleisi Hoffmann e Aldo Rebelo 2011.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T10:09:54.407877+00:00",
+  "manchete": "Câmara vota doações empresariais em PEC fiscal",
+  "titulo": "Camara vota mudanca na PEC fiscal sobre doacoes empresariais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/camara-vota-mudanca-na-pec-fiscal-para-liberar-doacoes-empresariais-a-campanhas/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/entenda-como-pec-do-ajuste-fiscal-pode-restabelecer-doacoes-de-empresas-a-campanhas-eleitorais.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/entenda-como-pec-do-ajuste-fiscal-pode-restabelecer-doacoes-de-empresas-a-campanhas-eleitorais.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "camara",
+   "campan",
+   "doacoe",
+   "eleito",
+   "empres",
+   "entend",
+   "fiscal",
+   "libera",
+   "mudanc",
+   "pec",
+   "pode",
+   "restab",
+   "vota"
+  ],
+  "video_id": "4HbJ397baBw",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 079.jpg",
+   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
   ]
  }
 ]
