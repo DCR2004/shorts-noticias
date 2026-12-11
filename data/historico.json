@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-30T14:10:19.682779+00:00",
-  "manchete": "PSD deve comandar Ministério das Cidades",
-  "titulo": "PSD de Gilberto Kassab deve comandar o Ministério das Cidades no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/matheus-leitao/de-rival-a-aliado-psd-de-kassab-deve-comandar-cidades-no-lula-4"
-  ],
-  "tokens": [
-   "4",
-   "aliado",
-   "cidade",
-   "comand",
-   "deve",
-   "kassab",
-   "lula",
-   "psd",
-   "rival"
-  ],
-  "video_id": "FlWxNvVAPtU",
-  "fotos": [
-   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
-   "File:Marco Maia Gilberto Kassab.jpg",
-   "File:Kassab fala à imprensa após encontro com a presidenta Dilma Rousseff (2012).jpg",
-   "File:Eduardo Paes e Michel Temer visitam Parque Olimpico.jpg",
-   "File:Eduardo Paes - terceiro mandato como prefeito.jpg"
-  ]
- },
- {
   "data": "2026-11-30T14:42:10.542833+00:00",
   "manchete": "Impasse em indicação ao STF e cobrança",
   "titulo": "Impasse em indicacao de Lula ao STF e cobranca por mulher negra",
@@ -12957,6 +12929,36 @@
    "File:Paulo Gonet, Ricardo Lewandowski e Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792278).jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803802).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T23:40:46.347310+00:00",
+  "manchete": "Código de ética no STF pode ter adesão individual",
+  "titulo": "Fachin fala sobre código de ética no STF e vaga aberta",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-codigo-de-etica-no-stf-poderia-ser-instituido-por-adesao-individual.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-codigo-de-etica-no-stf-poderia-ser-instituido-por-adesao-individual.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-codigo-de-etica-no-stf-poderia-ser-instituido-por-adesao-individual.shtml"
+  ],
+  "tokens": [
+   "adesao",
+   "codigo",
+   "etica",
+   "fachin",
+   "indivi",
+   "instit",
+   "poderi",
+   "stf"
+  ],
+  "video_id": "d3hUTIqb1aA",
+  "fotos": [
+   "File:STJN- suspensas ações sobre o plantio de cannabis para fins medicinais.webm",
+   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (25137082427).jpg",
+   "File:São Paulo em 1985.webm",
+   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (25137082647).jpg",
+   "File:Catedral Metropolitana de Sao Paulo, Brasil.jpg",
+   "File:Catedral da Sé em São Paulo.jpg"
   ]
  }
 ]
