@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-30T09:39:32.556159+00:00",
-  "manchete": "Agricultura familiar apoia ministra",
-  "titulo": "Movimentos pedem a Lula que mantenha ministra criticada pelo MST",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml"
-  ],
-  "tokens": [
-   "agricu",
-   "critic",
-   "famili",
-   "lula",
-   "manten",
-   "minist",
-   "movime",
-   "mst",
-   "pedem"
-  ],
-  "video_id": "d_vC8Jw6HFM",
-  "fotos": [
-   "File:CRA - Comissão de Agricultura e Reforma Agrária (18962860459).jpg",
-   "File:CRA - Comissão de Agricultura e Reforma Agrária (18961282750).jpg",
-   "File:MST 004.jpg",
-   "File:MST 003.jpg"
-  ]
- },
- {
   "data": "2026-11-30T10:11:17.998136+00:00",
   "manchete": "Lula avalia ir à promulgação da PEC da Segurança",
   "titulo": "Lula avalia ir à promulgação da PEC da Segurança no Congresso Nacional",
@@ -12937,6 +12908,34 @@
    "File:Alexandre de Moraes 01.jpg",
    "File:Tribunal Superior Eleitoral in 28-08-2025 17.jpg",
    "File:Tribunal Superior Eleitoral in 04-09-2025 12.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T18:39:31.810210+00:00",
+  "manchete": "MDB acerta cargos com Lula",
+  "titulo": "MDB acerta ficar com Comunicações e Transportes com Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-se-reune-com-lula-e-acerta-ficar-com-comunicacoes-e-transportes.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-se-reune-com-lula-e-acerta-ficar-com-comunicacoes-e-transportes.shtml"
+  ],
+  "tokens": [
+   "acerta",
+   "comuni",
+   "ficar",
+   "lula",
+   "mdb",
+   "reune",
+   "transp"
+  ],
+  "video_id": "i14LUchkGFo",
+  "fotos": [
+   "File:-AoVivo- Medidas de Fomento à Produção e ao Uso Sustentável do Biometano.webm",
+   "File:Palacio da Alvorada Exterior.JPG",
+   "File:Strengthening Bonds- U S Army 14th MDB & JASDF 35th AC&W SQ Forge Friendships with Friendly English Chat (971151).webm",
+   "File:Palácio da Alvorada - Capela (2).jpg",
+   "File:Convenção MDB Nacional 2022.jpg",
+   "File:Pedro Moraes.jpg"
   ]
  }
 ]
