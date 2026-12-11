@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-30T12:09:23.626942+00:00",
-  "manchete": "Vaga de Pacheco no STF está incerta",
-  "titulo": "Vaga de Rodrigo Pacheco no STF incerta aponta colunista",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/vaga-de-pacheco-no-stf-esta-cada-vez-mais-incerta/"
-  ],
-  "tokens": [
-   "cada",
-   "incert",
-   "pachec",
-   "stf",
-   "vaga",
-   "vez"
-  ],
-  "video_id": "2EWnEftxT24",
-  "fotos": [
-   "File:Em Portugal, Rodrigo Pacheco destaca importância do Bicentenário da Independência do Brasil.webm",
-   "File:Ato de filiação Rodrigo Pacheco ao PSD.jpg",
-   "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
-   "File:Rodrigo Pacheco (Brazil) Congress president logo.png",
-   "File:Deputado Federal Davi Alcolumbre.jpg",
-   "File:Davi Alcolumbre (3x4).jpg"
-  ]
- },
- {
   "data": "2026-11-30T12:42:02.094098+00:00",
   "manchete": "Dívida bruta sobe a 83,7% do PIB",
   "titulo": "Dívida bruta do Brasil atinge 83,7% do PIB em outubro, diz Banco Central",
@@ -12977,5 +12951,38 @@
   ],
   "video_id": "oMPKMMWCcxk",
   "fotos": []
+ },
+ {
+  "data": "2026-12-11T21:09:34.313929+00:00",
+  "manchete": "Lula recebe Kassab e cúpula do PSD no Alvorada",
+  "titulo": "Lula se reúne com Gilberto Kassab e lideranças do PSD no Palácio da Alvorada",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada",
+   "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml"
+  ],
+  "tokens": [
+   "alvora",
+   "cotado",
+   "govern",
+   "kassab",
+   "lidera",
+   "lula",
+   "meio",
+   "minist",
+   "negoci",
+   "palaci",
+   "psd",
+   "recebe"
+  ],
+  "video_id": "LiGV7Klt3kM",
+  "fotos": [
+   "File:Por dentro do Palácio da Alvorada, residência oficial dos presidentes do Brasil.webm",
+   "File:Kassab fala à imprensa após encontro com a presidenta Dilma Rousseff (2012).jpg",
+   "File:PSD-Congresso- “Nunca nos associaremos a qualquer política xenófoba ou racista” - Montenegro.webm",
+   "File:MinGilberto Kassab (36763611254).jpg",
+   "File:Palacio da Alvorada Restoration.JPG",
+   "File:Palacio da Alvorada Exterior.jpg"
+  ]
  }
 ]
