@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-29T22:09:37.018761+00:00",
-  "manchete": "Haddad publica vídeo de retrospectiva política",
-  "titulo": "Fernando Haddad publica retrospectiva em meio a sinalizações sobre governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/fora-do-lula-4-haddad-publica-video-com-retrospectiva-de-trajetoria/"
-  ],
-  "tokens": [
-   "4",
-   "fora",
-   "haddad",
-   "lula",
-   "public",
-   "retros",
-   "trajet"
-  ],
-  "video_id": "XSfL1sopWiQ",
-  "fotos": [
-   "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746410).jpg",
-   "File:UAB São Paulo.webm",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626746500).jpg",
-   "File:Museu de Zoologia da Universidade de São Paulo.jpg",
-   "File:Cidade universitária da Universidade de São Paulo (USP).jpg"
-  ]
- },
- {
   "data": "2026-11-29T22:38:59.791315+00:00",
   "manchete": "Valdemar cancela reunião com Lula e afasta PL",
   "titulo": "Valdemar cancela reuniao com Lula e diz que PL sera oposicao",
@@ -12901,6 +12874,38 @@
    "File:Geraldo Alckmin (8533456890).jpg",
    "File:Tribunal Superior Eleitoral in 04-09-2025 - 54765265193.jpg",
    "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T13:15:05.150217+00:00",
+  "manchete": "STF julga fim da escala seis por um na segunda",
+  "titulo": "STF julga regras da escala cinco por dois na próxima segunda-feira",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/fachin-marca-julgamento-do-fim-da-escala-6-x-1-para-2a-feira/",
+   "https://www.gazetadopovo.com.br/republica/fachin-marca-julgamento-da-escala-5-2-as-vesperas-da-reducao-da-jornada/"
+  ],
+  "tokens": [
+   "1",
+   "2",
+   "5",
+   "6",
+   "escala",
+   "fachin",
+   "feira",
+   "fim",
+   "jornad",
+   "julgam",
+   "marca",
+   "primei",
+   "reduca",
+   "vesper"
+  ],
+  "video_id": "gjETQpoL30I",
+  "fotos": [
+   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565184).jpg"
   ]
  }
 ]
