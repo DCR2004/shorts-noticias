@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-11-30T01:09:25.529767+00:00",
-  "manchete": "Morre Eunício Oliveira, ex-presidente do Senado",
-  "titulo": "Morre aos 74 anos o deputado federal e ex-presidente do Senado Eunício Oliveira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos.ghtm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml",
-   "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml",
-   "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado/",
-   "https://www.poder360.com.br/poder-congresso/eunicio-oliveira-morre-aos-74-anos/",
-   "https://www.metropoles.com/brasil/morre-o-deputado-federal-eunicio-oliveira-aos-74-anos"
-  ],
-  "tokens": [
-   "74",
-   "deputa",
-   "eunici",
-   "federa",
-   "lula",
-   "minist",
-   "morre",
-   "olivei",
-   "presid",
-   "senado"
-  ],
-  "video_id": "dFcBvjN5ock",
-  "fotos": [
-   "File:Porta-voz emite cumprimentos de Temer ao novo presidente do Senado, Eunício Oliveira.webm",
-   "File:Eunício Oliveira e Rodrigo Maia.jpg",
-   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
-   "File:Eunício Oliveira e Aloysio Nunes.jpg",
-   "File:Davi Alcolumbre e Paulo Guedes.jpg",
-   "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg"
-  ]
- },
- {
   "data": "2026-11-30T01:40:10.250828+00:00",
   "manchete": "CNDH quer políticas penais na Justiça",
   "titulo": "Conselho de Direitos Humanos recomenda manter políticas penais na Justiça",
@@ -12906,5 +12869,30 @@
   ],
   "video_id": "yv668Dl8Qo4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-11T16:09:40.054256+00:00",
+  "manchete": "Lula negocia cargos com MDB e PP",
+  "titulo": "Lula recebe líderes do MDB e PP para definir cargos da Esplanada",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-recebe-lideres-do-mdb-e-pp-em-meio-a-definicao-de-cargos-com-centrao/"
+  ],
+  "tokens": [
+   "cargos",
+   "centra",
+   "defini",
+   "lidere",
+   "lula",
+   "mdb",
+   "meio",
+   "recebe"
+  ],
+  "video_id": "k2rhi6paCoo",
+  "fotos": [
+   "File:Negacionismo eleitoral no Alvorada em 2022.webm",
+   "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
+   "File:Palácio da Alvorada brasilia.jpg"
+  ]
  }
 ]
