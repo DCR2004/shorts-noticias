@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-11-30T02:10:03.330867+00:00",
-  "manchete": "STF flexibiliza imunidade parlamentar",
-  "titulo": "STF avalia punir parlamentares e gera atrito com o Congresso",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml"
-  ],
-  "tokens": [
-   "congre",
-   "discur",
-   "ensaia",
-   "flexib",
-   "imunid",
-   "parlam",
-   "poe",
-   "protec",
-   "stf",
-   "xeque"
-  ],
-  "video_id": "NjezvAHvXIY",
-  "fotos": [
-   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
-   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
-   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
-   "File:Supremo Tribunal Federal (5944394217).jpg",
-   "File:Congresso Nacional Brasília.jpg",
-   "File:Bancada Feminina do Congresso Nacional.jpg"
-  ]
- },
- {
   "data": "2026-11-30T02:39:37.699858+00:00",
   "manchete": "Crédito direcionado chega a 240 bilhões de reais",
   "titulo": "Governo direciona duzentos e quarenta bilhões em créditos e afeta juros",
@@ -12932,6 +12900,35 @@
    "File:Flávio Bolsonaro em entrevista (3x4).jpg",
    "File:ValdemarCostaNeto107405.jpeg",
    "File:CostaNeto120090.jpeg"
+  ]
+ },
+ {
+  "data": "2026-12-11T17:13:26.064065+00:00",
+  "manchete": "CGU vê suspeitas em emendas de parlamentares",
+  "titulo": "CGU aponta suspeitas em R$ 3,9 milhões em emendas parlamentares",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/bruno-luiz/boulos-benedita-e-mais-6-cgu-ve-suspeitas-em-emendas-de-r-39-milhoes"
+  ],
+  "tokens": [
+   "3",
+   "6",
+   "9",
+   "benedi",
+   "boulos",
+   "cgu",
+   "emenda",
+   "milhoe",
+   "suspei"
+  ],
+  "video_id": "N2B21N9ghm4",
+  "fotos": [
+   "File:Ministro da Controladoria-Geral da União, Wagner do Rosário.webm",
+   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52890040498).jpg",
+   "File:Benedita da Silva - História Oral- PT 40 Anos.webm",
+   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52889973395).jpg",
+   "File:Benedita da Silva e Marco Maia.jpg",
+   "File:Benedita da Silva em novembro de 2015.jpg"
   ]
  }
 ]
