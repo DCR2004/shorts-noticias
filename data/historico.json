@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-29T20:41:44.404906+00:00",
-  "manchete": "Amazonas pede ao STF ação contra queimadas no Pará",
-  "titulo": "Amazonas pede ao STF ação contra incêndios florestais no Pará",
-  "categoria": "BRASIL",
-  "links": [
-   "https://www.cnnbrasil.com.br/nacional/norte/am/amazonas-pede-que-stf-intensifique-fiscalizacao-de-incendios-no-para/"
-  ],
-  "tokens": [
-   "amazon",
-   "fiscal",
-   "incend",
-   "intens",
-   "pede",
-   "stf"
-  ],
-  "video_id": "zMxKo51tB7c",
-  "fotos": [
-   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
-   "File:Supremo Tribunal Federal (1).jpg",
-   "File:Bolsonaro visita Polo Industrial de Manaus.webm",
-   "File:Supreme Federal Court.jpg",
-   "File:Manaus commercial port, Brazil 09.jpg",
-   "File:Manaus commercial port, Brazil 10.jpg"
-  ]
- },
- {
   "data": "2026-11-29T21:09:57.962975+00:00",
   "manchete": "Fachin vê indicação do STF a Lula como inadequada",
   "titulo": "Fachin diz que presidente do STF indicar nomes a Lula é inadequado",
@@ -12889,6 +12863,38 @@
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 12.jpg",
    "File:Museu da Polícia Civil do Estado de São Paulo 09.jpg",
    "File:Museu da Polícia Civil do Estado de São Paulo 14.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T11:42:27.969679+00:00",
+  "manchete": "Rio de Janeiro aprova taxa diária para turistas",
+  "titulo": "Câmara do Rio aprova taxa de turismo para visitantes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/camara-do-rio-de-janeiro-aprova-taxa-de-ate-r-20-por-dia-para-turistas/",
+   "https://www.cartacapital.com.br/sociedade/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade/",
+   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade"
+  ],
+  "tokens": [
+   "20",
+   "aprova",
+   "ate",
+   "camara",
+   "cidade",
+   "hosped",
+   "janeir",
+   "rio",
+   "taxa",
+   "turist"
+  ],
+  "video_id": "TC4YAy8mMq4",
+  "fotos": [
+   "File:Padre Lancellotti comenta no Alô Alô Brasil decisão da prefeitura de SP para centro de convivência.webm",
+   "File:At Rio de Janeiro 2019 204.jpg",
+   "File:Rio de Janeiro na década de 60 - Sol no Labirinto.webm",
+   "File:Reimont presidindo sessão na Câmara Municipal do Rio de Janeiro.jpg",
+   "File:No Dia do Taxista, motoristas recebem mais 150 autonomias - Prefeitura do Rio de Janeiro.jpg",
+   "File:Predio da Prefeitura do Rio de Janeiro. Cidade Nova. - panoramio.jpg"
   ]
  }
 ]
