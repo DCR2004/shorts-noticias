@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-30T13:08:56.629649+00:00",
-  "manchete": "STF julga lei que pode reduzir pena de Bolsonaro",
-  "titulo": "STF julga nesta semana lei que pode reduzir pena de Bolsonaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/stf-julga-lei-que-pode-reduzir-penas-de-bolsonaro-e-outros-454.ghtm"
-  ],
-  "tokens": [
-   "bolson",
-   "comeca",
-   "julgar",
-   "lei",
-   "pena",
-   "pode",
-   "reduzi",
-   "semana",
-   "stf"
-  ],
-  "video_id": "Z0jOJcyHzQY",
-  "fotos": [
-   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
-   "File:President of Brazil Jair Bolsonaro - Duma.jpg",
-   "File:Jair Bolsonaro paz e amor.jpg"
-  ]
- },
- {
   "data": "2026-11-30T13:41:14.974571+00:00",
   "manchete": "Morre Eunício Oliveira aos 74 anos",
   "titulo": "Morre o deputado e ex-presidente do Senado Eunício Oliveira aos 74 anos",
@@ -12972,6 +12946,33 @@
    "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 175.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 140.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T22:39:47.613714+00:00",
+  "manchete": "Senado acelera projeto sobre energia",
+  "titulo": "Senado acelera projeto que pode subir conta de luz em bilhões",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/senado-acelera-projeto-que-aumenta-gastos-com-o-setor-energetico/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-acelera-projeto-que-aumenta-ao-menos-r-10-bi-na-conta-de-luz.shtml"
+  ],
+  "tokens": [
+   "10",
+   "aceler",
+   "aument",
+   "conta",
+   "energe",
+   "gastos",
+   "luz",
+   "projet",
+   "senado",
+   "setor"
+  ],
+  "video_id": "HfTPK5yPUYw",
+  "fotos": [
+   "File:Marcos Rogério (2).jpg",
+   "File:Marcos Rogério (3).jpg"
   ]
  }
 ]
