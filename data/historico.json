@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-29T15:09:28.115378+00:00",
-  "manchete": "TSE julga deputado acusado de ligação com o PCC",
-  "titulo": "TSE julga candidatura de Ney Santos e debate punição a partidos",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/a-hora/2026/11/29/tse-discute-se-pune-so-deputado-acusado-de-ligacao-com-pcc-ou-sigla-tambem.htm"
-  ],
-  "tokens": [
-   "acusad",
-   "deputa",
-   "discut",
-   "ligaca",
-   "pcc",
-   "pune",
-   "sigla",
-   "tambem",
-   "tse"
-  ],
-  "video_id": "7Q2yFomOlMs",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 04-09-2025 27.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
-   "File:Thales Tkzin vs Ney Matogrosso no FORMEMUS Mostra de Videoclipes 2024.jpg",
-   "File:Ney Aranha - Valdinei Ferreira dos Santos.jpg"
-  ]
- },
- {
   "data": "2026-11-29T15:39:41.044072+00:00",
   "manchete": "Fachin diz que cabe ao Senado avaliar escolha do STF",
   "titulo": "Edson Fachin afirma ser inadequado indicar nomes para vaga no STF",
@@ -12760,5 +12733,35 @@
    "File:Luiz Edson Fachin-12-05.2015.jpg",
    "File:Edson Fachin.jpg"
   ]
+ },
+ {
+  "data": "2026-12-11T00:09:41.908130+00:00",
+  "manchete": "Pesquisa Ipsos-Ipec aponta avaliação do governo",
+  "titulo": "Nova pesquisa Ipsos-Ipec aponta variação na avaliação do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/a-avaliacao-do-governo-lula-em-nova-pesquisa-ipsos-ipec/",
+   "https://g1.globo.com/politica/noticia/2026/12/10/ipsos-ipec-avaliacao-governo-lula-dezembro.ghtml"
+  ],
+  "tokens": [
+   "27",
+   "34",
+   "38",
+   "avalia",
+   "bom",
+   "consid",
+   "govern",
+   "ipec",
+   "ipsos",
+   "lula",
+   "nova",
+   "otimo",
+   "pesqui",
+   "pessim",
+   "regula",
+   "ruim"
+  ],
+  "video_id": "LFhpGCbGDGs",
+  "fotos": []
  }
 ]
