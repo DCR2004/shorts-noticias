@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-11-29T22:38:59.791315+00:00",
-  "manchete": "Valdemar cancela reunião com Lula e afasta PL",
-  "titulo": "Valdemar cancela reuniao com Lula e diz que PL sera oposicao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml"
-  ],
-  "tokens": [
-   "base",
-   "cancel",
-   "fara",
-   "govern",
-   "lula",
-   "nao",
-   "parte",
-   "reunia",
-   "valdem"
-  ],
-  "video_id": "8R2aNBIEGNQ",
-  "fotos": [
-   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
-  ]
- },
- {
   "data": "2026-11-29T23:09:37.501156+00:00",
   "manchete": "Direita vence eleição na Espanha",
   "titulo": "Direita vence eleição na Espanha e terá maioria parlamentar",
@@ -12906,6 +12882,39 @@
    "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565184).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T13:42:32.002854+00:00",
+  "manchete": "PF investiga servidor do STF por repasses",
+  "titulo": "PF investiga servidor do STF por suspeita de repasse de R$ 256 mil",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-suspeito-de-receber-r-256-mil-de-operador-e-atuou-nos-gabinetes-de-3-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-suspeito-de-receber-r-256-mil-de-operador-e-atuou-nos-gabinetes-de-3-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-suspeito-de-receber-r-256-mil-de-operador-e-atuou-nos-gabinetes-de-3-ministros.shtml"
+  ],
+  "tokens": [
+   "256",
+   "3",
+   "atuou",
+   "gabine",
+   "mil",
+   "minist",
+   "operad",
+   "recebe",
+   "servid",
+   "stf",
+   "suspei"
+  ],
+  "video_id": "RXkmHdpDkRc",
+  "fotos": [
+   "File:Cristiano Zanin Martins - Coletiva de Imprensa (13.07.2017).webm",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048878454).jpg",
+   "File:Michel Temer prestigia cerimônia de posse de Alexandre de Moraes no STF.webm",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
+   "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
+   "File:Alexandre de Moraes 02.jpg"
   ]
  }
 ]
