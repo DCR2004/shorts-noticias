@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-11-30T11:39:32.715226+00:00",
-  "manchete": "Diálogo com PL jamais envolveu Lula, diz PT",
-  "titulo": "Presidente do PT diz que diálogo com PL jamais envolveu Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/presidente-do-pt-diz-que-dialogo-com-pl-jamais-envolveu-lula"
-  ],
-  "tokens": [
-   "dialog",
-   "envolv",
-   "jamais",
-   "lula",
-   "presid"
-  ],
-  "video_id": "1X8t_tBYe0k",
-  "fotos": [
-   "File:Ministro Edinho Silva fala sobre TVs públicas que vão se integrar a um único canal digital.webm",
-   "File:Prefeito de Araraquara Edinho Silva (52812787344).jpg",
-   "File:Lula dá posse ao general Amaro no GSI.webm",
-   "File:Prefeito de Araraquara Edinho Silva (52813002530).jpg",
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.5.jpg",
-   "File:Diretório do Partido dos Trabalhadores das Zonais 213 no Rio Vermelho, Salvador, Bahia.jpg"
-  ]
- },
- {
   "data": "2026-11-30T12:09:23.626942+00:00",
   "manchete": "Vaga de Pacheco no STF está incerta",
   "titulo": "Vaga de Rodrigo Pacheco no STF incerta aponta colunista",
@@ -12977,5 +12952,30 @@
    "File:Sérgio Moro cerimônia Medalha Honra ao Mérito.jpg",
    "File:Dr Moro do Brazil.png"
   ]
+ },
+ {
+  "data": "2026-12-11T20:39:02.148633+00:00",
+  "manchete": "Câmara retira trechos do pacote fiscal",
+  "titulo": "Camara retira limites de repasses e eleicao do pacote fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/camara-retira-limite-de-repasses-a-estados-e-municipios-do-pacote-fiscal/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal"
+  ],
+  "tokens": [
+   "ajuste",
+   "camara",
+   "estado",
+   "fica",
+   "fiscal",
+   "fora",
+   "limite",
+   "munici",
+   "pacote",
+   "repass",
+   "retira"
+  ],
+  "video_id": "oMPKMMWCcxk",
+  "fotos": []
  }
 ]
