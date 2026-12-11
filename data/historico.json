@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-29T17:41:23.839766+00:00",
-  "manchete": "Lula promete mais investimentos em educação",
-  "titulo": "Lula promete mais investimentos em educação no quarto mandato em Brasília",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/lula-promete-mais-investimentos-em-educacao-no-novo-mandato/",
-   "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/lula-diz-que-continuara-investir-em-educacao-no-quarto-mandato",
-   "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml"
-  ],
-  "tokens": [
-   "contin",
-   "corrid",
-   "educac",
-   "invest",
-   "lula",
-   "mandat",
-   "mec",
-   "minha",
-   "novo",
-   "partic",
-   "promet",
-   "quarto",
-   "sera",
-   "vida"
-  ],
-  "video_id": "sO-MRupKkWs",
-  "fotos": [
-   "File:Agenda-Brasil - Ministro Abraham Weintraub fala das entregas do Ministério da Educação.webm",
-   "File:Esplanada dos Ministérios (52232498374).jpg",
-   "File:Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG",
-   "File:Brasilia National Congress Buildings.jpg"
-  ]
- },
- {
   "data": "2026-11-29T18:11:00.392260+00:00",
   "manchete": "Deputados do PL expõem aliado de André do Prado",
   "titulo": "Deputados do PL resgatam apoio de favorito à presidência da Alesp a Lula",
@@ -12848,6 +12813,36 @@
    "File:Edson Fachin (3x4).jpg",
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 49.jpg",
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 40.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T02:39:21.730621+00:00",
+  "manchete": "Gilmar libera ação sobre chefia da PF",
+  "titulo": "STF vai julgar afastamento da chefia da Polícia Federal",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/gilmar-libera-acao-que-julga-afastamento-de-andrei-da-pf.ghtm",
+   "https://www.cartacapital.com.br/justica/gilmar-mendes-libera-para-julgamento-decisao-de-mendonca-sobre-andrei-rodrigues/"
+  ],
+  "tokens": [
+   "acao",
+   "afasta",
+   "andrei",
+   "decisa",
+   "gilmar",
+   "julga",
+   "julgam",
+   "libera",
+   "mendes",
+   "mendon",
+   "rodrig"
+  ],
+  "video_id": "W-E23j2JLRo",
+  "fotos": [
+   "File:Gilmar Mendes.jpg",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg",
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 59.jpg",
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 14.jpg"
   ]
  }
 ]
