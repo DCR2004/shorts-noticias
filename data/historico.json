@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-29T16:40:48.757957+00:00",
-  "manchete": "Padilha defende ajuste fiscal na Saúde",
-  "titulo": "Alexandre Padilha defende ajuste fiscal e cargo no Ministério da Saúde",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/padilha-defende-ajuste-fiscal-e-deixa-cargo-nas-maos-de-lula/"
-  ],
-  "tokens": [
-   "ajuste",
-   "cargo",
-   "defend",
-   "deixa",
-   "fiscal",
-   "lula",
-   "maos",
-   "padilh"
-  ],
-  "video_id": "CfG68Wzvvqs",
-  "fotos": [
-   "File:SAÚDE - Rádio Itatiaia, de Belo Horizonte (MG).webm",
-   "File:COP30 - Alexandre Padilha 07.jpg",
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
-   "File:Alexandre Padilha Vigitel 2012.JPG",
-   "File:Ministério da Saúde (49702074706).jpg",
-   "File:Ministério da Saúde (49702074856).jpg"
-  ]
- },
- {
   "data": "2026-11-29T17:11:58.176747+00:00",
   "manchete": "PL quer negociar anistia em reunião com Lula",
   "titulo": "PL nega cargos no governo Lula e quer negociar anistia",
@@ -12844,6 +12816,38 @@
    "File:Luiz Marinho em Esquenta para Greve Geral na Praça da Sé.jpg",
    "File:Passarela (2) (10461348483).jpg",
    "File:Eduardo Souto de Moura - Braga Stadium 13 (6010597138).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T01:39:37.885415+00:00",
+  "manchete": "STF vota proposta sobre policiais em gabinetes",
+  "titulo": "STF vai analisar proposta que proíbe policiais em gabinetes de ministros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml"
+  ],
+  "tokens": [
+   "discut",
+   "fachin",
+   "funcio",
+   "gabine",
+   "marca",
+   "milita",
+   "minist",
+   "polici",
+   "proibi",
+   "propos",
+   "sessao",
+   "stf"
+  ],
+  "video_id": "8PBHpZybEIU",
+  "fotos": [
+   "File:Brasil em Dia - 28 de abril de 2020.webm",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51997705782.jpg",
+   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51998715601.jpg",
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 44.jpg",
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 09.jpg"
   ]
  }
 ]
