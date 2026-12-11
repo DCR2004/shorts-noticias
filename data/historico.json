@@ -1,57 +1,5 @@
 [
  {
-  "data": "2026-11-29T23:09:37.501156+00:00",
-  "manchete": "Direita vence eleição na Espanha",
-  "titulo": "Direita vence eleição na Espanha e terá maioria parlamentar",
-  "categoria": "MUNDO",
-  "links": [
-   "https://www.metropoles.com/mundo/direita-vence-eleicoes-na-espanha-e-vox-amplia-bancada-no-parlamento",
-   "https://www.poder360.com.br/poder-internacional/direita-vence-eleicao-na-espanha-e-tera-maioria-parlamentar/",
-   "https://www.cartacapital.com.br/mundo/direita-e-extrema-direita-conquistam-a-maioria-do-parlamento-espanhol/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml",
-   "https://www.infomoney.com.br/mundo/direita-deve-conquistar-maioria-na-espanha-e-encerrar-era-sanchez-aponta-sondagem/",
-   "https://www.cartacapital.com.br/mundo/espanha-vai-as-urnas-em-eleicao-legislativa-que-pode-fortalecer-a-guinada-a-direita-na-europa/"
-  ],
-  "tokens": [
-   "amplia",
-   "aponta",
-   "bancad",
-   "conqui",
-   "deve",
-   "direit",
-   "eleica",
-   "eleico",
-   "encerr",
-   "espanh",
-   "europa",
-   "extrem",
-   "fortal",
-   "govern",
-   "guinad",
-   "legisl",
-   "maiori",
-   "parlam",
-   "pode",
-   "podera",
-   "sanche",
-   "sondag",
-   "tera",
-   "ultrad",
-   "urnas",
-   "vence",
-   "vox"
-  ],
-  "video_id": "C8IeKn8gmUs",
-  "fotos": [
-   "File:PM Trudeau holds a joint media availability with the Prime Minister of Spain Pedro Sánchez.webm",
-   "File:Alberto Núñez Feijóo 2022 logo.png",
-   "File:Espanha- Felipe VI proclamado rei de Espanha.webm",
-   "File:Alberto Núñez Feijóo en Santander - 52992630177.jpg",
-   "File:Pedro Sánchez Pérez-Castejón 2020.jpg",
-   "File:Pedro Sánchez Pérez-Castejón with Justin Trudeau in Brussels - 2018.jpg"
-  ]
- },
- {
   "data": "2026-11-29T23:41:11.503972+00:00",
   "manchete": "Foguete sul-coreano é lançado em Alcântara",
   "titulo": "FAB conclui lançamento de foguete sul-coreano em Alcântara",
@@ -12915,6 +12863,48 @@
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
    "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
    "File:Alexandre de Moraes 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T14:12:11.444676+00:00",
+  "manchete": "Congresso aprova taxação de big techs",
+  "titulo": "Congresso aprova imposto de 5% sobre big techs no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/11/congresso-aprova-taxacao-das-big-techs.htm",
+   "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+   "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+   "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml"
+  ],
+  "tokens": [
+   "18",
+   "agro",
+   "apos",
+   "aprova",
+   "big",
+   "bilhoe",
+   "camara",
+   "congre",
+   "consum",
+   "entend",
+   "govern",
+   "mudanc",
+   "mudar",
+   "pode",
+   "projet",
+   "receit",
+   "regula",
+   "senado",
+   "taxa",
+   "taxaca",
+   "techs",
+   "titulo",
+   "usuari"
+  ],
+  "video_id": "jkr7LDF6qF8",
+  "fotos": [
+   "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
+   "File:Batalha do Jenipapo (Câmara dos Deputados).jpg"
   ]
  }
 ]
