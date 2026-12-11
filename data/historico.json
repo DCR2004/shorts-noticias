@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-30T09:09:37.308772+00:00",
-  "manchete": "Caso Van Hattem pressiona STF e Congresso",
-  "titulo": "STF investiga discursos de Marcel Van Hattem e pressiona o Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/marcela-mattos/2026/11/30/caso-van-hattem-pressiona-chefes-do-congresso-e-antecipa-tensao-com-stf.htm"
-  ],
-  "tokens": [
-   "anteci",
-   "caso",
-   "chefes",
-   "congre",
-   "hattem",
-   "pressi",
-   "stf",
-   "tensao",
-   "van"
-  ],
-  "video_id": "wZjwGF_3nU4",
-  "fotos": [
-   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 02.jpg",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 03.jpg",
-   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg",
-   "File:Supreme Federal Court - Justice Statue.jpg"
-  ]
- },
- {
   "data": "2026-11-30T09:39:32.556159+00:00",
   "manchete": "Agricultura familiar apoia ministra",
   "titulo": "Movimentos pedem a Lula que mantenha ministra criticada pelo MST",
@@ -12935,6 +12907,36 @@
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg",
    "File:Caminhão Sabesp abastece hospital em Porto Alegre.png",
    "File:Sabesp - Unidade de Negócio Oeste 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-11T18:11:55.454515+00:00",
+  "manchete": "Moraes vota por prisão de ex-assessor do TSE",
+  "titulo": "Moraes vota para condenar ex-assessor do TSE a 11 anos de prisão",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/11/moraes-vota-por-11-anos-e-4-meses-de-prisao-para-ex-assessor.ghtm",
+   "https://www.gazetadopovo.com.br/republica/moraes-vota-para-condenar-tagliaferro-a-11-anos-de-prisao/"
+  ],
+  "tokens": [
+   "11",
+   "4",
+   "assess",
+   "conden",
+   "meses",
+   "moraes",
+   "prisao",
+   "taglia",
+   "tse",
+   "vota"
+  ],
+  "video_id": "LSU3JLIdoMc",
+  "fotos": [
+   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm",
+   "File:Alexandre de Moraes 03.jpg",
+   "File:Alexandre de Moraes 01.jpg",
+   "File:Tribunal Superior Eleitoral in 28-08-2025 17.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 12.jpg"
   ]
  }
 ]
