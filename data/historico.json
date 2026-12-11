@@ -1,60 +1,5 @@
 [
  {
-  "data": "2026-11-29T23:41:11.503972+00:00",
-  "manchete": "Foguete sul-coreano é lançado em Alcântara",
-  "titulo": "FAB conclui lançamento de foguete sul-coreano em Alcântara",
-  "categoria": "CIÊNCIA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/29/fab-conclui-lancamento-de-foguete-sul-coreano-em-alcantara-janela-segue-aberta-ate-1112.htm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/foguete-sul-coreano-e-lancado-em-teste-em-alcantara-ma.shtml",
-   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/foguete-sul-coreano-e-lancado-com-sucesso-de-alcantara-no-maranhao",
-   "https://www.cnnbrasil.com.br/ciencia/foguete-sul-coreano-e-lancado-com-sucesso-em-alcantara-teste-validou-propulsao-e-controle-de-voo-nova-operacao-ocorre-em-dezembro/",
-   "https://g1.globo.com/ma/maranhao/noticia/2026/11/29/foguete-sul-coreano-tem-voo-de-teste-bem-sucedido-em-alcantara-apos-duas-missoes-frustradas.ghtml"
-  ],
-  "tokens": [
-   "11",
-   "12",
-   "aberta",
-   "alcant",
-   "apos",
-   "ate",
-   "bem",
-   "conclu",
-   "contro",
-   "corean",
-   "dezemb",
-   "duas",
-   "fab",
-   "foguet",
-   "frustr",
-   "janela",
-   "lancad",
-   "lancam",
-   "maranh",
-   "missoe",
-   "nova",
-   "ocorre",
-   "operac",
-   "propul",
-   "segue",
-   "sucedi",
-   "sucess",
-   "sul",
-   "teste",
-   "valido",
-   "voo"
-  ],
-  "video_id": "J8O4s0OCNS0",
-  "fotos": [
-   "File:Força Aérea Brasileira realiza um dos melhores controles de tráfego aéreo do mundo.webm",
-   "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (8).jpg",
-   "File:Selecionadas empresas para operar no Centro Espacial de Alcântara.webm",
-   "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (12).jpg",
-   "File:Visita ao Centro de Lançamento em Alcântara (49974612356).jpg",
-   "File:Visita ao Centro de Lançamento em Alcântara (49974612216).jpg"
-  ]
- },
- {
   "data": "2026-11-30T00:09:39.633708+00:00",
   "manchete": "Plano Clima vê consumo excessivo de carne",
   "titulo": "Governo Lula sugere substitutos para carne vermelha no Plano Clima",
@@ -12906,5 +12851,29 @@
    "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
    "File:Batalha do Jenipapo (Câmara dos Deputados).jpg"
   ]
+ },
+ {
+  "data": "2026-12-11T14:42:08.237123+00:00",
+  "manchete": "Câmara aprova retorno de doação empresarial",
+  "titulo": "Câmara aprova volta do financiamento de campanhas eleitorais por empresas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml"
+  ],
+  "tokens": [
+   "11",
+   "apos",
+   "aprova",
+   "camara",
+   "campan",
+   "eleito",
+   "empres",
+   "financ",
+   "proibi"
+  ],
+  "video_id": "mropxNRTTzw",
+  "fotos": []
  }
 ]
