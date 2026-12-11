@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-29T20:09:49.254808+00:00",
-  "manchete": "Ministério da Segurança Pública é debatido",
-  "titulo": "Especialista avalia criação do Ministério da Segurança Pública",
-  "categoria": "SEGURANÇA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-enfrentar-crime-diz-especialista"
-  ],
-  "tokens": [
-   "chance",
-   "crime",
-   "enfren",
-   "especi",
-   "minist",
-   "segura"
-  ],
-  "video_id": "Sp-8Hi-_UCI",
-  "fotos": [
-   "File:Justiça e Polícia Federal reafirmam compromisso com a modernização e capacitação de profissionais.webm",
-   "File:Congresso Nacional.jpg",
-   "File:Congresso celebra os 200 anos da Independência do Brasil.webm",
-   "File:Congresso Nacional Brasil.jpg",
-   "File:PalaciodoplanaltoFR.jpg",
-   "File:Palácio do Planalto em 2020.jpg"
-  ]
- },
- {
   "data": "2026-11-29T20:41:44.404906+00:00",
   "manchete": "Amazonas pede ao STF ação contra queimadas no Pará",
   "titulo": "Amazonas pede ao STF ação contra incêndios florestais no Pará",
@@ -12885,5 +12859,36 @@
   ],
   "video_id": "WSz0j1RH1PM",
   "fotos": []
+ },
+ {
+  "data": "2026-12-11T11:09:32.758167+00:00",
+  "manchete": "SP vai treinar equipes contra violência online",
+  "titulo": "Governo de SP treina equipes para identificar violência online contra jovens",
+  "categoria": "SAÚDE",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/governo-de-sao-paulo-treinara-equipes-de-saude-para-identificar-violencia-online-contra-jovens.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/governo-de-sao-paulo-treinara-equipes-de-saude-para-identificar-violencia-online-contra-jovens.shtml"
+  ],
+  "tokens": [
+   "equipe",
+   "govern",
+   "identi",
+   "jovens",
+   "online",
+   "paulo",
+   "sao",
+   "saude",
+   "treina",
+   "violen"
+  ],
+  "video_id": "N-5qenAzZPk",
+  "fotos": [
+   "File:Entenda a logística de abastecimento durante a pandemia da Covid-19.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
+   "File:Famílias de Aparecida, em São Paulo, recebem alimentos.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 12.jpg",
+   "File:Museu da Polícia Civil do Estado de São Paulo 09.jpg",
+   "File:Museu da Polícia Civil do Estado de São Paulo 14.jpg"
+  ]
  }
 ]
