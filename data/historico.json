@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-11-29T19:39:37.676993+00:00",
-  "manchete": "MPE pede rejeição de contas de Michelle Bolsonaro",
-  "titulo": "Ministério Público Eleitoral pede rejeição das contas de Michelle Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/mpe-ve-irregularidades-graves-e-pede-rejeicao-das-contas-de-michelle/"
-  ],
-  "tokens": [
-   "contas",
-   "graves",
-   "irregu",
-   "michel",
-   "mpe",
-   "pede",
-   "rejeic"
-  ],
-  "video_id": "lShsHcW8Zm8",
-  "fotos": [
-   "File:Presidente se solidariza com vítimas da Covid-19 no país.webm",
-   "File:Michelle Bolsonaro (48679345758) (cropped).jpg",
-   "File:Michelle Bolsonaro - 49985188067 (cropped).jpg",
-   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 7.jpg",
-   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 4.jpg"
-  ]
- },
- {
   "data": "2026-11-29T20:09:49.254808+00:00",
   "manchete": "Ministério da Segurança Pública é debatido",
   "titulo": "Especialista avalia criação do Ministério da Segurança Pública",
@@ -12884,5 +12858,32 @@
    "File:2025-11-06, Senado Federal do Brasil - 079.jpg",
    "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
   ]
+ },
+ {
+  "data": "2026-12-11T10:39:48.095151+00:00",
+  "manchete": "STF julga proposta para barrar pautas-bomba",
+  "titulo": "STF inicia julgamento de proposta para barrar pautas-bomba no Congresso",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/brasil/stf-inicia-julgamento-de-acao-para-barrar-pautas-bomba-no-congresso",
+   "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-proposta-para-barrar-pautas-bomba-nesta-sexta-11/"
+  ],
+  "tokens": [
+   "11",
+   "acao",
+   "barrar",
+   "bomba",
+   "comeca",
+   "congre",
+   "inicia",
+   "julgam",
+   "julgar",
+   "pautas",
+   "propos",
+   "sexta",
+   "stf"
+  ],
+  "video_id": "WSz0j1RH1PM",
+  "fotos": []
  }
 ]
