@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-30T00:09:39.633708+00:00",
-  "manchete": "Plano Clima vê consumo excessivo de carne",
-  "titulo": "Governo Lula sugere substitutos para carne vermelha no Plano Clima",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/plano-clima-de-lula-ve-pecuaria-como-vila-e-quer-proteinas-alternativas-a-carne/"
-  ],
-  "tokens": [
-   "altern",
-   "carne",
-   "clima",
-   "lula",
-   "pecuar",
-   "plano",
-   "protei",
-   "quer",
-   "vila"
-  ],
-  "video_id": "dcbxT-X2K1A",
-  "fotos": [
-   "File:-AoVivo- Declaração no Palácio do Planalto.webm",
-   "File:Planalto panorama.jpg",
-   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
-   "File:Palácio do Planalto (8721928846).jpg"
-  ]
- },
- {
   "data": "2026-11-30T00:40:48.171338+00:00",
   "manchete": "Trabuco diz que juro alto é central no Custo Brasil",
   "titulo": "Trabuco aponta juro alto como central para reduzir o Custo Brasil",
@@ -12875,5 +12848,64 @@
   ],
   "video_id": "mropxNRTTzw",
   "fotos": []
+ },
+ {
+  "data": "2026-12-11T15:10:10.904124+00:00",
+  "manchete": "Fachin discute retomada do caso Master",
+  "titulo": "STF define retomada de julgamento sobre o caso Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/mendes-segue-zanin-e-vota-contra-pedido-para-obrigar-alcolumbre-a-criar-cpi-do-caso-master.htm",
+   "https://www.gazetadopovo.com.br/sem-rodeios/mendonca-retoma-caso-master/",
+   "https://g1.globo.com/politica/noticia/2026/12/11/fachin-vai-consultar-ministros-para-decidir-se-retoma-julgamento-de-questao-de-ordem-sobre-master.ghtml",
+   "https://www.metropoles.com/colunas/mario-sabino/caso-master-no-stf-a-caca-a-andre-mendonca-e-despudorada",
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/11/grupo-de-moraes-reage-e-quer-mendonca-fora-da-relatoria-do-master.ghtml",
+   "https://www.gazetadopovo.com.br/republica/fachin-envia-a-pgr-novos-relatorios-da-pf-sobre-citacoes-a-ministros-no-caso-master/",
+   "https://www.gazetadopovo.com.br/republica/fachin-devolve-caso-master-para-andre-mendonca/"
+  ],
+  "tokens": [
+   "alcolu",
+   "andre",
+   "caca",
+   "caso",
+   "citaco",
+   "consul",
+   "cpi",
+   "criar",
+   "decidi",
+   "despud",
+   "devolv",
+   "envia",
+   "fachin",
+   "fora",
+   "grupo",
+   "julgam",
+   "master",
+   "mendes",
+   "mendon",
+   "minist",
+   "moraes",
+   "novos",
+   "obriga",
+   "ordem",
+   "pedido",
+   "pgr",
+   "quer",
+   "questa",
+   "reage",
+   "relato",
+   "retoma",
+   "segue",
+   "stf",
+   "vota",
+   "zanin"
+  ],
+  "video_id": "cniex5CrWDs",
+  "fotos": [
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Presidente do STF Gilmar Mendes.jpg",
+   "File:MendesXBarbosa.jpg",
+   "File:Webysther 20180212170217 - STF - Supremo Tribunal Federal.jpg",
+   "File:Webysther 20180212170405 - STF - Supremo Tribunal Federal.jpg"
+  ]
  }
 ]
