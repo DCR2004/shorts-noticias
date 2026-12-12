@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-11-30T15:09:54.013536+00:00",
-  "manchete": "Lula planeja retorno de Gleisi Hoffmann",
-  "titulo": "Lula planeja retorno de Gleisi Hoffmann ao governo no próximo ano",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-deve-chamar-gleisi-hoffmann-de-volta-ao-governo/"
-  ],
-  "tokens": [
-   "chamar",
-   "deve",
-   "gleisi",
-   "govern",
-   "hoffma",
-   "lula",
-   "volta"
-  ],
-  "video_id": "kqTFJtiCIHc",
-  "fotos": [
-   "File:Gleisi Hoffmann - Ato em defesa da Democracia.webm",
-   "File:Dilma Rousseff, Michel Temer, Gleisi Hoffmann e Aldo Rebelo 2011.jpg",
-   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
-   "File:Presidente-interino-André-Fufuca-Rodrigo-Maia-Gleisi-Hoffmann-Foto -Lula-Marques-agência-PT-4.jpg",
-   "File:Palacio do Planalto.jpeg",
-   "File:Palacio do Planalto - Brasilia.jpg"
-  ]
- },
- {
   "data": "2026-11-30T15:41:15.895541+00:00",
   "manchete": "STF determina reforço contra queimadas no PA e MA",
   "titulo": "STF manda governo reforçar combate a queimadas no Pará e Maranhão",
@@ -12969,6 +12942,46 @@
    "File:Gilberto Kassab & Jacques Biot (38973114225).jpg",
    "File:Vistas de Brasília - Palácio da Alvorada (1).jpg",
    "File:Palácio da Alvorada (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T00:40:40.991674+00:00",
+  "manchete": "Aneel aprova Tarifa Hora Certa",
+  "titulo": "Conta de Luz Tera Cobranca por Horario de Consumo Decidida pela Aneel",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+   "https://www.cnnbrasil.com.br/infra/aneel-aprova-tarifa-de-energia-com-precos-diferentes-por-horario/"
+  ],
+  "tokens": [
+   "alto",
+   "aneel",
+   "aprova",
+   "certa",
+   "cobran",
+   "consum",
+   "conta",
+   "decide",
+   "difere",
+   "eletri",
+   "energi",
+   "hora",
+   "horari",
+   "luz",
+   "precos",
+   "tarifa",
+   "tera",
+   "unidad"
+  ],
+  "video_id": "2i2KYzx64W8",
+  "fotos": [
+   "File:Aneel abre consulta pública sobre produção de energia em casa.webm",
+   "File:CCT - Plano Nacional de Banda Larga (15090429104).jpg",
+   "File:Conselho de política energética aprova contratação da Petrobras para exploração de óleo excedente.webm",
+   "File:CCT - Plano Nacional de Banda Larga (15524498139).jpg",
+   "File:06.11.2026 - Reunião Extraordinária do Conselho Nacional de Política Energética (CNPE) - 55635272342.jpg",
+   "File:06.11.2026 - Reunião Extraordinária do Conselho Nacional de Política Energética (CNPE) - 55636255841.jpg"
   ]
  }
 ]
