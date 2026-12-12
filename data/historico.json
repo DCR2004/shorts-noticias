@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-01T14:11:14.681104+00:00",
-  "manchete": "Campos Neto elogia indicação de Trabuco",
-  "titulo": "Campos Neto elogia escolha de Trabuco para a Fazenda",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://revistaoeste.com/economia/campos-neto-chama-indicacao-de-trabuco-de-golpe-de-mestre-de-lula/"
-  ],
-  "tokens": [
-   "campos",
-   "chama",
-   "golpe",
-   "indica",
-   "lula",
-   "mestre",
-   "neto",
-   "trabuc"
-  ],
-  "video_id": "FipXM7VDcNc",
-  "fotos": [
-   "File:Lançamento do PIX.webm",
-   "File:Roberto Campos Neto BC firma.png",
-   "File:Brasil em Dia - 18 de março de 2021.webm",
-   "File:Roberto Campos Neto CAE 2019-11-19 5.jpg",
-   "File:Livro do Banco Central do Brasil em 1978.jpg",
-   "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg"
-  ]
- },
- {
   "data": "2026-12-01T14:42:21.007871+00:00",
   "manchete": "Salomão ganha força para vaga no STF",
   "titulo": "Luís Felipe Salomão ganha força como nome de consenso para vaga no STF",
@@ -12854,6 +12826,36 @@
    "File:Sonia Bragga.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 082.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 160.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T23:39:43.609699+00:00",
+  "manchete": "Lula quer governo de coalizão e união",
+  "titulo": "Lula defende governo de coalizao e uniao apos eleicoes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel.htm",
+   "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/"
+  ],
+  "tokens": [
+   "acabou",
+   "agora",
+   "clima",
+   "coaliz",
+   "democr",
+   "eleica",
+   "govern",
+   "lula",
+   "natal",
+   "possiv",
+   "quer"
+  ],
+  "video_id": "dlNEGgdk8eA",
+  "fotos": [
+   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
+   "File:Memorial J Kubitschek Brasilia 2009.jpg",
+   "File:Brasilia, Brazil.webm",
+   "File:Memorial J Kubitschek Brasilia statue.jpg"
   ]
  }
 ]
