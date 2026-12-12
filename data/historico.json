@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-11-30T16:09:48.461639+00:00",
-  "manchete": "Planalto mapeia ala governista no PL",
-  "titulo": "Planalto mapeia parlamentares do PL que podem votar com o governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/planalto-mapeia-ala-governista-no-pl-com-22-deputados-e-3-senadores/"
-  ],
-  "tokens": [
-   "22",
-   "3",
-   "ala",
-   "deputa",
-   "govern",
-   "mapeia",
-   "planal",
-   "senado"
-  ],
-  "video_id": "V-t7PYP6RSI",
-  "fotos": [
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III (Speech) - 1 October 2012.webm",
-   "File:Palácio do Planalto - 2 (8726935114).jpg",
-   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
-   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg",
-   "File:Logo nuevo Partido Liberal de Chile.png",
-   "File:María Luisa Candia Torrents Hija de Daniel Candia, fundador del Partido Liberal (1887) y Mercedes Torrents.jpg"
-  ]
- },
- {
   "data": "2026-11-30T16:41:03.209261+00:00",
   "manchete": "Janja vai coordenar posse de Lula",
   "titulo": "Governo nomeia Janja para coordenar a cerimônia de posse de Lula em 2027",
@@ -12970,6 +12942,34 @@
   "fotos": [
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 01.jpg",
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 15.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T01:39:06.005920+00:00",
+  "manchete": "Ação no STF contra emenda do ajuste fiscal",
+  "titulo": "PSOL e OAB acionam STF contra emenda do ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/deputada-do-psol-aciona-o-stf-contra-emenda-do-ajuste-fiscal/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-do-psol-e-oab-capixaba-vao-ao-stf-contra-emenda-do-ajuste-fiscal.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-do-psol-e-oab-capixaba-vao-ao-stf-contra-emenda-do-ajuste-fiscal.shtml"
+  ],
+  "tokens": [
+   "aciona",
+   "ajuste",
+   "capixa",
+   "deputa",
+   "emenda",
+   "fiscal",
+   "oab",
+   "psol",
+   "stf",
+   "vao"
+  ],
+  "video_id": "R0aJ0JmhUvU",
+  "fotos": [
+   "File:Fernanda Melchionna em março de 2019.jpg",
+   "File:Fernanda Melchionna em março de 2019 (cropped).jpg"
   ]
  }
 ]
