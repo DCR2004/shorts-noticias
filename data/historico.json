@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-01T10:08:55.210706+00:00",
-  "manchete": "Valdemar ameaça travar Congresso por anistia",
-  "titulo": "Valdemar ameaça travar Congresso por anistia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/apos-impasse-sobre-reuniao-valdemar-ameaca-travar-congresso-por-anistia/",
-   "https://www.gazetadopovo.com.br/republica/valdemar-elogia-lula-e-oferece-oposicao-moderada-em-troca-de-anistia-a-presos-do-8-1/"
-  ],
-  "tokens": [
-   "1",
-   "8",
-   "ameaca",
-   "anisti",
-   "apos",
-   "congre",
-   "elogia",
-   "impass",
-   "lula",
-   "mas",
-   "oferec",
-   "presos",
-   "reunia",
-   "travar",
-   "tregua",
-   "valdem"
-  ],
-  "video_id": "EE4SYUDYfZk",
-  "fotos": [
-   "File:Pronunciamento do presidente da República Jair Bolsonaro (06-03-2020).webm"
-  ]
- },
- {
   "data": "2026-12-01T10:40:04.615625+00:00",
   "manchete": "Deputados do PL contrariam partido em votações",
   "titulo": "Deputados do PL votam com governo Lula e geram divergência no partido",
@@ -12850,5 +12818,49 @@
   ],
   "video_id": "nN8ZlUqgSyc",
   "fotos": []
+ },
+ {
+  "data": "2026-12-12T19:41:40.313353+00:00",
+  "manchete": "Atrações da posse de Lula são anunciadas",
+  "titulo": "Janja anuncia Zeca Pagodinho e Tom Morello para posse de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/janja-anuncia-novas-atracoes-para-festa-da-posse-de-lula/",
+   "https://www.cnnbrasil.com.br/politica/janja-anuncia-zeca-pagodinho-xama-e-mais-artistas-na-posse-de-lula/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/12/em-live-com-lula-e-janones-janja-anuncia-atracoes-da-posse-presidencial.ghtml"
+  ],
+  "tokens": [
+   "500",
+   "anunci",
+   "artist",
+   "atraco",
+   "estima",
+   "festa",
+   "janja",
+   "lado",
+   "lista",
+   "lula",
+   "maria",
+   "mil",
+   "morell",
+   "novas",
+   "pagodi",
+   "pessoa",
+   "posse",
+   "rita",
+   "shows",
+   "tom",
+   "xama",
+   "zeca"
+  ],
+  "video_id": "261RC5COM3c",
+  "fotos": [
+   "File:Presidente Lula participa de coroação do rei Charles III.webm",
+   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145434).jpg",
+   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53857881807).jpg",
+   "File:Governo - Evento cultural na posse.webm"
+  ]
  }
 ]
