@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-01T10:40:04.615625+00:00",
-  "manchete": "Deputados do PL contrariam partido em votações",
-  "titulo": "Deputados do PL votam com governo Lula e geram divergência no partido",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/13-deputados-do-pl-contrariaram-partido-em-votacoes-de-interesse-de-lula/"
-  ],
-  "tokens": [
-   "13",
-   "contra",
-   "deputa",
-   "intere",
-   "lula",
-   "partid",
-   "votaco"
-  ],
-  "video_id": "vAemK6Kj7zY",
-  "fotos": [
-   "File:Deputados pedem ao STF para suspender tramitação da Reforma da Previdência.webm",
-   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg"
-  ]
- },
- {
   "data": "2026-12-01T11:09:33.267802+00:00",
   "manchete": "Alckmin comandara Seguranca Publica",
   "titulo": "Geraldo Alckmin e o novo Ministerio da Seguranca Publica",
@@ -12861,6 +12837,33 @@
    "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145434).jpg",
    "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53857881807).jpg",
    "File:Governo - Evento cultural na posse.webm"
+  ]
+ },
+ {
+  "data": "2026-12-12T20:09:22.669486+00:00",
+  "manchete": "Senado agora é instituição científica",
+  "titulo": "Senado vira instituicao cientifica para gastar fora do arcabouço",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml"
+  ],
+  "tokens": [
+   "abre",
+   "alcolu",
+   "arcabo",
+   "caminh",
+   "cienti",
+   "despes",
+   "fora",
+   "instit",
+   "reconh",
+   "senado"
+  ],
+  "video_id": "qoN7I7nvjls",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 201.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 059.jpg"
   ]
  }
 ]
