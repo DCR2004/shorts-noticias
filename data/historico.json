@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-11-30T19:09:43.528552+00:00",
-  "manchete": "Deputada firma acordo de R$ 100 mil por assédio",
-  "titulo": "Deputada do RJ firma acordo de 100 mil reais com MPT por assédio eleitoral",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/30/deputada-que-incentivou-demissao-de-eleitores-do-lula-firma-acordo-de-r-100-mil-com-o-mpt.htm",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/deputada-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral"
-  ],
-  "tokens": [
-   "100",
-   "acao",
-   "acordo",
-   "assedi",
-   "demiss",
-   "deputa",
-   "eleito",
-   "encerr",
-   "firma",
-   "incent",
-   "lula",
-   "mil",
-   "mpt",
-   "pagara"
-  ],
-  "video_id": "Zar7NnGqkZk",
-  "fotos": [
-   "File:ONU lembra Dia da Visibilidade Trans e Travesti com debate sobre saúde, trabalho e direitos.webm",
-   "File:Ministério Público do Trabalho em Juazeiro do Norte.jpg",
-   "File:Rio de Janeiro na década de 60 - Sol no Labirinto.webm",
-   "File:IBPA 10167 - SMED é parceira do Ministério Público do Trabalho em Programa - 2017-09-26 - Bibiana Brum-Divulgação PMPA.jpg",
-   "File:Rio de Janeiro skyline and Sugarloaf Mountain at sunset, Brazil 3.jpg",
-   "File:Rocinha, Rio de Janeiro Project.jpg"
-  ]
- },
- {
   "data": "2026-11-30T19:40:17.172181+00:00",
   "manchete": "Movimento negro cobra ministra negra no STF",
   "titulo": "Movimento negro cobra indicação de mulher negra para vaga no STF",
@@ -12928,6 +12893,51 @@
    "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
    "File:Eduardo Bolsonaro em maio de 2019.jpg",
    "File:Eduardo Bolsonaro em abril de 2019.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T10:42:00.874835+00:00",
+  "manchete": "Congresso promulga PEC do ajuste fiscal",
+  "titulo": "Congresso promulga PEC do ajuste fiscal e libera doação empresarial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+   "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/",
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+   "https://www.cartacapital.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+   "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "aprova",
+   "camara",
+   "campan",
+   "congre",
+   "consti",
+   "desidr",
+   "emenda",
+   "empres",
+   "financ",
+   "fiscal",
+   "gastos",
+   "govern",
+   "libera",
+   "lula",
+   "origin",
+   "pec",
+   "promul",
+   "relaca",
+   "segue",
+   "segund",
+   "texto",
+   "trava",
+   "turno"
+  ],
+  "video_id": "pc4_sYs9a9Q",
+  "fotos": [
+   "File:Hugo Motta em fevereiro de 2015.jpg",
+   "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg"
   ]
  }
 ]
