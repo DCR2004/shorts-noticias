@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-01T02:39:44.133881+00:00",
-  "manchete": "Lula negocia ministérios com partidos do Centrão",
-  "titulo": "Lula se reúne com Centrão para negociar ministérios e articulação política",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/11/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica.shtml"
-  ],
-  "tokens": [
-   "articu",
-   "centra",
-   "forca",
-   "ganha",
-   "lider",
-   "lula",
-   "mdb",
-   "minist",
-   "politi",
-   "reunir",
-   "tratar"
-  ],
-  "video_id": "CWN3-o-bTVo",
-  "fotos": [
-   "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm",
-   "File:Isnaldo Bulhões.jpg",
-   "File:Isnaldo Bulhões (cropped).jpg",
-   "File:Congresso Nacional (29018778513).jpg"
-  ]
- },
- {
   "data": "2026-12-01T09:11:22.621473+00:00",
   "manchete": "Reunião entre Lula e Valdemar é cancelada",
   "titulo": "Cancelamento de reunião entre Lula e Valdemar gera crise e divergências",
@@ -12890,5 +12859,28 @@
    "File:Paulo Gonet.jpg",
    "File:Homologação do tombamento de obras do Niemeyer (34321040524).jpg"
   ]
+ },
+ {
+  "data": "2026-12-12T18:09:47.831219+00:00",
+  "manchete": "Lula defende PEC do Ajuste Fiscal",
+  "titulo": "Lula defende PEC do Ajuste Fiscal e garante que não haverá cortes em benefícios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios/",
+   "https://www.cartacapital.com.br/carta-capital/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
+  ],
+  "tokens": [
+   "ajuste",
+   "aprova",
+   "benefi",
+   "defend",
+   "fiscal",
+   "lula",
+   "nega",
+   "reduca"
+  ],
+  "video_id": "kdCTW-ug-v8",
+  "fotos": []
  }
 ]
