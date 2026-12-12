@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-01T12:39:41.151065+00:00",
-  "manchete": "Governo libera R$ 3,43 bi em gastos e emendas",
-  "titulo": "Governo libera 3 bilhões e 43 milhões de reais após reduzir contenção de gastos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/governo-libera-r-710-mi-para-emendas-e-r-605-mi-para-educacao-ao-reduzir-contencao-de-despesas.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-libera-r-710-mi-para-emendas-e-r-605-mi-para-educacao-ao-reduzir-contencao-de-despesas.shtml"
-  ],
-  "tokens": [
-   "605",
-   "710",
-   "conten",
-   "despes",
-   "educac",
-   "emenda",
-   "govern",
-   "libera",
-   "reduzi"
-  ],
-  "video_id": "_CoUIsscEdY",
-  "fotos": [
-   "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
-   "File:Palácio do Planalto (14091329059).jpg",
-   "File:Novo piso salarial para professores da Educação Básica.webm",
-   "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
-  ]
- },
- {
   "data": "2026-12-01T13:12:39.279724+00:00",
   "manchete": "Durigan e Trabuco discutem PEC de gastos",
   "titulo": "Dario Durigan e Luiz Carlos Trabuco discutem PEC de gastos em São Paulo",
@@ -12851,6 +12823,31 @@
    "File:Michelle Bolsonaro acena.jpg",
    "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS.jpg",
    "File:Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T22:09:27.567744+00:00",
+  "manchete": "Nunes Marques vota para barrar recurso",
+  "titulo": "TSE vota recurso de Bolsonaro contra inelegibilidade",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/nunes-marques-vota-para-barrar-recurso-de-bolsonaro-contra-inelegibilidade-no-tse/"
+  ],
+  "tokens": [
+   "barrar",
+   "bolson",
+   "ineleg",
+   "marque",
+   "nunes",
+   "recurs",
+   "tse",
+   "vota"
+  ],
+  "video_id": "EhZ7btrnYUA",
+  "fotos": [
+   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
+   "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
+   "File:Presidente Jair Messias Bolsonaro.jpg"
   ]
  }
 ]
