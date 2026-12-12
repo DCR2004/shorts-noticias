@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-01T11:39:41.900654+00:00",
-  "manchete": "Zema rebate Cleitinho sobre dívida",
-  "titulo": "Zema rebate Cleitinho e nega responsabilidade por dívida de Minas Gerais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://mais.uol.com.br/v/17429397"
-  ],
-  "tokens": [
-   "1",
-   "bilion",
-   "cleiti",
-   "divida",
-   "fez",
-   "gerais",
-   "minas",
-   "nao",
-   "real",
-   "rebate",
-   "zema"
-  ],
-  "video_id": "-uWg34eggAc",
-  "fotos": [
-   "File:Grupo Rouge faz mega show em Belo Horizonte.webm",
-   "File:Romeu Zema em maio de 2019.jpg",
-   "File:17.12.2024- Entrevistas Diversas- Romeu Zema.jpg",
-   "File:Agostinho Patrus, Presidente da Assembleia Legislativa de Minas Gerais (ALMG).jpg",
-   "File:Assembléia Legislativa de Minas Gerais - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-01T12:11:33.556944+00:00",
   "manchete": "Lula adia escolha para o STF",
   "titulo": "Lula adia decisao sobre STF apos Alcolumbre apresentar dois nomes",
@@ -12856,5 +12826,33 @@
   ],
   "video_id": "7xHJ6Y5iLhw",
   "fotos": []
+ },
+ {
+  "data": "2026-12-12T21:10:25.080753+00:00",
+  "manchete": "Tagliaferro pede proteção à OEA contra Moraes",
+  "titulo": "Tagliaferro pede proteção à OEA após voto de Moraes no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/tagliaferro-pede-protecao-com-urgencia-a-oea-apos-voto-de-moraes-para-condena-lo/"
+  ],
+  "tokens": [
+   "apos",
+   "conden",
+   "moraes",
+   "oea",
+   "pede",
+   "protec",
+   "taglia",
+   "urgenc",
+   "voto"
+  ],
+  "video_id": "TJ5jh4XIszg",
+  "fotos": [
+   "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
+   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
+   "File:20250731 091348 pagenumber-2.png",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg"
+  ]
  }
 ]
