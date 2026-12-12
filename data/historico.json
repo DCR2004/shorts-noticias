@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-11-30T22:10:45.886270+00:00",
-  "manchete": "Moraes autoriza ex-ministro a fazer Enem",
-  "titulo": "Moraes autoriza ex-ministro Paulo Sérgio Nogueira a fazer Enem na prisão",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/moraes-autoriza-ex-ministro-da-defesa-de-bolsonaro-a-fazer-enem/",
-   "https://www.cnnbrasil.com.br/politica/moraes-autoriza-ex-comandante-do-exercito-a-fazer-provas-do-enem/",
-   "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-pela-trama-golpista-a-fazer-enem-em-brasilia.ghtml"
-  ],
-  "tokens": [
-   "autori",
-   "bolson",
-   "brasil",
-   "comand",
-   "conden",
-   "defesa",
-   "enem",
-   "exerci",
-   "fazer",
-   "golpis",
-   "minist",
-   "moraes",
-   "provas",
-   "trama"
-  ],
-  "video_id": "y8lgD5d9sA4",
-  "fotos": [
-   "File:Cerimônia de abertura, palavras do Ministro da Defesa, Paulo Sérgio Nogueira de Oliveira. (52085948780).jpg",
-   "File:01 04 2022 - General de Exército Paulo Sérgio Nogueira de Oliveira assume Ministério da Defesa (51975909181).jpg",
-   "File:2026-08-25 Solenidade de outorga da comenda do Exército Brasileiro, 049.jpg",
-   "File:2026-08-25 Solenidade de outorga da comenda do Exército Brasileiro, 012.jpg"
-  ]
- },
- {
   "data": "2026-11-30T22:39:58.912261+00:00",
   "manchete": "Alckmin será ministro da Segurança",
   "titulo": "Lula anuncia Geraldo Alckmin como futuro ministro da Segurança Pública",
@@ -12936,6 +12902,36 @@
    "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
    "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
    "File:Luiz Edson Fachin sabatina.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T13:39:19.877225+00:00",
+  "manchete": "TSE julga recurso sobre Marina JHC",
+  "titulo": "TSE marca julgamento sobre candidatura de Marina JHC ao Senado",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/al/alagoas/noticia/2026/12/12/tse-marca-julgamento-de-recurso-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml"
+  ],
+  "tokens": [
+   "impedi",
+   "jhc",
+   "julgam",
+   "marca",
+   "marina",
+   "pode",
+   "posse",
+   "recurs",
+   "senado",
+   "tse"
+  ],
+  "video_id": "CD8pKTU4-yo",
+  "fotos": [
+   "File:1000 dias de Governo- Confira as entregas em Alagoas.webm",
+   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
+   "File:Rota de Fuga.webm",
+   "File:Tribunal Superior Eleitoral in 28-08-2025 13.jpg",
+   "File:Canoas paraguayas dando abordagem ao monitor ALAGOAS, nas proximidades das baterias do Timbó..jpg",
+   "File:Monitor-encouraçado-Alagoas-no-Rio-de-Janeiro.jpg"
   ]
  }
 ]
