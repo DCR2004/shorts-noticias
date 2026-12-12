@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-01T02:10:15.481554+00:00",
-  "manchete": "Senado pode flexibilizar regras para agências",
-  "titulo": "Senado avalia fim de quarentena para diretores de agências reguladoras",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/mais-avanco-da-politicagem-contra-agencias-reguladoras.shtml",
-   "https://www.gazetadopovo.com.br/republica/senado-avalia-projeto-para-flexibilizar-indicacoes-politicas-em-agencias/",
-   "https://www.gazetadopovo.com.br/republica/entidades-empresariais-mobilizam-contra-flexibilizacao-regras-agencias-reguladoras/",
-   "https://www.gazetadopovo.com.br/republica/senado-pode-abrir-caminho-loteamento-politico-agencias-reguladoras/"
-  ],
-  "tokens": [
-   "abrir",
-   "agenci",
-   "avalia",
-   "avanco",
-   "caminh",
-   "empres",
-   "entida",
-   "flexib",
-   "indica",
-   "loteam",
-   "mobili",
-   "pode",
-   "politi",
-   "projet",
-   "regras",
-   "regula",
-   "senado"
-  ],
-  "video_id": "VaakuxpOmEY",
-  "fotos": [
-   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 395.jpg",
-   "File:Congresso em Brasília discute a utilização de substâncias químicas na natureza.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
-   "File:Congresso Nacional (29532228922).jpg",
-   "File:Brasília Souvenir 01.jpg"
-  ]
- },
- {
   "data": "2026-12-01T02:39:44.133881+00:00",
   "manchete": "Lula negocia ministérios com partidos do Centrão",
   "titulo": "Lula se reúne com Centrão para negociar ministérios e articulação política",
@@ -12898,6 +12858,37 @@
    "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55674268172).jpg",
    "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
    "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T17:41:05.921483+00:00",
+  "manchete": "Lula rejeita adiamento da jornada 5x2",
+  "titulo": "Lula critica pedido de adiamento da jornada 5x2 e cobra dialogo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
+  ],
+  "tokens": [
+   "5x2",
+   "adiame",
+   "cobra",
+   "contes",
+   "dialog",
+   "empres",
+   "escala",
+   "jornad",
+   "lula",
+   "pedido",
+   "rejeit"
+  ],
+  "video_id": "WEbTes_IXMA",
+  "fotos": [
+   "File:Pronunciamento de derrota do presidente Jair Bolsonaro.webm",
+   "File:Benedito Gonçalves, Ricardo Lewandowski e Paulo Gonet na sessão do TSE 23.03.2023.jpg",
+   "File:Paulo Gonet.jpg",
+   "File:Homologação do tombamento de obras do Niemeyer (34321040524).jpg"
   ]
  }
 ]
