@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-30T23:39:35.891993+00:00",
-  "manchete": "MP Eleitoral pede rejeição de contas de Michelle",
-  "titulo": "MP Eleitoral pede rejeição de contas de campanha de Michelle Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/mp-eleitoral-pede-rejeicao-de-contas-de-michelle-bolsonaro-defesa-aponta-valor-irrisorio/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-publico-eleitoral-defende-rejeicao-de-contas-de-michelle-bolsonaro-ao-senado.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-publico-eleitoral-defende-rejeicao-de-contas-de-michelle-bolsonaro-ao-senado.shtml",
-   "https://www.cartacapital.com.br/justica/mp-eleitoral-pede-rejeicao-das-contas-de-michelle-bolsonaro/",
-   "https://g1.globo.com/politica/noticia/2026/11/30/mp-eleitoral-pede-rejeicao-das-contas-de-michelle-bolsonaro-por-irregularidades.ghtml"
-  ],
-  "tokens": [
-   "aponta",
-   "bolson",
-   "chapa",
-   "contas",
-   "defend",
-   "defesa",
-   "eleito",
-   "irriso",
-   "michel",
-   "minist",
-   "pede",
-   "procur",
-   "public",
-   "rejeic",
-   "senado",
-   "valor"
-  ],
-  "video_id": "gwUn0RgHswY",
-  "fotos": [
-   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
-   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
-   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
-   "File:Tribunal Superior Eleitoral.png",
-   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
-  ]
- },
- {
   "data": "2026-12-01T00:09:44.679684+00:00",
   "manchete": "Nikolas obriga vereadores do PL a votarem em BH",
   "titulo": "Nikolas Ferreira obriga vereadores do PL a votarem em BH",
@@ -12918,5 +12879,32 @@
    "File:Praça Pinto Caetano de São Joaquim ( Distrito de Umirim ).jpg",
    "File:Igreja nossa senhora da natividade - umirim.jpg"
   ]
+ },
+ {
+  "data": "2026-12-12T15:09:38.322830+00:00",
+  "manchete": "Lula enviará projeto contra supersalários na segunda",
+  "titulo": "Lula anuncia envio de projeto ao Congresso contra supersalários",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
+   "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/",
+   "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda"
+  ],
+  "tokens": [
+   "14",
+   "congre",
+   "enviar",
+   "fala",
+   "feira",
+   "judici",
+   "lula",
+   "politi",
+   "projet",
+   "reform",
+   "segund",
+   "supers"
+  ],
+  "video_id": "Ul7JF0nKHJ4",
+  "fotos": []
  }
 ]
