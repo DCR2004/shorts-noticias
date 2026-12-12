@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-11-30T18:40:15.493215+00:00",
-  "manchete": "STF mantém passaportes de Flávio Bolsonaro suspensos",
-  "titulo": "STF mantém passaportes de Flavio Bolsonaro suspensos",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/dino-passaporte-flavio.ghtm",
-   "https://www.metropoles.com/colunas/manoela-alcantara/julgamento-flavio-bolsonaro-stf-passaportes"
-  ],
-  "tokens": [
-   "cancel",
-   "dino",
-   "flavio",
-   "manter",
-   "moraes",
-   "passap",
-   "segue",
-   "suspen",
-   "vota"
-  ],
-  "video_id": "AvoV5R3ZK0E",
-  "fotos": [
-   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
-   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
-   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
-   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
-   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
-   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
-  ]
- },
- {
   "data": "2026-11-30T19:09:43.528552+00:00",
   "manchete": "Deputada firma acordo de R$ 100 mil por assédio",
   "titulo": "Deputada do RJ firma acordo de 100 mil reais com MPT por assédio eleitoral",
@@ -12931,6 +12901,33 @@
   "fotos": [
    "File:Palácio da Alvorada (1).jpg",
    "File:Palácio da Alvorada (7).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T10:16:02.775561+00:00",
+  "manchete": "Atritos entre Nikolas Ferreira e clã Bolsonaro",
+  "titulo": "Divergências entre Nikolas Ferreira e filhos de Bolsonaro expõem crise no PL",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/nikolas-x-bolsonaros-leia-a-linha-do-tempo-dos-conflitos/",
+   "https://www.metropoles.com/blog-do-noblat/enquetes/nikolas-na-berlinda"
+  ],
+  "tokens": [
+   "berlin",
+   "bolson",
+   "confli",
+   "leia",
+   "linha",
+   "nikola",
+   "tempo"
+  ],
+  "video_id": "Y0iTlpLx5Cg",
+  "fotos": [
+   "File:Eduardo Bolsonaro.ogg",
+   "File:Documento falso de Nikolas Ferreira.jpg",
+   "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
+   "File:Eduardo Bolsonaro em maio de 2019.jpg",
+   "File:Eduardo Bolsonaro em abril de 2019.jpg"
   ]
  }
 ]
