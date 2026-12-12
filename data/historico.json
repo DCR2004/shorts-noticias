@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-01T01:10:10.861610+00:00",
-  "manchete": "Plenário do STF definirá relatoria do caso Master",
-  "titulo": "STF deve definir relatoria do caso Banco Master ainda em 2026",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/fachin-diz-que-plenario-do-stf-definira-relatoria-do-caso-master-ainda-neste-ano/",
-   "https://www.cartacapital.com.br/justica/stf-deve-decidir-ainda-em-2026-se-relatoria-do-caso-master-fica-com-mendonca-diz-fachin/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
-   "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/",
-   "https://www.cnnbrasil.com.br/politica/fachin-diz-que-stf-decidira-sobre-relatoria-do-master-ainda-este-ano/"
-  ],
-  "tokens": [
-   "2026",
-   "ainda",
-   "ate",
-   "caso",
-   "decidi",
-   "decisa",
-   "defini",
-   "deve",
-   "fachin",
-   "fica",
-   "fim",
-   "futuro",
-   "master",
-   "mendon",
-   "plenar",
-   "preve",
-   "relato",
-   "stf"
-  ],
-  "video_id": "auTH8FzMxgI",
-  "fotos": [
-   "File:Assinada a nomeação de André Mendonça para o STF.webm",
-   "File:André Mendonça 2011.jpg",
-   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
-   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg",
-   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
-   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg"
-  ]
- },
- {
   "data": "2026-12-01T01:39:12.886485+00:00",
   "manchete": "Gonet pede que STF aceite denúncia sobre STJ",
   "titulo": "Gonet pede que STF aceite denúncia contra 9 por venda de decisões",
@@ -12909,5 +12866,42 @@
   ],
   "video_id": "8z698FZnXbE",
   "fotos": []
+ },
+ {
+  "data": "2026-12-12T16:41:22.909813+00:00",
+  "manchete": "Lula adia anúncio de ministros para pós-G20",
+  "titulo": "Lula adia anúncio de ministros para depois de viagem aos Estados Unidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.htm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
+   "https://www.metropoles.com/brasil/lula-adia-anuncio-de-ministros-do-4o-mandato-para-depois-da-viagem-ao-g20"
+  ],
+  "tokens": [
+   "20",
+   "acusad",
+   "adia",
+   "afasta",
+   "anunci",
+   "auxili",
+   "corrup",
+   "depois",
+   "g20",
+   "imedia",
+   "lula",
+   "mandat",
+   "minist",
+   "novos",
+   "sera",
+   "viagem"
+  ],
+  "video_id": "jPTdYWsiPFw",
+  "fotos": [
+   "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
+   "File:Geraldo Alckmin (8532349687).jpg",
+   "File:Geraldo Alckmin in 2006.jpg"
+  ]
  }
 ]
