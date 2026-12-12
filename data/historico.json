@@ -1,57 +1,5 @@
 [
  {
-  "data": "2026-12-01T09:11:22.621473+00:00",
-  "manchete": "Reunião entre Lula e Valdemar é cancelada",
-  "titulo": "Cancelamento de reunião entre Lula e Valdemar gera crise e divergências",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-analisa-quase-reuniao-de-lula-e-valdemar-e-discute-divisoes-entre-pl-e-bolsonarismo.shtml",
-   "https://www.poder360.com.br/poder-congresso/parabens-aos-genios-diz-wajngarten-sobre-reuniao-valdemar-lula/",
-   "https://www.metropoles.com/brasil/pt-resiste-a-reuniao-de-lula-e-valdemar-apos-embate-sobre-anistia",
-   "https://www.cartacapital.com.br/politica/lider-do-pl-na-camara-defende-reuniao-entre-lula-e-valdemar-costa-neto/",
-   "https://www.gazetadopovo.com.br/ultima-analise/qual-o-preco-da-anistia-a-reuniao-entre-lula-e-valdemar/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/lideres-do-pl-defendem-que-reuniao-de-valdemar-com-lula-seja-remarcada.shtml",
-   "https://www.gazetadopovo.com.br/vozes/guilherme-macalossi/valdemar-da-costa-neto-nao-aguenta-mais-ser-oposicao/"
-  ],
-  "tokens": [
-   "aguent",
-   "analis",
-   "anisti",
-   "apos",
-   "bolson",
-   "camara",
-   "costa",
-   "defend",
-   "discut",
-   "diviso",
-   "embate",
-   "genios",
-   "lider",
-   "lidere",
-   "lula",
-   "nao",
-   "neto",
-   "oposic",
-   "parabe",
-   "podcas",
-   "preco",
-   "quase",
-   "remarc",
-   "resist",
-   "reunia",
-   "seja",
-   "valdem",
-   "wajnga"
-  ],
-  "video_id": "n9DuP6-olqA",
-  "fotos": [
-   "File:CPMF será um tributo momentâneo para retomar o crescimento no Brasil, afirma Edinho Silva.webm",
-   "File:Edinho Araújo-2015 02 24.jpg",
-   "File:Pronunciamento oficial do Presidente Jair Bolsonaro sobre COVID-19.webm",
-   "File:Prefeito de Araraquara Edinho Silva (52812787444).jpg"
-  ]
- },
- {
   "data": "2026-12-01T09:39:22.044620+00:00",
   "manchete": "Juizes cobram STF por reajuste salarial",
   "titulo": "Associacoes de juizes pedem reajuste salarial ao Supremo",
@@ -12881,6 +12829,30 @@
    "reduca"
   ],
   "video_id": "kdCTW-ug-v8",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-12T18:39:32.761442+00:00",
+  "manchete": "Federação do centrão busca espaço no governo Lula",
+  "titulo": "Federação do centrão busca espaço no governo Lula em troca de apoio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/federacao-de-partidos-do-centrao-busca-espaco-no-governo-lula-em-troca-de-apoio.shtml"
+  ],
+  "tokens": [
+   "apoio",
+   "busca",
+   "centra",
+   "espaco",
+   "federa",
+   "govern",
+   "lula",
+   "partid",
+   "troca"
+  ],
+  "video_id": "Bfn3sxEjOwg",
   "fotos": []
  }
 ]
