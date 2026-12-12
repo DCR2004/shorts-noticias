@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-11-30T17:40:06.761341+00:00",
-  "manchete": "Valdemar elogia Trabuco e quer falar com Lula",
-  "titulo": "Valdemar elogia escolha de Trabuco para a Fazenda e quer falar com Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/11/30/valdemar-elogia-trabuco-na-fazenda-alckmin-na-seguranca-e-diz-querer-conversar-com-lula.htm",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml",
-   "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss"
-  ],
-  "tokens": [
-   "2015",
-   "alckmi",
-   "compar",
-   "conver",
-   "costa",
-   "crise",
-   "dilma",
-   "elogia",
-   "encont",
-   "escolh",
-   "fazend",
-   "lula",
-   "neto",
-   "pode",
-   "querer",
-   "remarc",
-   "segura",
-   "trabuc",
-   "valdem"
-  ],
-  "video_id": "KbD9jXUWMGs",
-  "fotos": [
-   "File:Dilma Rousseff e Geraldo Alckmin se encontram para falar sobre a crise de água em São Paulo.webm",
-   "File:Palácio do Planalto (14277980235).jpg",
-   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
-   "File:Reflexos do Planalto.jpg"
-  ]
- },
- {
   "data": "2026-11-30T18:11:56.843420+00:00",
   "manchete": "Sóstenes defende Valdemar em reunião com Lula",
   "titulo": "Sóstenes defende diálogo de Valdemar com Lula para buscar indulto a Bolsonaro",
@@ -12949,6 +12910,35 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
    "File:Senado Federal do Brasil Fotos produzidas pelo Senado (16633140182).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T09:12:41.353396+00:00",
+  "manchete": "MP Eleitoral apoia diplomação de Lahesio Bonfim",
+  "titulo": "MP Eleitoral defende diplomação de Lahesio Bonfim no Senado pelo Maranhão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/mp-eleitoral-defende-diplomacao-de-lahesio-bonfim-no-maranhao/",
+   "https://www.cartacapital.com.br/politica/mp-eleitoral-e-contra-pedido-para-barrar-diplomacao-de-senador-eleito-pelo-novo-no-maranhao/"
+  ],
+  "tokens": [
+   "barrar",
+   "bonfim",
+   "defend",
+   "diplom",
+   "eleito",
+   "lahesi",
+   "maranh",
+   "novo",
+   "pedido",
+   "senado"
+  ],
+  "video_id": "vaAaCrgDPSs",
+  "fotos": [
+   "File:Ana de Hollanda e Roseana Sarney em agosto de 2012.jpg",
+   "File:JoseRoseanaSarney.jpg",
+   "File:Lahesio Bonfim Foto em Estúdio 2026 - São Luis MA.jpg",
+   "File:Lahesio2-1.jpg"
   ]
  }
 ]
