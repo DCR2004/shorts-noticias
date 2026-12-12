@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-01T09:39:22.044620+00:00",
-  "manchete": "Juizes cobram STF por reajuste salarial",
-  "titulo": "Associacoes de juizes pedem reajuste salarial ao Supremo",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/colunas/andreza-matais/associacoes-de-juizes-querem-aumento-de-salario-para-ministros-do-stf",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/congresso-e-juizes-pressionam-e-stf-nao-descarta-aumento-de-teto-salarial-de-servidores.shtml"
-  ],
-  "tokens": [
-   "associ",
-   "aument",
-   "congre",
-   "descar",
-   "juizes",
-   "minist",
-   "nao",
-   "pressi",
-   "querem",
-   "salari",
-   "servid",
-   "stf",
-   "teto"
-  ],
-  "video_id": "a5SBrN3N26U",
-  "fotos": [
-   "File:Fortaleza Árabe Alcalá la Vieja - Parque Natural Los Cerros de Alcalá - Alcalá de Henares.webm",
-   "File:Vista de Fortaleza, 2021.jpg",
-   "File:Fortaleza Esporte Clube - 1947.jpg"
-  ]
- },
- {
   "data": "2026-12-01T10:08:55.210706+00:00",
   "manchete": "Valdemar ameaça travar Congresso por anistia",
   "titulo": "Valdemar ameaça travar Congresso por anistia",
@@ -12853,6 +12822,33 @@
    "troca"
   ],
   "video_id": "Bfn3sxEjOwg",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-12T19:09:34.559494+00:00",
+  "manchete": "Governo pede ao STF rejeição de ação sobre 5x2",
+  "titulo": "Governo pede ao STF rejeição de ação contra nova jornada de trabalho",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/agu-pede-ao-supremo-que-rejeite-acao-sobre-o-fim-da-6-x-1/",
+   "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"
+  ],
+  "tokens": [
+   "1",
+   "6",
+   "acao",
+   "adia",
+   "agu",
+   "envia",
+   "fim",
+   "govern",
+   "pede",
+   "pedido",
+   "rejeit",
+   "stf",
+   "suprem"
+  ],
+  "video_id": "nN8ZlUqgSyc",
   "fotos": []
  }
 ]
