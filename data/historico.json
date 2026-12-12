@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-01T00:09:44.679684+00:00",
-  "manchete": "Nikolas obriga vereadores do PL a votarem em BH",
-  "titulo": "Nikolas Ferreira obriga vereadores do PL a votarem em BH",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/minas-gerais/nikolas-obriga-vereadores-a-apoiar-candidato-a-presidencia-da-camara-de-bh",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/candidato-a-presidente-da-camara-pelo-pl-aposta-em-pauta-fiscal.shtml"
-  ],
-  "tokens": [
-   "apoiar",
-   "aposta",
-   "camara",
-   "candid",
-   "fiscal",
-   "nikola",
-   "obriga",
-   "pauta",
-   "presid",
-   "veread"
-  ],
-  "video_id": "CQaHnyTrZeA",
-  "fotos": [
-   "File:Presidente Bolsonaro sobrevoa Belo Horizonte após enchentes.webm",
-   "File:02.08.2023 - Nikolas Ferreira.jpg",
-   "File:Nikolas Ferreira in 2023 (cropped).jpg",
-   "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
-   "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
-  ]
- },
- {
   "data": "2026-12-01T00:39:38.730384+00:00",
   "manchete": "Alessandro Vieira critica Alcolumbre",
   "titulo": "Alessandro Vieira critica Alcolumbre e cobra investigações sobre Banco Master",
@@ -12906,5 +12876,37 @@
   ],
   "video_id": "Ul7JF0nKHJ4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-12T15:40:02.295752+00:00",
+  "manchete": "Secretaria recua após fatiar gastos em SP",
+  "titulo": "Secretaria de Tarcisio recua apos fatiar gastos e abre apuracao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/secretaria-de-tarcisio-recua-apos-fatiar-gastos-para-contratar-sem-licitacao-e-abre-apuracao.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretaria-de-tarcisio-recua-apos-fatiar-gastos-para-contratar-sem-licitacao-e-abre-apuracao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretaria-de-tarcisio-recua-apos-fatiar-gastos-para-contratar-sem-licitacao-e-abre-apuracao.shtml"
+  ],
+  "tokens": [
+   "abre",
+   "apos",
+   "apurac",
+   "contra",
+   "fatiar",
+   "gastos",
+   "licita",
+   "recua",
+   "secret",
+   "tarcis"
+  ],
+  "video_id": "KNfBhGF4nfo",
+  "fotos": [
+   "File:Governo não vai aceitar obras em estradas com baixa qualidade.webm",
+   "File:Logo do Palácio dos Bandeirantes.png",
+   "File:A luta dos Guarani contra o Palácio dos Bandeirantes.webm",
+   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671421).jpg",
+   "File:São Bento Monastery, São Paulo downtown, Brazil.jpg",
+   "File:Monasterio de São Bento, São Paulo, Brazil.jpg"
+  ]
  }
 ]
