@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-01T01:39:12.886485+00:00",
-  "manchete": "Gonet pede que STF aceite denúncia sobre STJ",
-  "titulo": "Gonet pede que STF aceite denúncia contra 9 por venda de decisões",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/11/30/gonet-ve-indicios-de-mais-agentes-do-stj-em-venda-de-decisoes.ghtm",
-   "https://www.cartacapital.com.br/justica/gonet-pede-que-stf-aceite-denuncia-contra-9-pessoas-por-suposta-venda-de-decisoes-no-stj/"
-  ],
-  "tokens": [
-   "9",
-   "aceite",
-   "deciso",
-   "denunc",
-   "gonet",
-   "pede",
-   "pessoa",
-   "stf",
-   "stj",
-   "supost",
-   "venda"
-  ],
-  "video_id": "rrJdirvUNB0",
-  "fotos": [
-   "File:Minuto STJ -45 (14.08.2020).webm",
-   "File:STJ visto do TST 02.jpg",
-   "File:Cristiano Zanin Martins - Coletiva de Imprensa (13.07.2017).webm",
-   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 013.jpg",
-   "File:Benedito Gonçalves, Ricardo Lewandowski e Paulo Gonet na sessão do TSE 23.03.2023.jpg",
-   "File:Paulo Gonet.jpg"
-  ]
- },
- {
   "data": "2026-12-01T02:10:15.481554+00:00",
   "manchete": "Senado pode flexibilizar regras para agências",
   "titulo": "Senado avalia fim de quarentena para diretores de agências reguladoras",
@@ -12902,6 +12870,34 @@
    "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
    "File:Geraldo Alckmin (8532349687).jpg",
    "File:Geraldo Alckmin in 2006.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T17:10:17.544941+00:00",
+  "manchete": "Cleitinho corta verba estatal do Carnaval de BH",
+  "titulo": "Cleitinho retira patrocínio de estatal para o Carnaval de Belo Horizonte",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/cleitinho-retira-r-15-milhoes-de-patrocinio-de-estatal-para-carnaval-de-bh.ghtm",
+   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/cleitinho-anuncia-retirada-de-patrocinio-de-r-15-milhoes-de-estatal-para-carnaval-de-bh.ghtml"
+  ],
+  "tokens": [
+   "15",
+   "anunci",
+   "carnav",
+   "cleiti",
+   "estata",
+   "milhoe",
+   "patroc",
+   "retira"
+  ],
+  "video_id": "R4TePFTe_ZY",
+  "fotos": [
+   "File:Grupo Rouge faz mega show em Belo Horizonte.webm",
+   "File:Senadores da 57ª Legislatura (52689522963).jpg",
+   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55674268172).jpg",
+   "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
+   "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
   ]
  }
 ]
