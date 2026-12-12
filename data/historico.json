@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-30T18:11:56.843420+00:00",
-  "manchete": "Sóstenes defende Valdemar em reunião com Lula",
-  "titulo": "Sóstenes defende diálogo de Valdemar com Lula para buscar indulto a Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/sostenes-defende-tentativa-de-dialogo-de-valdemar-com-lula/",
-   "https://www.cnnbrasil.com.br/politica/lider-do-pl-defende-boa-intencao-de-valdemar-em-buscar-dialogo-com-lula/"
-  ],
-  "tokens": [
-   "boa",
-   "buscar",
-   "defend",
-   "dialog",
-   "intenc",
-   "lider",
-   "lula",
-   "sosten",
-   "tentat",
-   "valdem"
-  ],
-  "video_id": "L0Lt2lGTkso",
-  "fotos": [
-   "File:Pronunciamento do presidente da República Jair Bolsonaro em 24-03-2020.webm",
-   "File:Sóstenes Cavalcante (cropped).jpg",
-   "File:Sóstenes Cavalcante.jpg",
-   "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg"
-  ]
- },
- {
   "data": "2026-11-30T18:40:15.493215+00:00",
   "manchete": "STF mantém passaportes de Flávio Bolsonaro suspensos",
   "titulo": "STF mantém passaportes de Flavio Bolsonaro suspensos",
@@ -12939,6 +12910,27 @@
    "File:JoseRoseanaSarney.jpg",
    "File:Lahesio Bonfim Foto em Estúdio 2026 - São Luis MA.jpg",
    "File:Lahesio2-1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T09:45:23.920388+00:00",
+  "manchete": "Lula recebe PP e Podemos",
+  "titulo": "Lula recebe PP e Podemos para discutir ministérios do governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/milena-teixeira/lula-recebeu-pp-e-podemos-para-tratar-ministerios"
+  ],
+  "tokens": [
+   "lula",
+   "minist",
+   "podemo",
+   "recebe",
+   "tratar"
+  ],
+  "video_id": "ku-nIXc8aU8",
+  "fotos": [
+   "File:Palácio da Alvorada (1).jpg",
+   "File:Palácio da Alvorada (7).jpg"
   ]
  }
 ]
