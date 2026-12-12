@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-01T13:12:39.279724+00:00",
-  "manchete": "Durigan e Trabuco discutem PEC de gastos",
-  "titulo": "Dario Durigan e Luiz Carlos Trabuco discutem PEC de gastos em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/economia/trabuco-se-reune-com-durigan-para-discutir-pec-de-contencao-de-gastos/"
-  ],
-  "tokens": [
-   "conten",
-   "discut",
-   "duriga",
-   "gastos",
-   "pec",
-   "reune",
-   "trabuc"
-  ],
-  "video_id": "cFln507PcVM",
-  "fotos": [
-   "File:Monorail switch moving (São Paulo Metro).webm",
-   "File:Homless selling flowers in São Paulo downtown.jpg",
-   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
-  ]
- },
- {
   "data": "2026-12-01T13:42:25.285886+00:00",
   "manchete": "Boulos deixa o PSOL para se filiar ao PT",
   "titulo": "Guilherme Boulos decide deixar o PSOL e se filiar ao PT a convite de Lula",
@@ -12848,6 +12824,34 @@
    "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
    "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
    "File:Presidente Jair Messias Bolsonaro.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T22:39:03.706907+00:00",
+  "manchete": "STF mantem afastamento de oficial trans",
+  "titulo": "STF mantem afastamento de oficial trans da Marinha",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-afastamento-compulsorio-de-ex-oficial-da-marinha-que-fez-transicao-de-genero.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-afastamento-compulsorio-de-ex-oficial-da-marinha-que-fez-transicao-de-genero.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-afastamento-compulsorio-de-ex-oficial-da-marinha-que-fez-transicao-de-genero.shtml"
+  ],
+  "tokens": [
+   "afasta",
+   "compul",
+   "fez",
+   "genero",
+   "mantem",
+   "marinh",
+   "moraes",
+   "oficia",
+   "transi"
+  ],
+  "video_id": "ryQD5biuZAU",
+  "fotos": [
+   "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm",
+   "File:20250731 091348 pagenumber-3.png",
+   "File:20250731 091348 pagenumber-1.png"
   ]
  }
 ]
