@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-11-30T23:09:12.889641+00:00",
-  "manchete": "Lula fala em mudar patamar do país em novo mandato",
-  "titulo": "Lula diz querer mudar patamar do Brasil em proximo mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-diz-querer-mudar-o-patamar-do-pais-no-proximo-mandato/",
-   "https://g1.globo.com/politica/noticia/2026/11/30/quarto-mandato-lula-fala-em-mudar-patamar-e-em-tratar-mais-da-agenda-economica.ghtml"
-  ],
-  "tokens": [
-   "agenda",
-   "econom",
-   "fala",
-   "lula",
-   "mandat",
-   "mudar",
-   "pais",
-   "patama",
-   "proxim",
-   "quarto",
-   "querer",
-   "tratar"
-  ],
-  "video_id": "H-sORAd5inc",
-  "fotos": [
-   "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg",
-   "File:Exposição do plano piloto de Brasília (1).jpg"
-  ]
- },
- {
   "data": "2026-11-30T23:39:35.891993+00:00",
   "manchete": "MP Eleitoral pede rejeição de contas de Michelle",
   "titulo": "MP Eleitoral pede rejeição de contas de campanha de Michelle Bolsonaro",
@@ -12916,6 +12887,36 @@
   "fotos": [
    "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 001.jpg",
    "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 003.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-12T14:39:37.127328+00:00",
+  "manchete": "Emendas de deputado beneficiam resort da família",
+  "titulo": "Deputado Moses Rodrigues envia emendas para área de resort da família",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/emenda-de-cotado-para-turismo-no-governo-lula-beneficia-area-onde-familia-prepara-resort.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/emenda-de-cotado-para-turismo-no-governo-lula-beneficia-area-onde-familia-prepara-resort.shtml"
+  ],
+  "tokens": [
+   "area",
+   "benefi",
+   "cotado",
+   "emenda",
+   "famili",
+   "govern",
+   "lula",
+   "prepar",
+   "resort",
+   "turism"
+  ],
+  "video_id": "rzBPwfY9-pw",
+  "fotos": [
+   "File:Ministros visitam o Ceará para verificar a situação da Segurança Pública.webm",
+   "File:Presidência (33319160822).jpg",
+   "File:Presidência do Senado (42733488912).jpg",
+   "File:Praça Pinto Caetano de São Joaquim ( Distrito de Umirim ).jpg",
+   "File:Igreja nossa senhora da natividade - umirim.jpg"
   ]
  }
 ]
