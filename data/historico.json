@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-01T11:09:33.267802+00:00",
-  "manchete": "Alckmin comandara Seguranca Publica",
-  "titulo": "Geraldo Alckmin e o novo Ministerio da Seguranca Publica",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/da-maioridade-penal-a-faccoes-o-que-alckmin-ja-disse-sobre-seguranca-publica/",
-   "https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "ativid",
-   "avanco",
-   "crimin",
-   "desafi",
-   "disse",
-   "divers",
-   "faccoe",
-   "maiori",
-   "penal",
-   "public",
-   "segura"
-  ],
-  "video_id": "QqZdD2NQqfU",
-  "fotos": [
-   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
-   "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 407.jpg"
-  ]
- },
- {
   "data": "2026-12-01T11:39:41.900654+00:00",
   "manchete": "Zema rebate Cleitinho sobre dívida",
   "titulo": "Zema rebate Cleitinho e nega responsabilidade por dívida de Minas Gerais",
@@ -12865,5 +12834,27 @@
    "File:2025-11-06, Senado Federal do Brasil - 201.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 059.jpg"
   ]
+ },
+ {
+  "data": "2026-12-12T20:41:35.041872+00:00",
+  "manchete": "Dino quer travar gastos extras no Judiciário",
+  "titulo": "Dino propõe travar pautas-bomba e gastos extras no Judiciário",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/dino-quer-estender-sumula-contra-pautas-bomba-ao-judiciario-entenda-o-impacto/"
+  ],
+  "tokens": [
+   "bomba",
+   "dino",
+   "entend",
+   "estend",
+   "impact",
+   "judici",
+   "pautas",
+   "quer",
+   "sumula"
+  ],
+  "video_id": "7xHJ6Y5iLhw",
+  "fotos": []
  }
 ]
