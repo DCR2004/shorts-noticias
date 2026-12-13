@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-02T12:10:01.906149+00:00",
-  "manchete": "PL busca unidade e aposta em Rogério Marinho",
-  "titulo": "PL tenta manter unidade interna e apoia Rogério Marinho no Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/pl-busca-manter-unidade-e-fortalecer-candidatura-de-marinho-no-senado/"
-  ],
-  "tokens": [
-   "busca",
-   "candid",
-   "fortal",
-   "manter",
-   "marinh",
-   "senado",
-   "unidad"
-  ],
-  "video_id": "c4zMMG1ATzg",
-  "fotos": [
-   "File:Chuvas em Minas Gerais.webm",
-   "File:Entrevistas Diversas (33317612900).jpg",
-   "File:Conheça Jair Bolsonaro, candidato à reeleição no Brasil.webm",
-   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 46.jpg",
-   "File:Michelle Bolsonaro e Jair Bolsonaro.jpg",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-02T12:39:53.096508+00:00",
   "manchete": "Trabuco e Durigan iniciam transição na Fazenda",
   "titulo": "Trabuco e Durigan iniciam transição na Fazenda em Brasília",
@@ -12739,6 +12712,49 @@
    "File:Alessandro Vieira (49091630813).jpg",
    "File:2025-11-06, Senado Federal do Brasil - 035.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 225.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T21:09:37.761597+00:00",
+  "manchete": "Dino defende manter escala 5 por 2 em dezembro",
+  "titulo": "Flavio Dino antecipa voto e defende manter inicio da escala 5 por 2",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
+   "https://www.cnnbrasil.com.br/politica/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/dino-antecipa-voto-e-defende-inicio-da-escala-5x2-em-16-de-dezembro"
+  ],
+  "tokens": [
+   "16",
+   "2",
+   "24",
+   "5",
+   "5x2",
+   "8",
+   "anteci",
+   "defend",
+   "dezemb",
+   "dino",
+   "escala",
+   "flavio",
+   "horas",
+   "inicio",
+   "jornad",
+   "manter",
+   "minuto",
+   "propoe",
+   "quarta",
+   "transi",
+   "voto"
+  ],
+  "video_id": "kjY6kK8e7V4",
+  "fotos": [
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792053).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626564889).jpg",
+   "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
+   "File:Supremo Tribunal Federal2.jpg"
   ]
  }
 ]
