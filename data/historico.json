@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-02T02:39:48.804216+00:00",
-  "manchete": "Lula orienta Alckmin no Ministério da Segurança",
-  "titulo": "Lula orienta Alckmin a focar em finanças de facções no Ministério da Segurança",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-orienta-alckmin-a-priorizar-no-ministerio-da-seguranca-publica-cerco-a-financas-de-faccoes.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-orienta-alckmin-a-priorizar-no-ministerio-da-seguranca-publica-cerco-a-financas-de-faccoes.shtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "cerco",
-   "faccoe",
-   "financ",
-   "lula",
-   "minist",
-   "orient",
-   "priori",
-   "public",
-   "segura"
-  ],
-  "video_id": "kSNJaQ7Xhak",
-  "fotos": [
-   "File:Conheça o Palácio do Planalto, a sede do executivo federal.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
-   "File:Marcha das Mulheres Negras em Brasília 2015.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg"
-  ]
- },
- {
   "data": "2026-12-02T09:09:24.022222+00:00",
   "manchete": "Senado vota fim de quarentena em agências",
   "titulo": "Senado vota projeto para reduzir quarentena em agências reguladoras",
@@ -12746,5 +12717,40 @@
   ],
   "video_id": "A-CfoRwsZWM",
   "fotos": []
+ },
+ {
+  "data": "2026-12-13T17:40:06.481229+00:00",
+  "manchete": "OAB aciona STF contra emenda do ajuste fiscal",
+  "titulo": "OAB aciona STF contra emenda do ajuste fiscal aprovada pelo governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/ajuste-fiscal-faz-constituicao-dobrar-de-tamanho-em-relacao-a-1988/",
+   "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/"
+  ],
+  "tokens": [
+   "1988",
+   "aciona",
+   "acresc",
+   "ajuste",
+   "apos",
+   "consti",
+   "dobra",
+   "emenda",
+   "fiscal",
+   "oab",
+   "relaca",
+   "stf",
+   "tamanh",
+   "texto"
+  ],
+  "video_id": "oMAv3Qm-93c",
+  "fotos": [
+   "File:Felipe Santa Cruz, Presidente da OAB, fala sobre Pinheirinho.webm",
+   "File:Ordem dos Advogados do Brasil - Rio Grande do Sul 0.jpg",
+   "File:Google Earth Timelapse- Brasilia, Brazil.webm",
+   "File:Número de advogados Brasil.png",
+   "File:Brasilia, Brazil.jpg",
+   "File:Brasilia night.jpg"
+  ]
  }
 ]
