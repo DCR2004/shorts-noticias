@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-02T13:44:57.340678+00:00",
-  "manchete": "Governo oferece ministérios ao Centrão",
-  "titulo": "Governo oferece dois ministérios por partido do Centrão",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/governo-oferece-dois-ministerios-a-cada-partido-do-centrao-em-busca-de-apoio-para-lula-no-congresso.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-oferece-normalidade.shtml"
-  ],
-  "tokens": [
-   "apoio",
-   "busca",
-   "cada",
-   "centra",
-   "congre",
-   "dois",
-   "govern",
-   "lula",
-   "minist",
-   "normal",
-   "oferec",
-   "partid"
-  ],
-  "video_id": "fdJ2v3GNlVM",
-  "fotos": [
-   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
-   "File:Esplanada dos Ministérios em 2018.jpg",
-   "File:Governo - População na posse.webm",
-   "File:Esplanada dos Ministérios - 50494146283.jpg"
-  ]
- },
- {
   "data": "2026-12-02T14:09:49.169966+00:00",
   "manchete": "PIB brasileiro recua 0,4% no terceiro trimestre",
   "titulo": "PIB brasileiro recua 0,4% e Lindbergh critica ajuste fiscal",
@@ -12756,6 +12725,36 @@
    "File:PM de Roraima usa novamente a violência contra povos indígenas.webm",
    "File:Parque Nacional do Viruá, Roraima (2).jpg",
    "File:Roraima vistaBase.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-13T22:39:41.925646+00:00",
+  "manchete": "Lula chega aos EUA para a cúpula do G20",
+  "titulo": "Lula chega aos EUA para o G20 e tem encontro previsto com Xi Jinping",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mundo/2026/12/lula-chega-nos-eua-para-g20-com-encontro-previsto-com-xi-mas-nao-com-trump.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-chega-nos-eua-para-g20-com-encontro-previsto-com-xi-mas-nao-com-trump.shtml"
+  ],
+  "tokens": [
+   "chega",
+   "encont",
+   "eua",
+   "g20",
+   "lula",
+   "mas",
+   "nao",
+   "previs",
+   "trump"
+  ],
+  "video_id": "_SwY797Ua60",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
+   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
+   "File:China President Xi Jinping welcomed Philippines President Ferdinand Marcos Jr. - 4 January 2023.webm",
+   "File:Xi Jinping 2019 (49060546152) 2.jpg",
+   "File:Xi Jinping in 2025.jpg",
+   "File:Donald Trump mugshot.jpg"
   ]
  }
 ]
