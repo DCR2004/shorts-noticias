@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-02T00:10:09.312170+00:00",
-  "manchete": "TSE retoma julgamento de ação sobre fala de Lula",
-  "titulo": "TSE retoma julgamento de ação sobre fala de Lula contra a Justiça Eleitoral",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/01/tse-retoma-julgamento-sobre-retirada-de-video-de-lula.ghtm",
-   "https://www.cartacapital.com.br/justica/tse-retoma-julgamento-de-acao-de-flavio-bolsonaro-contra-lula-por-fala-sobre-justica-eleitoral/",
-   "https://www.cnnbrasil.com.br/politica/tse-analisara-acao-de-flavio-contra-lula-por-fala-sobre-justica-eleitoral/"
-  ],
-  "tokens": [
-   "acao",
-   "analis",
-   "bolson",
-   "critic",
-   "decide",
-   "eleito",
-   "fala",
-   "flavio",
-   "julgam",
-   "justic",
-   "lula",
-   "mantem",
-   "retoma",
-   "tse",
-   "veto"
-  ],
-  "video_id": "G2HG3G8BDNo",
-  "fotos": [
-   "File:Vem Comigo - Posse TSE (09-02-2018).webm",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 20.jpg",
-   "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 26.jpg",
-   "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
-   "File:Foto oficial do senador Flávio Bolsonaro (v. AgSen).jpg"
-  ]
- },
- {
   "data": "2026-12-02T00:39:34.463381+00:00",
   "manchete": "STF agenda depoimento de Sergio Moro",
   "titulo": "STF marca interrogatório de Sergio Moro em ação movida por Gilmar Mendes",
@@ -12777,6 +12740,34 @@
    "File:Orla de Santarém - Pará (Brasil).JPG",
    "File:Solenidade Medalha da Defesa Civil de São Paulo (47480922511).jpg",
    "File:Solenidade Medalha da Defesa Civil de São Paulo (40514782623).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T15:10:31.745458+00:00",
+  "manchete": "PDT deve perder Ministério da Previdência",
+  "titulo": "PDT deve perder comando do Ministério da Previdência Social no governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml"
+  ],
+  "tokens": [
+   "desgas",
+   "pasta",
+   "pdt",
+   "perder",
+   "preste",
+   "previd"
+  ],
+  "video_id": "VM6iTKsO1dk",
+  "fotos": [
+   "File:Comissão de Etica Pública recomenda exoneração do ministro do Trabalho, Carlos Lupi.webm",
+   "File:Carlos Lupi. CAS - Comissão de Assuntos Sociais.jpg",
+   "File:INSS realiza vistorias em agências para garantir segurança.webm",
+   "File:Dagoberto Nogueira Filho, Carlos Lupi e Michel Temer.jpg",
+   "File:CPIPREV - CPI da Previdência (36461015002).jpg",
+   "File:CPIPREV - CPI da Previdência (35793912644).jpg"
   ]
  }
 ]
