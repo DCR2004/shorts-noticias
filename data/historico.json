@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-02T01:10:12.402643+00:00",
-  "manchete": "Áreas queimadas na Amazônia serão embargadas",
-  "titulo": "Governo vai embargar áreas queimadas na Amazônia para impedir exploração",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/governo-lula-vai-embargar-areas-queimadas-na-amazonia-para-impedir-exploracao-economica/",
-   "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/areas-queimadas-na-amazonia-serao-embargadas-para-evitar-uso-economico"
-  ],
-  "tokens": [
-   "amazon",
-   "areas",
-   "econom",
-   "embarg",
-   "evitar",
-   "explor",
-   "govern",
-   "impedi",
-   "lula",
-   "queima",
-   "serao",
-   "uso"
-  ],
-  "video_id": "Sd6yOaIsJX8",
-  "fotos": [
-   "File:Madeira ilegal é apreendida em Chopinzinho.webm",
-   "File:Ibama 35 anos (53582106355).jpg",
-   "File:BRASIL EM PAUTA - Homero Cerqueira, Diretor-presidente do Instituto Chico Mendes de Biodiversidade.webm",
-   "File:Ibama 32 Anos (50969768191).jpg",
-   "File:Adriana Miranda ICMBio CMA Amazônia 2.jpg",
-   "File:Matheus Lopes ICMBio CMA Amazônia 1.jpg"
-  ]
- },
- {
   "data": "2026-12-02T01:39:56.424431+00:00",
   "manchete": "PGR defende manter prisão de pai de Daniel Vorcaro",
   "titulo": "PGR defende manter prisão preventiva de pai de Daniel Vorcaro",
@@ -12756,6 +12723,40 @@
   "fotos": [
    "File:Cármen Lúcia em outubro de 2019.jpg",
    "File:Cármen Lúcia, December 2024 (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T16:10:44.663987+00:00",
+  "manchete": "MPE pede rejeição de contas de Jair Renan",
+  "titulo": "Ministério Público Eleitoral pede rejeição de contas de Jair Renan Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/13/mp-sugere-rejeitar-contas-de-campanha-de-jair-renan.ghtm",
+   "https://www.poder360.com.br/poder-justica/mpe-pede-rejeicao-de-contas-de-jair-renan-e-devolucao-de-r-5584-mil/"
+  ],
+  "tokens": [
+   "4",
+   "558",
+   "campan",
+   "contas",
+   "deputa",
+   "devolu",
+   "federa",
+   "jair",
+   "mil",
+   "mpe",
+   "pede",
+   "rejeic",
+   "renan"
+  ],
+  "video_id": "GmRMM7HPEpc",
+  "fotos": [
+   "File:FILHO DO PRESIDENTE BOLSONARO REVELA VERDADES.webm",
+   "File:Jair Renan Bolsonaro 2021.png",
+   "File:Eleições 2026 - Amazonas organiza transporte gratuito para eleitores com deficiência.webm",
+   "File:Jair Bolsonaro.903550-senado militares renan henrique -1.jpg",
+   "File:Seminário Atuação do Ministério nas Eleições 2022 (51981892848).jpg",
+   "File:Seminário Atuação do Ministério nas Eleições 2022 (51981892978).jpg"
   ]
  }
 ]
