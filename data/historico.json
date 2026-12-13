@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-01T20:39:40.027564+00:00",
-  "manchete": "Tarcísio cobra governo Lula na segurança",
-  "titulo": "Tarcísio cobra ações do governo Lula na segurança pública",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/01/tarcisio-cobra-acoes-do-governo-lula-na-seguranca-apos-escolha-de-alckmin-para-nova-pasta.htm"
-  ],
-  "tokens": [
-   "acoes",
-   "alckmi",
-   "apos",
-   "cobra",
-   "escolh",
-   "govern",
-   "lula",
-   "nova",
-   "pasta",
-   "segura",
-   "tarcis"
-  ],
-  "video_id": "7NtSdC3XtAs",
-  "fotos": [
-   "File:Viaduto que liga ponte Rio-Niterói a Linha Vermelha fica pronto em fevereiro.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 12.jpg",
-   "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg",
-   "File:Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
-   "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
-  ]
- },
- {
   "data": "2026-12-01T21:13:41.509032+00:00",
   "manchete": "Luiz Philippe reafirma candidatura",
   "titulo": "Luiz Philippe de Orleans e Bragança reafirma candidatura na Câmara",
@@ -12795,6 +12764,42 @@
    "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
    "File:Supreme Federal Court - Statue.jpg",
    "File:Flávio Dino no voto da Ação Penal (AP) 2668.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T11:42:10.971708+00:00",
+  "manchete": "Putin no G20 por vídeo e Zelensky de fora",
+  "titulo": "Putin participará do G20 por vídeo e Zelensky fica de fora",
+  "categoria": "MUNDO",
+  "links": [
+   "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml",
+   "https://www.gazetadopovo.com.br/mundo/putin-participara-da-cupula-do-g20-por-zoom-diz-trump-kremlin-confirma/",
+   "https://www.cnnbrasil.com.br/internacional/trump-diz-que-putin-participara-do-g20-por-video-zelensky-fica-de-fora/"
+  ],
+  "tokens": [
+   "confir",
+   "cupula",
+   "exclus",
+   "fica",
+   "fora",
+   "g20",
+   "kremli",
+   "lament",
+   "partic",
+   "putin",
+   "trump",
+   "ucrani",
+   "zelens",
+   "zoom"
+  ],
+  "video_id": "tB9eS_Mcux0",
+  "fotos": [
+   "File:Vladimir Putin address to citizens 2020-04-02.ogv",
+   "File:Meeting of Vladimir Putin and Alexander Lukashenko 02 (22-02-2021).jpg",
+   "File:Donald Trump signs executive orders on February 3, 2025.webm",
+   "File:Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "File:Donald Trump swearing in ceremony.jpg",
+   "File:Donald Trump RNC July 2016.jpg"
   ]
  }
 ]
