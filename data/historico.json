@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-02T11:10:52.785429+00:00",
-  "manchete": "MDB reprova movimento com Tarcísio",
-  "titulo": "MDB reprova movimento político de deputado com Tarcísio de Freitas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-reprova-ideia-de-movimento-politico-com-participacao-de-tarcisio.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-reprova-ideia-de-movimento-politico-com-participacao-de-tarcisio.shtml"
-  ],
-  "tokens": [
-   "ideia",
-   "mdb",
-   "movime",
-   "partic",
-   "politi",
-   "reprov",
-   "tarcis"
-  ],
-  "video_id": "cnmJdZUb5qQ",
-  "fotos": [
-   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
-   "File:Governador do Estado de São Paulo, Tarcísio de Freitas - Foto Oficial.jpg",
-   "File:São Paulo em 1985.webm",
-   "File:Left to right- Helder Barbalho, Baleia Rossi, Alceu Moreira together in 2023 (52992242395).jpg",
-   "File:CCJ Câmara dos Deputados (21466018090).jpg",
-   "File:Reunião com Prefeito Municipal de São Paulo, Ricardo Nunes mais participantes.jpg"
-  ]
- },
- {
   "data": "2026-12-02T11:42:04.917609+00:00",
   "manchete": "Isnaldo Bulhoes cotado para a SRI",
   "titulo": "Lula considera Isnaldo Bulhoes para a Secretaria de Relacoes Institucionais",
@@ -12741,6 +12713,32 @@
    "File:Marcio Pochmann e Adriana Flosi - 8136409879.jpg",
    "File:População residente do munícipio de Condeúba - BA de acordo com os censos do IBGE- Brasil.png",
    "File:Empresa Brasileira de Correios e Telégrafos (Pelotas).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T20:09:49.265066+00:00",
+  "manchete": "Ato na Paulista pede fim de privatizações",
+  "titulo": "Ato na avenida Paulista pede fim de privatizações em São Paulo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/ato-na-paulista-contra-tarcisio-pede-fim-de-privatizacoes/"
+  ],
+  "tokens": [
+   "ato",
+   "fim",
+   "paulis",
+   "pede",
+   "privat",
+   "tarcis"
+  ],
+  "video_id": "sh6KwT4t0w4",
+  "fotos": [
+   "File:TecnoAvenidaPaulista.webm",
+   "File:Building in Paulista Avenue 09.jpg",
+   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 14.webm",
+   "File:Itaú Cultural, Avenida Paulista, Brazil.jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg"
   ]
  }
 ]
