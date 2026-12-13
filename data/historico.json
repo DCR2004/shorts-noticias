@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-02T09:39:45.941680+00:00",
-  "manchete": "TSE pode contestar autodeclaração de gênero",
-  "titulo": "TSE decide que autodeclaracao de genero pode ser contestada",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/02/tse-decide-que-autodeclaracao-de-genero-para-fins-eleitorais-pode-ser-contestada.ghtml",
-   "https://www.cnnbrasil.com.br/politica/tse-decide-que-autodeclaracao-nao-pode-servir-para-fraudar-cota-de-genero/"
-  ],
-  "tokens": [
-   "autode",
-   "contes",
-   "cota",
-   "decide",
-   "eleito",
-   "fins",
-   "frauda",
-   "genero",
-   "nao",
-   "pode",
-   "servir",
-   "tse"
-  ],
-  "video_id": "DIpJ-Xo5ZoE",
-  "fotos": [
-   "File:Coragyps atratus on Araucaria angustifolia.webm",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 13.jpg",
-   "File:Ipê Araucária PR.jpg",
-   "File:Araucaria angustifolia (Paraná candelabra pine) range.png"
-  ]
- },
- {
   "data": "2026-12-02T10:09:35.412417+00:00",
   "manchete": "Hugo Motta recebe Luiz Carlos Trabuco",
   "titulo": "Hugo Motta recebe Luiz Carlos Trabuco para discutir agenda econômica na Câmara",
@@ -12749,6 +12718,31 @@
   "fotos": [
    "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
    "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T18:39:49.863841+00:00",
+  "manchete": "Valdemar se reúne com Flávio e Eduardo nos EUA",
+  "titulo": "Valdemar Costa Neto se reúne com Flávio e Eduardo Bolsonaro nos EUA",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/nos-eua-valdemar-se-reune-com-flavio-e-eduardo-para-discutir-reorganizacao-do-pl/"
+  ],
+  "tokens": [
+   "discut",
+   "eduard",
+   "eua",
+   "flavio",
+   "reorga",
+   "reune",
+   "valdem"
+  ],
+  "video_id": "mOFkmcXKVOk",
+  "fotos": [
+   "File:Valdemar131895.jpg",
+   "File:Dep. Valdemar Costa Neto.jpg",
+   "File:Eduardo Bolsonaro (54347180126).jpg",
+   "File:Fundadores del Partido Liberal Paraguayo.jpg"
   ]
  }
 ]
