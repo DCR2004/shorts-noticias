@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-01T15:10:30.443988+00:00",
-  "manchete": "Disputa por vaga no STF divide ministros e Lula",
-  "titulo": "Disputa por vaga no STF divide ministros e pressiona o presidente Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml"
-  ],
-  "tokens": [
-   "corte",
-   "disput",
-   "lula",
-   "minist",
-   "pressi",
-   "provoc",
-   "racha",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "uxhPeGKe5g8",
-  "fotos": [
-   "File:30 Anos STJ - Ministro Nilson Naves.webm",
-   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 064.jpg",
-   "File:Brasília foi inaugurada em 21 de abril de 1960.webm",
-   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 072.jpg",
-   "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
-   "File:Exposição do plano piloto de Brasília (5).jpg"
-  ]
- },
- {
   "data": "2026-12-01T15:45:33.683912+00:00",
   "manchete": "Padilha não confirma permanência na Saúde",
   "titulo": "Alexandre Padilha fala sobre permanência no Ministério da Saúde",
@@ -12853,5 +12822,34 @@
   ],
   "video_id": "ApNxKWrieTU",
   "fotos": []
+ },
+ {
+  "data": "2026-12-13T00:40:02.635997+00:00",
+  "manchete": "Corte de beneficios fiscais pode render R$ 48 bi",
+  "titulo": "Corte de beneficios fiscais na PEC do ajuste fiscal pode render 48 bilhoes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml"
+  ],
+  "tokens": [
+   "20",
+   "ajuste",
+   "benefi",
+   "corte",
+   "fiscal",
+   "medida",
+   "pec",
+   "pode",
+   "potent",
+   "transf"
+  ],
+  "video_id": "g_lrqmnxHsk",
+  "fotos": [
+   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
+   "File:Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil - Brasilia - DSC00299.JPG",
+   "File:Governo apresenta nesta semana nova meta fiscal para 2017.webm",
+   "File:Receita Federal (6878023232).jpg"
+  ]
  }
 ]
