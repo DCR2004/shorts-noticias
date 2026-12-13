@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-01T19:40:01.793192+00:00",
-  "manchete": "Trabuco defende responsabilidade fiscal",
-  "titulo": "Trabuco defende responsabilidade fiscal em primeiro discurso na Fazenda",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://g1.globo.com/economia/noticia/2026/12/01/os-recados-de-trabuco-em-seu-1o-discurso-publico-como-futuro-ministro-da-fazenda.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml"
-  ],
-  "tokens": [
-   "apos",
-   "carlos",
-   "discur",
-   "escolh",
-   "fazend",
-   "futuro",
-   "integr",
-   "leia",
-   "luiz",
-   "minist",
-   "primei",
-   "public",
-   "recado",
-   "trabuc"
-  ],
-  "video_id": "QOap2gmMhkc",
-  "fotos": [
-   "File:Cachorro caramelo vira estrela de campanha do Banco Central sobre cédula de R$ 200.webm",
-   "File:Edifício \"Sede\" do Banco Central do Brasil em Brasília (cropped).jpg",
-   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm",
-   "File:Edifício sede do Banco Central do Brasil (16011635094).jpg",
-   "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg",
-   "File:Lembranças de Brasília 2023.jpg"
-  ]
- },
- {
   "data": "2026-12-01T20:10:09.694300+00:00",
   "manchete": "Sigilo de Paulo Guedes é quebrado pela Justiça",
   "titulo": "Justiça quebra sigilo de Paulo Guedes em investigação da Polícia Federal",
@@ -12816,6 +12781,31 @@
    "File:Ricardo Nunes na Alesp.jpg",
    "File:Reflection of Parque Cultural Paulista building in Avenida Paulista, Brazil.jpg",
    "File:Protests opposing Venezuelan Bolivarian Revolution in Avenida Paulista, São Paulo, Brazil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T10:41:50.832800+00:00",
+  "manchete": "PL paga R$ 900 mil para entidade ligada a filiado",
+  "titulo": "PL repassa R$ 900 mil a associação de candidato derrotado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/ramiro-brites/pl-paga-r-900-mil-para-associacao-de-candidato-a-deputado-derrotado-no-rs-2"
+  ],
+  "tokens": [
+   "900",
+   "associ",
+   "candid",
+   "deputa",
+   "derrot",
+   "mil",
+   "paga"
+  ],
+  "video_id": "pNa1XpfLlBY",
+  "fotos": [
+   "File:Enchente em Porto Alegre - 4MAI2024.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 26.jpg",
+   "File:Porto Alegre - Brazil Landscape-Night.jpg",
+   "File:Porto Alegre por Cristine Huff 24.jpg"
   ]
  }
 ]
