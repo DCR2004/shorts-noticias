@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-01T23:39:43.613402+00:00",
-  "manchete": "MP pede cÃ¢meras corporais na GCM de SP",
-  "titulo": "MinistÃ©rio PÃºblico aciona JustiÃ§a por cÃ¢meras corporais na GCM de SÃ£o Paulo",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/promotoria-vai-a-justica-para-que-prefeitura-de-sao-paulo-adote-cameras-corporais-na-guarda-civil.shtml",
-   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/mp-aciona-justica-para-que-prefeitura-de-sao-paulo-coloque-bodycams-na-gcm/"
-  ],
-  "tokens": [
-   "aciona",
-   "adote",
-   "bodyca",
-   "camera",
-   "civil",
-   "coloqu",
-   "corpor",
-   "gcm",
-   "guarda",
-   "justic",
-   "paulo",
-   "prefei",
-   "promot",
-   "sao"
-  ],
-  "video_id": "6jOoRBPoqX0",
-  "fotos": [
-   "File:Marcha del Orgullo Gay celebra en las calles de Sao Paulo el fin de la era Bolsonaro.webm",
-   "File:Serra da Cantareira, Sao Paulo.jpg",
-   "File:Padre Lancellotti comenta no Alô Alô Brasil decisão da prefeitura de SP para centro de convivência.webm",
-   "File:Telephone in the Botanical Garden of Sao Paulo.jpg",
-   "File:Prefeitura de São Paulo. - panoramio.jpg",
-   "File:Seminário de Integração Estado x Prefeitura de São Paulo - Alckmin e Doria.jpg"
-  ]
- },
- {
   "data": "2026-12-02T00:10:09.312170+00:00",
   "manchete": "TSE retoma julgamento de ação sobre fala de Lula",
   "titulo": "TSE retoma julgamento de ação sobre fala de Lula contra a Justiça Eleitoral",
@@ -12780,6 +12745,38 @@
   "video_id": "CbkDc_uHEyA",
   "fotos": [
    "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-13T14:41:23.604487+00:00",
+  "manchete": "Segunda morte por fumaça em Santarém",
+  "titulo": "Santarém registra segunda morte por intoxicação devido a queimadas",
+  "categoria": "CLIMA",
+  "links": [
+   "https://www.poder360.com.br/poder-sustentavel/para-santarem-tem-2a-morte-por-intoxicacao-causada-por-queimadas/",
+   "https://www.cartacapital.com.br/sociedade/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/santarem-registra-2a-morte-por-inalacao-de-fumaca-causada-por-incendios.shtml"
+  ],
+  "tokens": [
+   "causad",
+   "fumaca",
+   "inalac",
+   "incend",
+   "intoxi",
+   "morte",
+   "queima",
+   "regist",
+   "santar",
+   "segund"
+  ],
+  "video_id": "FzmzKXKNQ7Y",
+  "fotos": [
+   "File:Mil professores reafirmam em Santarém palavras de ordem em defesa da carreira.webm",
+   "File:Santarém May 2015-9a.jpg",
+   "File:Defesa Civil - Apoio a Petrópolis (RJ).webm",
+   "File:Orla de Santarém - Pará (Brasil).JPG",
+   "File:Solenidade Medalha da Defesa Civil de São Paulo (47480922511).jpg",
+   "File:Solenidade Medalha da Defesa Civil de São Paulo (40514782623).jpg"
   ]
  }
 ]
