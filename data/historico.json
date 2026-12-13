@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-01T20:10:09.694300+00:00",
-  "manchete": "Sigilo de Paulo Guedes é quebrado pela Justiça",
-  "titulo": "Justiça quebra sigilo de Paulo Guedes em investigação da Polícia Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/nacional/sul/pr/justica-quebra-sigilo-telematico-de-paulo-guedes-em-investigacao-de-fraudes/",
-   "https://www.cartacapital.com.br/politica/justica-autoriza-quebra-de-sigilos-de-paulo-guedes-em-investigacao-sobre-possivel-esquema-de-piramide/",
-   "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/paulo-guedes-e-alvo-de-quebra-de-sigilo-telefonico.ghtml"
-  ],
-  "tokens": [
-   "alvo",
-   "autori",
-   "bilion",
-   "cripto",
-   "esquem",
-   "fraude",
-   "guedes",
-   "invest",
-   "justic",
-   "operac",
-   "paulo",
-   "pirami",
-   "possiv",
-   "quebra",
-   "sigilo",
-   "telefo",
-   "telema"
-  ],
-  "video_id": "9PJ6EdQhYkY",
-  "fotos": [
-   "File:Paulo Guedes fala sobre as perspectivas econômicas do Brasil na CEO Conference 2022 - BTG Pactual.webm",
-   "File:Paulo Guedes - 03 04 2019.jpg",
-   "File:Polícia Federal prende chefe do narcotráfico colombiano em Roraima.webm",
-   "File:Paulo Guedes no Congresso.jpg",
-   "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg",
-   "File:Federal Reserve Police car.jpg"
-  ]
- },
- {
   "data": "2026-12-01T20:39:40.027564+00:00",
   "manchete": "Tarcísio cobra governo Lula na segurança",
   "titulo": "Tarcísio cobra ações do governo Lula na segurança pública",
@@ -12806,6 +12767,34 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 26.jpg",
    "File:Porto Alegre - Brazil Landscape-Night.jpg",
    "File:Porto Alegre por Cristine Huff 24.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T11:11:45.102862+00:00",
+  "manchete": "STF julga escala 5x2 antes do recesso",
+  "titulo": "STF julga escala 5x2 e Lei da Dosimetria antes do recesso",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/"
+  ],
+  "tokens": [
+   "2",
+   "5",
+   "antes",
+   "caso",
+   "dosime",
+   "master",
+   "pautas",
+   "penden",
+   "recess",
+   "stf"
+  ],
+  "video_id": "ve_GtLFe82I",
+  "fotos": [
+   "File:África Agora- \"O Tribunal Supremo parece uma casa de gangsters\", diz Rafael Marques.webm",
+   "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
+   "File:Supreme Federal Court - Statue.jpg",
+   "File:Flávio Dino no voto da Ação Penal (AP) 2668.jpg"
   ]
  }
 ]
