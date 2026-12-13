@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-02T14:09:49.169966+00:00",
-  "manchete": "PIB brasileiro recua 0,4% no terceiro trimestre",
-  "titulo": "PIB brasileiro recua 0,4% e Lindbergh critica ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/apos-tombo-do-pib-lindbergh-critica-ajuste-fiscal-de-lula-nao-e-hora"
-  ],
-  "tokens": [
-   "ajuste",
-   "apos",
-   "critic",
-   "fiscal",
-   "hora",
-   "lindbe",
-   "lula",
-   "nao",
-   "pib",
-   "tombo"
-  ],
-  "video_id": "5BT0wKmnIyY",
-  "fotos": [
-   "File:Sérgio Moro e Lindberg Farias debatem sobre Lava Jato.webm",
-   "File:Dep. Lindbergh Farias.jpg",
-   "File:Brasil em Dia - 22 de novembro de 2019.webm",
-   "File:Senador Lindbergh por Lula 2018.jpg",
-   "File:Banco Central do Brasil de Fortaleza 01.jpg",
-   "File:Banco Central do Brasil de Fortaleza 02.jpg"
-  ]
- },
- {
   "data": "2026-12-02T14:39:23.194891+00:00",
   "manchete": "CCJ aprova punição por violência de gênero e raça",
   "titulo": "CCJ do Senado aprova punição por violência de gênero e raça",
@@ -12755,6 +12725,34 @@
    "File:Xi Jinping 2019 (49060546152) 2.jpg",
    "File:Xi Jinping in 2025.jpg",
    "File:Donald Trump mugshot.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T23:09:07.793405+00:00",
+  "manchete": "Terceiro filho de Eduardo Bolsonaro se chamará Olavo",
+  "titulo": "Eduardo Bolsonaro e Heloisa batizam terceiro filho de Olavo em homenagem",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/eduardo-vai-dar-ao-3o-filho-nome-de-olavo-de-carvalho-em-homenagem-a-autor-conservador/",
+   "https://www.cartacapital.com.br/politica/filho-de-eduardo-bolsonaro-recebera-nome-em-homenagem-a-olavo-de-carvalho/"
+  ],
+  "tokens": [
+   "bolson",
+   "carval",
+   "eduard",
+   "escolh",
+   "filho",
+   "homena",
+   "nome",
+   "olavo",
+   "recebe"
+  ],
+  "video_id": "1BO68K6Opzg",
+  "fotos": [
+   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
+   "File:Eduardo Bolsonaro (54347392224).jpg",
+   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (cropped).jpg",
+   "File:Jair Bolsonaro S2.jpg"
   ]
  }
 ]
