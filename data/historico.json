@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-02T10:09:35.412417+00:00",
-  "manchete": "Hugo Motta recebe Luiz Carlos Trabuco",
-  "titulo": "Hugo Motta recebe Luiz Carlos Trabuco para discutir agenda econômica na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/matheus-leitao/hugo-motta-recebe-trabuco-com-novo-pacote-fiscal-no-radar-da-camara"
-  ],
-  "tokens": [
-   "camara",
-   "fiscal",
-   "hugo",
-   "motta",
-   "novo",
-   "pacote",
-   "radar",
-   "recebe",
-   "trabuc"
-  ],
-  "video_id": "osUskz8Qc_M",
-  "fotos": [
-   "File:Projeto Anticrime é aprovado na Câmara.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489969.jpg",
-   "File:Deputado Federal Hugo Motta (cropped).jpg",
-   "File:Deputado Vermelho.jpg",
-   "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
-  ]
- },
- {
   "data": "2026-12-02T10:39:26.635959+00:00",
   "manchete": "Operação do MP investiga lavagem do PCC em SP",
   "titulo": "Operação do MP investiga lavagem de dinheiro do PCC em prefeituras de SP",
@@ -12743,6 +12715,31 @@
    "File:Dep. Valdemar Costa Neto.jpg",
    "File:Eduardo Bolsonaro (54347180126).jpg",
    "File:Fundadores del Partido Liberal Paraguayo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T19:11:15.296043+00:00",
+  "manchete": "Aguinaldo tenta votar marco da IA na Câmara",
+  "titulo": "Aguinaldo Ribeiro tenta destravar marco da IA na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/aguinaldo-quer-destravar-marco-da-ia-em-gesto-ao-governo-lula/"
+  ],
+  "tokens": [
+   "aguina",
+   "destra",
+   "gesto",
+   "govern",
+   "lula",
+   "marco",
+   "quer"
+  ],
+  "video_id": "HiJk5skSO7Y",
+  "fotos": [
+   "File:Deputado Aguinaldo Ribeiro.jpg",
+   "File:Entrevista com líderes da Câmara após reunião com Temer (34755858534).jpg",
+   "File:Senado Federal do Brasil Plenário do Senado (15023826368).jpg",
+   "File:Senado Federal do Brasil Plenário do Senado (15210353725).jpg"
   ]
  }
 ]
