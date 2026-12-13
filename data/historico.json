@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-01T22:12:21.161453+00:00",
-  "manchete": "TSE julga contas de Lula e Alckmin",
-  "titulo": "TSE vai julgar contas da campanha de Lula e Alckmin nesta sexta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/01/eleicoes-2026-tse-vai-julgar-contas-da-campanha-de-lula-e-alckmin-a-reeleicao-na-sexta.ghtml"
-  ],
-  "tokens": [
-   "2026",
-   "alckmi",
-   "campan",
-   "contas",
-   "eleico",
-   "julgar",
-   "lula",
-   "reelei",
-   "sexta",
-   "tse"
-  ],
-  "video_id": "BjAWkbIp8sk",
-  "fotos": [
-   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 18.jpg"
-  ]
- },
- {
   "data": "2026-12-01T22:40:02.862500+00:00",
   "manchete": "PEC da maioridade penal avança na Câmara",
   "titulo": "PEC da redução da maioridade penal para 16 anos avança na Câmara",
@@ -12789,6 +12760,33 @@
    "File:Vista do centro de Juiz de Fora-MG.JPG",
    "File:Sede da prefeitura de Juiz de Fora (de longe).jpg",
    "File:Sede da prefeitura de Juiz de Fora (de perto).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T13:11:58.518791+00:00",
+  "manchete": "Maioridade penal deve ser debatida no STF",
+  "titulo": "Redução da maioridade penal deve ser decidida pelo STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml"
+  ],
+  "tokens": [
+   "avalia",
+   "chegar",
+   "debate",
+   "deve",
+   "maiori",
+   "minist",
+   "penal",
+   "stf"
+  ],
+  "video_id": "HG1h1gMxrDU",
+  "fotos": [
+   "File:Auxílio Brasil 11.webm",
+   "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
+   "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil).JPG",
+   "File:Congresso Nacional do Brasil - Purple Day (2).jpg",
+   "File:Congresso Nacional do Brasil - Purple Day (3).jpg"
   ]
  }
 ]
