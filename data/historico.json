@@ -1,53 +1,5 @@
 [
  {
-  "data": "2026-12-01T18:40:03.776311+00:00",
-  "manchete": "PGR quer aprofundar relatórios da PF sobre STF",
-  "titulo": "PGR quer que Polícia Federal aprofunde relatórios sobre ministros do STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/01/pgr-pede-achados-da-pf-sobre-ministros-do-supremo-alem-do-caso-master.htm",
-   "https://www.gazetadopovo.com.br/republica/pgr-quer-que-pf-aprofunde-relatorios-sobre-ministros-citados-no-caso-master/",
-   "https://www.cartacapital.com.br/justica/pgr-requer-que-pf-complemente-relatorios-sobre-mencoes-a-ministros-do-stf-no-caso-master/",
-   "https://www.cnnbrasil.com.br/politica/pgr-pede-complementacao-em-relatorios-de-ministros-citados-no-caso-master/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gonet-pede-a-fachin-que-mande-pf-complementar-relatorio-sobre-ministros.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gonet-pede-a-fachin-que-mande-pf-complementar-relatorio-sobre-ministros.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml"
-  ],
-  "tokens": [
-   "achado",
-   "alem",
-   "aprofu",
-   "banco",
-   "caso",
-   "citado",
-   "comple",
-   "envolv",
-   "fachin",
-   "gonet",
-   "mandar",
-   "master",
-   "mencoe",
-   "minist",
-   "pede",
-   "pgr",
-   "quer",
-   "relaca",
-   "relato",
-   "requer",
-   "stf",
-   "suprem"
-  ],
-  "video_id": "bcb49we9q48",
-  "fotos": [
-   "File:Procuradoria-Geral tem papel fundamental para garantir estabilidade da democracia.webm",
-   "File:Brasilia ProcuradoriaGeral.jpg",
-   "File:Polícia Federal terá novo Diretor-Geral.webm",
-   "File:Sede da Procuradoria Geral da República Brasileira (Attorney General's Office), 2002.jpg",
-   "File:Paulo Gonet em sessão do TSE no dia 14.02.2023 (cropped).jpg",
-   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
-  ]
- },
- {
   "data": "2026-12-01T19:09:03.452275+00:00",
   "manchete": "Servidores do PR são investigados por perfil falso",
   "titulo": "Servidores do Paraná são apontados como autores de perfil falso",
@@ -12835,6 +12787,38 @@
    "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
    "File:Downtown Miami skyline 20100305.jpg",
    "File:Lifeguard stand, Miami Beach.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T09:41:10.643566+00:00",
+  "manchete": "TRE julga diplomação de Lahesio Bonfim",
+  "titulo": "Lahesio Bonfim aposta em posse presumida para garantir diplomação no Maranhão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml"
+  ],
+  "tokens": [
+   "aposta",
+   "arthur",
+   "benefi",
+   "diplom",
+   "eleito",
+   "filho",
+   "garant",
+   "lei",
+   "lira",
+   "novo",
+   "senado"
+  ],
+  "video_id": "IGYaVha5Evc",
+  "fotos": [
+   "File:História do Brasil é tema de coluna mensal da Agência e Jornal do Senado.webm",
+   "File:Deputado Arthur Lira em 2016.jpg",
+   "File:2021-03-31 Declaração à imprensa com a participação do Presidente do Senado, Rodrigo Pacheco, do Presidente da Câmara, Arthur Lira, e do Ministro da Saúde, Marcelo Queiroga 04.jpg",
+   "File:Senado Federal do Brasil Plenário do Senado (15090550594).jpg",
+   "File:Senado Federal do Brasil Plenário do Senado (15096310484).jpg"
   ]
  }
 ]
