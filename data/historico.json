@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-02T11:42:04.917609+00:00",
-  "manchete": "Isnaldo Bulhoes cotado para a SRI",
-  "titulo": "Lula considera Isnaldo Bulhoes para a Secretaria de Relacoes Institucionais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/andreza-matais/com-aval-de-hugo-motta-isnaldo-bulhoes-e-quase-certo-como-ministro-da-sri"
-  ],
-  "tokens": [
-   "aval",
-   "bulhoe",
-   "certo",
-   "hugo",
-   "isnald",
-   "minist",
-   "motta",
-   "quase",
-   "sri"
-  ],
-  "video_id": "oc2ad2ddF6s",
-  "fotos": [
-   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
-   "File:Luiz Inácio Lula da Silva 03102008 (cropped).jpg",
-   "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
-   "File:26.08.2026 - Quebra-Queixo com Davi Alcolumbre e Hugo Motta - 55490146224.jpg",
-   "File:Hugo Motta em fevereiro de 2015.jpg",
-   "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg"
-  ]
- },
- {
   "data": "2026-12-02T12:10:01.906149+00:00",
   "manchete": "PL busca unidade e aposta em Rogério Marinho",
   "titulo": "PL tenta manter unidade interna e apoia Rogério Marinho no Senado",
@@ -12739,6 +12710,35 @@
    "File:Itaú Cultural, Avenida Paulista, Brazil.jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T20:39:33.716348+00:00",
+  "manchete": "Senador aponta articulação entre Poderes",
+  "titulo": "Senador aponta articulação para evitar punição no caso Banco Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicao-no-stf-no-caso-master/"
+  ],
+  "tokens": [
+   "acorda",
+   "alessa",
+   "caso",
+   "evitar",
+   "master",
+   "podere",
+   "punica",
+   "stf",
+   "vieira"
+  ],
+  "video_id": "XTCSADhruGA",
+  "fotos": [
+   "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm",
+   "File:Alessandro Vieira (49092345087).jpg",
+   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
+   "File:Alessandro Vieira (49091630813).jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 035.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 225.jpg"
   ]
  }
 ]
