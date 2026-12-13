@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-02T09:09:24.022222+00:00",
-  "manchete": "Senado vota fim de quarentena em agências",
-  "titulo": "Senado vota projeto para reduzir quarentena em agências reguladoras",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/senado-vota-na-4a-feira-fim-da-quarentena-para-agencias-reguladoras/",
-   "https://g1.globo.com/politica/noticia/2026/12/02/senado-vota-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras-nesta-quarta.ghtml"
-  ],
-  "tokens": [
-   "agenci",
-   "comand",
-   "facili",
-   "feira",
-   "fim",
-   "indica",
-   "politi",
-   "projet",
-   "quaren",
-   "quarta",
-   "regula",
-   "senado",
-   "vota"
-  ],
-  "video_id": "Am3-vA5WgNA",
-  "fotos": [
-   "File:Oito fatos no Senado em 2016.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 081.jpg",
-   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 039.jpg",
-   "File:Eliziane Gama (sessão).jpg",
-   "File:Foto oficial de Eliziane Gama.jpg"
-  ]
- },
- {
   "data": "2026-12-02T09:39:45.941680+00:00",
   "manchete": "TSE pode contestar autodeclaração de gênero",
   "titulo": "TSE decide que autodeclaracao de genero pode ser contestada",
@@ -12751,6 +12717,38 @@
    "File:Número de advogados Brasil.png",
    "File:Brasilia, Brazil.jpg",
    "File:Brasilia night.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T18:09:21.624249+00:00",
+  "manchete": "AGU pede ao STF manutenção de regras da escala 5x2",
+  "titulo": "AGU defende regras da escala 5x2 no STF e rejeita adiamento",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/brasil/agu-rejeita-adiamento-e-pede-ao-stf-que-mantenha-regras-para-escala-5x2",
+   "https://www.infomoney.com.br/politica/escala-5x2-agu-defende-no-stf-regras-editadas-pelo-governo-e-se-opoe-a-adiamento/"
+  ],
+  "tokens": [
+   "2",
+   "5",
+   "5x2",
+   "adiame",
+   "agu",
+   "defend",
+   "editad",
+   "escala",
+   "govern",
+   "manten",
+   "opoe",
+   "pede",
+   "regras",
+   "rejeit",
+   "stf"
+  ],
+  "video_id": "FdurXKMN4-U",
+  "fotos": [
+   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg"
   ]
  }
 ]
