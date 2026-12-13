@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-01T14:42:21.007871+00:00",
-  "manchete": "Salomão ganha força para vaga no STF",
-  "titulo": "Luís Felipe Salomão ganha força como nome de consenso para vaga no STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/luis-felipe-salomao-ganha-forca-como-nome-de-consenso-para-vaga-no-stf/"
-  ],
-  "tokens": [
-   "consen",
-   "felipe",
-   "forca",
-   "ganha",
-   "luis",
-   "nome",
-   "saloma",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "_7P_ugmmW-Q",
-  "fotos": [
-   "File:Clique STJ - Elize Matsunaga (22-03-2019).webm",
-   "File:Ministro Luis Felipe Salomão (15158636159).jpg",
-   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
-   "File:Ministro Luis Felipe Salomão (23369785831).jpg",
-   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 025.jpg",
-   "File:2025-12-18, 1.º Simpósio STJ Violência Doméstica e Justiça - 057.jpg"
-  ]
- },
- {
   "data": "2026-12-01T15:10:30.443988+00:00",
   "manchete": "Disputa por vaga no STF divide ministros e Lula",
   "titulo": "Disputa por vaga no STF divide ministros e pressiona o presidente Lula",
@@ -12857,5 +12828,30 @@
    "File:Brasilia, Brazil.webm",
    "File:Memorial J Kubitschek Brasilia statue.jpg"
   ]
+ },
+ {
+  "data": "2026-12-13T00:09:38.773168+00:00",
+  "manchete": "OAB aciona STF contra PEC do ajuste fiscal",
+  "titulo": "OAB aciona STF contra PEC do ajuste fiscal aprovada pelo Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "calote",
+   "direit",
+   "fala",
+   "oab",
+   "pec",
+   "precat",
+   "previd",
+   "questi",
+   "stf"
+  ],
+  "video_id": "ApNxKWrieTU",
+  "fotos": []
  }
 ]
