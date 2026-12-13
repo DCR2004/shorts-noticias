@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-02T01:39:56.424431+00:00",
-  "manchete": "PGR defende manter prisão de pai de Daniel Vorcaro",
-  "titulo": "PGR defende manter prisão preventiva de pai de Daniel Vorcaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/gonet-defende-manter-prisao-preventiva-do-pai-de-vorcaro/",
-   "https://www.cnnbrasil.com.br/politica/pgr-defende-manutencao-da-prisao-do-pai-de-daniel-vorcaro/"
-  ],
-  "tokens": [
-   "daniel",
-   "defend",
-   "gonet",
-   "manter",
-   "manute",
-   "pai",
-   "pgr",
-   "preven",
-   "prisao",
-   "vorcar"
-  ],
-  "video_id": "miS2_j-bSZo",
-  "fotos": [
-   "File:Polícia Federal tem novo diretor-geral.webm",
-   "File:Presidential review of Mexican Federal Police, on 2018 Federal Police Day.jpg",
-   "File:Aqui é Minas Gerais. É mais infraestrutura. Aqui é Brasil..webm",
-   "File:Mounted police of the Argentine Federal Police.JPG",
-   "File:MAPA CAFEEIRO - ESTADO DE MINAS GERAIS 1944.jpg",
-   "File:Reassentamento urbano de Bento Rodrigues (Mariana, Minas Gerais) 12.jpg"
-  ]
- },
- {
   "data": "2026-12-02T02:10:38.297574+00:00",
   "manchete": "PP mira ministérios de Lula",
   "titulo": "PP negocia ministérios no quarto mandato de Lula",
@@ -12757,6 +12726,31 @@
    "File:Jair Bolsonaro.903550-senado militares renan henrique -1.jpg",
    "File:Seminário Atuação do Ministério nas Eleições 2022 (51981892848).jpg",
    "File:Seminário Atuação do Ministério nas Eleições 2022 (51981892978).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T16:39:22.430946+00:00",
+  "manchete": "Água mineral pode ter imposto zero",
+  "titulo": "Nikolas Ferreira propoe incluir agua mineral na Cesta Basica",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/nikolas-ferreira-propoe-isentar-agua-mineral-de-imposto/"
+  ],
+  "tokens": [
+   "agua",
+   "impost",
+   "isenta",
+   "minera",
+   "nikola",
+   "propoe"
+  ],
+  "video_id": "MJDskD78hyk",
+  "fotos": [
+   "File:O Cristão e a Política Nikolas Ferreira.webm",
+   "File:Nikolas Ferreira, vereador.jpg",
+   "File:Nikole Ferreira.jpg",
+   "File:2023-06-19 Seminário Reforma Tributária - Reginaldo Lopes 01.jpg",
+   "File:2023-06-15 FRENTE PARLAMENTAR, Reginaldo Lopes 01.jpg"
   ]
  }
 ]
