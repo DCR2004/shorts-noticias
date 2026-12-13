@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-01T19:09:03.452275+00:00",
-  "manchete": "Servidores do PR são investigados por perfil falso",
-  "titulo": "Servidores do Paraná são apontados como autores de perfil falso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/pr/parana/noticia/2026/12/01/investigacao-perfil-que-atacava-alto-escalao-do-governo-do-parana-nas-redes-sociais.ghtml"
-  ],
-  "tokens": [
-   "alto",
-   "aponta",
-   "assess",
-   "atacav",
-   "atuava",
-   "casa",
-   "celepa",
-   "escala",
-   "govern",
-   "invest",
-   "milita",
-   "parana",
-   "perfil",
-   "redes",
-   "respon",
-   "sociai"
-  ],
-  "video_id": "cuJCa-Rgmqk",
-  "fotos": [
-   "File:Kite flown in Curitiba.webm",
-   "File:Foto Polícia Civil do Paraná.jpg",
-   "File:Guarda Civil do Paraná - 1913.jpg",
-   "File:Palácio Iguaçu Curitiba Paraná Brasil.JPG",
-   "File:Palácio Iguaçu Bandeiras do Brasil e do PR.JPG"
-  ]
- },
- {
   "data": "2026-12-01T19:40:01.793192+00:00",
   "manchete": "Trabuco defende responsabilidade fiscal",
   "titulo": "Trabuco defende responsabilidade fiscal em primeiro discurso na Fazenda",
@@ -12819,6 +12784,38 @@
    "File:2021-03-31 Declaração à imprensa com a participação do Presidente do Senado, Rodrigo Pacheco, do Presidente da Câmara, Arthur Lira, e do Ministro da Saúde, Marcelo Queiroga 04.jpg",
    "File:Senado Federal do Brasil Plenário do Senado (15090550594).jpg",
    "File:Senado Federal do Brasil Plenário do Senado (15096310484).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T10:10:48.429943+00:00",
+  "manchete": "Natal em SP tem apuração do MP e troca de peças",
+  "titulo": "Decoração de Natal em SP vira alvo de apuração do Ministério Público",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/decoracao-de-natal-da-gestao-nunes-enfrenta-falha-eletrica-afastamento-de-fiscais-e-troca-de-pecas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/decoracao-de-natal-da-gestao-nunes-enfrenta-falha-eletrica-afastamento-de-fiscais-e-troca-de-pecas.shtml"
+  ],
+  "tokens": [
+   "afasta",
+   "decora",
+   "eletri",
+   "enfren",
+   "falha",
+   "fiscai",
+   "gestao",
+   "natal",
+   "nunes",
+   "pecas",
+   "troca"
+  ],
+  "video_id": "KjLqDLfA42o",
+  "fotos": [
+   "File:Visit of Ricardo Lagos, President of Chile, to Romano Prodi and Christopher Patten (I-037271).webm",
+   "File:O Vice-governador Rodrigo Garcia e o prefeito de São Paulo Ricardo Nunes participam, neste sábado, 5, do Dia D para a aplicação da segunda dose da vacina contra Covid-19 que está atrasada - 51227655665.jpg",
+   "File:Domenica all' avenida Paulista - SP - BR.webm",
+   "File:Ricardo Nunes na Alesp.jpg",
+   "File:Reflection of Parque Cultural Paulista building in Avenida Paulista, Brazil.jpg",
+   "File:Protests opposing Venezuelan Bolivarian Revolution in Avenida Paulista, São Paulo, Brazil.jpg"
   ]
  }
 ]
