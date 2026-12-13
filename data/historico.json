@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-02T02:10:38.297574+00:00",
-  "manchete": "PP mira ministérios de Lula",
-  "titulo": "PP negocia ministérios no quarto mandato de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-partidos-politicos/pp-mira-ministerios-do-esporte-e-da-industria-no-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "esport",
-   "indust",
-   "lula",
-   "minist",
-   "mira"
-  ],
-  "video_id": "YcWbBybTUFo",
-  "fotos": [
-   "File:Chuvas no Piauí.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
-   "File:Pazuello vai ao Congresso para falar sobre o combate à pandemia.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg",
-   "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
-   "File:Ciro Nogueira Filho 2013.jpg"
-  ]
- },
- {
   "data": "2026-12-02T02:39:48.804216+00:00",
   "manchete": "Lula orienta Alckmin no Ministério da Segurança",
   "titulo": "Lula orienta Alckmin a focar em finanças de facções no Ministério da Segurança",
@@ -12752,5 +12726,25 @@
    "File:2023-06-19 Seminário Reforma Tributária - Reginaldo Lopes 01.jpg",
    "File:2023-06-15 FRENTE PARLAMENTAR, Reginaldo Lopes 01.jpg"
   ]
+ },
+ {
+  "data": "2026-12-13T17:10:55.922350+00:00",
+  "manchete": "Comissão aprova projeto para jovens de 16 anos dirigirem",
+  "titulo": "Comissão aprova proposta para jovens de 16 anos dirigirem no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/automoveis/jovens-de-16-anos-poderao-dirigir-entenda-o-que-foi-aprovado-na-camara/"
+  ],
+  "tokens": [
+   "16",
+   "aprova",
+   "camara",
+   "dirigi",
+   "entend",
+   "jovens",
+   "podera"
+  ],
+  "video_id": "A-CfoRwsZWM",
+  "fotos": []
  }
 ]
