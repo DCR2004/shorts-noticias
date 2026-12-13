@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-01T21:13:41.509032+00:00",
-  "manchete": "Luiz Philippe reafirma candidatura",
-  "titulo": "Luiz Philippe de Orleans e Bragança reafirma candidatura na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/luiz-philippe-candidatura-presidencia-camara/"
-  ],
-  "tokens": [
-   "camara",
-   "candid",
-   "luiz",
-   "philip",
-   "presid",
-   "reafir"
-  ],
-  "video_id": "zfX83hAnu_o",
-  "fotos": [
-   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
-   "File:Luiz Philippe de Orleans e Bragança.jpg",
-   "File:Deputado Luiz Philippe de Orleans e Bragança (cropped).jpg",
-   "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
-  ]
- },
- {
   "data": "2026-12-01T21:39:32.634795+00:00",
   "manchete": "Votação para vaga no STF ainda é possível",
   "titulo": "Votação para vaga no STF ainda é possível em 2026, diz Otto Alencar",
@@ -12800,6 +12775,33 @@
    "File:Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
    "File:Donald Trump swearing in ceremony.jpg",
    "File:Donald Trump RNC July 2016.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T12:10:28.864851+00:00",
+  "manchete": "MP recomenda suspender posse na Câmara de Belém",
+  "titulo": "MP recomenda suspender posse na Câmara de Belém",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/mp-recomenda-suspensao-da-posse-de-novo-presidente-da-camara-de-belem/"
+  ],
+  "tokens": [
+   "belem",
+   "camara",
+   "novo",
+   "posse",
+   "presid",
+   "recome",
+   "suspen"
+  ],
+  "video_id": "lhKY0rnURqs",
+  "fotos": [
+   "File:Neonazis doing the Nazi salute in Belem Lisbon.webm",
+   "File:Brazil Belém Las Docas 02.jpg",
+   "File:Lincoln Gakiya explica consequências da classificação de Trump ao crime organizado no Alô Alô Brasil.webm",
+   "File:Torre Belém April 2009-4a.jpg",
+   "File:Câmara Municipal - Alto Paraíso de Goiás.jpg",
+   "File:Câmara Municipal de Curuçá.jpg"
   ]
  }
 ]
