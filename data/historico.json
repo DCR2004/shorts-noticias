@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-02T13:09:48.483792+00:00",
-  "manchete": "Governo envia projeto para alterar regras na CGU",
-  "titulo": "Governo envia ao Congresso projeto que altera regras na CGU",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/crise-na-cgu-governo-quer-dar-poderes-de-auditores-a-comissionados-e-restringir-fiscalizacoes/"
-  ],
-  "tokens": [
-   "audito",
-   "cgu",
-   "comiss",
-   "crise",
-   "dar",
-   "fiscal",
-   "govern",
-   "podere",
-   "quer",
-   "restri"
-  ],
-  "video_id": "wPTHKGaW6jo",
-  "fotos": [
-   "File:Ministro da Controladoria-Geral da União, Wagner do Rosário.webm",
-   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52890040498).jpg",
-   "File:ESTHER DWECK - A VOZ DO BRASIL.webm",
-   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52889973395).jpg",
-   "File:01.01.2023 - Posse de Vinicius Marques de Carvalho, Ministro de Estado da CGU (52625918697).jpg",
-   "File:01.01.2023 - Posse de Vinicius Marques de Carvalho, Ministro de Estado da CGU (52626432761).jpg"
-  ]
- },
- {
   "data": "2026-12-02T13:44:57.340678+00:00",
   "manchete": "Governo oferece ministérios ao Centrão",
   "titulo": "Governo oferece dois ministérios por partido do Centrão",
@@ -12757,6 +12727,35 @@
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg",
    "File:Bongbong Marcos and Xi Jinping 3.jpg",
    "File:Bongbong Marcos and Xi Jinping 2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13T22:09:31.575373+00:00",
+  "manchete": "Pedido para diplomar Chico Mozart no TSE",
+  "titulo": "TSE recebe pedido para diplomar Chico Mozart no lugar de Aurelina Medeiros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/rr/roraima/noticia/2026/12/13/apos-barrar-candidatura-de-aurelina-medeiros-tse-recebe-pedido-para-diplomar-chico-mozart-deputado-em-rr.ghtml"
+  ],
+  "tokens": [
+   "apos",
+   "aureli",
+   "barrar",
+   "candid",
+   "chico",
+   "deputa",
+   "diplom",
+   "medeir",
+   "mozart",
+   "pedido",
+   "recebe",
+   "tse"
+  ],
+  "video_id": "iOla-dP9MWg",
+  "fotos": [
+   "File:PM de Roraima usa novamente a violência contra povos indígenas.webm",
+   "File:Parque Nacional do Viruá, Roraima (2).jpg",
+   "File:Roraima vistaBase.JPG"
   ]
  }
 ]
