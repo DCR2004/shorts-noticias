@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-03T01:09:10.907041+00:00",
-  "manchete": "PGE quer aprovar contas de Lula com ressalvas",
-  "titulo": "PGE defende contas de Lula e Alckmin com ressalvas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/pge-defende-aprovacao-com-ressalvas-das-contas-de-lula-e-alckmin/",
-   "https://www.metropoles.com/brasil/pge-defende-aprovacao-com-ressalvas-das-contas-eleitorais-de-lula"
-  ],
-  "tokens": [
-   "alckmi",
-   "aprova",
-   "contas",
-   "defend",
-   "eleito",
-   "lula",
-   "pge",
-   "ressal"
-  ],
-  "video_id": "I1VI6oJ2xYI",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
-   "File:Webysther 20180212174501 - PGR - Procuradoria Geral da República.jpg",
-   "File:Brasilia DF Brasil - PGR - Procuradoria Geral da República - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-03T01:41:32.501451+00:00",
   "manchete": "Senado aprova Estatuto do Aprendiz",
   "titulo": "Senado aprova o Estatuto do Aprendiz e texto volta para a Câmara",
@@ -12740,6 +12713,33 @@
   "video_id": "gonNdhfOOtI",
   "fotos": [
    "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm"
+  ]
+ },
+ {
+  "data": "2026-12-14T16:10:31.223058+00:00",
+  "manchete": "Lula convida Marcos Pereira para ministerio",
+  "titulo": "Lula convida Marcos Pereira para ministerios e busca governabilidade",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-convida-marcos-pereira-para-ministerio-de-portos-e-aeroportos-dizem-aliados/"
+  ],
+  "tokens": [
+   "aeropo",
+   "aliado",
+   "convid",
+   "lula",
+   "marcos",
+   "minist",
+   "pereir",
+   "portos"
+  ],
+  "video_id": "4a8v21K5wOY",
+  "fotos": [
+   "File:-AoVivo- Reunião no Palácio da Alvorada com chefes dos 3 Poderes.webm",
+   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
+   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg",
+   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017 (cropped).jpg",
+   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg"
   ]
  }
 ]
