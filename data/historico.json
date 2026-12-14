@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-02T20:09:55.972361+00:00",
-  "manchete": "Jorge Oliveira e eleito presidente do TCU",
-  "titulo": "Jorge Oliveira e eleito presidente do Tribunal de Contas da Uniao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/manoela-alcantara/ex-ministro-de-bolsonaro-jorge-oliveira-e-eleito-para-presidir-o-tcu",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/ex-ministro-de-bolsonaro-sera-novo-presidente-do-tcu.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/ex-ministro-de-bolsonaro-sera-novo-presidente-do-tcu.shtml"
-  ],
-  "tokens": [
-   "bolson",
-   "jorge",
-   "minist",
-   "novo",
-   "olivei",
-   "presid",
-   "sera",
-   "tcu"
-  ],
-  "video_id": "-pSkNF_X2hM",
-  "fotos": [
-   "File:Ministro-chefe da Secretaria-Geral da Presidência, Jorge Oliveira.webm",
-   "File:Jorge Antonio de Oliveira Francisco e Jair Bolsonaro.jpg",
-   "File:Energia - Capitalização da Eletrobras.webm",
-   "File:Jorge Antonio de Oliveira Francisco, Jair Bolsonaro e Floriano Peixoto Vieira Neto.jpg",
-   "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992237042).jpg",
-   "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992908075).jpg"
-  ]
- },
- {
   "data": "2026-12-02T20:49:54.707395+00:00",
   "manchete": "Senado aprova PEC do Fundo do DF",
   "titulo": "Senado aprova PEC que inclui Fundo Constitucional do Distrito Federal na Constituição",
@@ -12735,6 +12705,68 @@
    "File:Kirstjen Nielsen and Sergio Moro in March 2019.jpg",
    "File:10.03.2026 Sessão Plenária Assembleia Legislativa do Paraná (ALEP) 154.jpg",
    "File:10.03.2026 Sessão Plenária Assembleia Legislativa do Paraná (ALEP) 65.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T11:13:52.095164+00:00",
+  "manchete": "Incêndio atinge lojas na 25 de Março em SP",
+  "titulo": "Incêndio atinge prédios na região da 25 de Março em São Paulo",
+  "categoria": "BRASIL",
+  "links": [
+   "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/risco-desabamento-predio-incendio-regiao-25.ghtm",
+   "https://www.infomoney.com.br/brasil/as-vesperas-do-natal-incendio-atinge-predios-comerciais-na-25-de-marco-em-sp/",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-25-de-marco-entenda-a-importancia-de-um-dos-maiores-polos-de-comercio-popular-do-brasil.ghtml",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-rua-25-de-marco-veja-momento-que-parte-de-predio-atingido-pelas-chamas-desaba-no-centro-de-sp.ghtml",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/perdemos-uma-vida-de-trabalho-diz-comerciante-que-teve-loja-destruida-por-incendio-na-regiao-da-rua-25-de-marco-centro-de-sp.ghtml",
+   "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "https://www.metropoles.com/sao-paulo/imagens-mostram-incendio-em-predios-comerciais-na-regiao-da-r-25-de-marco",
+   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-atinge-edificio-e-galerias-na-regiao-da-25-de-marco-em-sp/"
+  ],
+  "tokens": [
+   "25",
+   "7",
+   "acompa",
+   "andare",
+   "atinge",
+   "atingi",
+   "brasil",
+   "centro",
+   "chamas",
+   "comerc",
+   "desaba",
+   "destru",
+   "entend",
+   "galeri",
+   "grande",
+   "imagen",
+   "import",
+   "incend",
+   "loja",
+   "maiore",
+   "marco",
+   "moment",
+   "mostra",
+   "natal",
+   "parte",
+   "perdem",
+   "perto",
+   "polos",
+   "popula",
+   "predio",
+   "propor",
+   "regiao",
+   "risco",
+   "rua",
+   "teve",
+   "trabal",
+   "vesper",
+   "vida"
+  ],
+  "video_id": "WoQpT0oXZ00",
+  "fotos": [
+   "File:Parada Gay São Paulo 2018.webm",
+   "File:La Madone de São Paulo painting by Alexis Diaz and INTI in São Paulo downtown.jpg",
+   "File:Pinacoteca de São Paulo 6.jpg"
   ]
  }
 ]
