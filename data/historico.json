@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-03T11:39:26.365839+00:00",
-  "manchete": "Governo demite agente da Abin com canal no YouTube",
-  "titulo": "Governo demite agente da Abin por manter canal no YouTube durante licença",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/agente-da-abin-e-demitido-apos-manter-canal-durante-licenca-medica.ghtm",
-   "https://www.poder360.com.br/poder-governo/governo-demite-agente-da-abin-que-mantem-canal-no-youtube/"
-  ],
-  "tokens": [
-   "abin",
-   "agente",
-   "canal",
-   "demite",
-   "demiti",
-   "govern",
-   "licenc",
-   "mantem",
-   "manter",
-   "medica",
-   "youtub"
-  ],
-  "video_id": "8XQtQobP-ow",
-  "fotos": [
-   "File:ABIN tem novo diretor-geral, Alexandre Ramagem.webm",
-   "File:ABIN logo 2022.jpeg",
-   "File:Ministra Miriam Belchior passa mal e é internada no Hospital Sírio Libanês.webm",
-   "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22900782296).jpg",
-   "File:Miriam Belchior (2010).jpg",
-   "File:PHC 0546.JPG"
-  ]
- },
- {
   "data": "2026-12-03T12:09:48.391416+00:00",
   "manchete": "Ação no STF pode tirar vagas de 36 deputados",
   "titulo": "Ação no STF pode fazer 36 deputados perderem vaga na Câmara",
@@ -12743,5 +12711,42 @@
    "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
    "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
   ]
+ },
+ {
+  "data": "2026-12-14T20:40:57.864847+00:00",
+  "manchete": "Morre o cacique Raoni aos 94 anos",
+  "titulo": "Morre aos 94 anos o cacique Raoni Metuktire, líder indígena e defensor da Amazônia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/lula-lamenta-morte-de-raoni-e-decreta-luto-oficial-de-3-dias/",
+   "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko?at_medium=RSS&at_campaign=rss",
+   "https://www.metropoles.com/brasil/gigante-lula-lamenta-morte-do-cacique-raoni-e-decreta-luto-oficial",
+   "https://www.cnnbrasil.com.br/politica/lula-lamenta-morte-de-cacique-raoni-e-decreta-luto-oficial-de-tres-dias/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/ministerio-dos-povos-indigenas-manifesta-pesar-pela-morte-de-raoni-dedicou-sua-vida-a-protecao-da-floresta-amazonica.ghtml"
+  ],
+  "tokens": [
+   "3",
+   "amazon",
+   "amigo",
+   "atuaca",
+   "brasil",
+   "caciqu",
+   "decret",
+   "defesa",
+   "destac",
+   "gigant",
+   "lament",
+   "lula",
+   "luto",
+   "minist",
+   "morte",
+   "mundo",
+   "oficia",
+   "raoni",
+   "reacoe",
+   "tres"
+  ],
+  "video_id": "UbUyxgvgqrw",
+  "fotos": []
  }
 ]
