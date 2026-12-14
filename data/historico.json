@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-02T19:41:30.246843+00:00",
-  "manchete": "Projeto barra facções em contratos públicos",
-  "titulo": "Governo envia ao Congresso projeto para barrar facções em contratos públicos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/lula-envia-projeto-antifaccao-servico-publico.ghtm",
-   "https://g1.globo.com/politica/noticia/2026/12/02/lula-envia-ao-congresso-projeto-para-combater-infiltracao-de-faccoes-no-servico-publico-cortar-o-fluxo-do-dinheiro-diz-alckmin.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "barra",
-   "combat",
-   "congre",
-   "cortar",
-   "dinhei",
-   "empres",
-   "envia",
-   "faccoe",
-   "fluxo",
-   "infilt",
-   "lula",
-   "projet",
-   "public",
-   "servic",
-   "setor"
-  ],
-  "video_id": "6haRk1sSu9U",
-  "fotos": [
-   "File:Plataforma da CGU recebe mensagens sobre a -Covid-19.webm",
-   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
-   "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC.jpg",
-   "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (1).jpg"
-  ]
- },
- {
   "data": "2026-12-02T20:09:55.972361+00:00",
   "manchete": "Jorge Oliveira e eleito presidente do TCU",
   "titulo": "Jorge Oliveira e eleito presidente do Tribunal de Contas da Uniao",
@@ -12740,6 +12705,36 @@
    "File:Congresso Nacional.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 064.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 012.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T10:41:30.697936+00:00",
+  "manchete": "Moro anuncia secretários no Paraná",
+  "titulo": "Sergio Moro anuncia ultimos secretarios do governo do Parana",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://tnonline.uol.com.br/noticias/parana/moro-anuncia-maria-victoria-para-a-secretaria-da-mulher-e-mauro-moraes-para-cultura-e-esporte-1181893"
+  ],
+  "tokens": [
+   "anunci",
+   "cultur",
+   "esport",
+   "maria",
+   "mauro",
+   "moraes",
+   "moro",
+   "mulher",
+   "secret",
+   "victor"
+  ],
+  "video_id": "9YlPmiRTMRI",
+  "fotos": [
+   "File:Ministro Sergio Moro comenta vazamento de mensagens relacionadas à Lava Jato.webm",
+   "File:Grande Expediente - Para o pronunciamento do Senador Eleito pelo Paraná, Senhor Sérgio Moro.jpg",
+   "File:Bicicletada Climática Global - Curitiba - 2015-.webm",
+   "File:Kirstjen Nielsen and Sergio Moro in March 2019.jpg",
+   "File:10.03.2026 Sessão Plenária Assembleia Legislativa do Paraná (ALEP) 154.jpg",
+   "File:10.03.2026 Sessão Plenária Assembleia Legislativa do Paraná (ALEP) 65.jpg"
   ]
  }
 ]
