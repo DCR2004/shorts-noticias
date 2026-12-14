@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-02T20:49:54.707395+00:00",
-  "manchete": "Senado aprova PEC do Fundo do DF",
-  "titulo": "Senado aprova PEC que inclui Fundo Constitucional do Distrito Federal na Constituição",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/senado-aprova-pec-que-corrige-repasses-da-uniao-ao-distrito-federal/",
-   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/02/senado-aprova-pec-do-fundo-constitucional-do-df.ghtml",
-   "https://www.metropoles.com/brasil/senado-aprova-pec-do-fundo-do-df"
-  ],
-  "tokens": [
-   "aprova",
-   "blinda",
-   "capita",
-   "consti",
-   "corrig",
-   "custea",
-   "distri",
-   "federa",
-   "fundo",
-   "papel",
-   "pec",
-   "public",
-   "reafir",
-   "reajus",
-   "regra",
-   "repass",
-   "segura",
-   "senado",
-   "texto",
-   "uniao"
-  ],
-  "video_id": "UbbojuGRYv8",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 112.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 156.jpg"
-  ]
- },
- {
   "data": "2026-12-02T21:11:08.311945+00:00",
   "manchete": "Lula se reúne com líderes para discutir ajuste fiscal",
   "titulo": "Lula convoca reunião com líderes do Congresso para discutir ajuste fiscal",
@@ -12767,6 +12729,37 @@
    "File:Parada Gay São Paulo 2018.webm",
    "File:La Madone de São Paulo painting by Alexis Diaz and INTI in São Paulo downtown.jpg",
    "File:Pinacoteca de São Paulo 6.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T11:42:49.104454+00:00",
+  "manchete": "Fazenda adia análise sobre taxa das blusinhas",
+  "titulo": "Fazenda adia avaliação sobre taxa das blusinhas e frustra varejo",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://c-level.folha.uol.com.br/negocios/2026/12/fazenda-adia-prazo-para-avaliacao-do-impacto-do-fim-da-taxa-das-blusinhas-e-frustra-varejo.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/fazenda-adia-prazo-para-avaliacao-do-impacto-do-fim-da-taxa-das-blusinhas-e-frustra-varejo.shtml"
+  ],
+  "tokens": [
+   "adia",
+   "avalia",
+   "blusin",
+   "fazend",
+   "fim",
+   "frustr",
+   "impact",
+   "prazo",
+   "taxa",
+   "varejo"
+  ],
+  "video_id": "UnCh1Rluvck",
+  "fotos": [
+   "File:Ministério da Fazenda e deputados discutem novo regime fiscal.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg",
+   "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6028.jpg",
+   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626785013).jpg",
+   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626557319).jpg"
   ]
  }
 ]
