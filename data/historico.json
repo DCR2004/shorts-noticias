@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-02T23:39:23.727512+00:00",
-  "manchete": "Votação do PL das big techs",
-  "titulo": "Câmara prevê votação do projeto das big techs nesta quinta-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideres-apontam-resistencias-ao-pl-das-big-techs-mas-motta-defende-texto-e-promete-votacao-nesta-quinta.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideres-apontam-resistencias-ao-pl-das-big-techs-mas-motta-defende-texto-e-promete-votacao-nesta-quinta.shtml"
-  ],
-  "tokens": [
-   "aponta",
-   "big",
-   "defend",
-   "lidere",
-   "mas",
-   "motta",
-   "promet",
-   "quinta",
-   "resist",
-   "techs",
-   "texto",
-   "votaca"
-  ],
-  "video_id": "KOYdSFJcjtE",
-  "fotos": [
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg"
-  ]
- },
- {
   "data": "2026-12-03T00:09:54.088828+00:00",
   "manchete": "STF valida dispensa de licenca para baixo risco",
   "titulo": "STF valida dispensa de licenca ambiental para atividades de baixo risco",
@@ -12766,5 +12736,24 @@
   "fotos": [
    "File:Governo - Discurso no Parlatório.webm"
   ]
+ },
+ {
+  "data": "2026-12-14T14:39:10.311606+00:00",
+  "manchete": "Governo envia projeto contra supersalários",
+  "titulo": "Governo envia ao Congresso projeto para acabar com supersalários",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/durigan-diz-que-governo-envia-nesta-segunda-texto-contra-supersalarios"
+  ],
+  "tokens": [
+   "confir",
+   "duriga",
+   "envio",
+   "govern",
+   "incomo",
+   "supers"
+  ],
+  "video_id": "KndwyLiGx4M",
+  "fotos": []
  }
 ]
