@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-03T10:10:24.909432+00:00",
-  "manchete": "Senado aprova projeto que proíbe mudanças na Bíblia",
-  "titulo": "Senado aprova projeto que proibe alteracoes na Biblia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/senado-aprova-projeto-que-proibe-alteracoes-na-biblia/",
-   "https://www.cartacapital.com.br/politica/senado-aprova-projeto-que-proibe-mudancas-no-texto-da-biblia/",
-   "https://g1.globo.com/politica/noticia/2026/12/02/senado-federal-aprova-projeto-que-proibe-qualquer-alteracao-no-texto-da-biblia.ghtml",
-   "https://www.cartacapital.com.br/politica/avanca-no-senado-projeto-que-proibe-cotas-em-programas-de-residencia-medica/"
-  ],
-  "tokens": [
-   "altera",
-   "aprova",
-   "avanca",
-   "biblia",
-   "cotas",
-   "federa",
-   "medica",
-   "mudanc",
-   "progra",
-   "proibe",
-   "projet",
-   "qualqu",
-   "reside",
-   "sagrad",
-   "senado",
-   "texto"
-  ],
-  "video_id": "Yfik8sVh8co",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 162.jpg",
-   "File:Otto Alencar.jpg",
-   "File:Entrevistas Diversas (16939134987).jpg",
-   "File:Pastor Sargento Isidório.jpg"
-  ]
- },
- {
   "data": "2026-12-03T10:39:43.875047+00:00",
   "manchete": "Congresso promulga PEC da Segurança Pública",
   "titulo": "Congresso promulga PEC da Segurança com presença de Lula",
@@ -12737,6 +12700,36 @@
    "File:Celebrando os 78 anos da ONU- Impacto das Nações Unidas ao redor do mundo.webm",
    "File:21.05.2023 - Encontro com o Secretário-Geral da Organização das Nações Unidas, António Guterres - 52914049620.jpg",
    "File:21.05.2023 - Encontro com o Secretário-Geral da Organização das Nações Unidas, António Guterres.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T19:12:23.732137+00:00",
+  "manchete": "Salário de juízes sobe em 23 tribunais após STF",
+  "titulo": "Salarios de juizes sobem em tribunais apos decisao do STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml"
+  ],
+  "tokens": [
+   "23",
+   "aponta",
+   "apos",
+   "aument",
+   "decisa",
+   "estudo",
+   "juizes",
+   "pendur",
+   "salari",
+   "stf",
+   "subira",
+   "tribun"
+  ],
+  "video_id": "8_oNa08ecoU",
+  "fotos": [
+   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm"
   ]
  }
 ]
