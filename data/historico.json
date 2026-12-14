@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-02T17:09:30.151094+00:00",
-  "manchete": "Novo ministro da Integracao",
-  "titulo": "Lula escolhe Pedro Lucas como novo ministro da Integracao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/igor-gadelha/lula-escolhe-lider-do-uniao-brasil-como-novo-ministro-da-integracao"
-  ],
-  "tokens": [
-   "brasil",
-   "escolh",
-   "integr",
-   "lider",
-   "lula",
-   "minist",
-   "novo",
-   "uniao"
-  ],
-  "video_id": "bV6aRE5LzSM",
-  "fotos": [
-   "File:Hispan@s de la NASA – Lucas Paganini.webm",
-   "File:Lamas in the sunset San Pedro de Atacama Chile Luca Galuzzi 2006.jpg",
-   "File:Sociedade Filarmônica União Sanfelixta - WikiCon Brasil 2025.webm",
-   "File:Plaza Pedro Lucas Urribarrí II.jpg",
-   "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa.jpg",
-   "File:Ministro Camilo Santana perante a Comissão de Constituição, Justiça e Cidadania.jpg"
-  ]
- },
- {
   "data": "2026-12-02T17:39:54.415601+00:00",
   "manchete": "Comissão da Câmara vota PEC da maioridade penal",
   "titulo": "Comissão da Câmara vota PEC que reduz maioridade penal para 16 anos",
@@ -12737,6 +12709,32 @@
    "File:Michelle Bolsonaro (49615327948) (cropped).jpg",
    "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg",
    "File:Reunião com a Ministra Tereza Cristina (50955827428).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T02:09:34.353868+00:00",
+  "manchete": "Escolha de Fonteles para o MEC gera resistência",
+  "titulo": "Escolha de Rafael Fonteles para o MEC gera resistência no governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml"
+  ],
+  "tokens": [
+   "acusac",
+   "atrope",
+   "escolh",
+   "fontel",
+   "gera",
+   "govern",
+   "mec",
+   "resist"
+  ],
+  "video_id": "nWe3HimbeLk",
+  "fotos": [
+   "File:Manifestação de profissionais da educação em 28 de janeiro.webm",
+   "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54118156897).jpg",
+   "File:Rafael Tajra Fonteles, presidente do Comsefaz.jpg"
   ]
  }
 ]
