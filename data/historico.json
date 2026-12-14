@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-02T22:42:19.953329+00:00",
-  "manchete": "Alckmin mira fluxo de dinheiro do crime",
-  "titulo": "Alckmin defende sufocar crime organizado cortando fluxo de dinheiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-futuro-ministro-da-seguranca-defende-cortar-fluxo-do-dinheiro-no-combate-a-organizacoes-criminosas.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/alckmin-futuro-ministro-da-seguranca-defende-cortar-fluxo-do-dinheiro-no-combate-a-organizacoes-criminosas.shtml",
-   "https://www.cnnbrasil.com.br/politica/escolha-acertada-diz-temer-sobre-alckmin-no-ministerio-da-seguranca/"
-  ],
-  "tokens": [
-   "acerta",
-   "alckmi",
-   "combat",
-   "cortar",
-   "crimin",
-   "defend",
-   "dinhei",
-   "escolh",
-   "fluxo",
-   "futuro",
-   "minist",
-   "organi",
-   "segura",
-   "temer"
-  ],
-  "video_id": "zGetn4Pyedo",
-  "fotos": [
-   "File:Michel Temer fala sobre o cenário político no Brasil – MacroDay 2021.webm",
-   "File:Michel temer sarney dilma rousseff.jpg",
-   "File:Presidente da República, Michel Temer acompanhado da senhora Marcela Temer (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-02T23:09:30.627322+00:00",
   "manchete": "Maioridade penal em debate na Câmara",
   "titulo": "Câmara discute redução da maioridade penal para 16 anos",
@@ -12751,6 +12718,58 @@
   "video_id": "RmVGX2-CrbY",
   "fotos": [
    "File:Pronunciamento de Natal do Presidente Lula em 2023.webm"
+  ]
+ },
+ {
+  "data": "2026-12-14T13:44:21.578129+00:00",
+  "manchete": "Mendonça suspende votação sobre delegados no STF",
+  "titulo": "STF suspende votação sobre proibição de delegados em gabinetes",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/colunas/mario-sabino/veto-a-delegados-no-stf-mendonca-pede-vista-fux-parte-para-cima-de-moraes",
+   "https://revistaoeste.com/politica/mendonca-suspende-votacao-sobre-delegados-nos-gabinetes-do-stf/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-pede-vista-e-interrompe-julgamento-de-veto-a-delegados-da-pf-no-stf.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-pede-vista-e-interrompe-julgamento-de-veto-a-delegados-da-pf-no-stf.shtml",
+   "https://www.cnnbrasil.com.br/politica/apos-divergencia-de-fux-mendonca-trava-sessao-sobre-delegados-em-gabinetes/",
+   "https://www.gazetadopovo.com.br/republica/mendonca-suspende-votacao-de-proposta-de-gilmar-para-barrar-policiais-em-gabinetes/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml"
+  ],
+  "tokens": [
+   "atuaca",
+   "barrar",
+   "cima",
+   "delega",
+   "dino",
+   "fachin",
+   "fux",
+   "gabine",
+   "gilmar",
+   "interr",
+   "julgam",
+   "mendon",
+   "moraes",
+   "parte",
+   "pede",
+   "polici",
+   "proibi",
+   "propos",
+   "stf",
+   "suspen",
+   "toffol",
+   "trava",
+   "veto",
+   "vista",
+   "votaca",
+   "votam",
+   "zanin"
+  ],
+  "video_id": "fvhr4ErnXVc",
+  "fotos": [
+   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
+   "File:Supremo Tribunal Federal (1).jpg",
+   "File:Supreme Federal Court - Side.jpg",
+   "File:Policia Rodoviaria Federal.jpg",
+   "File:Policia-federal-arg.JPG"
   ]
  }
 ]
