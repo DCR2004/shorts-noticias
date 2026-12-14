@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-02T23:09:30.627322+00:00",
-  "manchete": "Maioridade penal em debate na Câmara",
-  "titulo": "Câmara discute redução da maioridade penal para 16 anos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/pt-promete-barrar-reducao-da-maioridade-penal-na-camara/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos"
-  ],
-  "tokens": [
-   "16",
-   "aprese",
-   "barrar",
-   "camara",
-   "maiori",
-   "parece",
-   "penal",
-   "promet",
-   "reduca",
-   "relato"
-  ],
-  "video_id": "GMubcqkLQOQ",
-  "fotos": [
-   "File:Kleber Mendonça Filho at 2025 Cannes Red Carpet for O Agente Secreto 2.jpg",
-   "File:Mendonça Filho Dem.jpg"
-  ]
- },
- {
   "data": "2026-12-02T23:39:23.727512+00:00",
   "manchete": "Votação do PL das big techs",
   "titulo": "Câmara prevê votação do projeto das big techs nesta quinta-feira",
@@ -12770,6 +12743,28 @@
    "File:Supreme Federal Court - Side.jpg",
    "File:Policia Rodoviaria Federal.jpg",
    "File:Policia-federal-arg.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-14T14:12:44.766098+00:00",
+  "manchete": "Lula deve definir novos ministros",
+  "titulo": "Lula deve anunciar Gleisi Hoffmann e Paulo Pimenta para novos ministérios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-acomodara-gleisi-no-desenvolvimento-social-e-pimenta-na-previdencia"
+  ],
+  "tokens": [
+   "acomod",
+   "desenv",
+   "gleisi",
+   "lula",
+   "piment",
+   "previd",
+   "social"
+  ],
+  "video_id": "2ero2PZolI8",
+  "fotos": [
+   "File:Governo - Discurso no Parlatório.webm"
   ]
  }
 ]
