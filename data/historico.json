@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-02T18:09:36.323951+00:00",
-  "manchete": "Congresso analisa MP do Imposto Seletivo",
-  "titulo": "Congresso começa análise da Medida Provisória do Imposto do Pecado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/02/congresso-comeca-analise-de-mp-do-imposto-do-pecado-governo-precisa-de-aprovacao-ate-o-fim-do-ano.ghtml"
-  ],
-  "tokens": [
-   "analis",
-   "aprova",
-   "ate",
-   "comeca",
-   "congre",
-   "fim",
-   "govern",
-   "impost",
-   "pecado",
-   "precis"
-  ],
-  "video_id": "qxG-D-BY0gw",
-  "fotos": [
-   "File:Foto oficial de Eliziane Gama (cropped - 3x4).jpg",
-   "File:Reginaldo Lopes em junho de 2018.jpg",
-   "File:2023-06-19 Seminário Reforma Tributária - Reginaldo Lopes 01.jpg"
-  ]
- },
- {
   "data": "2026-12-02T18:45:45.607742+00:00",
   "manchete": "Valdemar articula reaproximação do PL com governo",
   "titulo": "Valdemar Costa Neto articula reaproximação do PL com o governo federal",
@@ -12732,6 +12705,37 @@
    "File:Geraldo Alckmin novos Trens.jpg",
    "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793646639).jpg",
    "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793850043).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T09:13:08.390863+00:00",
+  "manchete": "STF analisa restrição a policiais nos gabinetes",
+  "titulo": "STF inicia votação para proibir policiais e militares em gabinetes de ministros",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-veto-a-delegados-da-pf-em-gabinetes-de-ministros/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/stf-comeca-a-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros.ghtml"
+  ],
+  "tokens": [
+   "analis",
+   "comeca",
+   "delega",
+   "discut",
+   "funcio",
+   "gabine",
+   "milita",
+   "minist",
+   "polici",
+   "proibi",
+   "propos",
+   "stf",
+   "veto"
+  ],
+  "video_id": "5wimTjF8r7E",
+  "fotos": [
+   "File:Gilmar Mendes e Celso de Mello.jpg",
+   "File:Brasilia National Congress Buildings.jpg",
+   "File:Diretor-geral da PF fala com Datena sobre cooperação internacional no combate ao crime.webm"
   ]
  }
 ]
