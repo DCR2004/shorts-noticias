@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-03T02:11:07.128269+00:00",
-  "manchete": "PGR pede fim de inquérito sobre Bolsonaro",
-  "titulo": "PGR pede o arquivamento de inquérito contra Jair Bolsonaro na Polícia Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/pgr-pede-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf.ghtm",
-   "https://www.metropoles.com/colunas/grande-angular/gonet-pede-fim-de-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf"
-  ],
-  "tokens": [
-   "bolson",
-   "fim",
-   "gonet",
-   "inquer",
-   "interf",
-   "pede",
-   "pgr",
-   "supost"
-  ],
-  "video_id": "l925LjHEZR0",
-  "fotos": [
-   "File:Exclusiva de Jair Bolsonaro parcerias.webm",
-   "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
-   "File:Alexandre de Moraes toma posse no STF.webm",
-   "File:Alexandre de Moraes 02.jpg",
-   "File:Sérgio Moro cerimônia Medalha Honra ao Mérito.jpg",
-   "File:Dr Moro do Brazil.png",
-   "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm"
-  ]
- },
- {
   "data": "2026-12-03T02:52:28.184308+00:00",
   "manchete": "Projetos no Congresso têm risco fiscal",
   "titulo": "Um terço dos projetos no Congresso tem risco fiscal, diz Insper",
@@ -12741,5 +12711,30 @@
   "fotos": [
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 41.jpg"
   ]
+ },
+ {
+  "data": "2026-12-14T17:09:32.626477+00:00",
+  "manchete": "Governo envia projeto contra supersalários",
+  "titulo": "Governo envia ao Congresso projeto contra supersalários",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/projeto-governo-contra-supersalarios-enviado-nesta-segunda-feira/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml"
+  ],
+  "tokens": [
+   "combat",
+   "congre",
+   "deve",
+   "encami",
+   "enviad",
+   "feira",
+   "govern",
+   "minist",
+   "projet",
+   "segund",
+   "supers"
+  ],
+  "video_id": "aU6AJli9EBE",
+  "fotos": []
  }
 ]
