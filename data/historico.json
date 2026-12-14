@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-03T14:09:51.382579+00:00",
-  "manchete": "Lula discute ajuste fiscal com Alcolumbre e Motta",
-  "titulo": "Lula se reúne com presidentes do Congresso para discutir ajuste fiscal e ministérios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-discute-pec-fiscal-motta-alcolumbre-ministros",
-   "https://www.poder360.com.br/poder-governo/lula-recebe-motta-e-alcolumbre-para-discutir-ministerios-e-ajuste-fiscal/"
-  ],
-  "tokens": [
-   "ajuste",
-   "alcolu",
-   "discut",
-   "fechar",
-   "fiscal",
-   "lula",
-   "minist",
-   "motta",
-   "pec",
-   "recebe",
-   "texto"
-  ],
-  "video_id": "ZQfuld5P3Ng",
-  "fotos": [
-   "File:Negacionismo eleitoral no Alvorada em 2022.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg",
-   "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
-   "File:Palácio da Alvorada brasilia.jpg"
-  ]
- },
- {
   "data": "2026-12-03T14:40:04.154649+00:00",
   "manchete": "Câmara anuncia esforço concentrado até recesso",
   "titulo": "Câmara anuncia esforço concentrado e votações até o recesso",
@@ -12769,6 +12738,44 @@
    "File:Dias Toffoli em setembro de 2018.jpg",
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
    "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757212731).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T23:10:11.903229+00:00",
+  "manchete": "Solucao para crise do BRB em poucos dias",
+  "titulo": "Solucao para crise do Banco de Brasilia deve sair em poucos dias",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-reuniao-na-fazenda-celina-indica-solucao-sobre-brb-em-poucos-dias/",
+   "https://www.infomoney.com.br/politica/apos-reuniao-com-durigan-e-trabuco-celina-leao-vai-encaminhar-solucao-para-brb/",
+   "https://www.cartacapital.com.br/politica/apos-durigan-descartar-compra-do-brb-celina-leao-promete-solucao-definitiva-em-poucos-dias/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df",
+   "https://www.poder360.com.br/poder-economia/apos-reuniao-com-a-fazenda-celina-promete-solucao-para-o-brb-em-dias/"
+  ],
+  "tokens": [
+   "apos",
+   "brb",
+   "celina",
+   "compra",
+   "defini",
+   "descar",
+   "duriga",
+   "encami",
+   "fazend",
+   "govern",
+   "indica",
+   "leao",
+   "poucos",
+   "promet",
+   "reunia",
+   "sai",
+   "soluca",
+   "trabuc"
+  ],
+  "video_id": "j3nq6H3mtVA",
+  "fotos": [
+   "File:Ministerio da Fazenda.jpg",
+   "File:Ministerio da fazenda-7519.jpg"
   ]
  }
 ]
