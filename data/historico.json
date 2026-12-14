@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-02T21:43:16.362652+00:00",
-  "manchete": "Nova PEC prevê corte em emendas e Previdência",
-  "titulo": "Nova PEC de ajuste fiscal prevê corte em emendas e Previdência",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-deve-prever-corte-de-emendas-e-contencao-na-previdencia-se-divida-publica-subir.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-deve-prever-corte-de-emendas-e-contencao-na-previdencia-se-divida-publica-subir.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "conten",
-   "corte",
-   "deve",
-   "divida",
-   "emenda",
-   "fiscal",
-   "pec",
-   "prever",
-   "previd",
-   "public",
-   "subir"
-  ],
-  "video_id": "0uGjda4-Lzs",
-  "fotos": []
- },
- {
   "data": "2026-12-02T22:09:28.910897+00:00",
   "manchete": "Rui Costa cotado para Minas e Energia",
   "titulo": "Lula escolhe Rui Costa para o Ministério de Minas e Energia, dizem aliados",
@@ -12754,6 +12728,33 @@
    "File:Congresso Nacional Brasil.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 148.jpg",
    "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T12:40:33.524498+00:00",
+  "manchete": "STF analisa denúncias contra Van Hattem e Juscelino",
+  "titulo": "STF julga denúncias contra Marcel Van Hattem e Juscelino Filho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/stf-julga-denuncias-contra-van-hattem-e-juscelino-nesta-terca-15/"
+  ],
+  "tokens": [
+   "15",
+   "denunc",
+   "hattem",
+   "julga",
+   "juscel",
+   "stf",
+   "terca",
+   "van"
+  ],
+  "video_id": "bq3BCj7c3jU",
+  "fotos": [
+   "File:STF é depredado por manifestantes.webm",
+   "File:Supreme Federal Court of Brazil.jpg",
+   "File:Supremo Tribunal Federal (1091707775).jpg",
+   "File:Deputado Marcel Van Hattem (NOVO-RS) 02.jpg",
+   "File:Deputado Marcel Van Hattem (NOVO-RS) 03.jpg"
   ]
  }
 ]
