@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-03T14:40:04.154649+00:00",
-  "manchete": "Câmara anuncia esforço concentrado até recesso",
-  "titulo": "Câmara anuncia esforço concentrado e votações até o recesso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/motta-esforco-concentrado-camara-encerrar-votacoes-do-ano/",
-   "https://g1.globo.com/politica/noticia/2026/12/02/motta-anuncia-esforco-concentrado-na-camara-ate-recesso-ritmo-forte-para-entregar-resultados.ghtml"
-  ],
-  "tokens": [
-   "anunci",
-   "ate",
-   "camara",
-   "concen",
-   "encerr",
-   "entreg",
-   "esforc",
-   "forte",
-   "motta",
-   "recess",
-   "result",
-   "ritmo",
-   "votaco"
-  ],
-  "video_id": "OLC2h5vKG_w",
-  "fotos": []
- },
- {
   "data": "2026-12-03T15:09:40.380515+00:00",
   "manchete": "Indicação para o STF é adiada para 2027",
   "titulo": "Lobby de ministros e pressão por mulher adiam escolha para o STF",
@@ -12776,6 +12749,39 @@
   "fotos": [
    "File:Ministerio da Fazenda.jpg",
    "File:Ministerio da fazenda-7519.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T23:39:55.850722+00:00",
+  "manchete": "AGU quer que STF decida sobre chefia da PF",
+  "titulo": "AGU pede que STF decida sobre afastamento da chefia da Polícia Federal",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/agu-pede-a-fachin-que-chefe-da-pf-fique-no-cargo-mesmo-se-2-turma-afastar.ghtm",
+   "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-em-plenario"
+  ],
+  "tokens": [
+   "afasta",
+   "agu",
+   "andrei",
+   "cargo",
+   "chefe",
+   "fachin",
+   "fique",
+   "julgad",
+   "mesmo",
+   "pede",
+   "plenar",
+   "seja",
+   "turma"
+  ],
+  "video_id": "UUiLWqrHDSs",
+  "fotos": [
+   "File:Polícia Federal vai investigar possível participação de empresas no bloqueio de rodovias pelo país.webm",
+   "File:Supreme Federal Court.jpg",
+   "File:Supreme Federal Court Azul.jpg",
+   "File:André Luiz de Almeida Mendonça (cropped).jpg",
+   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019 (recorte).jpg"
   ]
  }
 ]
