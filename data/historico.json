@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-03T02:52:28.184308+00:00",
-  "manchete": "Projetos no Congresso têm risco fiscal",
-  "titulo": "Um terço dos projetos no Congresso tem risco fiscal, diz Insper",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/um-terco-dos-projetos-no-congresso-traz-risco-para-contas-publicas-ou-pode-ser-bomba-fiscal-mostra-levantamento.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/um-terco-dos-projetos-no-congresso-traz-risco-para-contas-publicas-ou-pode-ser-bomba-fiscal-mostra-levantamento.shtml"
-  ],
-  "tokens": [
-   "bomba",
-   "congre",
-   "contas",
-   "fiscal",
-   "levant",
-   "mostra",
-   "pode",
-   "projet",
-   "public",
-   "risco",
-   "terco",
-   "traz"
-  ],
-  "video_id": "blhLOEGv4Ow",
-  "fotos": [
-   "File:Insper - coda.br Open Knowledge.jpg",
-   "File:Insper - Débora Menezes no coda.br (42156).jpg"
-  ]
- },
- {
   "data": "2026-12-03T09:10:51.682914+00:00",
   "manchete": "Indicação para vaga no STF fica para o próximo ano",
   "titulo": "Lula e Alcolumbre adiam indicação para o STF e deixam escolha para o próximo ano",
@@ -12736,5 +12707,33 @@
   ],
   "video_id": "aU6AJli9EBE",
   "fotos": []
+ },
+ {
+  "data": "2026-12-14T17:40:53.756411+00:00",
+  "manchete": "Pesquisa Ipsos-Ipec avalia governo Lula",
+  "titulo": "Pesquisa Ipsos-Ipec aponta avaliação negativa em oito de nove áreas do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml"
+  ],
+  "tokens": [
+   "8",
+   "9",
+   "aponta",
+   "areas",
+   "avalia",
+   "govern",
+   "ipec",
+   "ipsos",
+   "lula",
+   "maior",
+   "negati",
+   "positi"
+  ],
+  "video_id": "yBpKe0t-Nts",
+  "fotos": [
+   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
+  ]
  }
 ]
