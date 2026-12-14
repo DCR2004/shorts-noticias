@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-02T15:09:42.192826+00:00",
-  "manchete": "Dino cobra explicações sobre escala 6x1",
-  "titulo": "Dino da cinco dias para governo explicar regras do fim da escala 6x1",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/02/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula.ghtml",
-   "https://www.metropoles.com/colunas/manoela-alcantara/dino-da-5-dias-para-governo-federal-detalhar-regras-sobre-fim-da-escala-6x1"
-  ],
-  "tokens": [
-   "5",
-   "6x1",
-   "cinco",
-   "decret",
-   "detalh",
-   "dino",
-   "escala",
-   "explic",
-   "federa",
-   "fim",
-   "govern",
-   "lula",
-   "regras"
-  ],
-  "video_id": "36u7MQkr3pw",
-  "fotos": [
-   "File:Trabalho Infantil II.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg",
-   "File:Ministério do Trabalho e Emprego de Araripina.jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (2).jpg"
-  ]
- },
- {
   "data": "2026-12-02T15:43:57.556819+00:00",
   "manchete": "Lula deixa indicação ao STF para 2027",
   "titulo": "Lula decide deixar indicação para vaga no STF para o ano de 2027",
@@ -12754,6 +12721,35 @@
    "File:13.08.2022-Lula e Janones falam sobre Auxílio Emergencial.jpg",
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória.jpg",
    "File:GloboNews no Congresso Nacional (54296939501).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T00:09:58.912489+00:00",
+  "manchete": "Disputa por prefeitos em São Paulo",
+  "titulo": "Kassab tenta conter fuga de prefeitos do PSD em São Paulo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/brasil/kassab-entra-em-guerra-fria-com-tarcisio-por-controle-do-mapa-politico-paulista/"
+  ],
+  "tokens": [
+   "contro",
+   "entra",
+   "fria",
+   "guerra",
+   "kassab",
+   "mapa",
+   "paulis",
+   "politi",
+   "tarcis"
+  ],
+  "video_id": "kYM6z50IdAo",
+  "fotos": [
+   "File:Inércia de Kassab suja calçada em frente à UBS.webm",
+   "File:Gilberto Kassab (2007).jpg",
+   "File:\"É gravíssimo eu ser a única deputada trans negra do mundo\", diz Erica Malunguinho.webm",
+   "File:Gilberto Kassab (25000936617).jpg",
+   "File:Reunião de Secretariado em São Sebastião Local São Sebastião Data 23 02 23 Crédito Vinicius Freitas Governo do Estado de São Paulo (52706747788).jpg",
+   "File:Transmissão de cargo no Palácio dos Bandeirantes - Tarcísio e Garcia.jpg"
   ]
  }
 ]
