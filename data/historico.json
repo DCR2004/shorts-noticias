@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-03T12:09:48.391416+00:00",
-  "manchete": "Ação no STF pode tirar vagas de 36 deputados",
-  "titulo": "Ação no STF pode fazer 36 deputados perderem vaga na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/acao-no-stf-relatada-por-gilmar-mendes-pode-fazer-36-deputados-perderem-vaga-na-camara/"
-  ],
-  "tokens": [
-   "36",
-   "acao",
-   "camara",
-   "deputa",
-   "fazer",
-   "gilmar",
-   "mendes",
-   "perder",
-   "pode",
-   "relata",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "DbKVahvV5-I",
-  "fotos": [
-   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
-   "File:Gilmar Mendes.jpg",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg"
-  ]
- },
- {
   "data": "2026-12-03T12:40:39.629753+00:00",
   "manchete": "Fim do prazo para justificar 1º turno",
   "titulo": "Prazo para justificar ausência no primeiro turno termina nesta quinta-feira",
@@ -12748,5 +12719,49 @@
   ],
   "video_id": "UbUyxgvgqrw",
   "fotos": []
+ },
+ {
+  "data": "2026-12-14T21:23:40.620498+00:00",
+  "manchete": "Lula critica protecionismo no G20",
+  "titulo": "Lula critica protecionismo e tarifaços em discurso no G20 em Miami",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/mundo/leia-na-integra-o-1o-discurso-de-lula-no-g20-em-miami/",
+   "https://www.cartacapital.com.br/cartaexpressa/leia-na-integra-pesquisa-que-mostra-lula-como-o-4o-presidente-mais-popular-da-america-do-sul/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/g20-veja-discurso-do-presidente-lula-na-integra.ghtml",
+   "https://www.cartacapital.com.br/politica/lula-cresce-e-e-o-4o-presidente-mais-popular-da-america-latina-aponta-pesquisa/",
+   "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
+   "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss"
+  ],
+  "tokens": [
+   "americ",
+   "aponta",
+   "aresta",
+   "cresce",
+   "discur",
+   "encont",
+   "g20",
+   "integr",
+   "irao",
+   "latina",
+   "leia",
+   "lula",
+   "miami",
+   "mostra",
+   "pesqui",
+   "popula",
+   "presid",
+   "sul",
+   "trump"
+  ],
+  "video_id": "UikSQD-mfOM",
+  "fotos": [
+   "File:Donald Trump signs executive orders on January 30, 2025.webm",
+   "File:Donald Trump by Gage Skidmore 12.jpg",
+   "File:President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
+   "File:Maithripala Sirisena, Donald Trump, Melania Trump, Jayanthi Sirisena.jpg",
+   "File:BMW G20 (2022) IMG 7316.jpg",
+   "File:Madina Abaeva, Delegate of the Russian Federation, at G20 Startup20 Summit 2023.jpg"
+  ]
  }
 ]
