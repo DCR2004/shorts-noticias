@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-02T21:11:08.311945+00:00",
-  "manchete": "Lula se reúne com líderes para discutir ajuste fiscal",
-  "titulo": "Lula convoca reunião com líderes do Congresso para discutir ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-reunira-hugo-alcolumbre-e-lideres-para-discutir-ajuste-fiscal/",
-   "https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml",
-   "https://www.metropoles.com/brasil/lula-reune-motta-alcolumbre-e-lideres-para-discutir-ajuste-fiscal"
-  ],
-  "tokens": [
-   "ajuste",
-   "alcolu",
-   "discut",
-   "fiscal",
-   "govern",
-   "hugo",
-   "lidere",
-   "lula",
-   "medida",
-   "motta",
-   "novas",
-   "quarta",
-   "reune",
-   "reunir",
-   "tratar"
-  ],
-  "video_id": "GrqY8IhPIps",
-  "fotos": [
-   "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg"
-  ]
- },
- {
   "data": "2026-12-02T21:43:16.362652+00:00",
   "manchete": "Nova PEC prevê corte em emendas e Previdência",
   "titulo": "Nova PEC de ajuste fiscal prevê corte em emendas e Previdência",
@@ -12760,6 +12728,32 @@
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6028.jpg",
    "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626785013).jpg",
    "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626557319).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T12:11:36.372056+00:00",
+  "manchete": "Congresso altera pacote fiscal",
+  "titulo": "Congressistas alteram pacote fiscal para preservar emendas e fundos partidários",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml"
+  ],
+  "tokens": [
+   "congre",
+   "desvir",
+   "ficar",
+   "melhor",
+   "parte",
+   "pec"
+  ],
+  "video_id": "oIk1nsQr1Kg",
+  "fotos": [
+   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
+   "File:Congresso Nacional Brasil.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 148.jpg",
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
   ]
  }
 ]
