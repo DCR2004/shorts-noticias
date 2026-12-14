@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-03T13:40:43.792936+00:00",
-  "manchete": "MDB indica Renan Filho para os Transportes",
-  "titulo": "MDB indica Renan Filho para voltar ao Ministerio dos Transportes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/mdb-indica-renan-filho-para-voltar-ao-ministerio-dos-transportes/"
-  ],
-  "tokens": [
-   "filho",
-   "indica",
-   "mdb",
-   "minist",
-   "renan",
-   "transp",
-   "voltar"
-  ],
-  "video_id": "KA02J1bb0jI",
-  "fotos": [
-   "File:FILHO DO PRESIDENTE BOLSONARO REVELA VERDADES.webm",
-   "File:Recebe em audiência o governador de Alagoas, Renan Filho. (16551164453).jpg",
-   "File:Governo apresenta dados sobre acidentes de trânsito e violência provocados pelo uso de álcool.webm",
-   "File:Recebe em audiência o governador de Alagoas, Renan Filho. (16551164323).jpg",
-   "File:Ministério dos Transportes e Comunicações, Díli, 2023 (02).jpg",
-   "File:Ministério dos Transportes e Comunicações, Díli, 2023 (01).jpg"
-  ]
- },
- {
   "data": "2026-12-03T14:09:51.382579+00:00",
   "manchete": "Lula discute ajuste fiscal com Alcolumbre e Motta",
   "titulo": "Lula se reúne com presidentes do Congresso para discutir ajuste fiscal e ministérios",
@@ -12760,6 +12733,42 @@
   "video_id": "KHql0x0Aj-k",
   "fotos": [
    "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-14T22:40:26.565197+00:00",
+  "manchete": "STF tem 3 a 1 para extinguir ação sobre 2º turno no RJ",
+  "titulo": "STF tem 3 a 1 para extinguir ação sobre segundo turno no Rio de Janeiro",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/toffoli-vota-para-extinguir-acao-que-pede-segundo-turno-no-rio/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/stf-tem-3-a-1-para-extinguir-acao-do-psd-sobre-2o-turno-no-rio-de-janeiro",
+   "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/14/voto-stf-acao-do-psd-2o-turno-rj.ghtml"
+  ],
+  "tokens": [
+   "1",
+   "3",
+   "acao",
+   "amplia",
+   "exting",
+   "janeir",
+   "pede",
+   "placar",
+   "psd",
+   "rio",
+   "stf",
+   "toffol",
+   "turno",
+   "vota"
+  ],
+  "video_id": "ktCA7xNsmWc",
+  "fotos": [
+   "File:Dias Toffoli, Nelson Jobim e Rafael Favetti comentam o cenário atual.webm",
+   "File:Toffoli aniversario da constituição.jpg",
+   "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
+   "File:Dias Toffoli em setembro de 2018.jpg",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
+   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757212731).jpg"
   ]
  }
 ]
