@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-02T17:39:54.415601+00:00",
-  "manchete": "Comissão da Câmara vota PEC da maioridade penal",
-  "titulo": "Comissão da Câmara vota PEC que reduz maioridade penal para 16 anos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml",
-   "https://www.poder360.com.br/poder-congresso/ao-vivo-comissao-da-camara-analisa-reducao-da-maioridade-penal/",
-   "https://www.cartacapital.com.br/cartaexpressa/comissao-da-camara-vota-reducao-da-maioridade-penal-nesta-quarta/"
-  ],
-  "tokens": [
-   "analis",
-   "camara",
-   "comiss",
-   "maiori",
-   "pec",
-   "penal",
-   "pode",
-   "quarta",
-   "reduca",
-   "reduz",
-   "vota",
-   "votar"
-  ],
-  "video_id": "NDoF-IVvGHc",
-  "fotos": [
-   "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
-   "File:Kleber Mendonca Filho com o diretor de fotografia Eduardo Guimaraes.jpg",
-   "File:Ministro da Educação faz balanço do primeiro dia de provas do Enem 2017.webm",
-   "File:Kleber Mendonca Filho on the Green Carpet at the 2025 Zurich Film Festival 01.jpg",
-   "File:Memorial J Kubitschek Brasilia 2009.jpg",
-   "File:Memorial J Kubitschek Brasilia statue.jpg"
-  ]
- },
- {
   "data": "2026-12-02T18:09:36.323951+00:00",
   "manchete": "Congresso analisa MP do Imposto Seletivo",
   "titulo": "Congresso começa análise da Medida Provisória do Imposto do Pecado",
@@ -12735,6 +12701,37 @@
    "File:Manifestação de profissionais da educação em 28 de janeiro.webm",
    "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54118156897).jpg",
    "File:Rafael Tajra Fonteles, presidente do Comsefaz.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T02:39:36.119896+00:00",
+  "manchete": "Grandes produtores levam 85% do Move Agrícola",
+  "titulo": "Grandes produtores ficam com 85% de linha de crédito para máquinas agrícolas",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://c-level.folha.uol.com.br/agro/2026/12/grandes-produtores-tomaram-85-dos-recursos-do-move-agricola-linha-do-governo-para-maquinas-agricolas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/grandes-produtores-tomaram-85-dos-recursos-do-move-agricola-linha-do-governo-para-maquinas-agricolas.shtml"
+  ],
+  "tokens": [
+   "85",
+   "agrico",
+   "govern",
+   "grande",
+   "linha",
+   "maquin",
+   "move",
+   "produt",
+   "recurs",
+   "tomara"
+  ],
+  "video_id": "pBNRAo-zoGI",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm",
+   "File:Geraldo Alckmin (8533452842).jpg",
+   "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
+   "File:Geraldo Alckmin novos Trens.jpg",
+   "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793646639).jpg",
+   "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793850043).jpg"
   ]
  }
 ]
