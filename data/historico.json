@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-03T12:40:39.629753+00:00",
-  "manchete": "Fim do prazo para justificar 1º turno",
-  "titulo": "Prazo para justificar ausência no primeiro turno termina nesta quinta-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/prazo-para-justificar-ausencia-em-votacao-do-1-turno-termina-nesta-quinta",
-   "https://www.cnnbrasil.com.br/eleicoes/prazo-para-justificativa-de-ausencia-no-1o-turno-acaba-nesta-quinta-3/",
-   "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/03/justificar-ausencia-1-turno-prazo.ghtml"
-  ],
-  "tokens": [
-   "1",
-   "3",
-   "acaba",
-   "ate",
-   "ausenc",
-   "eleito",
-   "feira",
-   "justif",
-   "pode",
-   "prazo",
-   "quinta",
-   "termin",
-   "turno",
-   "votaca"
-  ],
-  "video_id": "2yHeLuDcFSI",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 11-09-2025 07.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 - 54765265233.jpg",
-   "File:Urna eletrônica brasileira UE2020.jpg",
-   "File:Urna Eletrônica Brasileira.jpg"
-  ]
- },
- {
   "data": "2026-12-03T13:09:26.926508+00:00",
   "manchete": "STF arquiva inquérito contra Bolsonaro",
   "titulo": "STF arquiva inquérito contra Jair Bolsonaro sobre fake news na pandemia",
@@ -12762,6 +12728,43 @@
    "File:Maithripala Sirisena, Donald Trump, Melania Trump, Jayanthi Sirisena.jpg",
    "File:BMW G20 (2022) IMG 7316.jpg",
    "File:Madina Abaeva, Delegate of the Russian Federation, at G20 Startup20 Summit 2023.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T21:40:25.388983+00:00",
+  "manchete": "Orçamento de 2027 ganha R$ 15 bi em receitas",
+  "titulo": "Comissão de Orçamento aprova receita extra de R$ 15 bilhões para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/apos-ajuste-fiscal-cmo-aprova-receita-extra-de-r-15-bilhoes-no-orcamento-2027/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
+   "https://www.cnnbrasil.com.br/politica/comissao-eleva-em-r-15-bi-previsao-de-arrecadacao-do-orcamento-para-2027/"
+  ],
+  "tokens": [
+   "1",
+   "15",
+   "2027",
+   "ajuste",
+   "apos",
+   "aprova",
+   "arreca",
+   "bilhoe",
+   "cmo",
+   "comiss",
+   "eleva",
+   "extra",
+   "fiscal",
+   "orcame",
+   "previs",
+   "receit"
+  ],
+  "video_id": "HCJihNRs6x4",
+  "fotos": [
+   "File:Alerj Notícias - Com. Segurança Câmara Federal.webm",
+   "File:Congresso Nacional Brasília.jpg",
+   "File:Bancada Feminina do Congresso Nacional.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 244.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 162.jpg"
   ]
  }
 ]
