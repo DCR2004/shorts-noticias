@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-03T01:41:32.501451+00:00",
-  "manchete": "Senado aprova Estatuto do Aprendiz",
-  "titulo": "Senado aprova o Estatuto do Aprendiz e texto volta para a Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-estatuto-do-aprendiz-apos-pressao-de-setores-e-projeto-segue-para-sancao.shtml",
-   "https://www.cnnbrasil.com.br/politica/senado-aprova-estatuto-do-aprendiz-apos-impasse-historico-sobre-cota-minima/"
-  ],
-  "tokens": [
-   "apos",
-   "aprend",
-   "aprova",
-   "cota",
-   "estatu",
-   "histor",
-   "impass",
-   "minima",
-   "pressa",
-   "projet",
-   "sancao",
-   "segue",
-   "senado",
-   "setore"
-  ],
-  "video_id": "oFSkbWJUtkI",
-  "fotos": [
-   "File:Ministra da Agricultura, Tereza Cristina.webm",
-   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg",
-   "File:Tereza Cristina (politician) in 2025 Plenário do Senado.jpg",
-   "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
-   "File:Veneziano Vital do Rêgo.jpg"
-  ]
- },
- {
   "data": "2026-12-03T02:11:07.128269+00:00",
   "manchete": "PGR pede fim de inquérito sobre Bolsonaro",
   "titulo": "PGR pede o arquivamento de inquérito contra Jair Bolsonaro na Polícia Federal",
@@ -12740,6 +12706,40 @@
    "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg",
    "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017 (cropped).jpg",
    "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T16:41:52.424930+00:00",
+  "manchete": "Gilmar vê risco de milícias no STF",
+  "titulo": "Gilmar Mendes acusa Fux de obstrução e vê risco de milícias no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/gilmar-acusa-fux-de-obstrucao-e-ve-risco-de-milicias-em-gabinetes-do-stf.htm",
+   "https://www.cartacapital.com.br/justica/gilmar-pede-acao-imediata-de-fachin-contra-delegados-em-gabinetes-e-alerta-para-criacao-de-milicias-no-stf/",
+   "https://revistaoeste.com/politica/delegados-da-pf-gilmar-ataca-fux-e-mendonca-e-ve-risco-de-criacao-de-milicias-no-stf/"
+  ],
+  "tokens": [
+   "acao",
+   "acusa",
+   "alerta",
+   "ataca",
+   "criaca",
+   "delega",
+   "fachin",
+   "fux",
+   "gabine",
+   "gilmar",
+   "imedia",
+   "mendon",
+   "milici",
+   "obstru",
+   "pede",
+   "risco",
+   "stf"
+  ],
+  "video_id": "agstSVhgqEo",
+  "fotos": [
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 41.jpg"
   ]
  }
 ]
