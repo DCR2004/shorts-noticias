@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-03T11:09:54.276494+00:00",
-  "manchete": "Desenrola 3.0 adiado por impasse sobre combustíveis",
-  "titulo": "Votacao do Desenrola 3.0 e adiada por impasse sobre multas a combustiveis",
-  "categoria": "POLITICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/multa-a-postos-e-distribuidores-de-combustiveis-trava-votacao-do-desenrola-30.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/multa-a-postos-e-distribuidores-de-combustiveis-trava-votacao-do-desenrola-30.shtml"
-  ],
-  "tokens": [
-   "0",
-   "3",
-   "combus",
-   "desenr",
-   "distri",
-   "multa",
-   "postos",
-   "trava",
-   "votaca"
-  ],
-  "video_id": "7eRbW8IX2Tk",
-  "fotos": [
-   "File:Governador Cid Gomes destaca parceria entre governos federal e estaduais com o Melhor em Casa.webm",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512461486).jpg",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512893965).jpg",
-   "File:Plenário do Senado Federal.jpg"
-  ]
- },
- {
   "data": "2026-12-03T11:39:26.365839+00:00",
   "manchete": "Governo demite agente da Abin com canal no YouTube",
   "titulo": "Governo demite agente da Abin por manter canal no YouTube durante licença",
@@ -12741,6 +12713,35 @@
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803952).jpg",
    "File:Cármen Lúcia na Presidência.jpg",
    "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T20:09:59.277827+00:00",
+  "manchete": "Ex-dono da Reag cita empréstimo à filha de Wagner",
+  "titulo": "Ex-dono da Reag diz à PF ter emprestado dinheiro para filha de Jaques Wagner",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml"
+  ],
+  "tokens": [
+   "100",
+   "dono",
+   "empres",
+   "filha",
+   "jaques",
+   "mil",
+   "reag",
+   "wagner"
+  ],
+  "video_id": "4oL1fuHL0I4",
+  "fotos": [
+   "File:Ministro Jaques Wagner comenta ações do governo sobre processo de impedimento.webm",
+   "File:Procuradoria Geral da República (East Timor) (building), 2018 (01).jpg",
+   "File:Abraham Weintraub solicita investigação da Polícia Federal sobre supostos ataques em páginas do MEC.webm",
+   "File:Procuradoria Geral da República.jpg",
+   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
+   "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
   ]
  }
 ]
