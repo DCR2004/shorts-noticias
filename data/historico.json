@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-02T16:39:37.621802+00:00",
-  "manchete": "Senado aprova fim de ultraprocessados em escolas",
-  "titulo": "Comissão do Senado aprova projeto que proíbe ultraprocessados em escolas",
-  "categoria": "BRASIL",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/comissao-aprova-veto-a-ultraprocessados-nas-cantinas-escolares/",
-   "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-veto-a-venda-de-ultraprocessados-nas-escolas/",
-   "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "cantin",
-   "comiss",
-   "escola",
-   "proibe",
-   "projet",
-   "senado",
-   "ultrap",
-   "venda",
-   "veto"
-  ],
-  "video_id": "rzJV-xZ5L74",
-  "fotos": [
-   "File:Na Semana Nacional de Museus, conheça tesouros em exposição no Senado.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
-   "File:Conselho de Desenvolvimento Econômico e Social promove diálogo social, afirma Jaques Wagner.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
-   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3526426114.jpg",
-   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3525620223.jpg"
-  ]
- },
- {
   "data": "2026-12-02T17:09:30.151094+00:00",
   "manchete": "Novo ministro da Integracao",
   "titulo": "Lula escolhe Pedro Lucas como novo ministro da Integracao",
@@ -12739,6 +12707,36 @@
    "File:Audiência Política com o Deputado Carlos Jordy (PSL-RJ) (51148086480).jpg",
    "File:Senador Rogerio Marinho (PL-RN) (52794804177).jpg",
    "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T01:40:54.573721+00:00",
+  "manchete": "Michelle Bolsonaro mantém suspense sobre voto no Senado",
+  "titulo": "Michelle Bolsonaro mantém suspense sobre voto na eleição do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/michelle-nutre-suspense-sobre-voto-na-eleicao-do-senado-mesmo-apos-cobranca-de-flavio/"
+  ],
+  "tokens": [
+   "apos",
+   "cobran",
+   "eleica",
+   "flavio",
+   "mesmo",
+   "michel",
+   "nutre",
+   "senado",
+   "suspen",
+   "voto"
+  ],
+  "video_id": "--erBV39g-o",
+  "fotos": [
+   "File:Libras Gov - Pátria Voluntária - Presidente Michelle Bolsonaro.webm",
+   "File:Michelle Bolsonaro acena (cropped).jpg",
+   "File:Entrevista com o novo Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
+   "File:Michelle Bolsonaro (49615327948) (cropped).jpg",
+   "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg",
+   "File:Reunião com a Ministra Tereza Cristina (50955827428).jpg"
   ]
  }
 ]
