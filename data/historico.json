@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-03T00:09:54.088828+00:00",
-  "manchete": "STF valida dispensa de licenca para baixo risco",
-  "titulo": "STF valida dispensa de licenca ambiental para atividades de baixo risco",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-valida-dispensa-de-licencas-ambientais-para-atividades-de-baixo-risco.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/02/stf-diz-que-e-constitucional-regra-que-dispensa-fim-do-alvara-para-atividades-de-baixo-risco.ghtml"
-  ],
-  "tokens": [
-   "alvara",
-   "ambien",
-   "ativid",
-   "baixo",
-   "consti",
-   "dispen",
-   "fim",
-   "licenc",
-   "regra",
-   "risco",
-   "stf",
-   "valida"
-  ],
-  "video_id": "qYsVBJLDl80",
-  "fotos": [
-   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048878454).jpg",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
-   "File:Luiz Edson Fachin-12-05.2015.jpg",
-   "File:Edson Fachin.jpg"
-  ]
- },
- {
   "data": "2026-12-03T00:41:20.904254+00:00",
   "manchete": "Relator divide custo de baterias com consumidores",
   "titulo": "Relator divide custo de baterias com consumidores e inclui mudanças",
@@ -12754,6 +12722,30 @@
    "supers"
   ],
   "video_id": "KndwyLiGx4M",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-14T15:09:46.662106+00:00",
+  "manchete": "Lula antevê desgaste na escolha de ministros",
+  "titulo": "Lula enfrenta dificuldades e antevê desgaste na escolha de ministros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml"
+  ],
+  "tokens": [
+   "abriga",
+   "aliado",
+   "anteve",
+   "anunci",
+   "desgas",
+   "dificu",
+   "govern",
+   "lula",
+   "minist"
+  ],
+  "video_id": "Uq6-JPVa5z0",
   "fotos": []
  }
 ]
