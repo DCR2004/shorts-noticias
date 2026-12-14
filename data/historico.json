@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-03T10:39:43.875047+00:00",
-  "manchete": "Congresso promulga PEC da Segurança Pública",
-  "titulo": "Congresso promulga PEC da Segurança com presença de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-vai-ao-senado-para-promulgacao-da-pec-seguranca/",
-   "https://www.cnnbrasil.com.br/politica/com-lula-congresso-promulga-pec-da-seguranca-publica-nesta-quinta-feira/",
-   "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-nesta-quinta-alckmin-cuidara-da-area-em-novo-ministerio-de-lula.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "area",
-   "congre",
-   "cuidar",
-   "feira",
-   "lula",
-   "minist",
-   "novo",
-   "pec",
-   "promul",
-   "public",
-   "quinta",
-   "segura",
-   "senado"
-  ],
-  "video_id": "ls71QqKFw2s",
-  "fotos": []
- },
- {
   "data": "2026-12-03T11:09:54.276494+00:00",
   "manchete": "Desenrola 3.0 adiado por impasse sobre combustíveis",
   "titulo": "Votacao do Desenrola 3.0 e adiada por impasse sobre multas a combustiveis",
@@ -12730,6 +12701,46 @@
   "video_id": "8_oNa08ecoU",
   "fotos": [
    "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm"
+  ]
+ },
+ {
+  "data": "2026-12-14T19:40:36.592438+00:00",
+  "manchete": "STF mantém prazos da escala 5 por 2",
+  "titulo": "STF forma maioria parcial e mantém regras da escala 5 por 2",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/carmen-lucia-vota-para-que-escala-5x2-entre-em-vigor-nesta-quarta-feira/",
+   "https://www.gazetadopovo.com.br/republica/escala-5x2-moraes-acompanha-dino-contra-adiamento-acompanhe-o-placar/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
+  ],
+  "tokens": [
+   "2",
+   "3x0",
+   "5",
+   "5x2",
+   "acompa",
+   "adiame",
+   "carmen",
+   "dino",
+   "escala",
+   "feira",
+   "implem",
+   "lucia",
+   "manter",
+   "moraes",
+   "placar",
+   "prazo",
+   "quarta",
+   "vigor",
+   "vota",
+   "votam"
+  ],
+  "video_id": "5DPqgMd-o4E",
+  "fotos": [
+   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53538699332).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803952).jpg",
+   "File:Cármen Lúcia na Presidência.jpg",
+   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg"
   ]
  }
 ]
