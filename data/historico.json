@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-02T19:11:16.858446+00:00",
-  "manchete": "Republicanos indica Anderson Pomini para ministério",
-  "titulo": "Republicanos indica Anderson Pomini para Ministério de Portos e Aeroportos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/republicanos-indica-anderson-pomini-para-ministerio-de-portos-e-aeroportos.ghtm",
-   "https://www.poder360.com.br/poder-governo/republicanos-indica-presidente-do-porto-de-santos-para-ministerio/"
-  ],
-  "tokens": [
-   "aeropo",
-   "anders",
-   "indica",
-   "minist",
-   "pomini",
-   "porto",
-   "portos",
-   "presid",
-   "republ",
-   "santos"
-  ],
-  "video_id": "v6faf3Nwv2M",
-  "fotos": [
-   "File:Indígenas e quilombolas brasileiros contam sua história - Povo Gavião - parte 07.webm",
-   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017 (cropped).jpg",
-   "File:Asari di rebḥar jar Madeira d Porto Santo, 2013.webm",
-   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg",
-   "File:Port Santos.jpg",
-   "File:Junta de freguesia do Porto Santo.jpg"
-  ]
- },
- {
   "data": "2026-12-02T19:41:30.246843+00:00",
   "manchete": "Projeto barra facções em contratos públicos",
   "titulo": "Governo envia ao Congresso projeto para barrar facções em contratos públicos",
@@ -12740,6 +12709,37 @@
    "File:04-03-2015 Deputada Renata Abreu e José de Abreu, são recebidos em audiência pelo vice-presidente Michel Temer. (16717360871).jpg",
    "File:Palácio da Alvorada (5).jpg",
    "File:Palácio da Alvorada (3).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-14T10:13:59.910669+00:00",
+  "manchete": "Congresso vota Orçamento de 2027 nesta semana",
+  "titulo": "Congresso vota Orçamento de 2027 com ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-semana-orcamento-de-2027-com-medidas-de-ajuste-fiscal/",
+   "https://www.cnnbrasil.com.br/politica/congresso-tera-semana-de-esforco-para-aprovar-orcamento-de-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "ajuste",
+   "aprova",
+   "congre",
+   "esforc",
+   "fiscal",
+   "medida",
+   "orcame",
+   "semana",
+   "tera",
+   "vota"
+  ],
+  "video_id": "AgnCqD4kYoE",
+  "fotos": [
+   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
+   "File:Brazilian National Congress.jpg",
+   "File:Congresso Nacional.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 064.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 012.jpg"
   ]
  }
 ]
