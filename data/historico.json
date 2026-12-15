@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T02:42:08.532733+00:00",
-  "manchete": "Eduardo Bolsonaro atua em SP dos EUA",
-  "titulo": "Eduardo Bolsonaro articula dos EUA por presidencia da Assembleia de SP",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/eduardo-bolsonaro-intercede-dos-eua-por-candidato-a-presidencia-da-assembleia-de-sp-dizem-deputados.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/eduardo-bolsonaro-intercede-dos-eua-por-candidato-a-presidencia-da-assembleia-de-sp-dizem-deputados.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/eduardo-bolsonaro-intercede-dos-eua-por-candidato-a-presidencia-da-assembleia-de-sp-dizem-deputados.shtml"
-  ],
-  "tokens": [
-   "assemb",
-   "bolson",
-   "candid",
-   "deputa",
-   "eduard",
-   "eua",
-   "interc",
-   "presid"
-  ],
-  "video_id": "eTIjM0lkwL4",
-  "fotos": [
-   "File:Eduardo Bolsonaro.ogg",
-   "File:Eduardo Bolsonaro em maio de 2019.jpg",
-   "File:\"É gravíssimo eu ser a única deputada trans negra do mundo\", diz Erica Malunguinho.webm",
-   "File:Eduardo Bolsonaro em abril de 2019.jpg",
-   "File:CENTRO HISTÓRICO DE ANTONIO PRADO 1.jpg",
-   "File:02264-vasco-prado---modelo-.jpg"
-  ]
- },
- {
   "data": "2026-12-04T09:13:20.391151+00:00",
   "manchete": "TSE julga contas de Lula e Alckmin nesta sexta",
   "titulo": "TSE julga nesta sexta-feira as contas de campanha de Lula e Alckmin",
@@ -12745,6 +12715,39 @@
    "File:Governador do Estado de São Paulo, Tarcísio de Freitas - Foto Oficial.jpg",
    "File:Marcos Pereira.jpg",
    "File:Ministro Marcos Pereira recebe o Embaixador da República Dominicana, Alejandro Arias Zarzuela – 30-06-2016 (27406762353).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T17:42:02.127947+00:00",
+  "manchete": "Joao Jorge assume Camara de Sao Paulo em 2027",
+  "titulo": "Joao Jorge e eleito presidente da Camara Municipal de Sao Paulo para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/camara-de-sao-paulo-elege-aliado-de-nunes-para-a-presidencia-em-2027/",
+   "https://www.cnnbrasil.com.br/politica/joao-jorge-e-eleito-presidente-da-camara-municipal-de-sao-paulo/"
+  ],
+  "tokens": [
+   "2027",
+   "aliado",
+   "camara",
+   "elege",
+   "eleito",
+   "joao",
+   "jorge",
+   "munici",
+   "nunes",
+   "paulo",
+   "presid",
+   "sao"
+  ],
+  "video_id": "rP0rll_BZk4",
+  "fotos": [
+   "File:Cérebro e Computador - A Matemática do Cérebro.webm",
+   "File:Recebe em audiência o presidente do Olodum, João Jorge Rodrigues. (16601816589).jpg",
+   "File:Explicação Pessoal do GCM Uelton - (21-06-2022) - Câmara Municipal de Arujá.webm",
+   "File:Igreja Universal - Av Joao Jorge - panoramio.jpg",
+   "File:Reunião com o Senhor Ricardo Nunes, Prefeito do Município de São Paulo e Secretários.jpg",
+   "File:Ricardo Nunes, prefeito de São Paulo.jpg"
   ]
  }
 ]
