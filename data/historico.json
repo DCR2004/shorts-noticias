@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-03T23:42:15.355776+00:00",
-  "manchete": "Governo anuncia auxílio ao setor aéreo",
-  "titulo": "Governo anuncia auxilio de R$ 3 bilhões para companhias aereas",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-   "https://www.poder360.com.br/poder-governo/governo-anuncia-r-3-bilhoes-em-credito-para-companhias-aereas/",
-   "https://g1.globo.com/politica/noticia/2026/12/03/governo-prepara-medidas-para-beneficiar-companhias-aereas.ghtml"
-  ],
-  "tokens": [
-   "3",
-   "aereas",
-   "aereo",
-   "anunci",
-   "auxili",
-   "benefi",
-   "bilhoe",
-   "compan",
-   "credit",
-   "govern",
-   "medida",
-   "setor"
-  ],
-  "video_id": "BbqEgm73Ppc",
-  "fotos": [
-   "File:Vídeo de encerramento do Wikiconcurso Casa Brasileira.webm",
-   "File:Agência do Banco do Brasil em Caetité.jpg",
-   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
-   "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (2).jpg"
-  ]
- },
- {
   "data": "2026-12-04T00:09:53.926205+00:00",
   "manchete": "Proposta cria código único para rastrear emendas",
   "titulo": "Governo e Congresso enviam ao STF plano para rastrear emendas parlamentares",
@@ -12728,6 +12696,33 @@
   "fotos": [
    "File:Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
    "File:Miami DJI Mini 4 Pro Cinematic 4K (60FPS).webm"
+  ]
+ },
+ {
+  "data": "2026-12-15T14:40:28.041663+00:00",
+  "manchete": "Governo projeta base sólida no Congresso",
+  "titulo": "Vice-líder do governo projeta base sólida para eventual quarto mandato de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/cartaexpressa/lula-4-tera-uma-base-muito-mais-solida-no-congresso-diz-vice-lider-do-governo/"
+  ],
+  "tokens": [
+   "4",
+   "base",
+   "congre",
+   "govern",
+   "lider",
+   "lula",
+   "solida",
+   "tera",
+   "vice"
+  ],
+  "video_id": "TNbGW4sKeIs",
+  "fotos": [
+   "File:Brasilia 58 Anos.webm",
+   "File:National Congress of Brazil, Brasilia.jpg",
+   "File:National Congress of Brazil.jpg",
+   "File:Exposição do plano piloto de Brasília (1).jpg"
   ]
  }
 ]
