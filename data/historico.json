@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-04T13:10:59.865971+00:00",
-  "manchete": "Lula e Milei na cúpula do Mercosul",
-  "titulo": "Lula e Milei participam da cúpula do Mercosul em Montevidéu",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/ao-vivo-lula-participa-da-cupula-do-mercosul-2/",
-   "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-   "https://www.gazetadopovo.com.br/mundo/em-meio-a-tensoes-com-lula-milei-assume-comando-do-mercosul-com-proposta-de-flexibilizacao-comercial/"
-  ],
-  "tokens": [
-   "assume",
-   "comand",
-   "comerc",
-   "cupula",
-   "desgas",
-   "flexib",
-   "impass",
-   "lidere",
-   "lula",
-   "meio",
-   "mercos",
-   "milei",
-   "partic",
-   "propos",
-   "reune",
-   "tensoe"
-  ],
-  "video_id": "DV_cdNuUPBc",
-  "fotos": [
-   "File:Incontro Meloni - Milei.webm",
-   "File:Javier Milei VIVA 24 (3).jpg",
-   "File:-AoVivo- Reunião de Cúpula do Mercosul.webm",
-   "File:Visitas oficiales de Milei a mayo de 2024.png",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 11.jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 10.jpg",
-   "File:Brasil seguirá defendendo seus interesses comerciais, afirma embaixador Mauro Vieira.webm"
-  ]
- },
- {
   "data": "2026-12-04T13:41:14.047664+00:00",
   "manchete": "Dialogo com Lula nao ofende o PL, diz senador",
   "titulo": "Dialogo com Lula nao ofende o PL, diz senador Efraim Filho",
@@ -12769,6 +12730,51 @@
    "File:Brasília - Posse de Luiz Inácio Lula da Silva 2023 (87).jpg",
    "File:Donald Trump with Fred Trump.jpg",
    "File:Donald Trump official portrait.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T22:09:46.498898+00:00",
+  "manchete": "Alcolumbre quer votar fim da reeleição no Senado",
+  "titulo": "Senado pode votar fim da reeleição para Executivo nesta semana",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
+   "https://www.poder360.com.br/poder-congresso/alcolumbre-quer-votar-fim-da-reeleicao-ainda-nesta-semana/",
+   "https://www.cartacapital.com.br/politica/alcolumbre-indica-que-pode-pautar-pec-do-fim-da-reeleicao-ainda-esta-semana/",
+   "https://www.infomoney.com.br/politica/alcolumbre-sinaliza-votar-fim-da-reeleicao-nesta-semana-e-cogita-sessao-na-sexta/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml"
+  ],
+  "tokens": [
+   "2028",
+   "ainda",
+   "alcolu",
+   "cogita",
+   "execut",
+   "fim",
+   "indica",
+   "partir",
+   "pautar",
+   "pec",
+   "pode",
+   "quer",
+   "reelei",
+   "semana",
+   "senado",
+   "sessao",
+   "sexta",
+   "sinali",
+   "votaca",
+   "votar",
+   "votara"
+  ],
+  "video_id": "aHIIaRNelhI",
+  "fotos": [
+   "File:João Vicente acredita que é possível mudar o Rio!.webm",
+   "File:Senado Federal do Brasil Plenário do Senado (15716252315).jpg",
+   "File:Senado Federal do Brasil Plenário do Senado (15526148418).jpg",
+   "File:Dagoberto Nogueira Filho, Cacá Leão e Marcelo Castro.jpg",
+   "File:Entrevistas Diversas (25259024975).jpg"
   ]
  }
 ]
