@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T14:41:26.959203+00:00",
-  "manchete": "Novo pacote fiscal será anunciado na segunda-feira",
-  "titulo": "Governo Lula anuncia novo pacote fiscal na segunda-feira",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/governo-lula-deixa-novo-pacote-fiscal-para-2a-feira/",
-   "https://www.cartacapital.com.br/politica/lula-barra-cortes-em-areas-sociais-e-deve-apresentar-novo-pacote-fiscal-nesta-sexta/"
-  ],
-  "tokens": [
-   "aprese",
-   "areas",
-   "barra",
-   "cortes",
-   "deixa",
-   "deve",
-   "feira",
-   "fiscal",
-   "govern",
-   "lula",
-   "novo",
-   "pacote",
-   "sexta",
-   "sociai"
-  ],
-  "video_id": "KnmDyxEuclY",
-  "fotos": [
-   "File:Google Earth Timelapse- Brasilia, Brazil.webm"
-  ]
- },
- {
   "data": "2026-12-04T15:11:37.524925+00:00",
   "manchete": "PF quer investigar mudança política de lobista",
   "titulo": "PF pede investigação sobre mudança política de Roberta Luchsinger",
@@ -12784,6 +12754,34 @@
    "File:Arquivo S - há 40 anos, ditadura fechava o Congresso.webm",
    "File:Hamilton Mourão e Dias Toffoli.jpg",
    "File:Hamilton Mourão (julho de 2020) (3).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T23:39:40.117174+00:00",
+  "manchete": "Executiva do PT abre processo contra Washington Quaquá",
+  "titulo": "Reuniao do PT decide abrir processo contra Quaquá e critica nomeações",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml"
+  ],
+  "tokens": [
+   "critic",
+   "lula",
+   "nomeac",
+   "possiv",
+   "quaqua",
+   "reunia",
+   "reves"
+  ],
+  "video_id": "sorX6MmXZWs",
+  "fotos": [
+   "File:Autobiografija Vojislava Marića.webm",
+   "File:WashingtonQuaqua.jpg",
+   "File:Deputado Washington Quaquá (52815116430).jpg",
+   "File:Partido dos Trabalhadores - Diretório Estadual de Mato Grosso 2024-9426.jpg",
+   "File:Dilma discursando em congresso do Partido dos Trabalhadores, em junho de 2017.jpg"
   ]
  }
 ]
