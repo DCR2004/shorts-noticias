@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-03T15:09:40.380515+00:00",
-  "manchete": "Indicação para o STF é adiada para 2027",
-  "titulo": "Lobby de ministros e pressão por mulher adiam escolha para o STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/lobby-de-ministros-sobre-lula-para-emplacar-aliados-complica-indicacao-para-o-stf/",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/03/lula-indicacao-stf-mulher.ghtml"
-  ],
-  "tokens": [
-   "2027",
-   "adiame",
-   "aliado",
-   "compli",
-   "determ",
-   "emplac",
-   "indica",
-   "lobby",
-   "lula",
-   "minist",
-   "mulher",
-   "pressa",
-   "stf"
-  ],
-  "video_id": "nflch0MhG-o",
-  "fotos": [
-   "File:Brasilia, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-03T15:39:50.938209+00:00",
   "manchete": "Governo avalia vetar trechos de dívidas do agro",
   "titulo": "Governo Lula avalia vetar trechos da renegociação de dívidas do agro",
@@ -12782,6 +12753,33 @@
    "File:Supreme Federal Court Azul.jpg",
    "File:André Luiz de Almeida Mendonça (cropped).jpg",
    "File:André Luiz de Almeida Mendonça em 9 de maio de 2019 (recorte).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T00:10:03.002231+00:00",
+  "manchete": "Alckmin discute supersalários com líderes",
+  "titulo": "Alckmin se reúne com líderes do Congresso para discutir supersalários",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "alcolu",
+   "discut",
+   "hugo",
+   "motta",
+   "projet",
+   "reune",
+   "supers"
+  ],
+  "video_id": "tDRp7sK0hrc",
+  "fotos": [
+   "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg",
+   "File:Geraldo Alckmin 2016 (cropped).jpg",
+   "File:Souvenir de Brasília- Barco.jpg",
+   "File:Obras de construção de Brasília - Plano Piloto (1).jpg"
   ]
  }
 ]
