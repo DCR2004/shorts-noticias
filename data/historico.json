@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-04T12:15:36.949204+00:00",
-  "manchete": "Justiça anula indenização a Bolsonaro e Michelle",
-  "titulo": "Justiça anula indenização da União a Bolsonaro e Michelle por móveis",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/justica-derruba-indenizacao-que-a-uniao-teria-de-pagar-a-bolsonaro-e-michelle/",
-   "https://www.metropoles.com/colunas/grande-angular/trf-1-anula-decisao-que-mandou-uniao-pagar-r-15-mil-a-michelle-e-bolsonaro"
-  ],
-  "tokens": [
-   "anula",
-   "bolson",
-   "decisa",
-   "derrub",
-   "indeni",
-   "justic",
-   "mandou",
-   "michel",
-   "pagar",
-   "teria",
-   "uniao"
-  ],
-  "video_id": "DM59HgHKaUI",
-  "fotos": [
-   "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (cropped).jpg",
-   "File:Libras Gov - Pátria Voluntária - Presidente Michelle Bolsonaro.webm",
-   "File:2020-03-24 Pronunciamento do Presidente da República, Jair Bolsonaro em Rede Nacional de Rádio e Televisão - 49695919452 (cropped 2).jpg",
-   "File:Michelle Bolsonaro acena.jpg",
-   "File:Michelle Bolsonaro acena (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-04T12:44:25.970667+00:00",
   "manchete": "Regras para jornadas especiais no fim da escala 6x1",
   "titulo": "Governo publica regras para jornadas especiais com fim da escala 6 por 1",
@@ -12738,6 +12706,39 @@
    "File:Cármen Lúcia no Encontro de Presidentes e Juízes de Tribunais Constitucionais da América Latina (3x4).jpg",
    "File:Jair Bolsonaro 71st birthday of Israel.jpg",
    "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T21:09:14.859954+00:00",
+  "manchete": "Novo presidente do STM é eleito",
+  "titulo": "Leonardo Puntel e Verônica Sterman são eleitos para a cúpula do STM",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/almirante-leonardo-puntel-e-eleito-novo-presidente-do-stm/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/leonardo-puntel-e-eleito-novo-presidente-do-stm-veronica-sterman-e-a-vice",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/militar-da-marinha-leonardo-puntel-e-eleito-o-novo-presidente-do-stm.shtml"
+  ],
+  "tokens": [
+   "almira",
+   "eleito",
+   "leonar",
+   "marinh",
+   "milita",
+   "novo",
+   "presid",
+   "puntel",
+   "sterma",
+   "stm",
+   "veroni",
+   "vice"
+  ],
+  "video_id": "rZWg4ZlKzxw",
+  "fotos": [
+   "File:Marinha lança ao mar Submarino “Almirante Karam” e realiza entrega do Submarino “Tonelero”. (54951824111).webm",
+   "File:19 03 2019 Sessão Solene de Posse de Cargos do Superior Tribunal Militar (STM) (47369920002).jpg",
+   "File:19 03 2019 Sessão Solene de Posse de Cargos do Superior Tribunal Militar (STM) (46699622914).jpg",
+   "File:Parque Marinha do Brasil 14.JPG",
+   "File:Parque Marinha do Brasil, 2022.02.27 9.jpg"
   ]
  }
 ]
