@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-03T19:41:30.573158+00:00",
-  "manchete": "Moraes mantém julgamento virtual da dosimetria",
-  "titulo": "STF mantem julgamento virtual da Lei da Dosimetria para dezembro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/moraes-mantem-julgamento-virtual-da-lei-da-dosimetria/",
-   "https://www.cartacapital.com.br/justica/instituto-vladimir-herzog-pede-julgamento-presencial-da-lei-da-dosimetria-no-stf/"
-  ],
-  "tokens": [
-   "dosime",
-   "herzog",
-   "instit",
-   "julgam",
-   "lei",
-   "mantem",
-   "moraes",
-   "pede",
-   "presen",
-   "stf",
-   "virtua",
-   "vladim"
-  ],
-  "video_id": "BafPogNuqyk",
-  "fotos": [
-   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm",
-   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
-   "File:20250731 091348 pagenumber-1.png"
-  ]
- },
- {
   "data": "2026-12-03T20:09:23.870687+00:00",
   "manchete": "Lula cria Ministério da Segurança",
   "titulo": "Lula assina MP que cria Ministério da Segurança Pública para Alckmin",
@@ -12774,6 +12744,30 @@
   "fotos": [
    "File:Cármen Lúcia em outubro de 2017.jpg",
    "File:Cármen Lúcia em 2019 (3x4).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T10:41:53.661127+00:00",
+  "manchete": "Direita articula Tarcísio para 2030 após derrota",
+  "titulo": "Analistas apontam articulação para candidatura de Tarcísio em 2030",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/pre-campanha-de-tarcisio-a-presidencia-em-2030-ja-esta-nas-ruas-diz-analista/"
+  ],
+  "tokens": [
+   "2030",
+   "campan",
+   "cienti",
+   "fgv",
+   "politi",
+   "pre",
+   "rua",
+   "tarcis"
+  ],
+  "video_id": "CQt6xOmKU5Q",
+  "fotos": [
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 05.jpg"
   ]
  }
 ]
