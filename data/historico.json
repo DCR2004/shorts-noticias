@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-04T11:12:03.345826+00:00",
-  "manchete": "STF analisa recurso do PSD sobre 2º turno no RJ",
-  "titulo": "STF julga nesta sexta recurso do PSD sobre segundo turno no Rio de Janeiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-recurso-do-psd-sobre-eleicao-no-rio-nesta-sexta-4/",
-   "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/04/stf-comeca-a-julgar-nesta-sexta-em-plenario-virtual-acao-do-psd-que-pede-2o-turno-no-rj.ghtml"
-  ],
-  "tokens": [
-   "4",
-   "acao",
-   "comeca",
-   "eleica",
-   "julgar",
-   "pede",
-   "plenar",
-   "psd",
-   "recurs",
-   "rio",
-   "sexta",
-   "stf",
-   "turno",
-   "virtua"
-  ],
-  "video_id": "_Hk1ojAz300",
-  "fotos": [
-   "File:Praia Grumari Plage de Grumari Rio de Janeiro Brésil Mavic 2 Pro 4k.webm",
-   "File:Living room in apartment of Condomínio do Edifício Zaher, Le Blond, Rio de Janeiro, Brazil.jpg",
-   "File:Sugarloaf Cable Car viewed from Rio de Janeiro, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-04T11:42:07.818676+00:00",
   "manchete": "Criado o Ministério da Segurança Pública",
   "titulo": "Lula cria Ministerio da Seguranca Publica e coloca Alckmin no comando",
@@ -12736,5 +12704,36 @@
   ],
   "video_id": "E5tO6t76pRA",
   "fotos": []
+ },
+ {
+  "data": "2026-12-15T20:11:40.823906+00:00",
+  "manchete": "Câmara pauta ampliação do Simples Nacional",
+  "titulo": "Câmara pauta ampliação do Simples Nacional e gera tensão com a Fazenda",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml"
+  ],
+  "tokens": [
+   "50",
+   "amplia",
+   "barrar",
+   "bilhoe",
+   "fazend",
+   "hugo",
+   "motta",
+   "pauta",
+   "perda",
+   "simple",
+   "tenta"
+  ],
+  "video_id": "1uvTA6kVi0I",
+  "fotos": [
+   "File:Em nota, Ministério da Fazenda nega confisco da poupança.webm",
+   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
+   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6106.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6098.jpg"
+  ]
  }
 ]
