@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-04T09:40:25.752342+00:00",
-  "manchete": "Câmara aprova projeto que amplia poderes do Cade",
-  "titulo": "Câmara aprova projeto que amplia poderes do Cade sobre grandes empresas de tecnologia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://mais.uol.com.br/v/17430786",
-   "https://www.metropoles.com/blog-do-noblat/enquetes/o-poder-que-nos-escuta-mais",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pl-de-mercados-digitais-amplia-poder-do-cade-sem-novas-regras-para-dirigentes-critica-estudo.shtml"
-  ],
-  "tokens": [
-   "amplia",
-   "aposta",
-   "aument",
-   "cade",
-   "congre",
-   "corte",
-   "critic",
-   "digita",
-   "dirige",
-   "emenda",
-   "escuta",
-   "estudo",
-   "govern",
-   "hora",
-   "lidere",
-   "mercad",
-   "novas",
-   "poder",
-   "regras"
-  ],
-  "video_id": "3p8ewtFFSRI",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 175.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 140.jpg"
-  ]
- },
- {
   "data": "2026-12-04T10:13:48.442939+00:00",
   "manchete": "PCdoB pede a Lula para manter Ministério",
   "titulo": "PCdoB pede a Lula para manter Ministério da Ciência e Tecnologia",
@@ -12748,6 +12711,47 @@
   "fotos": [
    "File:Ministro-chefe do Gabinete de Segurança Institucional, General Augusto Heleno.webm",
    "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm"
+  ]
+ },
+ {
+  "data": "2026-12-15T18:42:09.185007+00:00",
+  "manchete": "Lula falta a jantar de Trump no G20",
+  "titulo": "Lula e a ausência no jantar de Trump na cúpula do G20 nos Estados Unidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-foi-o-unico-lider-de-pais-do-g20-a-nao-comparecer-ao-jantar-de-trump-em-mar-a-lago.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/15/por-que-lula-esta-de-oculos-escuros-no-g20.ghtml",
+   "https://www.cnnbrasil.com.br/internacional/lula-e-o-unico-lider-do-g20-a-nao-comparecer-ao-jantar-de-trump/",
+   "https://www.gazetadopovo.com.br/republica/lula-confronta-trump-e-ataca-a-polonia-no-g20-apostando-em-estrategia-do-inimigo-externo/"
+  ],
+  "tokens": [
+   "aposta",
+   "ataca",
+   "compar",
+   "confro",
+   "escuro",
+   "estrat",
+   "extern",
+   "g20",
+   "inimig",
+   "jantar",
+   "lago",
+   "lider",
+   "lula",
+   "mar",
+   "nao",
+   "oculos",
+   "pais",
+   "poloni",
+   "trump",
+   "unico"
+  ],
+  "video_id": "itcP_ZvJ7Eo",
+  "fotos": [
+   "File:Donald Trump Swears In Pam Bondi as the U.S. Attorney General.webm",
+   "File:Mar-a-Lago, Palm Beach. FL, US.jpg",
+   "File:President Trump Gaggles with Press at a Halloween Party at Mar-a-Lago, Oct. 31, 2026.webm",
+   "File:Mar-A-Lago, Palm Beach, Florida, United States - Exterior, March 1999.jpg"
   ]
  }
 ]
