@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-04T09:13:20.391151+00:00",
-  "manchete": "TSE julga contas de Lula e Alckmin nesta sexta",
-  "titulo": "TSE julga nesta sexta-feira as contas de campanha de Lula e Alckmin",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/tse-julga-nesta-sexta-contas-de-lula-e-relatorio-de-totalizacao-do-2o-turno/",
-   "https://g1.globo.com/politica/noticia/2026/12/04/tse-julga-nesta-sexta-contas-de-lula-e-alckmin-para-destravar-diplomacao.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "contas",
-   "destra",
-   "diplom",
-   "julga",
-   "lula",
-   "relato",
-   "sexta",
-   "totali",
-   "tse",
-   "turno"
-  ],
-  "video_id": "1p50CNB905Q",
-  "fotos": [
-   "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 12.jpg",
-   "File:Geraldo Alckmin novos Trens.jpg"
-  ]
- },
- {
   "data": "2026-12-04T09:40:25.752342+00:00",
   "manchete": "Câmara aprova projeto que amplia poderes do Cade",
   "titulo": "Câmara aprova projeto que amplia poderes do Cade sobre grandes empresas de tecnologia",
@@ -12748,6 +12719,35 @@
    "File:Igreja Universal - Av Joao Jorge - panoramio.jpg",
    "File:Reunião com o Senhor Ricardo Nunes, Prefeito do Município de São Paulo e Secretários.jpg",
    "File:Ricardo Nunes, prefeito de São Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T18:11:12.668503+00:00",
+  "manchete": "General Augusto Heleno sofre censura ética",
+  "titulo": "Comissão de Ética pune general Augusto Heleno por fala golpista de 2022",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/heleno-e-punido-por-fala-sobre-virar-a-mesa-antes-da-eleicao.ghtm",
+   "https://www.cartacapital.com.br/cartaexpressa/comissao-de-etica-da-presidencia-pune-heleno-por-fala-golpista-em-reuniao-com-bolsonaro/"
+  ],
+  "tokens": [
+   "2022",
+   "aprova",
+   "bolson",
+   "censur",
+   "comiss",
+   "etica",
+   "fala",
+   "golpis",
+   "heleno",
+   "presid",
+   "pune",
+   "reunia"
+  ],
+  "video_id": "5BaBP_X0GwA",
+  "fotos": [
+   "File:Ministro-chefe do Gabinete de Segurança Institucional, General Augusto Heleno.webm",
+   "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm"
   ]
  }
 ]
