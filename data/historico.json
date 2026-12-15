@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T12:44:25.970667+00:00",
-  "manchete": "Regras para jornadas especiais no fim da escala 6x1",
-  "titulo": "Governo publica regras para jornadas especiais com fim da escala 6 por 1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-define-regras-para-telemarketing-petroleiros-e-outras-categorias-veja-lista.shtml"
-  ],
-  "tokens": [
-   "catego",
-   "define",
-   "govern",
-   "lista",
-   "outras",
-   "petrol",
-   "regras",
-   "telema"
-  ],
-  "video_id": "_bNfwGun8JM",
-  "fotos": [
-   "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm",
-   "File:Diário Oficial da União, 15 de outubro de 1987 - Schuma Schumaher, CNDM.jpg",
-   "File:Brasilia, Brazil.webm",
-   "File:PrjDiarioLivre-tela1.png",
-   "File:Brasilia night.jpg",
-   "File:Sovenirs of Brasilia.jpg",
-   "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm"
-  ]
- },
- {
   "data": "2026-12-04T13:10:59.865971+00:00",
   "manchete": "Lula e Milei na cúpula do Mercosul",
   "titulo": "Lula e Milei participam da cúpula do Mercosul em Montevidéu",
@@ -12739,6 +12709,66 @@
    "File:19 03 2019 Sessão Solene de Posse de Cargos do Superior Tribunal Militar (STM) (46699622914).jpg",
    "File:Parque Marinha do Brasil 14.JPG",
    "File:Parque Marinha do Brasil, 2022.02.27 9.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T21:40:11.703950+00:00",
+  "manchete": "Brasil não assina Declaração de Doral do G20",
+  "titulo": "Brasil fica de fora de declaracao do G20 divulgada pela Casa Branca",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/mundo/brasil-nao-assina-declaracao-do-g20-que-defende-menos-burocracia-e-combate-ao-narcotrafico/",
+   "https://www.infomoney.com.br/mundo/brasil-nao-assina-declaracao-do-g20-divulgada-pela-casa-branca-apos-cupula-de-trump/",
+   "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/sem-assinatura-do-brasil-casa-branca-divulga-texto-final-sobre-g20.shtml",
+   "https://www.poder360.com.br/poder-internacional/casa-branca-divulga-declaracao-do-g20-sem-assinatura-do-brasil/",
+   "https://www.gazetadopovo.com.br/mundo/ucrania-ira-e-clima-ficam-de-fora-da-declaracao-do-g20-que-o-brasil-nao-assinou/",
+   "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml",
+   "https://www.cnnbrasil.com.br/internacional/casa-branca-divulga-comunicado-do-g20-brasil-nao-assina/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/andrea-bocelli-e-criticado-apos-cantar-para-trump-durante-cupula-do-g20.shtml"
+  ],
+  "tokens": [
+   "andrea",
+   "apos",
+   "assina",
+   "assino",
+   "bocell",
+   "branca",
+   "brasil",
+   "burocr",
+   "cantar",
+   "casa",
+   "clima",
+   "combat",
+   "comuni",
+   "critic",
+   "cupula",
+   "declar",
+   "defend",
+   "divulg",
+   "docume",
+   "eua",
+   "ficam",
+   "final",
+   "fora",
+   "g20",
+   "guerra",
+   "ira",
+   "mencio",
+   "nao",
+   "narcot",
+   "texto",
+   "trump",
+   "ucrani"
+  ],
+  "video_id": "qsAC2JWdNek",
+  "fotos": [
+   "File:Lula dá posse ao general Amaro no GSI.webm",
+   "File:Luiz Inácio Lula da Silva speaking.jpg",
+   "File:President Donald J. Trump Departure Ceremony.webm",
+   "File:Brasília - Posse de Luiz Inácio Lula da Silva 2023 (87).jpg",
+   "File:Donald Trump with Fred Trump.jpg",
+   "File:Donald Trump official portrait.jpg"
   ]
  }
 ]
