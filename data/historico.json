@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-03T17:43:01.504247+00:00",
-  "manchete": "Lula compara ministérios à Seleção Brasileira",
-  "titulo": "Lula compara novos ministros à Seleção e promete nomes após Uruguai",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/lula-compara-ministerios-a-selecao-e-promete-convocacao-na-proxima-semana/",
-   "https://www.poder360.com.br/poder-governo/lula-diz-que-escolha-de-ministros-e-como-fazer-a-selecao-brasileira/"
-  ],
-  "tokens": [
-   "brasil",
-   "compar",
-   "convoc",
-   "escolh",
-   "fazer",
-   "lula",
-   "minist",
-   "promet",
-   "proxim",
-   "seleca",
-   "semana"
-  ],
-  "video_id": "RFLGT06dq2A",
-  "fotos": []
- },
- {
   "data": "2026-12-03T18:10:06.032045+00:00",
   "manchete": "Fachin manda PF ampliar relatórios sobre ministros",
   "titulo": "Fachin dá 10 dias para PF complementar relatórios sobre ministros no Master",
@@ -12786,6 +12761,38 @@
    "File:Geraldo Alckmin 2016 foto 2.jpg",
    "File:26.08.2026 - Quebra-Queixo com Davi Alcolumbre e Hugo Motta - 55490146224.jpg",
    "File:PalaciodoplanaltoFR.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T02:39:23.201687+00:00",
+  "manchete": "PEC do ajuste fiscal e precatórios",
+  "titulo": "PEC do ajuste fiscal permite adiar precatórios e cria debate na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml"
+  ],
+  "tokens": [
+   "adiar",
+   "conces",
+   "critic",
+   "falam",
+   "fila",
+   "fura",
+   "govern",
+   "pagame",
+   "pec",
+   "permit",
+   "precat"
+  ],
+  "video_id": "176kZKfENN0",
+  "fotos": [
+   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
+   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg",
+   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
+   "File:Palácio do Planalto em 2020.jpg"
   ]
  }
 ]
