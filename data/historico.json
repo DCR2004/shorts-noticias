@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T00:41:17.890282+00:00",
-  "manchete": "Toffoli cobra governo sobre reforma tributária",
-  "titulo": "STF cobra governo e Congresso sobre pedido de adiamento da reforma tributária",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/toffoli-manda-governo-se-pronunciar-sobre-adiamento-da-reforma-tributaria/",
-   "https://www.gazetadopovo.com.br/economia/toffoli-cobra-governo-e-congresso-sobre-acao-para-adiar-reforma-tributaria/"
-  ],
-  "tokens": [
-   "acao",
-   "adiame",
-   "adiar",
-   "cobra",
-   "congre",
-   "govern",
-   "manda",
-   "pronun",
-   "reform",
-   "toffol",
-   "tribut"
-  ],
-  "video_id": "hyY_2R9P_-Q",
-  "fotos": [
-   "File:Dias Toffoli, Nelson Jobim e Rafael Favetti comentam o cenário atual.webm",
-   "File:Toffoli aniversario da constituição.jpg",
-   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm",
-   "File:Dias Toffoli em setembro de 2018.jpg"
-  ]
- },
- {
   "data": "2026-12-04T01:09:51.190474+00:00",
   "manchete": "Flávio Bolsonaro critica Valdemar",
   "titulo": "Flávio Bolsonaro critica Valdemar Costa Neto e rejeita aproximação com Lula",
@@ -12723,5 +12693,38 @@
   ],
   "video_id": "FXNpkvb-JZ4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-15T15:39:56.828200+00:00",
+  "manchete": "Fachin defende diálogo sobre supersalários",
+  "titulo": "Fachin defende diálogo entre Poderes sobre supersalários de magistrados",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/fachin-defende-dialogo-entre-poderes-sobre-salarios-do-judiciario/",
+   "https://www.cnnbrasil.com.br/politica/fachin-defende-dialogo-previo-entre-os-poderes-sobre-supersalarios/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal"
+  ],
+  "tokens": [
+   "debate",
+   "defend",
+   "dialog",
+   "fachin",
+   "fiscal",
+   "judici",
+   "meio",
+   "podere",
+   "previo",
+   "respon",
+   "salari",
+   "supers"
+  ],
+  "video_id": "ZS7BXPjP4w4",
+  "fotos": [
+   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
+   "File:Supreme Federal Court - Justice Statue.jpg",
+   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm",
+   "File:Congresso do Brasil.jpg",
+   "File:National Congress of Brazil in Brasília.jpg"
+  ]
  }
 ]
