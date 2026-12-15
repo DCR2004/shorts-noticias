@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-03T22:11:18.302910+00:00",
-  "manchete": "TSE autoriza deputados a deixarem o Avante",
-  "titulo": "TSE autoriza deputados a deixarem o Avante sem perder mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/tse-autoriza-que-deputados-da-bahia-deixem-o-avante-sem-perda-de-mandato/",
-   "https://g1.globo.com/politica/noticia/2026/12/03/tse-autoriza-deputados-eleitos-pelo-avante-a-deixar-partido-sem-perder-mandato.ghtml"
-  ],
-  "tokens": [
-   "autori",
-   "avante",
-   "bahia",
-   "deixar",
-   "deixem",
-   "deputa",
-   "eleito",
-   "mandat",
-   "partid",
-   "perda",
-   "perder",
-   "tse"
-  ],
-  "video_id": "wcAfPsxLvaU",
-  "fotos": [
-   "File:Avante!- PCP anuncia compra de mais sete hectares no Seixal por 950 mil euros.webm",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 17.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 - 54765265193.jpg",
-   "File:Bandeira-partido-avante.png",
-   "File:Hyundai Elantra & Avante (26).jpg"
-  ]
- },
- {
   "data": "2026-12-03T22:41:09.645498+00:00",
   "manchete": "Diretor da Anvisa alvo da PF pede férias",
   "titulo": "Diretor da Anvisa investigado pela PF pede férias antes de votação",
@@ -12746,6 +12714,32 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
    "File:08 10 2020 Solenidade de Encerramento dos Cursos de Formação Profissional para os cargos de Agente de Polícia Federal, Escrivão de Polícia Federal e Papiloscopista Policial Federal (50436198503).jpg",
    "File:08 10 2020 Solenidade de Encerramento dos Cursos de Formação Profissional para os cargos de Agente de Polícia Federal, Escrivão de Polícia Federal e Papiloscopista Policial Federal (50437060887).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T13:11:06.468202+00:00",
+  "manchete": "Lula mira presidentes de partido para a Esplanada",
+  "titulo": "Lula sonDA presidentes de partido para a Esplanada dos Ministerios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-mira-presidentes-de-partido-para-esplanada-por-fidelidade-no-congresso/"
+  ],
+  "tokens": [
+   "congre",
+   "esplan",
+   "fideli",
+   "lula",
+   "mira",
+   "partid",
+   "presid"
+  ],
+  "video_id": "jWmBdz6a4jo",
+  "fotos": [
+   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
+   "File:Gilberto Kassab (38973112205).jpg",
+   "File:Marta Suplicy x Gilberto Kassab.jpg",
+   "File:Planalto panorama.jpg",
+   "File:Palacio do Planalto.jpeg"
   ]
  }
 ]
