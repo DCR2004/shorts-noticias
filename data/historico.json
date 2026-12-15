@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-03T15:39:50.938209+00:00",
-  "manchete": "Governo avalia vetar trechos de dívidas do agro",
-  "titulo": "Governo Lula avalia vetar trechos da renegociação de dívidas do agro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/governo-avalia-vetar-trechos-da-renegociacao-de-dividas-do-agro-que-ampliam-alcance-da-medida.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/governo-avalia-vetar-trechos-da-renegociacao-de-dividas-do-agro-que-ampliam-alcance-da-medida.shtml"
-  ],
-  "tokens": [
-   "agro",
-   "alcanc",
-   "amplia",
-   "avalia",
-   "divida",
-   "govern",
-   "medida",
-   "renego",
-   "trecho",
-   "vetar"
-  ],
-  "video_id": "-iFfqc8GTsE",
-  "fotos": [
-   "File:Brasil possui maior rede de banco de leite materno do mundo.webm",
-   "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
-   "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
-  ]
- },
- {
   "data": "2026-12-03T16:09:47.635635+00:00",
   "manchete": "STF mantém inquérito sobre filho de Lula",
   "titulo": "STF mantem investigacoes sobre filho de Lula e da prazo para a PF",
@@ -12780,6 +12752,37 @@
    "File:Geraldo Alckmin 2016 (cropped).jpg",
    "File:Souvenir de Brasília- Barco.jpg",
    "File:Obras de construção de Brasília - Plano Piloto (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T00:39:12.839365+00:00",
+  "manchete": "Alcolumbre articula manobra no Senado",
+  "titulo": "Alcolumbre articula manobra para vencer eleição no Senado em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-articulam-manobra-regimental-para-vencer-eleicao-no-senado/",
+   "https://www.gazetadopovo.com.br/republica/alcolumbre-mira-brecha-no-regimento-para-barrar-vitoria-de-marinho-na-eleicao-do-senado/"
+  ],
+  "tokens": [
+   "alcolu",
+   "aliado",
+   "articu",
+   "barrar",
+   "brecha",
+   "eleica",
+   "manobr",
+   "marinh",
+   "mira",
+   "regime",
+   "senado",
+   "vencer",
+   "vitori"
+  ],
+  "video_id": "-VL86omMTgg",
+  "fotos": [
+   "File:Andre Esteves Painel com André Jakurski e Rogério Xavier.webm",
+   "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg",
+   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm"
   ]
  }
 ]
