@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-03T22:41:09.645498+00:00",
-  "manchete": "Diretor da Anvisa alvo da PF pede férias",
-  "titulo": "Diretor da Anvisa investigado pela PF pede férias antes de votação",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/03/diretor-da-anvisa-investigado-pela-pf-pede-ferias-e-nao-participara-de-votacao-sobre-canetas-emagrecedoras.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/diretor-da-anvisa-alvo-da-pf-pede-ferias-e-nao-participara-de-reuniao-sobre-canetas-emagrecedoras.shtml",
-   "https://www.cartacapital.com.br/politica/direto-do-mangue/"
-  ],
-  "tokens": [
-   "alvo",
-   "anvisa",
-   "caneta",
-   "direto",
-   "emagre",
-   "ferias",
-   "invest",
-   "mangue",
-   "nao",
-   "partic",
-   "pede",
-   "reunia",
-   "votaca"
-  ],
-  "video_id": "GdCUr15GWbs",
-  "fotos": [
-   "File:Anvisa autoriza Fiocruz a produzir o IFA.webm",
-   "File:Logotipo da Anvisa.jpg",
-   "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
-   "File:Diretora da ANVISA Meiruze Freitas (52796182263).jpg"
-  ]
- },
- {
   "data": "2026-12-03T23:10:31.929592+00:00",
   "manchete": "ANPD processa Paraná por biometria de alunos",
   "titulo": "ANPD abre processo contra governo do Paraná por biometria de alunos",
@@ -12740,6 +12707,28 @@
    "File:Marta Suplicy x Gilberto Kassab.jpg",
    "File:Planalto panorama.jpg",
    "File:Palacio do Planalto.jpeg"
+  ]
+ },
+ {
+  "data": "2026-12-15T13:39:41.971782+00:00",
+  "manchete": "Paulo Pimenta assume Ministério da Previdência",
+  "titulo": "Lula escolhe Paulo Pimenta para o comando do Ministério da Previdência Social",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-escolhe-paulo-pimenta-para-ministerio-da-previdencia-dizem-aliados/"
+  ],
+  "tokens": [
+   "aliado",
+   "escolh",
+   "lula",
+   "minist",
+   "paulo",
+   "piment",
+   "previd"
+  ],
+  "video_id": "wcIBiVNi4TY",
+  "fotos": [
+   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm"
   ]
  }
 ]
