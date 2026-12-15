@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-04T01:09:51.190474+00:00",
-  "manchete": "Flávio Bolsonaro critica Valdemar",
-  "titulo": "Flávio Bolsonaro critica Valdemar Costa Neto e rejeita aproximação com Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/flavio-critica-valdemar-e-rejeita-aproximacao-do-pl-com-lula/",
-   "https://www.poder360.com.br/poder-partidos-politicos/flavio-critica-valdemar-e-rejeita-aproximacao-do-pl-com-lula/"
-  ],
-  "tokens": [
-   "aproxi",
-   "critic",
-   "flavio",
-   "lula",
-   "rejeit",
-   "valdem"
-  ],
-  "video_id": "yueEM5pAQHc",
-  "fotos": [
-   "File:Flávio Bolsonaro cita ministro ao aventar possibilidade de anulação do resultado das eleições.webm",
-   "File:Ato pró-Flávio Bolsonaro em Campinas - 24.10.2026.6.jpg",
-   "File:PSD-Congresso- Reações dos partidos.webm",
-   "File:Flávio Bolsonaro em entrevista (3x4).jpg",
-   "File:ValdemarCostaNeto107405.jpeg",
-   "File:CostaNeto120090.jpeg"
-  ]
- },
- {
   "data": "2026-12-04T01:39:56.205639+00:00",
   "manchete": "Governo cria Ministério da Segurança Pública",
   "titulo": "Governo cria o Ministério da Segurança Pública com comando de Alckmin",
@@ -12726,5 +12699,51 @@
    "File:Congresso do Brasil.jpg",
    "File:National Congress of Brazil in Brasília.jpg"
   ]
+ },
+ {
+  "data": "2026-12-15T16:36:11.482401+00:00",
+  "manchete": "Tarcísio decreta intervenção na ViaMobilidade",
+  "titulo": "Tarcísio decreta intervenção nas linhas 8 e 9 da ViaMobilidade em São Paulo",
+  "categoria": "BRASIL",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/tarcisio-determina-intervencao-nas-linhas-8-e-9-de-trem-e-afasta-direcao-da-viamobilidade-apos-falhas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/tarcisio-determina-intervencao-nas-linhas-8-e-9-de-trem-e-afasta-direcao-da-viamobilidade-apos-falhas.shtml",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-intervencao-na-viamobilidade-apos-falhas-recorrentes-nas-linhas-8-diamante-e-9-esmeralda.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/artesp-quadruplica-multas-e-processos-contra-a-viamobilidade-por-falhas-nas-linhas-8-e-9-de-trens.shtml",
+   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/tarcisio-anuncia-intervencao-na-viamobilidade-apos-novas-falhas/",
+   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-novas-falhas-mp-pedira-vistoria-urgente-em-linhas-da-viamobilidade/"
+  ],
+  "tokens": [
+   "8",
+   "9",
+   "afasta",
+   "anunci",
+   "apos",
+   "artesp",
+   "cogita",
+   "determ",
+   "diaman",
+   "direca",
+   "esmera",
+   "falhas",
+   "interv",
+   "linhas",
+   "multas",
+   "novas",
+   "pedira",
+   "proces",
+   "quadru",
+   "recorr",
+   "reesta",
+   "servic",
+   "tarcis",
+   "trem",
+   "trens",
+   "urgent",
+   "viamob",
+   "vistor"
+  ],
+  "video_id": "TVWYD48CmMI",
+  "fotos": []
  }
 ]
