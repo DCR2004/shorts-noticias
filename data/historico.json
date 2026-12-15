@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-04T13:41:14.047664+00:00",
-  "manchete": "Dialogo com Lula nao ofende o PL, diz senador",
-  "titulo": "Dialogo com Lula nao ofende o PL, diz senador Efraim Filho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/dialogo-com-lula-nao-ofende-diz-senador-do-pl/"
-  ],
-  "tokens": [
-   "dialog",
-   "lula",
-   "nao",
-   "ofende",
-   "senado"
-  ],
-  "video_id": "sZ3Q3Bhn_js",
-  "fotos": [
-   "File:Efraim Filho.jpg",
-   "File:Efraim Filho (PB).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 035.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 225.jpg"
-  ]
- },
- {
   "data": "2026-12-04T14:12:24.122120+00:00",
   "manchete": "Zanin vota contra escolas civico-militares em SP",
   "titulo": "STF: Cristiano Zanin vota contra escolas civico-militares em Sao Paulo",
@@ -12775,6 +12752,37 @@
    "File:Senado Federal do Brasil Plenário do Senado (15526148418).jpg",
    "File:Dagoberto Nogueira Filho, Cacá Leão e Marcelo Castro.jpg",
    "File:Entrevistas Diversas (25259024975).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T22:39:37.268720+00:00",
+  "manchete": "Rombo no BRB chega a quase trinta bilhões",
+  "titulo": "Rombo no Banco de Brasília chega a quase trinta bilhões de reais",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
+   "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml"
+  ],
+  "tokens": [
+   "30",
+   "bilhoe",
+   "brb",
+   "chega",
+   "estima",
+   "federa",
+   "govern",
+   "inviab",
+   "quase",
+   "rombo"
+  ],
+  "video_id": "_hONd8OYIGU",
+  "fotos": [
+   "File:-AoVivo- Lançamento do Crédito CAIXA Tem.webm",
+   "File:Biblioteca Nacional de Brasília, Banco do Brasil , Brasilia DF, Brasil (32447405835).jpg",
+   "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
+   "File:Presidente Juscelino Kubitschek de Oliveira (1956-1961) fora do Palácio da Alvorada - visita a sede do Banco do Brasil, Brasília, DF (2).jpg",
+   "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
+   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
   ]
  }
 ]
