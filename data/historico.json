@@ -1,57 +1,5 @@
 [
  {
-  "data": "2026-12-04T01:39:56.205639+00:00",
-  "manchete": "Governo cria Ministério da Segurança Pública",
-  "titulo": "Governo cria o Ministério da Segurança Pública com comando de Alckmin",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/pf-abin-e-mais-saiba-o-que-muda-com-a-criacao-do-ministerio-da-seguranca-publica/",
-   "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica/",
-   "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
-   "https://www.cartacapital.com.br/politica/pf-e-prf-serao-comandadas-pelo-futuro-ministerio-da-seguranca-publica/",
-   "https://g1.globo.com/politica/noticia/2026/12/03/ministerio-da-seguranca-publica-tera-pf-e-prf-ministerio-da-justica-cuidara-de-politicas-sobre-drogas-e-tera-abin.ghtml"
-  ],
-  "tokens": [
-   "abin",
-   "atuara",
-   "brasil",
-   "comand",
-   "concep",
-   "criaca",
-   "crime",
-   "cuidar",
-   "drogas",
-   "expans",
-   "faccoe",
-   "facili",
-   "ficara",
-   "futuro",
-   "govern",
-   "justic",
-   "minist",
-   "modelo",
-   "muda",
-   "mudar",
-   "novo",
-   "politi",
-   "precis",
-   "prf",
-   "public",
-   "segura",
-   "serao",
-   "sociol",
-   "tera",
-   "transf"
-  ],
-  "video_id": "JEe-v-imZ94",
-  "fotos": [
-   "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
-   "File:Geraldo Alckmin in 2006.jpg",
-   "File:Polícia Federal vai investigar possível participação de empresas no bloqueio de rodovias pelo país.webm",
-   "File:Geraldo Alckmin (8533452842).jpg"
-  ]
- },
- {
   "data": "2026-12-04T02:09:58.394010+00:00",
   "manchete": "Márcio Elias Rosa pode assumir a Defesa",
   "titulo": "Márcio Elias Rosa é favorito para assumir o Ministério da Defesa",
@@ -12745,5 +12693,45 @@
   ],
   "video_id": "TVWYD48CmMI",
   "fotos": []
+ },
+ {
+  "data": "2026-12-15T16:40:20.285154+00:00",
+  "manchete": "Projeto contra supersalários deve ficar para 2027",
+  "titulo": "Votação de projeto contra supersalários no funcionalismo deve ficar para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/",
+   "https://www.cartacapital.com.br/cartaexpressa/projeto-contra-supersalarios-deve-ficar-para-2027-diz-motta/",
+   "https://www.cnnbrasil.com.br/politica/dificil-ter-tempo-habil-para-votar-neste-ano-diz-hugo-sobre-supersalarios/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/proposta-do-governo-lula-para-limitar-supersalarios-deve-ficar-para-ano-que-vem-indica-motta.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/proposta-do-governo-lula-para-limitar-supersalarios-deve-ficar-para-ano-que-vem-indica-motta.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "deve",
+   "difici",
+   "ficar",
+   "govern",
+   "habil",
+   "hugo",
+   "indica",
+   "limita",
+   "lula",
+   "motta",
+   "projet",
+   "propos",
+   "supers",
+   "tempo",
+   "vem",
+   "votar"
+  ],
+  "video_id": "FPhBHYWAqpY",
+  "fotos": [
+   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
+   "File:Congresso Nacional (29532228922).jpg",
+   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
+   "File:Construção do Congresso Nacional 1959-1.jpg",
+   "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg"
+  ]
  }
 ]
