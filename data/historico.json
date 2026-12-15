@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-03T23:10:31.929592+00:00",
-  "manchete": "ANPD processa Paraná por biometria de alunos",
-  "titulo": "ANPD abre processo contra governo do Paraná por biometria de alunos",
-  "categoria": "BRASIL",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/agencia-abre-processo-contra-o-governo-do-parana-por-coleta-de-biometria-de-1-milhao-de-alunos.shtml",
-   "https://www.poder360.com.br/poder-seguranca-publica/anpd-abre-processo-contra-governo-do-pr-por-coleta-de-biometria/"
-  ],
-  "tokens": [
-   "1",
-   "abre",
-   "agenci",
-   "alunos",
-   "anpd",
-   "biomet",
-   "coleta",
-   "govern",
-   "milhao",
-   "parana",
-   "proces"
-  ],
-  "video_id": "2XeL4RfG00A",
-  "fotos": [
-   "File:Equipe do Paraná realiza resgate emocionante no RS.webm",
-   "File:Agência Nacional de Proteção de Dados - Logo.png",
-   "File:Bicicletada Climática Global - Curitiba - 2015-.webm",
-   "File:Iluminação - Proteção das Mulheres com Deficiência contra a Violência.jpg",
-   "File:Mapa do Paraná em 1912.jpg",
-   "File:2021 Cerimônia de Anúncios do Governo Federal ao Estado do Paraná - Ponta Grossa.jpg",
-   "File:Proteção de dados é o assunto do Brasil em Pauta.webm"
-  ]
- },
- {
   "data": "2026-12-03T23:42:15.355776+00:00",
   "manchete": "Governo anuncia auxílio ao setor aéreo",
   "titulo": "Governo anuncia auxilio de R$ 3 bilhões para companhias aereas",
@@ -12729,6 +12696,38 @@
   "video_id": "wcIBiVNi4TY",
   "fotos": [
    "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm"
+  ]
+ },
+ {
+  "data": "2026-12-15T14:09:42.635503+00:00",
+  "manchete": "Lula participa da Cúpula do G20 em Miami",
+  "titulo": "Lula participa do G20 em Miami e se reúne com líderes do México e do Canadá",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/ao-vivo-lula-participa-da-cupula-de-lideres-do-g20/",
+   "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/lideres-do-g20-cobram-regulacao-da-ia-e-pressionam-trump.shtml"
+  ],
+  "tokens": [
+   "canada",
+   "cobram",
+   "contra",
+   "cupula",
+   "g20",
+   "lidere",
+   "lula",
+   "mexico",
+   "partic",
+   "pressi",
+   "regula",
+   "reune",
+   "terca",
+   "trump"
+  ],
+  "video_id": "a-u1795kthU",
+  "fotos": [
+   "File:Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
+   "File:Miami DJI Mini 4 Pro Cinematic 4K (60FPS).webm"
   ]
  }
 ]
