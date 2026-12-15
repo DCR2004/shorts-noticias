@@ -1,51 +1,5 @@
 [
  {
-  "data": "2026-12-04T10:41:51.376891+00:00",
-  "manchete": "STF julga Lei da Dosimetria",
-  "titulo": "STF inicia julgamento da Lei da Dosimetria que pode beneficiar Bolsonaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/stf-comeca-a-julgar-dosimetria-que-pode-beneficiar-455-condenados/",
-   "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-hoje-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
-   "https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-comeca-a-julgar-lei-da-dosimetria-entenda-a-possivel-reducao-de-penas-por-golpismo.shtml",
-   "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/lei-da-dosimetria-quatro-pontos-sobre-o-julgamento-que-pode-beneficiar-bolsonaro/"
-  ],
-  "tokens": [
-   "455",
-   "benefi",
-   "bolson",
-   "comeca",
-   "conden",
-   "dosime",
-   "entend",
-   "golpis",
-   "julgad",
-   "julgam",
-   "julgar",
-   "lei",
-   "meses",
-   "penas",
-   "pode",
-   "pontos",
-   "possiv",
-   "quatro",
-   "reduca",
-   "seis",
-   "stf",
-   "suspen"
-  ],
-  "video_id": "4iOl6NxIOO0",
-  "fotos": [
-   "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
-   "File:20250731 091348 pagenumber-3.png",
-   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
-   "File:20250731 091348 pagenumber-2.png",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
-   "File:Presidente Jair Messias Bolsonaro.jpg"
-  ]
- },
- {
   "data": "2026-12-04T11:12:03.345826+00:00",
   "manchete": "STF analisa recurso do PSD sobre 2º turno no RJ",
   "titulo": "STF julga nesta sexta recurso do PSD sobre segundo turno no Rio de Janeiro",
@@ -12758,5 +12712,29 @@
    "File:Governador Cid Gomes destaca parceria entre governos federal e estaduais com o Melhor em Casa.webm",
    "File:Congresso Nacional (29018778513).jpg"
   ]
+ },
+ {
+  "data": "2026-12-15T19:39:21.429994+00:00",
+  "manchete": "TRE-SP aprova contas de Kiko Celeguim",
+  "titulo": "TRE-SP aprova contas de Kiko Celeguim com ressalvas e manda devolver R$ 10 mil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/justica-eleitoral-aprova-contas-de-presidente-do-pt-em-sp-e-determina-devolucao-de-r-104-mil.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/justica-eleitoral-aprova-contas-de-presidente-do-pt-em-sp-e-determina-devolucao-de-r-104-mil.shtml"
+  ],
+  "tokens": [
+   "10",
+   "4",
+   "aprova",
+   "contas",
+   "determ",
+   "devolu",
+   "eleito",
+   "justic",
+   "mil",
+   "presid"
+  ],
+  "video_id": "E5tO6t76pRA",
+  "fotos": []
  }
 ]
