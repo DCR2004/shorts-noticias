@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-03T20:09:23.870687+00:00",
-  "manchete": "Lula cria Ministério da Segurança",
-  "titulo": "Lula assina MP que cria Ministério da Segurança Pública para Alckmin",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/mp-assinada-por-lula-inclui-secretarias-e-pf-no-ministerio-da-seguranca/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-medida-provisoria-que-cria-ministerio-da-seguranca-publico",
-   "https://www.gazetadopovo.com.br/republica/congresso-promulga-pec-seguranca-lula-recria-ministerio-alckmin/",
-   "https://g1.globo.com/politica/ao-vivo/congresso-pec-da-seguranca-publica.ghtml",
-   "https://www.cartacapital.com.br/politica/congresso-promulga-pec-da-seguranca-e-lula-oficializa-ministerio-de-alckmin/",
-   "https://g1.globo.com/politica/noticia/2026/12/03/congresso-promulga-pec-da-seguranca-condicao-colocada-por-lula-para-recriacao-de-ministerio.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "assina",
-   "congre",
-   "cria",
-   "inclui",
-   "lula",
-   "medida",
-   "minist",
-   "oficia",
-   "pec",
-   "promul",
-   "provis",
-   "public",
-   "recria",
-   "secret",
-   "segura"
-  ],
-  "video_id": "L4sQHH51cYM",
-  "fotos": [
-   "File:Geraldo Alckmin (8532349687).jpg"
-  ]
- },
- {
   "data": "2026-12-03T20:39:47.930682+00:00",
   "manchete": "Lula prepara convite para Gilberto Kassab",
   "titulo": "Lula prepara convite para Kassab assumir o Ministério das Cidades",
@@ -12768,6 +12732,32 @@
   "fotos": [
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 05.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T11:09:23.196018+00:00",
+  "manchete": "Tarcísio pode sair do Republicanos",
+  "titulo": "Tarcisio de Freitas pode deixar o Republicanos por causa de convite de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/tarcisio-deve-deixar-o-republicanos-se-chefe-da-sigla-virar-ministro-de-lula/"
+  ],
+  "tokens": [
+   "chefe",
+   "deixar",
+   "deve",
+   "lula",
+   "minist",
+   "republ",
+   "sigla",
+   "tarcis",
+   "virar"
+  ],
+  "video_id": "TKvsWAKGjxk",
+  "fotos": [
+   "File:Ser republicano no Brasil República - Heloisa Starling.webm",
+   "File:Partido Republicano Brasileiro logo (2005–2012).png",
+   "File:Partido Republicano Brasileiro logo (2012–2019).png"
   ]
  }
 ]
