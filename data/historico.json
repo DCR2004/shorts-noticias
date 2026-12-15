@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-03T17:10:44.193433+00:00",
-  "manchete": "Lula cria Ministério da Segurança Pública",
-  "titulo": "Lula cria Ministerio da Seguranca Publica e coloca Alckmin no comando",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-transfere-policia-federal-e-politicas-penitenciarias-para-ministerio-de-alckmin.shtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "federa",
-   "lula",
-   "minist",
-   "penite",
-   "polici",
-   "politi",
-   "transf"
-  ],
-  "video_id": "ml1u_Mz9k5Y",
-  "fotos": [
-   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
-   "File:Geraldo Alckmin TV A Crítica.jpg",
-   "File:Auxílio Brasil 05.webm",
-   "File:Geraldo Alckmin (8533456890).jpg",
-   "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
-   "File:Congresso Nacional do Brasil - Purple Day (1).jpg"
-  ]
- },
- {
   "data": "2026-12-03T17:43:01.504247+00:00",
   "manchete": "Lula compara ministérios à Seleção Brasileira",
   "titulo": "Lula compara novos ministros à Seleção e promete nomes após Uruguai",
@@ -12787,6 +12758,34 @@
    "File:Julgamentos STF (10-04-13).webm",
    "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
    "File:Supremo Tribunal Federal (5944394217).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T02:10:23.514807+00:00",
+  "manchete": "Alckmin busca destravar Orçamento no Congresso",
+  "titulo": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
+  ],
+  "tokens": [
+   "alckmi",
+   "alcolu",
+   "ate",
+   "destra",
+   "feira",
+   "motta",
+   "orcame",
+   "reune"
+  ],
+  "video_id": "r6eJhdaq5OE",
+  "fotos": [
+   "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
+   "File:Geraldo Alckmin 2016.jpg",
+   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
+   "File:Geraldo Alckmin 2016 foto 2.jpg",
+   "File:26.08.2026 - Quebra-Queixo com Davi Alcolumbre e Hugo Motta - 55490146224.jpg",
+   "File:PalaciodoplanaltoFR.jpg"
   ]
  }
 ]
