@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T00:09:53.926205+00:00",
-  "manchete": "Proposta cria código único para rastrear emendas",
-  "titulo": "Governo e Congresso enviam ao STF plano para rastrear emendas parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/governo-e-congresso-propoem-ao-stf-codigo-unico-para-rastrear-emendas/",
-   "https://g1.globo.com/politica/noticia/2026/12/03/governo-e-congresso-enviam-ao-stf-proposta-para-criar-identificador-unico-das-emendas-parlamentares.ghtml"
-  ],
-  "tokens": [
-   "codigo",
-   "congre",
-   "criar",
-   "emenda",
-   "enviam",
-   "govern",
-   "parlam",
-   "propoe",
-   "propos",
-   "rastre",
-   "stf",
-   "unico"
-  ],
-  "video_id": "8GYNNbx-KpI",
-  "fotos": [
-   "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565184).jpg"
-  ]
- },
- {
   "data": "2026-12-04T00:41:17.890282+00:00",
   "manchete": "Toffoli cobra governo sobre reforma tributária",
   "titulo": "STF cobra governo e Congresso sobre pedido de adiamento da reforma tributária",
@@ -12724,5 +12694,34 @@
    "File:National Congress of Brazil.jpg",
    "File:Exposição do plano piloto de Brasília (1).jpg"
   ]
+ },
+ {
+  "data": "2026-12-15T15:11:10.156394+00:00",
+  "manchete": "Brasil, Canadá e México articulam aliança",
+  "titulo": "Brasil, Canadá e México articulam nova aliança comercial contra tarifas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/15/canada-encontro-com-brasil-e-mexico-ponto-alto-g20-eua.htm",
+   "https://g1.globo.com/politica/noticia/2026/12/15/sem-citar-trump-lula-defende-que-brasil-mexico-e-canada-reduzam-dependencia-de-parceiros-comerciais.ghtml"
+  ],
+  "tokens": [
+   "alianc",
+   "articu",
+   "brasil",
+   "canada",
+   "citar",
+   "comerc",
+   "defend",
+   "depend",
+   "frear",
+   "influe",
+   "lula",
+   "mexico",
+   "parcei",
+   "reduza",
+   "trump"
+  ],
+  "video_id": "FXNpkvb-JZ4",
+  "fotos": []
  }
 ]
