@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-03T19:10:13.635729+00:00",
-  "manchete": "Lula veta ensino superior para técnicos do BC",
-  "titulo": "Lula veta exigência de diploma superior para técnicos do Banco Central",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/lula-veta-diploma-universitario-para-tecnicos-do-banco-central.ghtm",
-   "https://www.gazetadopovo.com.br/republica/lula-veta-exigencia-de-ensino-superior-para-tecnicos-do-bc/"
-  ],
-  "tokens": [
-   "diplom",
-   "ensino",
-   "exigen",
-   "lula",
-   "necess",
-   "superi",
-   "tecnic",
-   "univer",
-   "veta"
-  ],
-  "video_id": "VFQUE3ZRJTg",
-  "fotos": [
-   "File:Nota do Banco Central esclarece pagamento de passivos determinados pelo TCU.webm"
-  ]
- },
- {
   "data": "2026-12-03T19:41:30.573158+00:00",
   "manchete": "Moraes mantém julgamento virtual da dosimetria",
   "titulo": "STF mantem julgamento virtual da Lei da Dosimetria para dezembro",
@@ -12765,6 +12740,40 @@
    "File:21.05.2025 - Nikolas Ferreira.jpg",
    "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
    "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T10:11:02.026368+00:00",
+  "manchete": "STF retira de pauta julgamento de Marcel van Hattem",
+  "titulo": "STF retira de pauta julgamento que pode tornar Marcel van Hattem réu",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vida-e-cidadania/stf-retira-de-pauta-julgamento-que-pode-tornar-marcel-van-hattem-reu/",
+   "https://www.cartacapital.com.br/politica/stf-retira-de-pauta-julgamento-de-acao-contra-marcel-van-hattem/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/apos-pedido-de-cupula-do-congresso-stf-retira-processo-contra-van-hattem-da-pauta.shtml"
+  ],
+  "tokens": [
+   "acao",
+   "apos",
+   "congre",
+   "cupula",
+   "hattem",
+   "julgam",
+   "marcel",
+   "pauta",
+   "pedido",
+   "pode",
+   "proces",
+   "retira",
+   "reu",
+   "stf",
+   "tornar",
+   "van"
+  ],
+  "video_id": "63z1jrA3fYY",
+  "fotos": [
+   "File:Cármen Lúcia em outubro de 2017.jpg",
+   "File:Cármen Lúcia em 2019 (3x4).jpg"
   ]
  }
 ]
