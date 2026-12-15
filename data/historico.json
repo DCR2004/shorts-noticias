@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-04T11:42:07.818676+00:00",
-  "manchete": "Criado o Ministério da Segurança Pública",
-  "titulo": "Lula cria Ministerio da Seguranca Publica e coloca Alckmin no comando",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/lula-publica-mp-que-oficializa-a-criacao-do-ministerio-da-seguranca-publica.htm",
-   "https://g1.globo.com/politica/noticia/2026/12/04/lula-publica-mp-que-cria-ministerio-da-seguranca-publica-e-transfere-abin-para-a-justica.ghtml",
-   "https://revistaoeste.com/politica/seguranca-publica-fica-com-a-pf-e-justica-passa-a-abrigar-a-abin/"
-  ],
-  "tokens": [
-   "abin",
-   "abriga",
-   "cria",
-   "criaca",
-   "fica",
-   "justic",
-   "lula",
-   "minist",
-   "oficia",
-   "passa",
-   "public",
-   "segura",
-   "transf"
-  ],
-  "video_id": "32pALWO2-wI",
-  "fotos": [
-   "File:Polícia Federal vai investigar a morte da juíza de São Gonçalo (RJ) Patrícia Acioli.webm",
-   "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22738768010).jpg",
-   "File:Minuto Brasil - 11-07-19.webm",
-   "File:CCAI - Comissão Mista de Controle das Atividades de Inteligência (22927771255).jpg",
-   "File:Diário Oficial da União (Brazil).jpg",
-   "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg"
-  ]
- },
- {
   "data": "2026-12-04T12:15:36.949204+00:00",
   "manchete": "Justiça anula indenização a Bolsonaro e Michelle",
   "titulo": "Justiça anula indenização da União a Bolsonaro e Michelle por móveis",
@@ -12734,6 +12699,45 @@
    "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6106.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6098.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-15T20:40:09.054039+00:00",
+  "manchete": "STF forma maioria em Lei da Dosimetria",
+  "titulo": "STF forma maioria para validar Lei da Dosimetria que pode reduzir penas",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
+   "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/",
+   "https://www.cartacapital.com.br/politica/carmen-lucia-vota-por-validar-a-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro/"
+  ],
+  "tokens": [
+   "0",
+   "7",
+   "acaba",
+   "bolson",
+   "carmen",
+   "dosime",
+   "julgam",
+   "lei",
+   "lucia",
+   "pena",
+   "pode",
+   "reduz",
+   "reduzi",
+   "stf",
+   "valida",
+   "vota"
+  ],
+  "video_id": "EXh7ZETTtPU",
+  "fotos": [
+   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
+   "File:Cármen Lúcia em junho de 2017.jpg",
+   "File:Cármen Lúcia no Encontro de Presidentes e Juízes de Tribunais Constitucionais da América Latina (3x4).jpg",
+   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
+   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
   ]
  }
 ]
