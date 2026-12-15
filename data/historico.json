@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-03T16:09:47.635635+00:00",
-  "manchete": "STF mantém inquérito sobre filho de Lula",
-  "titulo": "STF mantem investigacoes sobre filho de Lula e da prazo para a PF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/mendonca-mantem-caso-lulinha-no-stf-e-prorroga-inqueritos-da-policia-federal.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-mantem-caso-lulinha-no-stf-e-prorroga-inqueritos-da-policia-federal.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-mantem-caso-lulinha-no-stf-e-prorroga-inqueritos-da-policia-federal.shtml"
-  ],
-  "tokens": [
-   "caso",
-   "federa",
-   "inquer",
-   "lulinh",
-   "mantem",
-   "mendon",
-   "polici",
-   "prorro",
-   "stf"
-  ],
-  "video_id": "a9cxL61U1L4",
-  "fotos": [
-   "File:Ministro da Justiça, André Mendonça.webm",
-   "File:André Luiz de Almeida Mendonça.jpg",
-   "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 14.jpg",
-   "File:Polícia Federal.png"
-  ]
- },
- {
   "data": "2026-12-03T16:43:30.864950+00:00",
   "manchete": "Governo inclui big techs em ajuste",
   "titulo": "Governo discute tributação de big techs em novo pacote de ajuste fiscal",
@@ -12783,6 +12753,35 @@
    "File:Andre Esteves Painel com André Jakurski e Rogério Xavier.webm",
    "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg",
    "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm"
+  ]
+ },
+ {
+  "data": "2026-12-15T01:09:34.058900+00:00",
+  "manchete": "Governo cria grupo para paz nos estádios",
+  "titulo": "Governo federal cria grupo com torcidas organizadas para combater violência",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/14/governo-federal-debate-torcidas-organizadas-futebol.ghtml",
+   "https://www.cnnbrasil.com.br/politica/governo-cria-grupo-com-organizadas-para-combater-violencia-nos-estadios/"
+  ],
+  "tokens": [
+   "combat",
+   "cria",
+   "cultur",
+   "estadi",
+   "futebo",
+   "govern",
+   "grupo",
+   "lula",
+   "organi",
+   "paz",
+   "propor",
+   "torcid",
+   "violen"
+  ],
+  "video_id": "PADdos-Gsyg",
+  "fotos": [
+   "File:-AoVivo- Declaração no Palácio do Planalto.webm"
   ]
  }
 ]
