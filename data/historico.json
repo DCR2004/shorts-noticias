@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-03T16:43:30.864950+00:00",
-  "manchete": "Governo inclui big techs em ajuste",
-  "titulo": "Governo discute tributação de big techs em novo pacote de ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-discute-tributacao-de-big-techs-na-pec-do-ajuste-fiscal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-incluira-tributacao-de-big-techs-em-novo-ajuste-diz-relator-do-plano-moretti.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "big",
-   "discut",
-   "fiscal",
-   "govern",
-   "inclui",
-   "lula",
-   "morett",
-   "novo",
-   "pec",
-   "plano",
-   "relato",
-   "techs",
-   "tribut"
-  ],
-  "video_id": "fJ9lVkPBW6Q",
-  "fotos": []
- },
- {
   "data": "2026-12-03T17:10:44.193433+00:00",
   "manchete": "Lula cria Ministério da Segurança Pública",
   "titulo": "Lula cria Ministerio da Seguranca Publica e coloca Alckmin no comando",
@@ -12782,6 +12754,39 @@
   "video_id": "PADdos-Gsyg",
   "fotos": [
    "File:-AoVivo- Declaração no Palácio do Planalto.webm"
+  ]
+ },
+ {
+  "data": "2026-12-15T01:39:59.403043+00:00",
+  "manchete": "Moraes nega pedido de Flavio Bolsonaro",
+  "titulo": "Moraes nega pedido de Flavio Bolsonaro e mantem processo por calunia contra Lula",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/",
+   "https://g1.globo.com/politica/noticia/2026/12/14/moraes-nega-suspender-denuncia-contra-flavio-por-calunia-a-lula-senador-negocia-acordo-com-pgr.ghtml"
+  ],
+  "tokens": [
+   "acao",
+   "acordo",
+   "caluni",
+   "denunc",
+   "flavio",
+   "lula",
+   "moraes",
+   "nega",
+   "negoci",
+   "pedido",
+   "pgr",
+   "senado",
+   "suspen"
+  ],
+  "video_id": "CrtG_xHYAKI",
+  "fotos": [
+   "File:Ministério da Justiça e Cidadania vistoria segurança em aeroportos.webm",
+   "File:Alexandre de Moraes, 2017 (cropped).jpg",
+   "File:Julgamentos STF (10-04-13).webm",
+   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
+   "File:Supremo Tribunal Federal (5944394217).jpg"
   ]
  }
 ]
