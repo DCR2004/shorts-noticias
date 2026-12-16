@@ -1,70 +1,5 @@
 [
  {
-  "data": "2026-12-05T00:39:29.166725+00:00",
-  "manchete": "Cúpula do Mercosul tem tensão entre Lula e Milei",
-  "titulo": "Lula e Milei evitam encontro e batem boca sobre acordos no Mercosul",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml",
-   "https://g1.globo.com/mundo/noticia/2026/12/04/video-milei-quebra-martelo-do-mercosul-ao-encerrar-encontro-de-presidentes.ghtml",
-   "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
-   "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/04/em-fala-mais-dura-de-reunioes-do-mercosul-lula-manda-recado-a-milei-e-diz-que-brasil-nao-aceitara-burla-a-regras-do-bloco.ghtml",
-   "https://www.gazetadopovo.com.br/republica/lula-alfineta-milei-argentina-querer-negociar-acordos-comerciais-fora-mercosul/",
-   "https://www.gazetadopovo.com.br/mundo/lula-milei-discurso-cupula-mercosul-uruguai/"
-  ],
-  "tokens": [
-   "aceita",
-   "acordo",
-   "alfine",
-   "apos",
-   "argent",
-   "assume",
-   "atrasa",
-   "bloco",
-   "brasil",
-   "burla",
-   "comerc",
-   "comuni",
-   "conjun",
-   "cumpri",
-   "defend",
-   "diverg",
-   "dura",
-   "encerr",
-   "encont",
-   "fala",
-   "fantas",
-   "fora",
-   "inclui",
-   "lidere",
-   "lula",
-   "manda",
-   "martel",
-   "mercos",
-   "milei",
-   "nao",
-   "negoci",
-   "presid",
-   "quebra",
-   "querer",
-   "recado",
-   "regras",
-   "reunio",
-   "social",
-   "todos"
-  ],
-  "video_id": "4OCLvgzVeRQ",
-  "fotos": [
-   "File:Incontro del Presidente Meloni con il Presidente della Repubblica argentina Milei.webm",
-   "File:Javier Milei VIVA 24 (7).jpg",
-   "File:Yamandú Orsi- \"Después de que se toman decisiones de carácter nacional yo tengo que alinearme\".webm",
-   "File:Javier Milei VIVA 24 (2).jpg",
-   "File:Yamandú Orsi conference.jpg",
-   "File:Yamandú Orsi en el Consejo de Ministros del 11 de agosto de 2026.jpg"
-  ]
- },
- {
   "data": "2026-12-05T01:11:01.427385+00:00",
   "manchete": "Lula defende responsabilidade fiscal no Uruguai",
   "titulo": "Lula defende responsabilidade fiscal aliada à justiça social no Uruguai",
@@ -12813,5 +12748,31 @@
   ],
   "video_id": "Us-fBTj0hXw",
   "fotos": []
+ },
+ {
+  "data": "2026-12-16T15:42:12.222147+00:00",
+  "manchete": "Motta forma bloco na Câmara sem o PL",
+  "titulo": "Hugo Motta formaliza bloco para reeleicao na Camara sem o PL",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/motta-fecha-alianca-para-reeleicao-e-divide-cargos-da-camara-sem-o-pl.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/motta-fecha-alianca-para-reeleicao-e-divide-cargos-da-camara-sem-o-pl.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/motta-fecha-alianca-para-reeleicao-e-divide-cargos-da-camara-sem-o-pl.shtml"
+  ],
+  "tokens": [
+   "alianc",
+   "camara",
+   "cargos",
+   "divide",
+   "fecha",
+   "motta",
+   "reelei"
+  ],
+  "video_id": "GVhB80Zz1fU",
+  "fotos": [
+   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm",
+   "File:Logo del Partido Liberal Colombiano.jpg",
+   "File:Logo cian Partido Liberal de Chile.png"
+  ]
  }
 ]
