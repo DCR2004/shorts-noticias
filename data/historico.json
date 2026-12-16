@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-05T14:39:49.852845+00:00",
-  "manchete": "Flávio Bolsonaro e Valdemar batem de frente no PL",
-  "titulo": "Flávio Bolsonaro bate de frente com Valdemar Costa Neto por rumos do PL",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/"
-  ],
-  "tokens": [
-   "bate",
-   "bolson",
-   "ditar",
-   "flavio",
-   "frente",
-   "pragma",
-   "quer",
-   "rumos",
-   "valdem"
-  ],
-  "video_id": "nK1esMOuXeI",
-  "fotos": [
-   "File:Fundadores del Partido Liberal Paraguayo.jpg",
-   "File:Logo del Partido Liberal Colombiano.jpg"
-  ]
- },
- {
   "data": "2026-12-05T15:12:50.099170+00:00",
   "manchete": "Bolsonaro tem alta prevista para hoje",
   "titulo": "Jair Bolsonaro tem alta hospitalar prevista para hoje, diz Michelle",
@@ -12775,6 +12750,39 @@
   "video_id": "8Do7cRB9XLo",
   "fotos": [
    "File:Homenagem ao aniversário da Batalha Naval do Riachuelo - intervenção do ministro Ernesto Araújo.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T23:39:36.409409+00:00",
+  "manchete": "GCM vira Polícia Municipal em São Paulo",
+  "titulo": "Câmara de SP aprova mudança da GCM para Polícia Municipal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://tnonline.uol.com.br/noticias/cotidiano/gcm-passa-a-ser-policia-municipal-em-sp-apos-vereadores-aprovarem-pl-por-unanimidade-1182858",
+   "https://www.cnnbrasil.com.br/politica/camara-de-sp-aprova-mudanca-de-nome-da-gcm-para-policia-municipal-2/",
+   "https://www.metropoles.com/sao-paulo/camara-de-sp-aprova-mudanca-de-nome-da-gcm-para-policia-municipal"
+  ],
+  "tokens": [
+   "apos",
+   "aprova",
+   "camara",
+   "gcm",
+   "mudanc",
+   "munici",
+   "nome",
+   "passa",
+   "polici",
+   "unanim",
+   "veread"
+  ],
+  "video_id": "HmPW3ra2lYQ",
+  "fotos": [
+   "File:Presidência da Câmara de Lisboa também implica \"fazer frente\" ao Governo.webm",
+   "File:Guarda Civil Metropolitana de São Paulo.png",
+   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
+   "File:Guarda Civil Metropolitana de São Paulo - Comando Operacional Oeste-Centro 01.jpg",
+   "File:Catedral da Sé, São Paulo, Brasil.jpg",
+   "File:Teatro Municipal de São Paulo 8.jpg"
   ]
  }
 ]
