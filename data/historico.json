@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-04T17:40:51.059240+00:00",
-  "manchete": "Trump critica eleicao brasileira, mas elogia Lula",
-  "titulo": "Trump critica eleicao brasileira mas diz gostar de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-internacional/trump-volta-a-dizer-que-eleicao-no-brasil-foi-injusta/",
-   "https://www.cartacapital.com.br/mundo/trump-volta-a-atacar-eleicoes-do-brasil-mas-afirma-que-gosta-de-lula/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-gostei-das-eleicoes-no-brasil-mas-gosto-do-lula-diz-trump.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-gostei-das-eleicoes-no-brasil-mas-gosto-do-lula-diz-trump.shtml",
-   "https://www.cnnbrasil.com.br/internacional/trump-diz-que-gosta-de-lula-mas-afirma-que-eleicoes-nao-foram-justas/"
-  ],
-  "tokens": [
-   "atacar",
-   "brasil",
-   "dizer",
-   "eleica",
-   "eleico",
-   "foram",
-   "gosta",
-   "gostei",
-   "gosto",
-   "injust",
-   "justas",
-   "lula",
-   "mas",
-   "nao",
-   "trump",
-   "volta"
-  ],
-  "video_id": "F3py2xbQ0r4",
-  "fotos": [
-   "File:Donald Trump signs executive orders on February 4, 2025.webm",
-   "File:Kim Jong-un and Donald Trump impersonators.jpg",
-   "File:Candidatos à presidência já votaram. Lula em São Paulo e Flávio, no Rio.webm",
-   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
-   "File:Entrevistas Diversas (52068540141) (cropped).jpg",
-   "File:Casa Branca de Gramido - Valbom, Gondomar - 03.jpg"
-  ]
- },
- {
   "data": "2026-12-04T18:10:03.078838+00:00",
   "manchete": "Delegada de SP é exonerada após suspeita com PCC",
   "titulo": "Governador de SP exonera delegada suspeita de ligação com o PCC",
@@ -12800,6 +12760,30 @@
    "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
    "File:Sovenirs of Brasilia.jpg",
    "File:Marcha da Maconha (Brasilia 2013).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T02:39:44.138783+00:00",
+  "manchete": "PGR vê provas suficientes em ação contra Moro",
+  "titulo": "PGR diz haver provas suficientes em ação contra Moro por suposta calúnia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/pgr-ve-provas-suficientes-de-suposta-calunia-de-moro-contra-gilmar/"
+  ],
+  "tokens": [
+   "caluni",
+   "gilmar",
+   "moro",
+   "pgr",
+   "provas",
+   "sufici",
+   "supost"
+  ],
+  "video_id": "l3GTDSEoB6U",
+  "fotos": [
+   "File:Ministro Sergio Moro vai ao Congresso falar sobre vazamento de mensagens.webm",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, Gilmar Mendes 2.jpg",
+   "File:Roberto Irineu Marinho Gilmar Mendes.jpg"
   ]
  }
 ]
