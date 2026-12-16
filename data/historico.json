@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-04T18:10:03.078838+00:00",
-  "manchete": "Delegada de SP é exonerada após suspeita com PCC",
-  "titulo": "Governador de SP exonera delegada suspeita de ligação com o PCC",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/delegada-suspeita-de-namorar-lider-do-pcc-e-exonerada-da-policia-civil-pelo-governador-de-sp.htm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/delegada-suspeita-de-ligacao-com-o-pcc-e-demitida-da-policia-civil-de-sp.shtml",
-   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/delegada-suspeita-de-atuar-para-o-pcc-e-exonerada-da-policia-civil-de-sp/"
-  ],
-  "tokens": [
-   "atuar",
-   "civil",
-   "delega",
-   "demiti",
-   "exoner",
-   "govern",
-   "lider",
-   "ligaca",
-   "namora",
-   "pcc",
-   "polici",
-   "suspei"
-  ],
-  "video_id": "5qpr5Suc9mE",
-  "fotos": [
-   "File:Cerimônias Públicas - Força Pública Do Estado De São Paulo - 1925-1930.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 05.jpg",
-   "File:A luta dos Guarani contra o Palácio dos Bandeirantes.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
-   "File:Viatura da Polícia Civil de São Paulo II.jpg",
-   "File:Museu da Polícia Civil de São Paulo - 09.jpg"
-  ]
- },
- {
   "data": "2026-12-04T18:42:57.561165+00:00",
   "manchete": "Entidades pedem fim de projeto em agências",
   "titulo": "Entidades pedem que Senado barre projeto sobre políticos em agências",
@@ -12785,5 +12751,26 @@
    "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, Gilmar Mendes 2.jpg",
    "File:Roberto Irineu Marinho Gilmar Mendes.jpg"
   ]
+ },
+ {
+  "data": "2026-12-16T09:10:47.046278+00:00",
+  "manchete": "Governo libera R$ 1,5 bi na saúde",
+  "titulo": "Governo libera R$ 1,5 bilhão em verbas na saúde para o Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/16/governo-libera-r-15-bi-em-verbas-na-saude-para-atender-congresso.htm"
+  ],
+  "tokens": [
+   "1",
+   "5",
+   "atende",
+   "congre",
+   "govern",
+   "libera",
+   "saude",
+   "verbas"
+  ],
+  "video_id": "4q3MGBynPHY",
+  "fotos": []
  }
 ]
