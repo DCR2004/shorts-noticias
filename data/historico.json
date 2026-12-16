@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-05T10:09:50.009330+00:00",
-  "manchete": "Senado aprova lei sobre texto da Bíblia",
-  "titulo": "Senado aprova projeto que proíbe alterações no texto da Bíblia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/12/senado-aprova-lei-generica-e-contraditoria-sobre-texto-da-biblia.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/reinaldojoselopes/2026/12/senado-aprova-lei-generica-e-contraditoria-sobre-texto-da-biblia.shtml"
-  ],
-  "tokens": [
-   "aprova",
-   "biblia",
-   "contra",
-   "generi",
-   "lei",
-   "senado",
-   "texto"
-  ],
-  "video_id": "TxZPX4-9p5c",
-  "fotos": [
-   "File:História do Brasil é tema de coluna mensal da Agência e Jornal do Senado.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15526148418).jpg",
-   "File:Auxílio Brasil 11.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15713212072).jpg",
-   "File:Congresso Nacional do Brasil - Purple Day (3).jpg",
-   "File:Congresso Nacional do Brasil - Purple Day (2).jpg"
-  ]
- },
- {
   "data": "2026-12-05T10:40:36.486530+00:00",
   "manchete": "Nunes afasta fiscais de contratos de Natal em SP",
   "titulo": "Gestão Nunes afasta fiscais de contratos da decoração de Natal em SP",
@@ -12741,6 +12713,41 @@
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
    "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T19:09:54.918035+00:00",
+  "manchete": "STF valida Lei da Dosimetria",
+  "titulo": "STF valida Lei da Dosimetria e abre caminho para reduções de pena",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
+   "https://g1.globo.com/politica/noticia/2026/12/16/defesa-de-anderson-torres-pede-reducao-de-pena-de-24-para-13-anos-apos-decisao-do-stf-sobre-lei-da-dosimetria.ghtml"
+  ],
+  "tokens": [
+   "13",
+   "24",
+   "abre",
+   "anders",
+   "apos",
+   "caminh",
+   "decisa",
+   "defesa",
+   "dosime",
+   "lei",
+   "pede",
+   "pena",
+   "reduca",
+   "reduco",
+   "stf",
+   "torres",
+   "valida"
+  ],
+  "video_id": "DBoeD-w_lWU",
+  "fotos": [
+   "File:Diário Oficial publica indicação de Alexandre de Moraes para ministro do STF.webm",
+   "File:Exposição do plano piloto de Brasília (5).jpg",
+   "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg"
   ]
  }
 ]
