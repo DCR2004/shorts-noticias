@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-05T01:11:01.427385+00:00",
-  "manchete": "Lula defende responsabilidade fiscal no Uruguai",
-  "titulo": "Lula defende responsabilidade fiscal aliada à justiça social no Uruguai",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-lula-em-discurso-lido-por-mauro-vieira.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/os-fundamentos-por-tras-dos-numeros.shtml",
-   "https://www.cnnbrasil.com.br/politica/no-uruguai-brasil-defende-responsabilidade-fiscal-com-justica-social/"
-  ],
-  "tokens": [
-   "brasil",
-   "defend",
-   "democr",
-   "deve",
-   "discur",
-   "estar",
-   "fiscal",
-   "justic",
-   "lido",
-   "lula",
-   "mauro",
-   "politi",
-   "respon",
-   "servic",
-   "social",
-   "urugua",
-   "vieira"
-  ],
-  "video_id": "WOmawXua0lg",
-  "fotos": [
-   "File:Argentina- entrevista coletiva à imprensa.webm",
-   "File:Mauro Vieira e Julie Bishop.jpg",
-   "File:Dilma Rousseff recebe presidente da Guiana para reunião do Mercosul.webm",
-   "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673610198.jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 1.jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 3.jpg"
-  ]
- },
- {
   "data": "2026-12-05T01:39:27.510037+00:00",
   "manchete": "Planalto confirma show de Roger Waters na posse",
   "titulo": "Planalto confirma show de Roger Waters na posse de Lula",
@@ -12773,6 +12733,33 @@
    "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm",
    "File:Logo del Partido Liberal Colombiano.jpg",
    "File:Logo cian Partido Liberal de Chile.png"
+  ]
+ },
+ {
+  "data": "2026-12-16T16:09:22.216888+00:00",
+  "manchete": "Senado debate quarentena em agências reguladoras",
+  "titulo": "Senado vota mudanças em regras de quarentena para agências reguladoras",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/ao-vivo-senado-retoma-votacao-sobre-quarentena-em-agencias-reguladoras/",
+   "https://revistaoeste.com/politica/senado-vota-indicacoes-politicas-as-agencias-reguladoras-e-pl-das-ibig-techs-i/"
+  ],
+  "tokens": [
+   "agenci",
+   "big",
+   "indica",
+   "politi",
+   "quaren",
+   "regula",
+   "retoma",
+   "senado",
+   "techs",
+   "vota",
+   "votaca"
+  ],
+  "video_id": "wy_Fc3uC-h4",
+  "fotos": [
+   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm"
   ]
  }
 ]
