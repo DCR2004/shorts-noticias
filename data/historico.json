@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-05T09:11:14.889614+00:00",
-  "manchete": "Lula comparece a jantar do Prerrogativas em SP",
-  "titulo": "Lula participa de jantar do grupo Prerrogativas em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones/",
-   "https://www.cnnbrasil.com.br/politica/lula-vai-a-jantar-do-prerrogativas-em-meio-a-articulacoes-ministeriais/",
-   "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
-   "https://www.cnnbrasil.com.br/politica/com-participacao-de-lula-janones-e-homenageado-em-jantar-do-prerrogativas/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-e-recebido-com-gritos-de-general-e-homenageado-em-festa-do-prerrogativas-com-a-presenca-de-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-e-recebido-com-gritos-de-general-e-homenageado-em-festa-do-prerrogativas-com-a-presenca-de-lula.shtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "articu",
-   "festa",
-   "genera",
-   "gritos",
-   "grupo",
-   "homena",
-   "janone",
-   "jantar",
-   "lula",
-   "meio",
-   "minist",
-   "partic",
-   "paulo",
-   "prerro",
-   "presen",
-   "recebi",
-   "sao"
-  ],
-  "video_id": "sTBgGcZsVQ8",
-  "fotos": [
-   "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
-   "File:13.08.2022-Lula e Janones falam sobre Auxílio Emergencial.jpg",
-   "File:Parada Gay São Paulo 2018.webm",
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória.jpg",
-   "File:01.01.2023 - Posse de Geraldo Alckmin, Ministro de Estado do Desenvolvimento, Indústria e Comércio (52626328956).jpg",
-   "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg"
-  ]
- },
- {
   "data": "2026-12-05T09:39:56.951614+00:00",
   "manchete": "MP investiga Secretaria de Esportes de SP",
   "titulo": "MP investiga Secretaria de Esportes de SP por suspeita de superfaturamento",
@@ -12759,6 +12716,30 @@
   "fotos": [
    "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
    "File:Salão Branco do Congresso recebe painel 'Alumbramento' de Marianne Peretti.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T18:09:29.613987+00:00",
+  "manchete": "PF investiga Ibaneis Rocha por suspeitas no BRB",
+  "titulo": "PF aponta repasses em espécie e interferência de Ibaneis Rocha no BRB",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/pf-aponta-repasses-em-especie-a-ibaneis-e-interferencia-do-ex-governador-no-brb/",
+   "https://www.cnnbrasil.com.br/politica/ibaneis-interferia-sistematicamente-na-governanca-do-brb-diz-pf/"
+  ],
+  "tokens": [
+   "aponta",
+   "brb",
+   "especi",
+   "govern",
+   "ibanei",
+   "interf",
+   "repass",
+   "sistem"
+  ],
+  "video_id": "zGYK_EJdg60",
+  "fotos": [
+   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm"
   ]
  }
 ]
