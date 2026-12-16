@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-04T15:43:56.771001+00:00",
-  "manchete": "Lula critica o Mercosul e anuncia negociações solo",
-  "titulo": "Lula critica Mercosul e diz que Brasil vai negociar sozinho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/mundo/discurso-lula-mercosul-paises-acordos-individuais",
-   "https://g1.globo.com/politica/noticia/2026/12/04/lula-critica-paises-que-querem-flexibilizar-regras-do-mercosul-entristece-o-brasil.ghtml",
-   "https://www.cnnbrasil.com.br/politica/brasil-se-ve-em-vantagem-caso-mercosul-abandone-negociacoes-em-bloco/"
-  ],
-  "tokens": [
-   "abando",
-   "ameaca",
-   "bloco",
-   "brasil",
-   "caso",
-   "citar",
-   "critic",
-   "defend",
-   "flexib",
-   "grupo",
-   "lula",
-   "membro",
-   "mercos",
-   "negoci",
-   "nomes",
-   "outros",
-   "paises",
-   "regras",
-   "revisa",
-   "sozinh",
-   "vantag"
-  ],
-  "video_id": "L3ZOsaGi_Vk",
-  "fotos": [
-   "File:Saúde no Mercosul.webm",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 17.jpg",
-   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Saturday V6.webm",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 30.jpg",
-   "File:Avenida 18 de Julio Montevideo, Uruguay 2021.jpg",
-   "File:Atardecer en Pocitos, Montevideo, Uruguay.jpg"
-  ]
- },
- {
   "data": "2026-12-04T16:09:47.418153+00:00",
   "manchete": "PEC da primeira infância aprovada na Câmara",
   "titulo": "Câmara aprova PEC que inclui proteção à primeira infância na Constituição",
@@ -12786,6 +12743,55 @@
    "File:Cachoeira de Brasília 1959-3.jpg",
    "File:Brasília foi inaugurada em 21 de abril de 1960.webm",
    "File:Brasília Souvenir 01.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T00:39:49.496483+00:00",
+  "manchete": "Senado aprova regra para contas de políticos",
+  "titulo": "Senado aprova projeto que proíbe bancos de recusar contas de políticos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-discriminar-pessoas-politicamente-expostas.htm",
+   "https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-projeto-para-punir-discriminacao-de-bancos-contra-politicos-e-parentes.shtml",
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/senado-inicia-votacao-de-pl-que-proibe-bancos-de-discriminar-pessoas-politicamente-expostas.htm",
+   "https://www.metropoles.com/brasil/senado-aprova-punicao-a-bancos-que-negarem-conta-ou-credito-a-politicos",
+   "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-recusar-abertura-de-conta-e-credito-a-politicos.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-projeto-para-punir-discriminacao-de-bancos-contra-politicos-e-parentes.shtml",
+   "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-pune-bancos-por-negar-conta-a-politicos/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-projeto-para-punir-discriminacao-de-bancos-contra-politicos-e-parentes.shtml"
+  ],
+  "tokens": [
+   "abertu",
+   "aprova",
+   "bancos",
+   "conta",
+   "credit",
+   "discri",
+   "expost",
+   "inicia",
+   "negar",
+   "negare",
+   "parent",
+   "pessoa",
+   "politi",
+   "proibe",
+   "projet",
+   "pune",
+   "punica",
+   "punir",
+   "recusa",
+   "restri",
+   "senado",
+   "servic",
+   "votaca"
+  ],
+  "video_id": "VzTo59ODNr0",
+  "fotos": [
+   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512461486).jpg",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512893965).jpg",
+   "File:Banco Central do Brasil 1966.jpg",
+   "File:Medalha da Inauguração do Museu de Valores do Banco Central.png"
   ]
  }
 ]
