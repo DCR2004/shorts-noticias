@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-04T23:40:42.726319+00:00",
-  "manchete": "TRE mantém Ciro Gomes inelegível",
-  "titulo": "TRE do Ceará mantém condenação e Ciro Gomes fica inelegível por 8 anos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/tre-ce-mantem-ciro-gomes-inelegivel-por-cometer-violencia-politica-de-genero.htm",
-   "https://www.cartacapital.com.br/politica/ciro-gomes-fica-inelegivel-por-8-anos-apos-condenacao-por-ataques-machistas-a-janaina-farias/"
-  ],
-  "tokens": [
-   "8",
-   "ciro",
-   "comete",
-   "conden",
-   "fica",
-   "genero",
-   "gomes",
-   "ineleg",
-   "mantem",
-   "politi",
-   "tre",
-   "violen"
-  ],
-  "video_id": "8tnLFBxB3kg",
-  "fotos": [
-   "File:Ciro Gomes na CEO Conference 2022 - BTG Pactual.webm",
-   "File:Ciro-gomes-ebc.jpg",
-   "File:Ministros visitam o Ceará para verificar a situação da Segurança Pública.webm",
-   "File:Ciro Gomes Ministro da Integração.jpg",
-   "File:Sede TRE CE 01.jpg",
-   "File:Flag of Iracema Municipality in the State of Ceará in Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-05T00:11:21.928590+00:00",
   "manchete": "Lula recebe prêmio José Pepe Mujica no Uruguai",
   "titulo": "Lula recebe prêmio no Uruguai e discursa sobre extrema-direita e STF",
@@ -12783,6 +12750,66 @@
    "File:Dr Seth Thévoz on The Life Story of David Lloyd George at the National Liberal Club.webm",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.2.jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T14:42:14.521847+00:00",
+  "manchete": "Dino suspende diplomação de Dallagnol",
+  "titulo": "Flávio Dino suspende diplomação de Deltan Dallagnol ao Senado",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/moro-que-barrou-lula-em-2018-pede-respeito-a-vontade-popular-apos-dino-suspender-a-diplomacao-de-dallagnol/",
+   "https://www.infomoney.com.br/politica/dino-suspende-diplomacao-de-dallagnol-ate-que-o-tse-decida-sobre-inelegibilidade/",
+   "https://www.poder360.com.br/poder-justica/dino-suspende-diplomacao-de-dallagnol-como-senador/",
+   "https://www.cartacapital.com.br/cartaexpressa/leia-a-decisao-de-dino-que-suspende-a-diplomacao-de-deltan-dallagnol/",
+   "https://g1.globo.com/pr/parana/noticia/2026/12/16/dino-suspende-diplomacao-de-deltan-dallagnol.ghtml",
+   "https://g1.globo.com/pr/parana/noticia/2026/12/16/flavio-dino-suspende-diplomacao-da-chapa-de-deltan-dallagnol-ate-que-tse-julgue-a-inelegibilidade-do-candidato.ghtml",
+   "https://www.cartacapital.com.br/politica/dino-suspende-a-diplomacao-de-deltan-dallagnol-como-senador-pelo-parana/",
+   "https://www.gazetadopovo.com.br/parana/dino-suspende-diplomacao-de-dallagnol/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador.shtml",
+   "https://revistaoeste.com/no-ponto/dino-suspende-diplomacao-de-dallagnol-como-senador/"
+  ],
+  "tokens": [
+   "2018",
+   "2023",
+   "apos",
+   "ate",
+   "barrou",
+   "candid",
+   "chapa",
+   "conden",
+   "dallag",
+   "decida",
+   "decisa",
+   "deltan",
+   "dino",
+   "diplom",
+   "entend",
+   "ficha",
+   "flavio",
+   "fraude",
+   "ineleg",
+   "julgue",
+   "lei",
+   "leia",
+   "limpa",
+   "lula",
+   "moro",
+   "parana",
+   "pede",
+   "popula",
+   "relaca",
+   "respei",
+   "senado",
+   "suspen",
+   "tse",
+   "vontad"
+  ],
+  "video_id": "Qvfae1A3zJw",
+  "fotos": [
+   "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm",
+   "File:Juiz Sérgio Moro propõe alteração no projeto de lei do abuso de autoridade.webm"
   ]
  }
 ]
