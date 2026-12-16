@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-04T20:40:04.363850+00:00",
-  "manchete": "Lula e MDB vão se reunir na próxima semana",
-  "titulo": "Lula e presidente do MDB devem se reunir na próxima semana para negociar apoio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/presidente-do-mdb-diz-que-se-encontrara-com-lula-na-proxima-semana/",
-   "https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml"
-  ],
-  "tokens": [
-   "encont",
-   "lula",
-   "mdb",
-   "presid",
-   "proxim",
-   "reunir",
-   "semana"
-  ],
-  "video_id": "vEQg7JVs-40",
-  "fotos": [
-   "File:Drops Fórum - Delegado confirma que filho de Bolsonaro namorou filha de Lessa.webm",
-   "File:Baleia Rossi (MDB) firma.jpg",
-   "File:Baleia Rossi (MDB - SP).jpg",
-   "File:Recebe em audiência o governador de Alagoas, Renan Filho. (16985168979).jpg",
-   "File:Renan Filho Gov AL 2016 (recorte).jpg"
-  ]
- },
- {
   "data": "2026-12-04T21:11:42.369414+00:00",
   "manchete": "Lula acusa Europa de difamar carne do Mercosul",
   "titulo": "Lula acusa Europa de difamar carne do Mercosul em cupula",
@@ -12737,6 +12710,38 @@
   "video_id": "JLN87vkvzkY",
   "fotos": [
    "File:\"Nós estamos numa luta de resistência\", diz prefeita de Juiz de Fora no Alô Alô Brasil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T11:41:12.718557+00:00",
+  "manchete": "Prefeito de Canoas é afastado por 180 dias",
+  "titulo": "Prefeito de Canoas é afastado pela Justiça em operação contra corrupção",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/justica-afasta-prefeito-de-canoas-rs-por-180-dias-por-suspeita-de-desvio-e-lavagem-de-dinheiro.ghtm",
+   "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/prefeito-canoas-afastado-cargo-suspeita-corrupcao.ghtml",
+   "https://www.metropoles.com/colunas/mirelle-pinheiro/saiba-quem-e-o-prefeito-de-canoas-afastado-em-operacao-contra-corrupcao"
+  ],
+  "tokens": [
+   "180",
+   "afasta",
+   "airton",
+   "canoas",
+   "corrup",
+   "desvio",
+   "dinhei",
+   "esquem",
+   "justic",
+   "lavage",
+   "operac",
+   "prefei",
+   "souza",
+   "supost",
+   "suspei"
+  ],
+  "video_id": "6Dllsu4HnMA",
+  "fotos": [
+   "File:Festival Nacional de Danzas Ucranianas - Grupo Solovey- Teatro Guaira.webm"
   ]
  }
 ]
