@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-04T16:41:09.190066+00:00",
-  "manchete": "Lula critica potências e cobra união no Mercosul",
-  "titulo": "Lula diz em cúpula do Mercosul que América do Sul não pode esperar ajuda externa",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-diz-que-america-do-sul-nao-pode-esperar-ajuda-de-putin-xi-ou-trump/",
-   "https://www.metropoles.com/mundo/nem-xi-nem-trump-nem-ninguem-vai-ajudar-a-america-do-sul-diz-lula",
-   "https://www.cnnbrasil.com.br/internacional/lula-cita-putin-xi-e-trump-e-diz-que-nenhum-lider-ajudara-america-do-sul/"
-  ],
-  "tokens": [
-   "ajuda",
-   "ajudar",
-   "americ",
-   "cita",
-   "espera",
-   "lider",
-   "lula",
-   "nao",
-   "nem",
-   "nenhum",
-   "ningue",
-   "pode",
-   "putin",
-   "sul",
-   "trump"
-  ],
-  "video_id": "WjPDDVxL7pg",
-  "fotos": [
-   "File:Ministro Aloysio Nunes fala sobre o seminário MERCOSUL - Aliança para o Pacífico.webm",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 9.jpg",
-   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Sunday V2.webm",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 19.jpg",
-   "File:Montevideo, Uruguay (51251686803).jpg",
-   "File:Montevideo - Rambla by night - Flickr - Romina Campos.jpg"
-  ]
- },
- {
   "data": "2026-12-04T17:09:36.121012+00:00",
   "manchete": "Reajuste do STF preocupa governo",
   "titulo": "Ministra diz que reajuste salarial do STF preocupa o Executivo",
@@ -12803,6 +12766,33 @@
   "video_id": "4LZ9lvKRslM",
   "fotos": [
    "File:Pleno - STF mantém desmembramento em ação penal contra deputado federal baiano.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T01:39:17.847599+00:00",
+  "manchete": "PT pede afastamento de Mendonça no caso Master",
+  "titulo": "PT pede ao STF afastamento de André Mendonça no caso Banco Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lider-do-pt-pede-afastamento-de-mendonca-do-caso-banco-master.ghtm",
+   "https://revistaoeste.com/politica/andre-mendonca-pt-caso-master/"
+  ],
+  "tokens": [
+   "aciona",
+   "afasta",
+   "andre",
+   "camara",
+   "caso",
+   "lider",
+   "master",
+   "mendon",
+   "pede",
+   "relato",
+   "stf"
+  ],
+  "video_id": "GoUvohwufyE",
+  "fotos": [
+   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 58.jpg"
   ]
  }
 ]
