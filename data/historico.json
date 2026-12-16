@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-05T02:09:32.291909+00:00",
-  "manchete": "OAB pede ao STF limite para sigilo de 100 anos",
-  "titulo": "OAB aciona STF para limitar o uso de sigilo de 100 anos pelo governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/oab-pede-que-stf-limite-uso-do-sigilo-de-100-anos-pelo-governo/"
-  ],
-  "tokens": [
-   "100",
-   "govern",
-   "limite",
-   "oab",
-   "pede",
-   "sigilo",
-   "stf",
-   "uso"
-  ],
-  "video_id": "hAAt1AC6nuc",
-  "fotos": [
-   "File:Felipe Santa Cruz, Presidente da OAB, fala sobre Pinheirinho.webm",
-   "File:Ordem dos Advogados do Brasil - Rio Grande do Sul 0.jpg",
-   "File:Número de advogados Brasil.png"
-  ]
- },
- {
   "data": "2026-12-05T02:39:43.797292+00:00",
   "manchete": "Sete cidades voltam às urnas neste domingo",
   "titulo": "Eleitores de sete cidades voltam às urnas para eleições suplementares",
@@ -12747,6 +12722,39 @@
    "File:Podemos logo DDC1888.jpg",
    "File:Palácio do Planalto reflexcao em Rosa.jpg",
    "File:Palácio do Planalto (14277980235).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T17:11:29.584659+00:00",
+  "manchete": "STF mantém cronograma da reforma tributária",
+  "titulo": "Toffoli nega pedido empresarial e mantém reforma tributária para 2027",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/toffoli-nega-apelo-de-setor-empresarial-e-mantem-cronograma-da-reforma-tributaria/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+   "https://www.gazetadopovo.com.br/republica/toffoli-nega-adiamento-reforma-tributaria-mantem-inicio-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "adiame",
+   "adiar",
+   "apelo",
+   "cronog",
+   "empres",
+   "implem",
+   "inicio",
+   "limina",
+   "mantem",
+   "nega",
+   "reform",
+   "setor",
+   "toffol",
+   "tribut"
+  ],
+  "video_id": "IQhtqhD8cnU",
+  "fotos": [
+   "File:Congresso nacional do Brasil colorido em vermelho.jpg",
+   "File:Congresso nacional do Brasil (Termo de Posse presidencial e vice-presiencial de 2019).jpg"
   ]
  }
 ]
