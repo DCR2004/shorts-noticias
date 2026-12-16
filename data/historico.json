@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-04T17:09:36.121012+00:00",
-  "manchete": "Reajuste do STF preocupa governo",
-  "titulo": "Ministra diz que reajuste salarial do STF preocupa o Executivo",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/04/esther-dweck-salario-stf.ghtm"
-  ],
-  "tokens": [
-   "debate",
-   "dweck",
-   "legiti",
-   "mas",
-   "percen",
-   "preocu",
-   "salari",
-   "stf"
-  ],
-  "video_id": "2FylkDRBElE",
-  "fotos": [
-   "File:ENTREVISTA- ESTHER DWECK FALA SOBRE O CONCURSO PÚBLICO NACIONAL UNIFICADO.webm",
-   "File:Esther Dweck.img201611282117407666011.jpg",
-   "File:TOME NOTA! COMO SE INSCREVER NO CPNU - NIVEL MÉDIO.webm",
-   "File:Esther Dweck.img20190514150632460.jpg",
-   "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267777070).jpg",
-   "File:INSTITUCIONAL - Esther Dweck, Ministra de Estado da Gestão e da Inovação em Serviços Públicos (53267592733).jpg"
-  ]
- },
- {
   "data": "2026-12-04T17:40:51.059240+00:00",
   "manchete": "Trump critica eleicao brasileira, mas elogia Lula",
   "titulo": "Trump critica eleicao brasileira mas diz gostar de Lula",
@@ -12793,6 +12765,41 @@
   "video_id": "GoUvohwufyE",
   "fotos": [
    "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 58.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T02:09:16.924574+00:00",
+  "manchete": "Edson Fachin é internado em Brasília",
+  "titulo": "Edson Fachin internado em Brasília após sentir dores abdominais",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/fachin-apresenta-quadro-estavel-apos-sentir-dor-abdominal-diz-boletim/",
+   "https://revistaoeste.com/no-ponto/internado-com-dores-abdominais-fachin-apresenta-quadro-clinico-estavel-informa-hospital/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/fachin-passara-a-noite-no-hospital-apos-sentir-dores-abdominais"
+  ],
+  "tokens": [
+   "abdomi",
+   "apos",
+   "aprese",
+   "boleti",
+   "clinic",
+   "dor",
+   "dores",
+   "estave",
+   "fachin",
+   "hospit",
+   "inform",
+   "intern",
+   "noite",
+   "passar",
+   "quadro",
+   "sentir"
+  ],
+  "video_id": "7VGFxeqRFVQ",
+  "fotos": [
+   "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
+   "File:Sovenirs of Brasilia.jpg",
+   "File:Marcha da Maconha (Brasilia 2013).jpg"
   ]
  }
 ]
