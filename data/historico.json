@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-05T11:14:50.206997+00:00",
-  "manchete": "PL vive racha interno após eleição presidencial",
-  "titulo": "Racha no PL expõe disputa entre Valdemar, Nikolas e ala bolsonarista",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/pl-nikolas-valdemar-bolsonaros"
-  ],
-  "tokens": [
-   "40",
-   "apos",
-   "bolson",
-   "eleica",
-   "nikola",
-   "racha",
-   "valdem",
-   "vive"
-  ],
-  "video_id": "N8U4DyMmjE4",
-  "fotos": [
-   "File:O Cristão e a Política Nikolas Ferreira.webm",
-   "File:Nikolas Ferreira, vereador.jpg",
-   "File:Testemunho de empresário pode pôr em risco o governo de Jair Bolsonaro.webm",
-   "File:Nikole Ferreira.jpg",
-   "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
-   "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil).JPG"
-  ]
- },
- {
   "data": "2026-12-05T11:42:10.722456+00:00",
   "manchete": "TRE-DF julga contas da campanha de Michelle",
   "titulo": "TRE-DF marca julgamento das contas da campanha de Michelle Bolsonaro",
@@ -12746,6 +12718,37 @@
   "video_id": "fF95Uc93Kgk",
   "fotos": [
    "File:Erika Hilton – ser mulher na política, estratégias de luta e 8M.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T20:09:44.988066+00:00",
+  "manchete": "Alerj aprova reajuste para o governo do RJ",
+  "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do Rio de Janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-aprova-reajuste-no-salario-do-governador-do-rj.ghtml",
+   "https://revistaoeste.com/politica/alerj-vota-reajuste-de-646-no-salario-do-governador-do-rj/"
+  ],
+  "tokens": [
+   "36",
+   "6",
+   "64",
+   "alerj",
+   "aprova",
+   "govern",
+   "mil",
+   "passar",
+   "reajus",
+   "salari",
+   "vota"
+  ],
+  "video_id": "0QC97js_HU0",
+  "fotos": [
+   "File:Chuvas no Rio de Janeiro 2021 - Dilúvio em Quintino e Cascadura.webm",
+   "File:Rio de Janeiro RJ Brasil - Palácio Tiradentes, Assembleia Legislativa do Estado do Rio - panoramio.jpg",
+   "File:EliseuVisconti-P701-Assinatura da Constituição de 1891 – Decoração principal da mesa diretora da Assembleia Legislativa do Rio de Janeiro – Palácio Tiradentes.jpg",
+   "File:Deputados Estaduais RJ Douglas Ruas e Marcio Canella.png",
+   "File:Entrevista do Secretario de Cidades do RJ, Douglas Ruas 3.png"
   ]
  }
 ]
