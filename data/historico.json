@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-04T22:38:59.159909+00:00",
-  "manchete": "Tabata altera PL da misoginia para buscar apoio",
-  "titulo": "Tabata Amaral altera projeto sobre misoginia para buscar apoio de cristãos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/tabata-tenta-garantir-votacao-do-pl-da-misoginia-com-aceno-a-cristaos-e-mencao-a-liberdade-religiosa.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/tabata-tenta-garantir-votacao-do-pl-da-misoginia-com-aceno-a-cristaos-e-mencao-a-liberdade-religiosa.shtml"
-  ],
-  "tokens": [
-   "aceno",
-   "crista",
-   "garant",
-   "liberd",
-   "mencao",
-   "misogi",
-   "religi",
-   "tabata",
-   "tenta",
-   "votaca"
-  ],
-  "video_id": "BWKQ7-lkjKc",
-  "fotos": [
-   "File:Tabata Amaral (22).jpg",
-   "File:Tabata Amaral (15) (2).jpg"
-  ]
- },
- {
   "data": "2026-12-04T23:10:41.154702+00:00",
   "manchete": "Fachin prorroga inquérito contra Cláudio Castro",
   "titulo": "Fachin prorroga por 60 dias investigação da PF contra Cláudio Castro",
@@ -12746,6 +12719,35 @@
    "File:Pastor Sargento Isidório.jpg",
    "File:Palacio do Planalto - Brasilia.jpg",
    "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T13:43:51.593966+00:00",
+  "manchete": "Desaprovação de Lula atinge 50,5%",
+  "titulo": "Pesquisa AtlasIntel aponta desaprovação de Lula em 50,5%",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/desaprovacao-de-lula-chega-a-505-revela-atlasintel-bloomberg/",
+   "https://www.cnnbrasil.com.br/politica/atlas-bloomberg-lula-tem-desaprovacao-de-505-468-aprovam/"
+  ],
+  "tokens": [
+   "46",
+   "5",
+   "50",
+   "8",
+   "aprova",
+   "atlas",
+   "atlasi",
+   "bloomb",
+   "chega",
+   "desapr",
+   "lula",
+   "revela"
+  ],
+  "video_id": "eJbHgEH-REk",
+  "fotos": [
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
   ]
  }
 ]
