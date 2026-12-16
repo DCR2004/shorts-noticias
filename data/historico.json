@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T20:09:51.953939+00:00",
-  "manchete": "PGR denuncia ex-presidente do INSS e mais 19",
-  "titulo": "PGR denuncia ex-presidente do INSS e mais 19 em fraude de descontos",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/04/pgr-faz-a-primeira-denuncia-da-operacao-sem-desconto-que-mirou-fraudes-no-inss.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pgr-acusa-ex-presidente-do-inss-e-mais-19-em-1a-denuncia-da-operacao-sem-desconto.shtml"
-  ],
-  "tokens": [
-   "19",
-   "acusa",
-   "denunc",
-   "descon",
-   "faz",
-   "fraude",
-   "inss",
-   "mirou",
-   "operac",
-   "pgr",
-   "presid",
-   "primei"
-  ],
-  "video_id": "nU3indFena4",
-  "fotos": [
-   "File:Pescadores devem procurar agências do INSS para dar entrada no seguro defeso.webm",
-   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470802).jpg",
-   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095608191).jpg"
-  ]
- },
- {
   "data": "2026-12-04T20:40:04.363850+00:00",
   "manchete": "Lula e MDB vão se reunir na próxima semana",
   "titulo": "Lula e presidente do MDB devem se reunir na próxima semana para negociar apoio",
@@ -12738,6 +12708,35 @@
   "fotos": [
    "File:Anuncio Rio2016.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T11:11:26.242072+00:00",
+  "manchete": "Nunes exonera Fernando Padula da Educação",
+  "titulo": "Nunes exonera secretário de Educação de SP, Fernando Padula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/nunes-exonera-secretario-municipal-de-educacao-fernando-padula-apos-quase-seis-anos-no-cargo.ghtml",
+   "https://www.metropoles.com/sao-paulo/nunes-exonera-secretario-da-educacao-e-da-inicio-a-minirreforma-em-sp"
+  ],
+  "tokens": [
+   "apos",
+   "cargo",
+   "educac",
+   "exoner",
+   "fernan",
+   "inicio",
+   "minirr",
+   "munici",
+   "nunes",
+   "padula",
+   "quase",
+   "secret",
+   "seis"
+  ],
+  "video_id": "JLN87vkvzkY",
+  "fotos": [
+   "File:\"Nós estamos numa luta de resistência\", diz prefeita de Juiz de Fora no Alô Alô Brasil.webm"
   ]
  }
 ]
