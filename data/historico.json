@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-04T16:09:47.418153+00:00",
-  "manchete": "PEC da primeira infância aprovada na Câmara",
-  "titulo": "Câmara aprova PEC que inclui proteção à primeira infância na Constituição",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/camara-aprova-pec-que-inclui-politicas-para-1a-infancia-na-constituicao",
-   "https://www.gazetadopovo.com.br/vozes/polzonoff/sua-majestade-politica/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/politicos-das-cinco-regioes-do-brasil-gastam-com-reveillon-mesmo-com-problemas-financeiros.shtml"
-  ],
-  "tokens": [
-   "aprova",
-   "brasil",
-   "camara",
-   "cinco",
-   "consti",
-   "financ",
-   "gastam",
-   "inclui",
-   "infanc",
-   "majest",
-   "mesmo",
-   "pec",
-   "politi",
-   "proble",
-   "regioe",
-   "reveil"
-  ],
-  "video_id": "jZCLGIZDK5o",
-  "fotos": []
- },
- {
   "data": "2026-12-04T16:41:09.190066+00:00",
   "manchete": "Lula critica potências e cobra união no Mercosul",
   "titulo": "Lula diz em cúpula do Mercosul que América do Sul não pode esperar ajuda externa",
@@ -12792,6 +12761,48 @@
    "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512893965).jpg",
    "File:Banco Central do Brasil 1966.jpg",
    "File:Medalha da Inauguração do Museu de Valores do Banco Central.png"
+  ]
+ },
+ {
+  "data": "2026-12-16T01:09:34.510909+00:00",
+  "manchete": "STF adia julgamento sobre afastamento na PF",
+  "titulo": "STF adia julgamento sobre cúpula da Polícia Federal",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/fux-adia-julgamento-sobre-cupula-da-pf-a-pedido-de-fachin-e-alfineta-gilmar/",
+   "https://g1.globo.com/politica/noticia/2026/12/15/apos-pedido-de-fachin-e-sem-gilmar-mendes-segunda-turma-do-stf-adia-analise-de-afastamento-de-diretor-geral-da-pf.ghtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-adia-analise-de-afastamento-de-andrei-critica-ausencia-de-gilmar-e-cita-deferencia-a-fachin.shtml",
+   "https://www.cartacapital.com.br/justica/fux-alfineta-gilmar-mendes-por-ausencia-em-julgamentos-no-stf-sentimos-falta/"
+  ],
+  "tokens": [
+   "adia",
+   "afasta",
+   "alfine",
+   "analis",
+   "andrei",
+   "apos",
+   "ausenc",
+   "cita",
+   "critic",
+   "cupula",
+   "defere",
+   "direto",
+   "fachin",
+   "falta",
+   "fux",
+   "geral",
+   "gilmar",
+   "julgam",
+   "mendes",
+   "pedido",
+   "segund",
+   "sentim",
+   "stf",
+   "turma"
+  ],
+  "video_id": "4LZ9lvKRslM",
+  "fotos": [
+   "File:Pleno - STF mantém desmembramento em ação penal contra deputado federal baiano.webm"
   ]
  }
 ]
