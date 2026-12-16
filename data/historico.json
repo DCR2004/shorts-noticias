@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-12-04T19:40:28.346958+00:00",
-  "manchete": "Lula diz que apoiadores não podem ter pressa",
-  "titulo": "Lula responde a pedidos por ministra negra no STF em Montevidéu",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/04/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa.htm",
-   "https://www.redetv.uol.com.br/jornalismo/politica/lula-afirma-no-uruguai-que-nao-e-necessario-ter-pressa-para-indicar-ministr",
-   "https://www.metropoles.com/mundo/lula-responde-a-cartaz-por-ministra-negra-no-stf-nao-podem-ter-pressa",
-   "https://www.cnnbrasil.com.br/politica/lula-reage-a-pedidos-de-ministra-negra-no-stf-nao-podem-ter-pressa/",
-   "https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml"
-  ],
-  "tokens": [
-   "4",
-   "apoiad",
-   "cartaz",
-   "estar",
-   "fazer",
-   "indica",
-   "lula",
-   "mas",
-   "minist",
-   "nao",
-   "necess",
-   "negra",
-   "pedido",
-   "podem",
-   "pressa",
-   "reage",
-   "respon",
-   "stf",
-   "tera",
-   "urugua"
-  ],
-  "video_id": "kD0MwvtOebw",
-  "fotos": [
-   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Saturday V3.webm",
-   "File:Plaza de Independencia.jpg",
-   "File:2018M en Montevideo, Uruguay (40227641735).jpg"
-  ]
- },
- {
   "data": "2026-12-04T20:09:51.953939+00:00",
   "manchete": "PGR denuncia ex-presidente do INSS e mais 19",
   "titulo": "PGR denuncia ex-presidente do INSS e mais 19 em fraude de descontos",
@@ -12754,5 +12713,31 @@
   ],
   "video_id": "Jgra7mvFQLk",
   "fotos": []
+ },
+ {
+  "data": "2026-12-16T10:41:43.740830+00:00",
+  "manchete": "Lula celebra início da jornada 5x2",
+  "titulo": "Lula celebra início da jornada 5x2 após retorno do G20",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml"
+  ],
+  "tokens": [
+   "5x2",
+   "celebr",
+   "compre",
+   "empres",
+   "escala",
+   "espero",
+   "inicio",
+   "lula",
+   "quarta",
+   "todos"
+  ],
+  "video_id": "rpWI4oVNFLU",
+  "fotos": [
+   "File:Anuncio Rio2016.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
+  ]
  }
 ]
