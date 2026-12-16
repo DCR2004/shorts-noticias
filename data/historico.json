@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-04T21:40:23.557801+00:00",
-  "manchete": "Medidas provisórias de Lula correm risco",
-  "titulo": "Medidas provisórias do governo Lula correm risco de caducar",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/mps-de-lula-risco-caducar-recesso/"
-  ],
-  "tokens": [
-   "caduca",
-   "correm",
-   "lula",
-   "medida",
-   "provis",
-   "recess",
-   "risco",
-   "vesper"
-  ],
-  "video_id": "zIq6rn7ByaM",
-  "fotos": [
-   "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
-  ]
- },
- {
   "data": "2026-12-04T22:10:45.006347+00:00",
   "manchete": "Alas do PSOL formam novo grupo político",
   "titulo": "PSOL cria novo grupo político em meio à saída de Guilherme Boulos",
@@ -12740,6 +12717,37 @@
   "fotos": [
    "File:Congresso Nacional do Brasil - Purple Day (4).jpg",
    "File:Congresso Nacional do Brasil em noite de lua cheia.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T12:41:13.121388+00:00",
+  "manchete": "Governo sanciona lei que taxa big techs",
+  "titulo": "Governo sanciona lei que taxa big techs e aumenta impostos de bancos",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
+  ],
+  "tokens": [
+   "acaba",
+   "aument",
+   "bancos",
+   "big",
+   "govern",
+   "impost",
+   "invest",
+   "isenca",
+   "lei",
+   "sancio",
+   "taxa",
+   "techs"
+  ],
+  "video_id": "SXjmIvHJN7Y",
+  "fotos": [
+   "File:BOLETIM REPÓRTER NBR 11h - 3 de janeiro de 2018.webm",
+   "File:Diário Oficial da União (Brazil).jpg",
+   "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg",
+   "File:Palácio do Planalto (8721928846).jpg",
+   "File:Palácio do Planalto - 2 (8726935114).jpg"
   ]
  }
 ]
