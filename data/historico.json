@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-04T23:10:41.154702+00:00",
-  "manchete": "Fachin prorroga inquérito contra Cláudio Castro",
-  "titulo": "Fachin prorroga por 60 dias investigação da PF contra Cláudio Castro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/fachin-da-mais-60-dias-a-pf-para-investigar-claudio-castro-no-caso-master/",
-   "https://www.gazetadopovo.com.br/republica/fachin-prorroga-investigacao-contra-castro-no-master/"
-  ],
-  "tokens": [
-   "60",
-   "caso",
-   "castro",
-   "claudi",
-   "fachin",
-   "invest",
-   "master",
-   "prorro"
-  ],
-  "video_id": "ewIZqhqxJEc",
-  "fotos": [
-   "File:Governo do Brasil fornece apoio para que o Rio de Janeiro supere crise na segurança pública.webm",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
-   "File:Hotel PORTOBAY RIO DE JANEIRO - Rio de Janeiro -- Brazil.webm",
-   "File:Luiz Edson Fachin sabatina.jpg",
-   "File:Geraldo Nogueira, Marcelo Crivella, Cláudio Castro, Márcio Pacheco e Otávio Leite - Rio Prefeitura.jpg",
-   "File:Castro Caldelas, Claudio Movilla Álvarez.JPG"
-  ]
- },
- {
   "data": "2026-12-04T23:40:42.726319+00:00",
   "manchete": "TRE mantém Ciro Gomes inelegível",
   "titulo": "TRE do Ceará mantém condenação e Ciro Gomes fica inelegível por 8 anos",
@@ -12748,6 +12719,70 @@
   "fotos": [
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T14:12:03.416308+00:00",
+  "manchete": "Partidos isolam PL e apoiam Hugo Motta",
+  "titulo": "Partidos apoiam reeleição de Hugo Motta e isolam o PL",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/partidos-isolam-pl-e-formalizam-campanha-para-reeleicao-de-motta-na-camara",
+   "https://g1.globo.com/politica/noticia/2026/12/16/partidos-se-unem-pela-reeleicao-de-motta-para-presidencia-da-camara-e-isolam-pl.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/no-trem-com-o-ex-presidente.shtml",
+   "https://www.gazetadopovo.com.br/mundo/trump-e-xi-acertam-cooperacao-em-chips-e-americano-diz-nao-apoiar-ideias-do-presidente-de-taiwan/",
+   "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml",
+   "https://www.gazetadopovo.com.br/republica/presidente-da-cni-ve-esgotamento-no-crescimento-do-brasil-e-cobra-ajuste-fiscal/",
+   "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml"
+  ],
+  "tokens": [
+   "acerta",
+   "ajuste",
+   "americ",
+   "apoiar",
+   "aponta",
+   "brasil",
+   "brb",
+   "camara",
+   "campan",
+   "chips",
+   "cni",
+   "cobra",
+   "cooper",
+   "cresci",
+   "deu",
+   "eleico",
+   "envolv",
+   "esgota",
+   "fiscal",
+   "formal",
+   "guarid",
+   "ibanei",
+   "ideias",
+   "isolam",
+   "lula",
+   "master",
+   "mensag",
+   "motta",
+   "nao",
+   "partid",
+   "perdeu",
+   "presid",
+   "reconh",
+   "reelei",
+   "result",
+   "taiwan",
+   "transa",
+   "trem",
+   "trump",
+   "unem",
+   "vorcar"
+  ],
+  "video_id": "fty5cHEnNWU",
+  "fotos": [
+   "File:Dr Seth Thévoz on The Life Story of David Lloyd George at the National Liberal Club.webm",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.2.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.1.jpg"
   ]
  }
 ]
