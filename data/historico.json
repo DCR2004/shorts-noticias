@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-05T13:10:45.673449+00:00",
-  "manchete": "Deputada do PL é indiciada por transfobia",
-  "titulo": "Deputada eleita do PL é indiciada por transfobia no Paraná",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/grande-angular/deputada-eleita-do-pl-e-indiciada-por-transfobia-contra-jogadora-de-volei"
-  ],
-  "tokens": [
-   "deputa",
-   "eleita",
-   "indici",
-   "jogado",
-   "transf",
-   "volei"
-  ],
-  "video_id": "r2ER4vsnSvo",
-  "fotos": [
-   "File:Hospital do Câncer de Londrina - Vídeo Institucional.webm",
-   "File:Tiffany Abreu, Ilustração.jpg",
-   "File:Correios (Londrina, Brasil).jpg",
-   "File:Catedral de Londrina 4.jpg"
-  ]
- },
- {
   "data": "2026-12-05T13:39:00.596347+00:00",
   "manchete": "Governo propõe alterações na LDO",
   "titulo": "Governo propoe mudancas na LDO para adequar orcamento",
@@ -12763,6 +12739,35 @@
    "File:Deputado Federal Hugo Motta.jpg",
    "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
    "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T22:10:03.605888+00:00",
+  "manchete": "MDB apoia reeleição de Alcolumbre",
+  "titulo": "MDB apoia reeleição de Davi Alcolumbre para o Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/mdb-do-senado-formaliza-apoio-a-reeleicao-de-alcolumbre",
+   "https://www.cnnbrasil.com.br/politica/mdb-declara-apoio-a-reeleicao-de-alcolumbre-na-presidencia-do-senado/"
+  ],
+  "tokens": [
+   "alcolu",
+   "apoio",
+   "declar",
+   "formal",
+   "mdb",
+   "presid",
+   "reelei",
+   "senado"
+  ],
+  "video_id": "4cAqcO4gdyM",
+  "fotos": [
+   "File:Anunciadas medidas para fortalecer sistema de geração de energia no país.webm",
+   "File:Davi Alcolumbre e Paulo Guedes.jpg",
+   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
+   "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg",
+   "File:Eduardo Braga (8185771012).jpg",
+   "File:Eduardo Braga (2) (8185771426).jpg"
   ]
  }
 ]
