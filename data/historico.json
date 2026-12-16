@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-04T18:42:57.561165+00:00",
-  "manchete": "Entidades pedem fim de projeto em agências",
-  "titulo": "Entidades pedem que Senado barre projeto sobre políticos em agências",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/entidades-pedem-que-senado-barre-pl-que-abre-espaco-a-politicos-em-agencias"
-  ],
-  "tokens": [
-   "abre",
-   "agenci",
-   "barre",
-   "entida",
-   "espaco",
-   "pedem",
-   "politi",
-   "senado"
-  ],
-  "video_id": "RyCGkcQeNno",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 202.jpg",
-   "File:Eliziane Gama durante reunião no Senado.jpg",
-   "File:Senadora Eliziane Gama.jpg"
-  ]
- },
- {
   "data": "2026-12-04T19:10:14.517694+00:00",
   "manchete": "STF tem 4 votos para validar Lei da Dosimetria",
   "titulo": "STF atinge 4 votos para validar a Lei da Dosimetria",
@@ -12772,5 +12747,40 @@
   ],
   "video_id": "4q3MGBynPHY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-16T09:41:37.352969+00:00",
+  "manchete": "Senado aprova vídeos de furtos em lojas",
+  "titulo": "Senado aprova projeto que permite a lojas divulgarem vídeos de furtos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/senado-aprova-projeto-inspirado-na-havan-que-permite-divulgar-videos-de-furtos-em-lojas/",
+   "https://www.cartacapital.com.br/politica/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio/",
+   "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-permite-que-lojas-divulguem-videos-de-furtos.ghtml"
+  ],
+  "tokens": [
+   "aprova",
+   "comerc",
+   "crimes",
+   "divulg",
+   "furtos",
+   "havan",
+   "imagen",
+   "inspir",
+   "lojas",
+   "permit",
+   "projet",
+   "senado",
+   "videos"
+  ],
+  "video_id": "evVOdibpqd8",
+  "fotos": [
+   "File:Senado Federal promove debate sobre a segurança pública no país.webm",
+   "File:200 anos do Senado Federal (53454234104).jpg",
+   "File:Congresso em Brasília discute a utilização de substâncias químicas na natureza.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 399.jpg",
+   "File:Deputado Esperidião Amin (PP-SC) 03.jpg",
+   "File:Esperidião Amin, Gustavo Leite e Marconi Perillo.jpg"
+  ]
  }
 ]
