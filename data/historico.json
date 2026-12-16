@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-05T02:39:43.797292+00:00",
-  "manchete": "Sete cidades voltam às urnas neste domingo",
-  "titulo": "Eleitores de sete cidades voltam às urnas para eleições suplementares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/jornal-nacional/noticia/2026/12/04/eleitores-de-7-cidades-vao-voltar-as-urnas-para-eleger-novos-prefeitos-no-domingo-6.ghtml"
-  ],
-  "tokens": [
-   "6",
-   "7",
-   "cidade",
-   "doming",
-   "eleger",
-   "eleito",
-   "novos",
-   "prefei",
-   "urnas",
-   "vao",
-   "voltar"
-  ],
-  "video_id": "suGjTDZOq6I",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg"
-  ]
- },
- {
   "data": "2026-12-05T09:11:14.889614+00:00",
   "manchete": "Lula comparece a jantar do Prerrogativas em SP",
   "titulo": "Lula participa de jantar do grupo Prerrogativas em São Paulo",
@@ -12755,6 +12728,37 @@
   "fotos": [
    "File:Congresso nacional do Brasil colorido em vermelho.jpg",
    "File:Congresso nacional do Brasil (Termo de Posse presidencial e vice-presiencial de 2019).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T17:41:56.813699+00:00",
+  "manchete": "Câmara aprova urgência de projeto sobre IA",
+  "titulo": "Câmara aprova urgência de projeto que regula inteligência artificial no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml"
+  ],
+  "tokens": [
+   "aprova",
+   "artifi",
+   "brasil",
+   "camara",
+   "cria",
+   "cripto",
+   "empres",
+   "endure",
+   "inteli",
+   "projet",
+   "regras",
+   "senado",
+   "urgenc",
+   "uso"
+  ],
+  "video_id": "0JeUgY0Cdzo",
+  "fotos": [
+   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
+   "File:Salão Branco do Congresso recebe painel 'Alumbramento' de Marianne Peretti.webm"
   ]
  }
 ]
