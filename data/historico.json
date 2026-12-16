@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-04T22:10:45.006347+00:00",
-  "manchete": "Alas do PSOL formam novo grupo político",
-  "titulo": "PSOL cria novo grupo político em meio à saída de Guilherme Boulos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/psol-anuncia-novo-grupo-politico-em-meio-a-saida-de-boulos/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alas-do-psol-se-unem-em-novo-grupo-majoritario-em-meio-a-saida-iminente-de-boulos.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alas-do-psol-se-unem-em-novo-grupo-majoritario-em-meio-a-saida-iminente-de-boulos.shtml"
-  ],
-  "tokens": [
-   "alas",
-   "anunci",
-   "boulos",
-   "grupo",
-   "iminen",
-   "majori",
-   "meio",
-   "novo",
-   "politi",
-   "psol",
-   "saida",
-   "unem"
-  ],
-  "video_id": "9Q3T0LS1kuU",
-  "fotos": [
-   "File:Boulos diz que fim da escala 6X1 é prioridade do Governo.webm",
-   "File:Guilherme Boulos - Housing the Majority 02.jpg",
-   "File:Originários - Sônia Guajajara.webm",
-   "File:Guilherme Boulos - Housing the Majority 01.jpg",
-   "File:2024 DPGF Leonardo Magalhães com a Ministra dos Povos Indígenas Sonia Guajajara, Brasília-DF 01.jpg",
-   "File:2024 DPGF Leonardo Magalhães com a Ministra dos Povos Indígenas Sonia Guajajara, Brasília-DF 04.jpg",
-   "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm"
-  ]
- },
- {
   "data": "2026-12-04T22:38:59.159909+00:00",
   "manchete": "Tabata altera PL da misoginia para buscar apoio",
   "titulo": "Tabata Amaral altera projeto sobre misoginia para buscar apoio de cristãos",
@@ -12748,6 +12713,39 @@
    "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg",
    "File:Palácio do Planalto (8721928846).jpg",
    "File:Palácio do Planalto - 2 (8726935114).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-16T13:09:29.081647+00:00",
+  "manchete": "Governo veta projeto que proibia mudanças na Bíblia",
+  "titulo": "Governo veta projeto de lei que proibia alteracoes na Biblia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/alckmin-veta-projeto-que-proibia-alteracoes-na-biblia.ghtm",
+   "https://www.cnnbrasil.com.br/politica/governo-veta-projeto-de-lei-que-proibe-alteracoes-nos-textos-da-biblia/",
+   "https://g1.globo.com/politica/noticia/2026/12/16/governo-veta-integralmente-projeto-que-proibia-alteracoes-na-biblia.ghtml"
+  ],
+  "tokens": [
+   "alckmi",
+   "altera",
+   "biblia",
+   "govern",
+   "integr",
+   "lei",
+   "proibe",
+   "proibi",
+   "projet",
+   "textos",
+   "veta"
+  ],
+  "video_id": "JNGnNU9quoI",
+  "fotos": [
+   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
+   "File:Geraldo Alckmin 2011-1.jpg",
+   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
+   "File:Pastor Sargento Isidório.jpg",
+   "File:Palacio do Planalto - Brasilia.jpg",
+   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg"
   ]
  }
 ]
