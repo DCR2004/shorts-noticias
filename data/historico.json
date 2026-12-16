@@ -1,54 +1,5 @@
 [
  {
-  "data": "2026-12-04T19:10:14.517694+00:00",
-  "manchete": "STF tem 4 votos para validar Lei da Dosimetria",
-  "titulo": "STF atinge 4 votos para validar a Lei da Dosimetria",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/zanin-vota-pela-constitucionalidade-da-lei-da-dosimetria/",
-   "https://www.infomoney.com.br/politica/no-stf-toffoli-acompanha-moraes-para-validar-a-lei-da-dosimetria/",
-   "https://www.poder360.com.br/poder-justica/stf-tem-4-x-0-para-validar-lei-da-dosimetria/",
-   "https://www.cartacapital.com.br/politica/moraes-valida-a-lei-da-dosimetria-mas-diz-que-anistia-para-golpistas-e-inconstitucional/",
-   "https://www.gazetadopovo.com.br/republica/moraes-vota-na-lei-da-dosimetria/",
-   "https://www.cnnbrasil.com.br/politica/stf-julga-constitucionalidade-lei-da-dosimetria/",
-   "https://www.cartacapital.com.br/politica/moraes-vota-por-validar-a-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro/"
-  ],
-  "tokens": [
-   "0",
-   "4",
-   "acompa",
-   "anisti",
-   "bolson",
-   "consti",
-   "declar",
-   "dosime",
-   "favor",
-   "gilmar",
-   "golpis",
-   "incons",
-   "lei",
-   "mas",
-   "moraes",
-   "pena",
-   "reduz",
-   "stf",
-   "toffol",
-   "valida",
-   "vota",
-   "votos",
-   "zanin"
-  ],
-  "video_id": "S5BD9jlNhPo",
-  "fotos": [
-   "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm",
-   "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg",
-   "File:Pronunciamento de Jair Bolsonaro em 23 de agosto de 2019.webm",
-   "File:Alexandre de Moraes, 2017 (cropped).jpg",
-   "File:Advogado Cristiano Zanin - Gabinte da Liderança do PT (52974166584).jpg",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35079260893) (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-04T19:40:28.346958+00:00",
   "manchete": "Lula diz que apoiadores não podem ter pressa",
   "titulo": "Lula responde a pedidos por ministra negra no STF em Montevidéu",
@@ -12782,5 +12733,26 @@
    "File:Deputado Esperidião Amin (PP-SC) 03.jpg",
    "File:Esperidião Amin, Gustavo Leite e Marconi Perillo.jpg"
   ]
+ },
+ {
+  "data": "2026-12-16T10:09:53.116310+00:00",
+  "manchete": "Governo propõe cortes no Orçamento de 2027",
+  "titulo": "Governo propõe corte no Farmácia Popular e no Pé-de-Meia para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-propoe-retirar-r-1-bi-do-farmacia-popular-e-r-2-bi-do-pe-de-meia/"
+  ],
+  "tokens": [
+   "1",
+   "2",
+   "farmac",
+   "govern",
+   "meia",
+   "popula",
+   "propoe",
+   "retira"
+  ],
+  "video_id": "Jgra7mvFQLk",
+  "fotos": []
  }
 ]
