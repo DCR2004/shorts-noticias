@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-05T12:12:07.361761+00:00",
-  "manchete": "Wellington César assume Segurança Pública interina",
-  "titulo": "Governo nomeia Wellington César ministro interino da Segurança Pública",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/governo-nomeia-wellington-cesar-ministro-interino-da-seguranca-publica"
-  ],
-  "tokens": [
-   "cesar",
-   "govern",
-   "interi",
-   "minist",
-   "nomeia",
-   "public",
-   "segura",
-   "wellin"
-  ],
-  "video_id": "XCsW31nhZZM",
-  "fotos": [
-   "File:Reforma do ICMS só avança se governo criar fundos, defendem Pinheiro e Alckmin.webm",
-   "File:Wellington César Lima e Silva.jpg",
-   "File:Roger Schmidt foi o “grande obreiro” do título do Benfica.webm",
-   "File:Wellington César Lima e Silva (3x4).jpg",
-   "File:Geraldo Alckmin 2016 (cropped).jpg",
-   "File:Geraldo Alckmin 2016.jpg",
-   "File:Decreto sobre intervenção federal na segurança do DF.webm"
-  ]
- },
- {
   "data": "2026-12-05T12:40:14.778047+00:00",
   "manchete": "Parlamentares do PSOL avaliam migração ao PT",
   "titulo": "Parlamentares do PSOL no Rio avaliam migração para o PT após saída de Boulos",
@@ -12754,6 +12725,36 @@
   "video_id": "dHJc9Slb_Ew",
   "fotos": [
    "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T21:09:08.889044+00:00",
+  "manchete": "Boulos e Erika Hilton filiam-se ao PT",
+  "titulo": "Boulos e Erika Hilton se filiam ao PT nesta sexta-feira em São Paulo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/boulos-e-erika-hilton-vao-se-filiar-ao-pt-nesta-sexta-feira-em-ato-com-lula-e-dilma/",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/lula-e-dilma-participarao-de-filiacao-de-boulos-ao-pt-em-sp.ghtml"
+  ],
+  "tokens": [
+   "ato",
+   "boulos",
+   "dilma",
+   "erika",
+   "feira",
+   "filiac",
+   "filiar",
+   "hilton",
+   "lula",
+   "partic",
+   "sexta",
+   "vao"
+  ],
+  "video_id": "2ASNx467Lf8",
+  "fotos": [
+   "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm",
+   "File:Conversatorio con Erika Hilton 02.jpg",
+   "File:Conversatorio con Erika Hilton 03.jpg"
   ]
  }
 ]
