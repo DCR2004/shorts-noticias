@@ -1,47 +1,5 @@
 [
  {
-  "data": "2026-12-05T00:11:21.928590+00:00",
-  "manchete": "Lula recebe prêmio José Pepe Mujica no Uruguai",
-  "titulo": "Lula recebe prêmio no Uruguai e discursa sobre extrema-direita e STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/lula-recebe-o-1o-premio-pepe-mujica-e-fala-em-derrotar-a-extrema-direita/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
-   "https://www.gazetadopovo.com.br/republica/lula-ficou-feliz-derrotar-o-que-classifica-extrema-direita-brasil/",
-   "https://g1.globo.com/politica/noticia/2026/12/04/lula-diz-que-ficou-feliz-com-derrotas-da-extrema-direita-no-brasil-de-trump-nos-eua-e-de-netanyahu-em-israel.ghtml"
-  ],
-  "tokens": [
-   "brasil",
-   "classi",
-   "derrot",
-   "direit",
-   "eua",
-   "extrem",
-   "fala",
-   "feliz",
-   "ficou",
-   "israel",
-   "lula",
-   "mujica",
-   "netany",
-   "pepe",
-   "premio",
-   "recebe",
-   "trump",
-   "urugua"
-  ],
-  "video_id": "_CuE4IkBl2U",
-  "fotos": [
-   "File:Presidente do Uruguai, José Pepe Mujica, fala sobre os planos para o Mercosul.webm",
-   "File:Pepe Mujica 2024.jpg",
-   "File:Dilma Rousseff destaca papel fundamental do Mercosul durante Cúpula no Paraguai.webm",
-   "File:Parte del cortejo de José Pepe Mujica 14.jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 47.jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 41.jpg",
-   "File:Discurso do Ministro Mauro Vieira durante almoço com Embaixadores do Grupo Africano.webm"
-  ]
- },
- {
   "data": "2026-12-05T00:39:29.166725+00:00",
   "manchete": "Cúpula do Mercosul tem tensão entre Lula e Milei",
   "titulo": "Lula e Milei evitam encontro e batem boca sobre acordos no Mercosul",
@@ -12811,5 +12769,49 @@
    "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm",
    "File:Juiz Sérgio Moro propõe alteração no projeto de lei do abuso de autoridade.webm"
   ]
+ },
+ {
+  "data": "2026-12-16T15:17:37.355071+00:00",
+  "manchete": "Fim da escala 6x1 e vale-refeição",
+  "titulo": "Ministro do Trabalho critica corte em benefícios com o fim da escala 6x1",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/seria-mesquinharia-mexer-em-vale-refeicao-com-fim-da-escala-6x1-diz-ministro-do-trabalho.shtml",
+   "https://g1.globo.com/economia/noticia/2026/12/16/fim-da-escala-6x1-ministro-do-trabalho-diz-que-seria-mesquinharia-empresa-reduzir-vale-alimentacao-ou-refeicao.ghtml",
+   "https://g1.globo.com/economia/noticia/2026/12/16/ministerio-do-trabalho-diz-que-46percent-das-convencoes-e-acordos-coletivos-estao-incompativeis-com-fim-da-escala-6-por-1.ghtml",
+   "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+   "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml"
+  ],
+  "tokens": [
+   "46",
+   "6x1",
+   "acordo",
+   "afeta",
+   "alimen",
+   "coleti",
+   "conven",
+   "denunc",
+   "descum",
+   "empres",
+   "entend",
+   "escala",
+   "estao",
+   "fim",
+   "incomp",
+   "jornad",
+   "mesqui",
+   "mexer",
+   "minist",
+   "nova",
+   "reduzi",
+   "refeic",
+   "segund",
+   "seria",
+   "sexta",
+   "trabal",
+   "vale"
+  ],
+  "video_id": "Us-fBTj0hXw",
+  "fotos": []
  }
 ]
