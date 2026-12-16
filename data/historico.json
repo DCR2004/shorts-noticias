@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-04T21:11:42.369414+00:00",
-  "manchete": "Lula acusa Europa de difamar carne do Mercosul",
-  "titulo": "Lula acusa Europa de difamar carne do Mercosul em cupula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml"
-  ],
-  "tokens": [
-   "acusa",
-   "baixa",
-   "carne",
-   "compet",
-   "difama",
-   "europa",
-   "lula",
-   "mascar",
-   "mercos"
-  ],
-  "video_id": "t_Kq1ASuA0M",
-  "fotos": [
-   "File:(AUDIO) Discurso do ministro Aloysio Nunes Ferreira no CMC do Mercosul.webm",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 28.jpg",
-   "File:2024 World Rugby Sevens Challenger Montevideo - Men's Saturday V4.webm",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 5.jpg",
-   "File:Taxi of Montevideo, Uruguay.png",
-   "File:Desfile de Llamadas en Montevideo - Carnaval de Uruguay 2024 - Berna Gaitán Otarán 17.jpg"
-  ]
- },
- {
   "data": "2026-12-04T21:40:23.557801+00:00",
   "manchete": "Medidas provisórias de Lula correm risco",
   "titulo": "Medidas provisórias do governo Lula correm risco de caducar",
@@ -12742,6 +12712,34 @@
   "video_id": "6Dllsu4HnMA",
   "fotos": [
    "File:Festival Nacional de Danzas Ucranianas - Grupo Solovey- Teatro Guaira.webm"
+  ]
+ },
+ {
+  "data": "2026-12-16T12:09:52.803472+00:00",
+  "manchete": "Senado analisa regulação de big techs",
+  "titulo": "Senado analisa projeto de regulação econômica de big techs no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/senado-analisa-nesta-quarta-feira-projeto-sobre-atuacao-economica-das-big-techs/",
+   "https://www.cnnbrasil.com.br/politica/senado-analisa-hoje-projetos-sobre-big-techs-e-quarentena-para-agencias/"
+  ],
+  "tokens": [
+   "agenci",
+   "analis",
+   "atuaca",
+   "big",
+   "econom",
+   "feira",
+   "projet",
+   "quaren",
+   "quarta",
+   "senado",
+   "techs"
+  ],
+  "video_id": "tEdJFQN7ufw",
+  "fotos": [
+   "File:Congresso Nacional do Brasil - Purple Day (4).jpg",
+   "File:Congresso Nacional do Brasil em noite de lua cheia.jpg"
   ]
  }
 ]
