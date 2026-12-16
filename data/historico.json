@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-05T11:42:10.722456+00:00",
-  "manchete": "TRE-DF julga contas da campanha de Michelle",
-  "titulo": "TRE-DF marca julgamento das contas da campanha de Michelle Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/grande-angular/tre-df-marca-data-para-julgar-contas-da-campanha-de-michelle-bolsonaro"
-  ],
-  "tokens": [
-   "bolson",
-   "campan",
-   "contas",
-   "data",
-   "julgar",
-   "marca",
-   "michel",
-   "tre"
-  ],
-  "video_id": "vhOB7dHcs9o",
-  "fotos": [
-   "File:Michele Bolsonaro deseja um país mais inclusivo em mensagem de Natal (2019).webm",
-   "File:Tribunal Regional Eleitoral GO.jpg",
-   "File:Eleições 2026 - Amazonas organiza transporte gratuito para eleitores com deficiência.webm",
-   "File:Tribunal Regional Eleitoral BA.jpg"
-  ]
- },
- {
   "data": "2026-12-05T12:12:07.361761+00:00",
   "manchete": "Wellington César assume Segurança Pública interina",
   "titulo": "Governo nomeia Wellington César ministro interino da Segurança Pública",
@@ -12749,6 +12723,37 @@
    "File:EliseuVisconti-P701-Assinatura da Constituição de 1891 – Decoração principal da mesa diretora da Assembleia Legislativa do Rio de Janeiro – Palácio Tiradentes.jpg",
    "File:Deputados Estaduais RJ Douglas Ruas e Marcio Canella.png",
    "File:Entrevista do Secretario de Cidades do RJ, Douglas Ruas 3.png"
+  ]
+ },
+ {
+  "data": "2026-12-16T20:39:21.148476+00:00",
+  "manchete": "Câmara aprova o Estatuto do Aprendiz",
+  "titulo": "Câmara aprova Estatuto do Aprendiz e texto segue para sanção de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+   "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml"
+  ],
+  "tokens": [
+   "1",
+   "5",
+   "aprend",
+   "aprova",
+   "camara",
+   "cota",
+   "cumpri",
+   "empres",
+   "estatu",
+   "mil",
+   "multa",
+   "nao",
+   "presid",
+   "sancao",
+   "texto"
+  ],
+  "video_id": "dHJc9Slb_Ew",
+  "fotos": [
+   "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm"
   ]
  }
 ]
