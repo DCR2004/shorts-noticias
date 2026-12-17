@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-05T20:09:15.696089+00:00",
-  "manchete": "Lula da aval a PEC de ajuste fiscal",
-  "titulo": "Lula da aval a PEC de ajuste fiscal que sera apresentada na segunda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/"
-  ],
-  "tokens": [
-   "7",
-   "ajuste",
-   "aprese",
-   "aval",
-   "fiscal",
-   "lula",
-   "pec",
-   "segund",
-   "sera",
-   "texto"
-  ],
-  "video_id": "VU5usVcZUBw",
-  "fotos": []
- },
- {
   "data": "2026-12-05T20:39:26.256323+00:00",
   "manchete": "Amazonas nega omissão contra incêndios ao STF",
   "titulo": "Amazonas nega omissão contra fumaça e culpa Pará no STF",
@@ -12877,6 +12854,35 @@
   "video_id": "y5gYxQzNBJY",
   "fotos": [
    "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T11:11:44.657824+00:00",
+  "manchete": "TSE multa Flávio Bolsonaro e Nikolas em R$ 25 mil",
+  "titulo": "TSE multa Flávio Bolsonaro e Nikolas Ferreira por vídeo de campanha",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/tse-multa-nikolas-e-flavio-em-25-mil-por-video-contra-lula-no-dia-das-criancas/",
+   "https://www.infomoney.com.br/politica/tse-multa-flavio-bolsonaro-e-nikolas-ferreira-em-r-25-mil-por-video-contra-lula/"
+  ],
+  "tokens": [
+   "25",
+   "bolson",
+   "crianc",
+   "ferrei",
+   "flavio",
+   "lula",
+   "mil",
+   "multa",
+   "nikola",
+   "tse"
+  ],
+  "video_id": "JufHeKMlIzw",
+  "fotos": [
+   "File:Tribunal Superior Eleitoral.png",
+   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg",
+   "File:10.07.2024 - Nikolas Ferreira.jpg",
+   "File:14.07.2026 - Nikolas Ferreira.jpg"
   ]
  }
 ]
