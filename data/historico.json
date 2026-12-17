@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-05T23:39:35.886228+00:00",
-  "manchete": "Fundação FHC critica projeto sobre agências",
-  "titulo": "Projeto no Senado facilita indicações políticas em agências reguladoras",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml"
-  ],
-  "tokens": [
-   "acomod",
-   "agenci",
-   "fhc",
-   "fundac",
-   "politi",
-   "preocu",
-   "projet",
-   "ver"
-  ],
-  "video_id": "Q_v19zIgYwA",
-  "fotos": [
-   "File:2014FHCvisitaDSC 0187.jpg",
-   "File:Secretária-Adjunta de Estado Kimberly Breier (46326720755).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 010.jpg"
-  ]
- },
- {
   "data": "2026-12-06T00:09:18.164123+00:00",
   "manchete": "PEC proíbe agressores em cargos públicos",
   "titulo": "PEC quer proibir agressores de mulheres em cargos públicos",
@@ -12880,6 +12853,35 @@
    "File:ABIN tem novo diretor-geral, Alexandre Ramagem.webm",
    "File:Brasilia ProcuradoriaGeral.jpg",
    "File:Sede da Procuradoria Geral da República Brasileira (Attorney General's Office), 2002.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T14:39:51.331418+00:00",
+  "manchete": "Câmara aprova criação da bancada cristã",
+  "titulo": "Camara dos Deputados aprova criacao da bancada crista com direito a voto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/cartaexpressa/camara-aprova-criacao-da-bancada-crista-que-tera-direito-a-voto-nas-reunioes-de-lideres/",
+   "https://www.cnnbrasil.com.br/politica/camara-aprova-criacao-da-bancada-crista-com-presenca-no-colegio-de-lideres/"
+  ],
+  "tokens": [
+   "aprova",
+   "bancad",
+   "camara",
+   "colegi",
+   "criaca",
+   "crista",
+   "direit",
+   "lidere",
+   "presen",
+   "reunio",
+   "tera",
+   "voto"
+  ],
+  "video_id": "wu8vdP1nyno",
+  "fotos": [
+   "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
+   "File:Diego Garcia E-5 Exam 2025 (957837).webm"
   ]
  }
 ]
