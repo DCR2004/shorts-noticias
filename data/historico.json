@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-05T19:39:39.847162+00:00",
-  "manchete": "Lula fará live neste domingo e deve anunciar ministros",
-  "titulo": "Lula fará transmissão ao vivo neste domingo com expectativa de anúncios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-fara-live-neste-domingo-sob-expectativa-de-anunciar-ministros/"
-  ],
-  "tokens": [
-   "anunci",
-   "doming",
-   "expect",
-   "fara",
-   "live",
-   "lula",
-   "minist"
-  ],
-  "video_id": "8h94_saKfDE",
-  "fotos": [
-   "File:Arrival Honors for President Luiz Inácio Lula da Silva of Brazil in the Philippines - hosted by President Bongbong Marcos - 14 November 2026.webm",
-   "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg",
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635489875.jpg",
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069386.jpg",
-   "File:Camilo Santana 2023.jpg"
-  ]
- },
- {
   "data": "2026-12-05T20:09:15.696089+00:00",
   "manchete": "Lula da aval a PEC de ajuste fiscal",
   "titulo": "Lula da aval a PEC de ajuste fiscal que sera apresentada na segunda",
@@ -12870,6 +12844,39 @@
    "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
    "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
    "File:Regimento Interno da Câmara dos Deputados do Brasil(exposição).JPG"
+  ]
+ },
+ {
+  "data": "2026-12-17T10:44:38.526324+00:00",
+  "manchete": "Custo de baterias pode ir para conta de luz",
+  "titulo": "Câmara aprova rateio de custo de baterias na conta de luz",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/camara-aprova-divisao-de-custo-de-baterias-na-conta-de-luz-mas-exclui-compensacao-maior-por-cortes-na-geracao.shtml",
+   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-muda-divisao-de-custos-de-baterias-eletricas/"
+  ],
+  "tokens": [
+   "aprova",
+   "bateri",
+   "camara",
+   "compen",
+   "conta",
+   "cortes",
+   "custo",
+   "custos",
+   "divisa",
+   "eletri",
+   "exclui",
+   "geraca",
+   "luz",
+   "maior",
+   "mas",
+   "muda",
+   "projet"
+  ],
+  "video_id": "y5gYxQzNBJY",
+  "fotos": [
+   "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
   ]
  }
 ]
