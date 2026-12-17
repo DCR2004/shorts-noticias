@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-05T23:09:41.994847+00:00",
-  "manchete": "Lula critica acordos separados no Mercosul",
-  "titulo": "Lula critica acordos individuais no Mercosul durante cúpula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/mundo/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras/"
-  ],
-  "tokens": [
-   "acordo",
-   "acusa",
-   "ameaca",
-   "lula",
-   "mercos",
-   "regras",
-   "rever",
-   "socios",
-   "violar"
-  ],
-  "video_id": "GnL0rOlrePA",
-  "fotos": [
-   "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm",
-   "File:Javier Milei VIVA 24 (6).jpg",
-   "File:2024-09-18 FGR Tarek William Saab anunció orden de aprehensión contra presidente Javier Milei por robo de avión.webm",
-   "File:Visitas oficiales de Milei a mayo de 2024.jpg",
-   "File:Yamandú Orsi en Las Piedras.jpg",
-   "File:20241204 Montevideo Bilateral con el Presidente electo Yamandu Orsi-Joel González4114.jpg"
-  ]
- },
- {
   "data": "2026-12-05T23:39:35.886228+00:00",
   "manchete": "Fundação FHC critica projeto sobre agências",
   "titulo": "Projeto no Senado facilita indicações políticas em agências reguladoras",
@@ -12880,6 +12851,35 @@
   "fotos": [
    "File:Ministro Wellington Dias (52757842858).jpg",
    "File:Francia Marquez and Wellington Dias.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T14:12:19.476162+00:00",
+  "manchete": "Três pessoas são denunciadas por fuga de Ramagem",
+  "titulo": "PGR denuncia três pessoas por ajudar na fuga de Alexandre Ramagem para os EUA",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/brasil/pgr-denuncia-tres-pessoas-por-participacao-na-fuga-de-ramagem-para-os-eua",
+   "https://g1.globo.com/politica/noticia/2026/12/17/pgr-denuncia-ex-assessor-e-empresario-do-garimpo-por-participacao-na-fuga-de-ramagem-para-os-eua.ghtml"
+  ],
+  "tokens": [
+   "assess",
+   "denunc",
+   "empres",
+   "eua",
+   "fuga",
+   "garimp",
+   "partic",
+   "pessoa",
+   "pgr",
+   "ramage",
+   "tres"
+  ],
+  "video_id": "HrZMIyuRf5I",
+  "fotos": [
+   "File:ABIN tem novo diretor-geral, Alexandre Ramagem.webm",
+   "File:Brasilia ProcuradoriaGeral.jpg",
+   "File:Sede da Procuradoria Geral da República Brasileira (Attorney General's Office), 2002.jpg"
   ]
  }
 ]
