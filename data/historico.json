@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-05T18:09:34.423964+00:00",
-  "manchete": "PSOL cogita apoiar reeleição de Hugo Motta",
-  "titulo": "PSOL avalia apoiar Hugo Motta para presidência da Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-cogita-apoiar-reeleicao-de-motta-apos-pl-lancar-candidato-proprio.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-cogita-apoiar-reeleicao-de-motta-apos-pl-lancar-candidato-proprio.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-cogita-apoiar-reeleicao-de-motta-apos-pl-lancar-candidato-proprio.shtml"
-  ],
-  "tokens": [
-   "apoiar",
-   "apos",
-   "candid",
-   "cogita",
-   "lancar",
-   "motta",
-   "propri",
-   "psol",
-   "reelei"
-  ],
-  "video_id": "dsSyZVAFMAQ",
-  "fotos": [
-   "File:Discurso de Nikolas Ferreira (PL-MG) sobre mulheres trans no Dia Internacional da Mulher - Plenário da Câmara dos Deputados - 2023-03-08.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg",
-   "File:Marcha da Maconha (Brasilia 2013).jpg"
-  ]
- },
- {
   "data": "2026-12-05T18:40:26.969289+00:00",
   "manchete": "Congresso tem 17 pendências antes do recesso",
   "titulo": "Congresso tem 17 pautas pendentes antes do recesso de 2026",
@@ -12836,6 +12808,42 @@
    "File:Andrew Wheeler and Ricardo de Aquino Salles in January 2020 (2).jpg",
    "File:Serra da Cantareira, Sao Paulo.jpg",
    "File:Telephone in the Botanical Garden of Sao Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T09:11:14.360895+00:00",
+  "manchete": "Dino libera processo sobre Moraes",
+  "titulo": "Dino devolve processo sobre investigacao contra Moraes no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/dino-devolve-para-julgamento-processo-sobre-abertura-de-investigacao-contra-moraes/",
+   "https://revistaoeste.com/politica/dino-libera-julgamento-sobre-investigacao-contra-moraes/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-devolve-para-julgamento-processo-sobre-moraes-no-master.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-devolve-para-julgamento-processo-sobre-moraes-no-master.shtml",
+   "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
+  ],
+  "tokens": [
+   "abertu",
+   "avanca",
+   "caso",
+   "devolv",
+   "dino",
+   "invest",
+   "julgam",
+   "libera",
+   "master",
+   "moraes",
+   "pode",
+   "proces",
+   "stf",
+   "vista"
+  ],
+  "video_id": "8DSBpn2TscQ",
+  "fotos": [
+   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
+   "File:Policia-federal-arg-2.JPG",
+   "File:Rose diz que 'vasculhou' biografia de Moraes e não tem 'restrição' à indicação ao STF.webm",
+   "File:Policia Federal Indec.jpg"
   ]
  }
 ]
