@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-05T21:39:08.611792+00:00",
-  "manchete": "Lula passa por cirurgia em São Paulo",
-  "titulo": "Lula passa por procedimentos médicos em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml",
-   "https://www.cnnbrasil.com.br/politica/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp/"
-  ],
-  "tokens": [
-   "braco",
-   "cirurg",
-   "faz",
-   "lesao",
-   "lula",
-   "medico",
-   "palpeb",
-   "passa",
-   "paulo",
-   "pele",
-   "proced",
-   "retira",
-   "sao"
-  ],
-  "video_id": "d3wWiuM17nY",
-  "fotos": [
-   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 14.webm",
-   "File:Hospital Sírio-Libanês visto do MASP em 31 de Julho de 2025.jpg",
-   "File:Hospital Sírio-Libanês visto do MASP em Julho de 2025.jpg",
-   "File:La Madone de São Paulo painting by Alexis Diaz and INTI in São Paulo downtown.jpg",
-   "File:Pinacoteca de São Paulo 6.jpg"
-  ]
- },
- {
   "data": "2026-12-05T22:10:40.868077+00:00",
   "manchete": "Estudo aponta propaganda eleitoral no Google",
   "titulo": "Estudo aponta que Google divulgou propaganda eleitoral",
@@ -12883,5 +12850,31 @@
    "File:Lembranças de Brasília 2023.jpg",
    "File:Lembranças de Brasília em forma de souvenir.jpg"
   ]
+ },
+ {
+  "data": "2026-12-17T12:43:31.717329+00:00",
+  "manchete": "Negociações e indicações para o governo Lula",
+  "titulo": "Janja deve indicar duas ministras e Podemos negocia espaco no governo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/janja-deve-indicar-duas-ministras-e-pt-busca-mais-espaco-no-governo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/janja-deve-indicar-duas-ministras-e-pt-busca-mais-espaco-no-governo.shtml",
+   "https://www.gazetadopovo.com.br/republica/podemos-negocia-espaco-no-governo-lula-e-busca-indicacao-para-ministerio/"
+  ],
+  "tokens": [
+   "busca",
+   "deve",
+   "duas",
+   "espaco",
+   "govern",
+   "indica",
+   "janja",
+   "lula",
+   "minist",
+   "negoci",
+   "podemo"
+  ],
+  "video_id": "mWKMmZqaDJQ",
+  "fotos": []
  }
 ]
