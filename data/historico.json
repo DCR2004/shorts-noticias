@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-06T11:11:48.175245+00:00",
-  "manchete": "Aliados avaliam ida de Kassab para ministério",
-  "titulo": "Aliados avaliam ida de Gilberto Kassab para o Ministério das Cidades",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/vinicius-passarelli/os-trunfos-de-kassab-ao-assumir-ministerio-de-lula-de-acordo-com-aliados"
-  ],
-  "tokens": [
-   "acordo",
-   "aliado",
-   "assumi",
-   "kassab",
-   "lula",
-   "minist",
-   "trunfo"
-  ],
-  "video_id": "zMoYopOwMec",
-  "fotos": [
-   "File:Inércia de Kassab suja calçada em frente à UBS.webm",
-   "File:Gilberto Kassab (2007).jpg",
-   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
-   "File:Gilberto Kassab (25000936617).jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg",
-   "File:IBPA 137249 - Secretária Simone em reunião com o Ministério das Cidades - 2024-06-12 - Cindy Vitali-SMHARF-PMPA.jpg"
-  ]
- },
- {
   "data": "2026-12-06T11:43:43.452724+00:00",
   "manchete": "PEC do fim do foro soma 77 pedidos na Câmara",
   "titulo": "Deputada pede votacao da PEC do foro privilegiado na Camara",
@@ -12975,6 +12948,36 @@
    "File:Assinada a nomeação de André Mendonça para o STF.webm",
    "File:Supremo Tribunal Federal building in Brasilia - DSC00286.JPG",
    "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
+  ]
+ },
+ {
+  "data": "2026-12-17T20:09:53.418887+00:00",
+  "manchete": "STF avança em súmula contra pautas-bomba",
+  "titulo": "STF forma maioria para aprovar regra contra pautas-bomba",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/mercados/stf-tem-maioria-para-aprovar-sumula-contra-pautas-bomba-do-congresso/",
+   "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml"
+  ],
+  "tokens": [
+   "6",
+   "aprova",
+   "barra",
+   "bomba",
+   "congre",
+   "maiori",
+   "pautas",
+   "propos",
+   "stf",
+   "sumula",
+   "votaca",
+   "votos"
+  ],
+  "video_id": "ZKSo2-Er3Rg",
+  "fotos": [
+   "File:Viana e Ana Amélia cobram transparência do Supremo e divulgação da lista.webm",
+   "File:Gilmar-Mender.jpg",
+   "File:Gilmar Mendes 2016.jpg"
   ]
  }
 ]
