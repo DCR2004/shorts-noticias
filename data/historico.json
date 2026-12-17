@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-06T00:09:18.164123+00:00",
-  "manchete": "PEC proíbe agressores em cargos públicos",
-  "titulo": "PEC quer proibir agressores de mulheres em cargos públicos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos/"
-  ],
-  "tokens": [
-   "agress",
-   "assumi",
-   "cargos",
-   "mulher",
-   "pec",
-   "proibi",
-   "public",
-   "quer"
-  ],
-  "video_id": "PzkwYC3I_LA",
-  "fotos": [
-   "File:SENADORA DANIELLA RIBEIRO PP PB (4) (49034598126).jpg",
-   "File:SENADORA DANIELLA RIBEIRO PP PB (33) (49034821397).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 012.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 148.jpg"
-  ]
- },
- {
   "data": "2026-12-06T00:39:05.668620+00:00",
   "manchete": "Ex-sócio do Banco Master volta a ser preso",
   "titulo": "Prisão de ex-sócio do Banco Master reacende investigações sobre o PT da Bahia",
@@ -12882,6 +12856,48 @@
   "fotos": [
    "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
    "File:Diego Garcia E-5 Exam 2025 (957837).webm"
+  ]
+ },
+ {
+  "data": "2026-12-17T15:10:31.587825+00:00",
+  "manchete": "TSE aprova federação entre PSB e PDT",
+  "titulo": "TSE aprova federação entre PSB e PDT após as eleições de 2026",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/tse-aprova-uniao-com-psb-e-amplia-poder-do-pdt-no-congresso/",
+   "https://www.metropoles.com/brasil/tse-aprova-federacao-partidaria-entre-psb-e-pdt",
+   "https://www.cartacapital.com.br/politica/tse-aprova-federacao-entre-psb-e-pdt/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aprova-federacao-entre-pdt-e-psb-e-siglas-atuarao-em-conjunto-por-4-anos.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aprova-federacao-entre-pdt-e-psb-e-siglas-atuarao-em-conjunto-por-4-anos.shtml",
+   "https://www.cnnbrasil.com.br/politica/tse-da-aval-a-federacao-partidaria-entre-psb-e-pdt/"
+  ],
+  "tokens": [
+   "4",
+   "amplia",
+   "aprova",
+   "atuara",
+   "aval",
+   "congre",
+   "conjun",
+   "federa",
+   "formad",
+   "partid",
+   "pdt",
+   "poder",
+   "psb",
+   "regist",
+   "siglas",
+   "tse",
+   "uniao"
+  ],
+  "video_id": "QZuHk8pC5lI",
+  "fotos": [
+   "File:João-de-barro (Furnarius rufus) cuidando do filhote de chupim (Molothrus bonariensis)..webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 27.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
+   "File:2013 IPC Athletics World Championships - 26072013 - Maria Fiuza and Joao Campos of Spain, Amanda Crotty and Kevin Nolan of Ireland and Elena Pautova of Russia during the Women's 1500m - T12 first semifinal.jpg",
+   "File:João Campos discursa no PSB.jpg"
   ]
  }
 ]
