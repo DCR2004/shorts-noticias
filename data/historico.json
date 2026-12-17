@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-06T14:41:45.515175+00:00",
-  "manchete": "MP junto ao TCU questiona sigilos do governo Lula",
-  "titulo": "Ministério Público pede que TCU investigue falta de transparência no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/muralha-sigilos-falta-transparencia-colocam-lula-3-mira-tcu/"
-  ],
-  "tokens": [
-   "3",
-   "coloca",
-   "falta",
-   "lula",
-   "mira",
-   "muralh",
-   "sigilo",
-   "tcu",
-   "transp"
-  ],
-  "video_id": "pejr-4Kqk6s",
-  "fotos": [
-   "File:Terras indígenas (19-07-12).webm",
-   "File:Fachada Tribunal de Contas da União - TCU (40014115302).jpg",
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
-   "File:Posse do novo presidente do Tribunal de Contas da União (TCU), ministro Aroldo Cedraz. (15992908275).jpg",
-   "File:Luiz Inácio Lula da Silva transparent.png",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg"
-  ]
- },
- {
   "data": "2026-12-06T15:11:55.583763+00:00",
   "manchete": "Orleans e Bragança lança candidatura à Câmara",
   "titulo": "Orleans e Bragança disputa Câmara e critica apoio do PL a Hugo Motta",
@@ -12992,6 +12963,43 @@
    "File:Guilherme Boulos - Housing the Majority 01.jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.3.jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.4.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T23:39:26.358650+00:00",
+  "manchete": "Governo deve fechar 2026 com déficit",
+  "titulo": "Contas do governo devem fechar 2026 com déficit, diz Dario Durigan",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://revistaoeste.com/economia/contas-do-governo-federal-devem-fechar-2026-com-deficit-de-ate-r-55-bilhoes-diz-durigan/",
+   "https://www.gazetadopovo.com.br/republica/durigan-culpa-subsidios-aos-combustiveis-por-deficit-nas-contas-publicas-em-2026/",
+   "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml"
+  ],
+  "tokens": [
+   "2026",
+   "55",
+   "60",
+   "ate",
+   "bilhoe",
+   "combus",
+   "contas",
+   "culpa",
+   "defici",
+   "deve",
+   "devem",
+   "duriga",
+   "estima",
+   "fechar",
+   "federa",
+   "govern",
+   "public",
+   "subsid"
+  ],
+  "video_id": "0VcjrCZSquE",
+  "fotos": [
+   "File:Dario Durigan.jpg",
+   "File:Cachoeira de Brasília 1959-2.jpg",
+   "File:Construção de Brasília 1959-15.jpg"
   ]
  }
 ]
