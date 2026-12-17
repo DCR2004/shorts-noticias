@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-06T09:11:21.647077+00:00",
-  "manchete": "Sete cidades têm eleição para prefeito",
-  "titulo": "Eleições suplementares para prefeito em sete cidades neste domingo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/sete-cidades-tem-eleicao-suplementar-para-prefeito-neste-domingo-6.ghtm"
-  ],
-  "tokens": [
-   "4",
-   "7",
-   "cidade",
-   "doming",
-   "eleica",
-   "estado",
-   "prefei"
-  ],
-  "video_id": "TGGaILMk9rY",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 28-08-2025 28.jpg",
-   "File:Tudo-o-que-voce-sempre-quis-saber-sobre-a-urna-eletronica-brasileira (page 92 crop).jpg",
-   "File:Tudo-o-que-voce-sempre-quis-saber-sobre-a-urna-eletronica-brasileira (page 146 crop).jpg"
-  ]
- },
- {
   "data": "2026-12-06T09:50:05.276418+00:00",
   "manchete": "Tarcísio terá dez ex-integrantes de Bolsonaro",
   "titulo": "Tarcisio tera dez ex-integrantes do governo Bolsonaro no secretariado",
@@ -12929,6 +12905,39 @@
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
    "File:Supremo Tribunal Federal em Brasília.JPG",
    "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-17T18:11:51.176151+00:00",
+  "manchete": "Câmara de SP aprova volta da gravata obrigatória",
+  "titulo": "Câmara de SP aprova volta da gravata obrigatória em meio a chuvas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/com-sp-alagada-vereadores-aprovam-volta-da-gravata-obrigatoria-no-plenario/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/vereadores-de-sao-paulo-aprovam-volta-do-uso-obrigatorio-de-gravata-no-plenario-da-camara.shtml",
+   "https://www.cnnbrasil.com.br/politica/camara-de-sp-aprova-volta-da-gravata-obrigatoria-em-dia-de-caos-na-cidade/",
+   "https://www.cartacapital.com.br/politica/em-dia-de-caos-na-cidade-vereadores-de-sp-aprovam-obrigatoriedade-do-uso-de-gravata-na-camara/"
+  ],
+  "tokens": [
+   "alagad",
+   "aprova",
+   "camara",
+   "caos",
+   "cidade",
+   "gravat",
+   "obriga",
+   "paulo",
+   "plenar",
+   "sao",
+   "uso",
+   "veread",
+   "volta"
+  ],
+  "video_id": "otmBHB4NSCU",
+  "fotos": [
+   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm",
+   "File:Rubinho Nunes.jpg",
+   "File:Entrevista (26253633046).jpg"
   ]
  }
 ]
