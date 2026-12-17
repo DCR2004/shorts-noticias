@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-05T17:11:27.610930+00:00",
-  "manchete": "STF tem dois a zero para barrar ação sobre o Rio",
-  "titulo": "STF forma maioria para barrar pedido de segundo turno no Rio",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/brasil/stf-acao-por-2o-turno-no-rj",
-   "https://www.poder360.com.br/poder-justica/stf-acao-do-psd-que-pede-2o-turno-no-rio/"
-  ],
-  "tokens": [
-   "0",
-   "2",
-   "acao",
-   "encerr",
-   "moraes",
-   "pede",
-   "placar",
-   "psd",
-   "rejeit",
-   "rio",
-   "stf",
-   "turno",
-   "vota"
-  ],
-  "video_id": "-CWHE8AIckk",
-  "fotos": [
-   "File:Ministério da Justiça e Cidadania vistoria segurança em aeroportos.webm",
-   "File:Advogado Cristiano Zanin - Gabinte da Liderança do PT (52974475288).jpg",
-   "File:Rio de Janeiro- 453 anos de história.webm",
-   "File:Cristiano Zanin (cropped).jpg",
-   "File:Butorides striata striata in Petrópolis, Rio de Janeiro, Brazil 08.jpg",
-   "File:Rio skyline and Cristo Redentor from Sugarloaf Mountain, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-05T17:38:57.515350+00:00",
   "manchete": "Camilo Santana relatará nova PEC fiscal",
   "titulo": "Camilo Santana relatará nova PEC do ajuste fiscal no Senado",
@@ -12823,6 +12789,46 @@
   "video_id": "xCmPgO2t3x8",
   "fotos": [
    "File:Em 190 anos de história, Senado teve papel decisivo na solução das grandes crises do Brasil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-17T02:10:28.891243+00:00",
+  "manchete": "Senado aprova Desenrola 3.0",
+  "titulo": "Senado aprova o Desenrola 3.0 e texto retorna para a Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml",
+   "https://www.cnnbrasil.com.br/politica/senado-muda-texto-do-desenrola-3-0-e-medida-provisoria-retorna-a-camara/",
+   "https://www.gazetadopovo.com.br/economia/camara-aprova-desenrola-3-0-compra-ate-15-bilhoes-dividas/"
+  ],
+  "tokens": [
+   "0",
+   "15",
+   "3",
+   "aprova",
+   "ate",
+   "bilhoe",
+   "camara",
+   "compra",
+   "desenr",
+   "divida",
+   "govern",
+   "medida",
+   "meis",
+   "muda",
+   "provis",
+   "retorn",
+   "senado",
+   "texto",
+   "versao",
+   "volta"
+  ],
+  "video_id": "huJsUN-uFlY",
+  "fotos": [
+   "File:2024-11-12, Senado Federal do Brasil - 395.jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 407.jpg",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53511568787).jpg",
+   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512894985).jpg"
   ]
  }
 ]
