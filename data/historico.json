@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-06T02:10:56.961816+00:00",
-  "manchete": "Deputado federal desaparece em trilha na Bahia",
-  "titulo": "Deputado federal José Rocha desaparece durante trilha na Bahia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/deputado-desaparecido-bahia-trilha.ghtm",
-   "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml",
-   "https://revistaoeste.com/politica/deputado-jose-rocha-uniao-ba-desaparece-durante-trilha-no-oeste-baiano/",
-   "https://www.metropoles.com/brasil/deputado-federal-jose-rocha-desaparece-durante-trilha-no-interior-da-bahia",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-procura-deputado-desaparecido-em-trilha-na-ba.shtml"
-  ],
-  "tokens": [
-   "assess",
-   "bahia",
-   "baiano",
-   "deputa",
-   "desapa",
-   "federa",
-   "interi",
-   "jose",
-   "oeste",
-   "polici",
-   "procur",
-   "rocha",
-   "trilha",
-   "uniao"
-  ],
-  "video_id": "DdtBw90bSmg",
-  "fotos": [
-   "File:Como mata a fome do gado durante a seca no sertão.webm",
-   "File:Deputado José Rocha (52764355455).jpg",
-   "File:Banda CBMSC.webm",
-   "File:Deputado José Rocha (52764438048).jpg",
-   "File:Centro de memórias do corpo de bombeiros 19.jpg",
-   "File:Centro de memórias do corpo de bombeiros 24.jpg"
-  ]
- },
- {
   "data": "2026-12-06T02:40:39.245601+00:00",
   "manchete": "CGU vê irregularidade em emenda de Boulos",
   "titulo": "CGU aponta irregularidades em emenda de Boulos para cozinhas",
@@ -12929,6 +12890,39 @@
    "File:Ministério da Saúde (49702074706).jpg",
    "File:Ministério da Saúde (49702074856).jpg",
    "File:Mais de 80 mil usuários já se declararam doadores de órgãos no Facebook.webm"
+  ]
+ },
+ {
+  "data": "2026-12-17T17:10:05.480735+00:00",
+  "manchete": "TSE forma maioria contra candidatura de Dallagnol",
+  "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol ao Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/parana/tse-julgamento-registro-candidatura-senado-deltan-dallagnol/",
+   "https://revistaoeste.com/politica/mendonca-pede-vista-e-suspende-julgamento-de-dallagnol-no-tse/",
+   "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml"
+  ],
+  "tokens": [
+   "candid",
+   "dallag",
+   "deltan",
+   "forma",
+   "julgam",
+   "maiori",
+   "mas",
+   "mendon",
+   "pedido",
+   "regist",
+   "rejeit",
+   "suspen",
+   "tse",
+   "vista"
+  ],
+  "video_id": "qUtYPMxDz1o",
+  "fotos": [
+   "File:Tribunal Superior Eleitoral in 04-09-2025 14.jpg",
+   "File:Estufa principal do Jardim Botânico de Curitiba 02.jpg",
+   "File:Tremarctos ornatus in Jardim Zoológico de Curitiba.jpg"
   ]
  }
 ]
