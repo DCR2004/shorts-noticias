@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-05T22:39:32.463025+00:00",
-  "manchete": "PSOL continua na base de Lula e aprova congresso",
-  "titulo": "PSOL decide continuar na base de Lula e aprova congresso para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-diz-que-segue-na-base-de-lula-e-aprova-congresso-para-2027.shtml"
-  ],
-  "tokens": [
-   "2027",
-   "aprova",
-   "base",
-   "congre",
-   "lula",
-   "psol",
-   "segue"
-  ],
-  "video_id": "JUQXR7CSaIA",
-  "fotos": [
-   "File:Boulos- \"Queremos uma aliança com o povo, e não com o MDB'\".webm",
-   "File:Guilherme Boulos pela Democratização da Justiça.jpg",
-   "File:\"Marielle Franco sempre quis ser honesta consigo e com as pessoas\", diz Jean Wyllys.webm",
-   "File:Guilherme Boulos em São Paulo.jpg",
-   "File:Caminhada na praia de Copacabana - PSOL (14611053534).jpg",
-   "File:Erika Hilton 20 anos PSOL 2019 2.jpg"
-  ]
- },
- {
   "data": "2026-12-05T23:09:41.994847+00:00",
   "manchete": "Lula critica acordos separados no Mercosul",
   "titulo": "Lula critica acordos individuais no Mercosul durante cúpula",
@@ -12886,6 +12857,29 @@
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
    "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
    "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T13:39:28.413734+00:00",
+  "manchete": "Lula chama Wellington Dias ao Alvorada",
+  "titulo": "Lula convoca Wellington Dias para reunião no Palácio da Alvorada",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/milena-teixeira/com-gleisi-na-mira-no-mds-lula-chama-wellington-dias-ao-alvorada"
+  ],
+  "tokens": [
+   "alvora",
+   "chama",
+   "gleisi",
+   "lula",
+   "mds",
+   "mira",
+   "wellin"
+  ],
+  "video_id": "TDnvj721bvM",
+  "fotos": [
+   "File:Ministro Wellington Dias (52757842858).jpg",
+   "File:Francia Marquez and Wellington Dias.jpg"
   ]
  }
 ]
