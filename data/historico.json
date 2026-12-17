@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-06T00:39:05.668620+00:00",
-  "manchete": "Ex-sócio do Banco Master volta a ser preso",
-  "titulo": "Prisão de ex-sócio do Banco Master reacende investigações sobre o PT da Bahia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/prisao-de-ex-socio-de-vorcaro-reabre-elo-entre-banco-master-pt-da-bahia-e-governo-lula/"
-  ],
-  "tokens": [
-   "bahia",
-   "banco",
-   "elo",
-   "govern",
-   "lula",
-   "master",
-   "prisao",
-   "reabre",
-   "socio",
-   "vorcar"
-  ],
-  "video_id": "XCBLhcg0QF4",
-  "fotos": [
-   "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm",
-   "File:Estação do Caminho de Ferro de Maputo (1).jpg",
-   "File:Estação do Caminho de Ferro de Maputo.jpg"
-  ]
- },
- {
   "data": "2026-12-06T01:09:39.115624+00:00",
   "manchete": "Sindicais pedem Marinho em 2027",
   "titulo": "Centrais sindicais pedem permanência de Luiz Marinho no Ministério do Trabalho",
@@ -12898,6 +12871,38 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
    "File:2013 IPC Athletics World Championships - 26072013 - Maria Fiuza and Joao Campos of Spain, Amanda Crotty and Kevin Nolan of Ireland and Elena Pautova of Russia during the Women's 1500m - T12 first semifinal.jpg",
    "File:João Campos discursa no PSB.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T15:39:37.259761+00:00",
+  "manchete": "Fachin pede posicionamento da PGR no STF",
+  "titulo": "STF: Fachin pede manifestação da PGR sobre rito para investigar ministros",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-determina-que-pgr-se-manifeste-sobre-rito-para-abertura-de-investigacao-sobre-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-determina-que-pgr-se-manifeste-sobre-rito-para-abertura-de-investigacao-sobre-ministros.shtml",
+   "https://www.gazetadopovo.com.br/republica/fachin-cobra-manifestacao-pgr-julgamento-ministros-caso-master/",
+   "https://g1.globo.com/politica/noticia/2026/12/17/fachin-pede-manifestacao-da-pgr-sobre-rito-para-decidir-sobre-investigacao-de-ministros.ghtml"
+  ],
+  "tokens": [
+   "abertu",
+   "caso",
+   "cobra",
+   "decidi",
+   "determ",
+   "fachin",
+   "invest",
+   "julgam",
+   "manife",
+   "master",
+   "minist",
+   "pede",
+   "pgr",
+   "rito"
+  ],
+  "video_id": "O_pqg_uGpbk",
+  "fotos": [
+   "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm"
   ]
  }
 ]
