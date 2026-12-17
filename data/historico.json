@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-05T18:40:26.969289+00:00",
-  "manchete": "Congresso tem 17 pendências antes do recesso",
-  "titulo": "Congresso tem 17 pautas pendentes antes do recesso de 2026",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/congresso-tem-ao-menos-17-pendencias-proximo-ao-recesso-veja-as-principais"
-  ],
-  "tokens": [
-   "17",
-   "congre",
-   "penden",
-   "princi",
-   "proxim",
-   "recess"
-  ],
-  "video_id": "co8SHNNKr6M",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 038.jpg"
-  ]
- },
- {
   "data": "2026-12-05T19:09:14.482258+00:00",
   "manchete": "Governo articula mudança em agências reguladoras",
   "titulo": "Governo articula mudança em regras de indicações para agências reguladoras",
@@ -12844,6 +12823,43 @@
    "File:Policia-federal-arg-2.JPG",
    "File:Rose diz que 'vasculhou' biografia de Moraes e não tem 'restrição' à indicação ao STF.webm",
    "File:Policia Federal Indec.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T09:42:12.712777+00:00",
+  "manchete": "Defesa pede redução da pena de Bolsonaro ao STF",
+  "titulo": "Defesa de Bolsonaro pede redução de pena para 22 anos ao STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-reducao-da-pena-para-22-anos-apos-stf-confirmar-dosimetria/",
+   "https://revistaoeste.com/politica/dosimetria-defesa-de-bolsonaro-pede-reducao-da-pena-ao-stf/",
+   "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml"
+  ],
+  "tokens": [
+   "14",
+   "22",
+   "apos",
+   "bolson",
+   "braga",
+   "confir",
+   "defesa",
+   "dosime",
+   "genera",
+   "jair",
+   "netto",
+   "pede",
+   "pena",
+   "presid",
+   "reduca",
+   "stf"
+  ],
+  "video_id": "L7k1t0126rg",
+  "fotos": [
+   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
+   "File:President of Brazil Jair Bolsonaro - Duma.jpg",
+   "File:Jair Bolsonaro paz e amor.jpg",
+   "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg"
   ]
  }
 ]
