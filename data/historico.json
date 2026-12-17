@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-06T10:14:52.690551+00:00",
-  "manchete": "Declarações de Trabuco sobre economia e crédito",
-  "titulo": "Posicionamentos de Luiz Carlos Trabuco sobre economia e crédito",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/pax-trabuco.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/pax-trabuco.shtml"
-  ],
-  "tokens": [
-   "consel",
-   "consum",
-   "credit",
-   "critic",
-   "custo",
-   "defend",
-   "lula",
-   "pax",
-   "pobres",
-   "trabuc",
-   "transf"
-  ],
-  "video_id": "a5ggYw7M2L0",
-  "fotos": [
-   "File:Discurso de posse do embaixador Ernesto Araújo, ministro de estado das Relações Exteriores.webm",
-   "File:Luiz Carlos Trabuco Cappi.jpg",
-   "File:Em nota, Ministério da Fazenda nega confisco da poupança.webm",
-   "File:Palácio do Itamaraty 6.jpg",
-   "File:Palácio Itamaraty- Local de Recepção.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg"
-  ]
- },
- {
   "data": "2026-12-06T10:43:26.122537+00:00",
   "manchete": "Suspeita de fraude em microcrédito da Caixa",
   "titulo": "Fraude no microcrédito da Caixa envolve empresa ligada a Alcolumbre",
@@ -12965,6 +12932,46 @@
   "fotos": [
    "File:Palácio do Planalto (14091328829).jpg",
    "File:Palácio do Planalto (14091329059).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T19:11:35.599611+00:00",
+  "manchete": "Moraes Recalcula Penas de 37 Condenados",
+  "titulo": "STF Recalcula Penas de 37 Condenados pelo 8 de Janeiro com Lei da Dosimetria",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/lei-da-dosimetria-moraes-ja-recalculou-penas-de-37-condenados-pelo-8-1/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/moraes-adota-reducao-minima-de-pena-ao-beneficiar-37-condenados-do-8-1",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro",
+   "https://g1.globo.com/politica/noticia/2026/12/17/apos-aval-a-lei-da-dosimetria-moraes-revisa-pena-de-37-condenados-pelo-8-de-janeiro.ghtml"
+  ],
+  "tokens": [
+   "1",
+   "37",
+   "8",
+   "adota",
+   "apos",
+   "aval",
+   "benefi",
+   "conden",
+   "dosime",
+   "inicia",
+   "janeir",
+   "lei",
+   "minima",
+   "moraes",
+   "pena",
+   "penas",
+   "recalc",
+   "reduca",
+   "revisa"
+  ],
+  "video_id": "z8ip6_4oHNg",
+  "fotos": [
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00288.JPG",
+   "File:Supremo Tribunal Federal (5596638711).jpg",
+   "File:Aeroporto de Brasília 1959-1.jpg",
+   "File:Construção de Brasília 1959-27.jpg"
   ]
  }
 ]
