@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-05T22:10:40.868077+00:00",
-  "manchete": "Estudo aponta propaganda eleitoral no Google",
-  "titulo": "Estudo aponta que Google divulgou propaganda eleitoral",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/eleicoes/google-divulgou-propaganda-eleitoral-e-descumpriu-regras-do-tse-diz-estudo/"
-  ],
-  "tokens": [
-   "descum",
-   "divulg",
-   "eleito",
-   "estudo",
-   "google",
-   "propag",
-   "regras",
-   "tse"
-  ],
-  "video_id": "uUrEMsN89Oo",
-  "fotos": [
-   "File:Lake Urmia Google Earth Timelapse 1984–2018.webm",
-   "File:Googleplex HQ (cropped).jpg",
-   "File:Mensagem do presidente do STF, Luiz Fux - 9º Prêmio AMAERJ Patrícia Acioli de Direitos Humanos.webm",
-   "File:Pieter Brueghel the Elder - The Dutch Proverbs - Google Art Project.jpg",
-   "File:Botafogo with the Rio Sul Center and the University Palace, Rio de Janeiro.jpg",
-   "File:Pronome neutro na Universidade Federal do Rio de Janeiro (2).jpg"
-  ]
- },
- {
   "data": "2026-12-05T22:39:32.463025+00:00",
   "manchete": "PSOL continua na base de Lula e aprova congresso",
   "titulo": "PSOL decide continuar na base de Lula e aprova congresso para 2027",
@@ -12876,5 +12848,44 @@
   ],
   "video_id": "mWKMmZqaDJQ",
   "fotos": []
+ },
+ {
+  "data": "2026-12-17T13:10:02.195715+00:00",
+  "manchete": "Márcio Elias Rosa vai para o Ministério da Defesa",
+  "titulo": "Governo anuncia Márcio Elias Rosa como novo ministro da Defesa para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
+   "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml",
+   "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/",
+   "https://www.poder360.com.br/poder-governo/lula-confirma-marcio-elias-rosa-como-ministro-da-defesa/",
+   "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa",
+   "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-8/"
+  ],
+  "tokens": [
+   "anunci",
+   "comand",
+   "confir",
+   "defesa",
+   "defini",
+   "elias",
+   "escolh",
+   "foram",
+   "govern",
+   "lula",
+   "mandat",
+   "marcio",
+   "minist",
+   "novo",
+   "quarto",
+   "rosa"
+  ],
+  "video_id": "NkIJ0x5cR84",
+  "fotos": [
+   "File:Reforma do ICMS só avança se governo criar fundos, defendem Pinheiro e Alckmin.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
+   "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg"
+  ]
  }
 ]
