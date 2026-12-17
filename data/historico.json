@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-05T16:42:37.371430+00:00",
-  "manchete": "Gleisi Hoffmann é cotada para assumir a Secom",
-  "titulo": "Gleisi Hoffmann é favorita para assumir a Secom no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/favorita-na-secom-gleisi-pode-dar-novo-perfil-a-comunicacao-de-lula/"
-  ],
-  "tokens": [
-   "comuni",
-   "dar",
-   "favori",
-   "gleisi",
-   "lula",
-   "novo",
-   "perfil",
-   "pode",
-   "secom"
-  ],
-  "video_id": "6x8mCvwfPz4",
-  "fotos": [
-   "File:Discursos do impeachment- Gleisi Hoffmann (PT-PR).webm",
-   "File:Gleisi Hoffmann in 2024.jpg",
-   "File:Gleisi Hoffmann na 10 ª edição do Congresso Internacional Brasil Competitivo.JPG",
-   "File:28.08.2024 - Lançamento do livro “Brasil da Esperança - O Marketing Nas Eleições Mais Importantes do País”, do marqueteiro Sidônio Palmeira (53955184723).jpg",
-   "File:28.08.2024 - Lançamento do livro “Brasil da Esperança - O Marketing Nas Eleições Mais Importantes do País”, do marqueteiro Sidônio Palmeira (53955385595).jpg"
-  ]
- },
- {
   "data": "2026-12-05T17:11:27.610930+00:00",
   "manchete": "STF tem dois a zero para barrar ação sobre o Rio",
   "titulo": "STF forma maioria para barrar pedido de segundo turno no Rio",
@@ -12789,6 +12761,68 @@
   "fotos": [
    "File:Ministerio da fazenda-7534.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6101.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T01:39:45.561676+00:00",
+  "manchete": "Senado aprova PL dos Mercados Digitais",
+  "titulo": "Senado aprova PL dos Mercados Digitais e amplia regras para big techs",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/senado-aprova-projeto-de-lei-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/resumao-diario-do-jn-temporal-provoca-caos-em-sp-deixa-carros-submersos-e-causa-mais-de-mil-quilometros-de-congestionamento-senado-aprova-projeto-que-cria-regras-economicas-para-aumentar-a-concorrencia-do-mercado-digital.ghtml",
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/temporal-provoca-caos-em-sao-paulo-deixa-carros-submersos-e-causa-mais-de-mil-quilometros-de-congestionamento.ghtml",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pl-dos-mercados-digitais-e-aprovado-no-senado-e-segue-para-sancao",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/motoristas-encaram-6-horas-de-congestionamento-em-dia-de-caos-em-sao-paulo.shtml",
+   "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-cria-regras-para-big-techs/",
+   "https://www.cartacapital.com.br/politica/camara-aprova-projeto-que-cria-o-estatuto-do-aprendiz-texto-vai-a-sancao/",
+   "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml"
+  ],
+  "tokens": [
+   "6",
+   "aprend",
+   "aprova",
+   "aument",
+   "big",
+   "camara",
+   "caos",
+   "carros",
+   "causa",
+   "concor",
+   "conges",
+   "conteu",
+   "cria",
+   "deixa",
+   "diario",
+   "digita",
+   "econom",
+   "encara",
+   "estatu",
+   "horas",
+   "lei",
+   "mercad",
+   "mil",
+   "modera",
+   "motori",
+   "paulo",
+   "projet",
+   "provoc",
+   "quilom",
+   "regras",
+   "regula",
+   "resuma",
+   "sancao",
+   "sao",
+   "segue",
+   "senado",
+   "submer",
+   "techs",
+   "tempor",
+   "texto"
+  ],
+  "video_id": "xCmPgO2t3x8",
+  "fotos": [
+   "File:Em 190 anos de história, Senado teve papel decisivo na solução das grandes crises do Brasil.webm"
   ]
  }
 ]
