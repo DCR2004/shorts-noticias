@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-05T15:41:44.135048+00:00",
-  "manchete": "Lula define núcleo e enfrenta disputa",
-  "titulo": "Lula define núcleo do Planalto e enfrenta disputa por ministérios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-encaminha-nucleo-do-planalto-mas-enfrenta-disputa-por-secom-e-sri/"
-  ],
-  "tokens": [
-   "disput",
-   "encami",
-   "enfren",
-   "lula",
-   "mas",
-   "nucleo",
-   "planal",
-   "secom",
-   "sri"
-  ],
-  "video_id": "SkfSbwbf12o",
-  "fotos": [
-   "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm",
-   "File:Lula, Elmano e Camilo Santana em 2022.jpg",
-   "File:O que Marx, Lenin e Trotsky pensariam da nova esquerda- - Guilherme Boulos.webm",
-   "File:21-11-2024 Reunião com Camilo Santana, Ministro da Educação (54155746245).jpg",
-   "File:(2019-05-01) 1º de Maio São Paulo 064 Romerito Pontes (cropped).jpg",
-   "File:Audiência Pública - Guilherme Boulos (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-05T16:11:39.297244+00:00",
   "manchete": "Alckmin deve manter comando da PF por ora",
   "titulo": "Alckmin deve manter Andrei Rodrigues na PF por ora, diz CartaCapital",
@@ -12791,6 +12762,31 @@
    "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
    "File:Sessão Especial - 200 anos da Confederação do Equador - Senadora Teresa Leitão.jpg",
    "File:Entrega da medalha Roberto Lyra para a Senadora Tereza Leitão.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T00:39:28.038184+00:00",
+  "manchete": "Rafael Fonteles é diplomado governador do Piauí",
+  "titulo": "Rafael Fonteles é diplomado no Piauí e é cotado para o Ministério da Educação",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/nome-de-lula-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtm",
+   "https://www.cartacapital.com.br/politica/cotado-para-o-mec-rafael-fonteles-e-diplomado-como-governador-do-piaui/"
+  ],
+  "tokens": [
+   "cotado",
+   "diplom",
+   "fontel",
+   "govern",
+   "lula",
+   "mec",
+   "nome",
+   "piaui",
+   "rafael"
+  ],
+  "video_id": "mWeDuXdKP9w",
+  "fotos": [
+   "File:Presidente Jair Bolsonaro cumpre agenda na Bahia e no Piauí.webm"
   ]
  }
 ]
