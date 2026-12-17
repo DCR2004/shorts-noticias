@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-06T12:42:36.144939+00:00",
-  "manchete": "Bolsonaro recebe alta de hospital em Brasília",
-  "titulo": "Jair Bolsonaro recebe alta hospitalar após internação em Brasília",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
-   "https://www.gazetadopovo.com.br/republica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao/",
-   "https://www.cartacapital.com.br/carta-capital/bolsonaro-recebe-alta-apos-15-dias-internado/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-recebe-alta-hospitalar-neste-sabado-5/"
-  ],
-  "tokens": [
-   "15",
-   "16",
-   "alta",
-   "apos",
-   "bolson",
-   "brasil",
-   "deixa",
-   "domici",
-   "hospit",
-   "intern",
-   "jair",
-   "prisao",
-   "recebe",
-   "volta"
-  ],
-  "video_id": "7ncNsFl877k",
-  "fotos": [
-   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm",
-   "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg",
-   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
-   "File:Jair Bolsonaro (cropped).jpg",
-   "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
-   "File:Supremo Tribunal Federal2.jpg"
-  ]
- },
- {
   "data": "2026-12-06T13:09:25.188888+00:00",
   "manchete": "Nova regra no STF pode levar Caso Master ao plenário",
   "titulo": "Gilmar Mendes propõe regra que pode levar Caso Master ao plenário do STF",
@@ -13000,6 +12961,33 @@
    "File:Luiz Fux-2012.jpg",
    "File:Posse Fux 1.jpg",
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T21:40:04.063527+00:00",
+  "manchete": "Michelle apoia Marinho no Senado",
+  "titulo": "Michelle Bolsonaro apoia Rogério Marinho para a presidência do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/michelle-bolsonaro-declara-apoio-a-marinho-no-senado/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
+   "https://www.metropoles.com/brasil/michelle-declara-apoio-a-rogerio-marinho-para-a-presidencia-do-senado"
+  ],
+  "tokens": [
+   "apoio",
+   "bolson",
+   "declar",
+   "marinh",
+   "michel",
+   "presid",
+   "rogeri",
+   "senado"
+  ],
+  "video_id": "pNy_liNeI70",
+  "fotos": [
+   "File:Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
+   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm"
   ]
  }
 ]
