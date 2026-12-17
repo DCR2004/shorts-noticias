@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-06T02:40:39.245601+00:00",
-  "manchete": "CGU vê irregularidade em emenda de Boulos",
-  "titulo": "CGU aponta irregularidades em emenda de Boulos para cozinhas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cgu-ve-irregularidade-em-uso-de-r-15-milhao-de-emenda-proposta-por-boulos.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cgu-ve-irregularidade-em-uso-de-r-15-milhao-de-emenda-proposta-por-boulos.shtml"
-  ],
-  "tokens": [
-   "1",
-   "5",
-   "boulos",
-   "cgu",
-   "emenda",
-   "irregu",
-   "milhao",
-   "propos",
-   "uso"
-  ],
-  "video_id": "k4u3jnj5KYs",
-  "fotos": [
-   "File:Aula pública- Guilherme Boulos.webm",
-   "File:Guilherme Boulos discursando na Câmara em Março de 2023.jpeg",
-   "File:Jair Bolsonaro participa de fórum sobre combate à corrupção.webm",
-   "File:Guilherme Boulos na Frente Povo Sem Medo (cropped).jpg",
-   "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (2).jpg",
-   "File:Ministério da Cultura - Assinatura do Termo de Prorrogação do Acordo de Cooperação CGU-MinC (3).jpg"
-  ]
- },
- {
   "data": "2026-12-06T09:11:21.647077+00:00",
   "manchete": "Sete cidades têm eleição para prefeito",
   "titulo": "Eleições suplementares para prefeito em sete cidades neste domingo",
@@ -12923,6 +12893,42 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 14.jpg",
    "File:Estufa principal do Jardim Botânico de Curitiba 02.jpg",
    "File:Tremarctos ornatus in Jardim Zoológico de Curitiba.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T17:40:10.846783+00:00",
+  "manchete": "Dino suspende diplomação de suplente no MA",
+  "titulo": "Dino suspende diplomação de suplente no Maranhão e questiona nova lei",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/dino-barra-diplomacao-de-suplente-de-senador-no-maranhao/",
+   "https://www.cartacapital.com.br/justica/dino-poe-em-xeque-lei-alvinho-e-suspende-diplomacao-de-suplente-de-senador-no-maranhao/",
+   "https://www.gazetadopovo.com.br/republica/apos-deltan-dino-suspende-diplomacao-de-outro-eleito-pelo-novo-no-maranhao/"
+  ],
+  "tokens": [
+   "alvinh",
+   "apos",
+   "barra",
+   "deltan",
+   "dino",
+   "diplom",
+   "eleito",
+   "lei",
+   "maranh",
+   "novo",
+   "outro",
+   "poe",
+   "senado",
+   "suplen",
+   "suspen",
+   "xeque"
+  ],
+  "video_id": "cEnvETrR2nQ",
+  "fotos": [
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
+   "File:Supremo Tribunal Federal em Brasília.JPG",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG"
   ]
  }
 ]
