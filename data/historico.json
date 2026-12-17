@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-05T21:10:12.646425+00:00",
-  "manchete": "PT de Minas anuncia oposição a Cleitinho",
-  "titulo": "PT de Minas Gerais anuncia oposição programática ao governo de Cleitinho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/pt-de-minas-anuncia-oposicao-programatica-ao-governo-de-cleitinho/",
-   "https://www.metropoles.com/minas-gerais/pt-de-minas-decide-manter-oposicao-ao-governo-cleitinho"
-  ],
-  "tokens": [
-   "anunci",
-   "cleiti",
-   "decide",
-   "govern",
-   "manter",
-   "minas",
-   "oposic",
-   "progra"
-  ],
-  "video_id": "FaWIXVyI3sM",
-  "fotos": [
-   "File:-AoVivo- Reunião no Palácio da Alvorada com chefes dos 3 Poderes.webm",
-   "File:Cleiton Gontijo de Azevedo - 2019.jpg",
-   "File:Belo Horizonte se prepara para receber a Tocha Olímpica.webm",
-   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273911).jpg",
-   "File:Palácio da Alvorada (5).jpg",
-   "File:Palácio da Alvorada (3).jpg"
-  ]
- },
- {
   "data": "2026-12-05T21:39:08.611792+00:00",
   "manchete": "Lula passa por cirurgia em São Paulo",
   "titulo": "Lula passa por procedimentos médicos em São Paulo",
@@ -12885,6 +12856,32 @@
    "File:Senado Federal do Brasil Plenário do Senado (15210354465).jpg",
    "File:Jayme Campos, Paulo Paim & Mão Santa.jpg",
    "File:Jayme Campos, Paulo Paim & Mão Santa (I).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T12:09:45.256182+00:00",
+  "manchete": "TSE tem votos para invalidar eleição de Deltan",
+  "titulo": "TSE avalia invalidar eleição de Deltan Dallagnol ao Senado nesta quinta",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/tse-ja-tem-votos-para-invalidar-eleicao-de-deltan-afirmam-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/tse-ja-tem-votos-para-invalidar-eleicao-de-deltan-afirmam-ministros.shtml"
+  ],
+  "tokens": [
+   "afirma",
+   "deltan",
+   "eleica",
+   "invali",
+   "minist",
+   "tse",
+   "votos"
+  ],
+  "video_id": "2v_nJW0WN5s",
+  "fotos": [
+   "File:Deltan Dallagnol-Devolução simbólica-2015 05 11.jpg",
+   "File:Deltan Dallagnol fala sobre a Lava Jato em Congresso no Rio, abril de 2016.jpg",
+   "File:Lembranças de Brasília 2023.jpg",
+   "File:Lembranças de Brasília em forma de souvenir.jpg"
   ]
  }
 ]
