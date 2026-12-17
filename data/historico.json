@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-06T13:39:41.933345+00:00",
-  "manchete": "Dino quer julgar escala no STF",
-  "titulo": "Flávio Dino quer julgamento conjunto sobre escala de trabalho no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/dino-sinaliza-julgamento-conjunto-sobre-escala-5x2-antes-de-transicao/"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "antes",
-   "conjun",
-   "dino",
-   "escala",
-   "julgam",
-   "sinali",
-   "transi"
-  ],
-  "video_id": "ZLZA42mPfUo",
-  "fotos": [
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792053).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626564889).jpg",
-   "File:Emblema da Sociedade Auxiliadora da Industria Nacional 1831.png",
-   "File:Entrevistas Diversas (27542671944).jpg"
-  ]
- },
- {
   "data": "2026-12-06T14:09:42.792226+00:00",
   "manchete": "STF forma maioria pela Lei da Dosimetria",
   "titulo": "STF forma maioria para validar Lei da Dosimetria que pode reduzir pena de Bolsonaro",
@@ -12985,6 +12958,39 @@
    "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
    "File:Canoas-RS Brazil (38924345904).jpg",
    "File:Pub in Canoas, Brazil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T22:39:49.656795+00:00",
+  "manchete": "Congresso derruba 17 vetos de Lula",
+  "titulo": "Congresso derruba 17 vetos de Lula sobre reajustes e porte de armas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
+   "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
+  ],
+  "tokens": [
+   "17",
+   "armas",
+   "congre",
+   "derrub",
+   "inclui",
+   "judici",
+   "libera",
+   "lula",
+   "mpu",
+   "poder",
+   "polici",
+   "portes",
+   "reajus",
+   "regras",
+   "senado",
+   "tcu",
+   "vetos"
+  ],
+  "video_id": "AQpvgiPR22U",
+  "fotos": [
+   "File:Diário do Congresso Nacional (ANO LXXIV N° 1, QUARTA-FEIRA, 2 DE JANEIRO DE 2019).jpg"
   ]
  }
 ]
