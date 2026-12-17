@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-06T14:09:42.792226+00:00",
-  "manchete": "STF forma maioria pela Lei da Dosimetria",
-  "titulo": "STF forma maioria para validar Lei da Dosimetria que pode reduzir pena de Bolsonaro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/dosimetria-stf.ghtm",
-   "https://www.metropoles.com/colunas/manoela-alcantara/com-voto-de-dino-stf-forma-maioria-para-validar-a-lei-da-dosimetria",
-   "https://revistaoeste.com/politica/stf-forma-maioria-para-validar-lei-da-dosimetria/",
-   "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml",
-   "https://www.cnnbrasil.com.br/politica/stf-forma-maioria-para-declarar-lei-da-dosimetria-constitucional/"
-  ],
-  "tokens": [
-   "bolson",
-   "consti",
-   "declar",
-   "dino",
-   "dosime",
-   "favor",
-   "forma",
-   "lei",
-   "maiori",
-   "manter",
-   "pena",
-   "pode",
-   "reduzi",
-   "stf",
-   "valida",
-   "voto"
-  ],
-  "video_id": "KssrW4J0SrQ",
-  "fotos": []
- },
- {
   "data": "2026-12-06T14:41:45.515175+00:00",
   "manchete": "MP junto ao TCU questiona sigilos do governo Lula",
   "titulo": "Ministério Público pede que TCU investigue falta de transparência no governo Lula",
@@ -12991,6 +12958,40 @@
   "video_id": "AQpvgiPR22U",
   "fotos": [
    "File:Diário do Congresso Nacional (ANO LXXIV N° 1, QUARTA-FEIRA, 2 DE JANEIRO DE 2019).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T23:09:53.189115+00:00",
+  "manchete": "Erika Hilton deixa o PSOL e se filia ao PT",
+  "titulo": "Erika Hilton deixa o PSOL e anuncia filiação ao PT após reunião com Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/erika-hilton-deixa-o-psol-e-anuncia-filiacao-ao-pt-apos-reuniao-com-lula",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml"
+  ],
+  "tokens": [
+   "anunci",
+   "apos",
+   "confir",
+   "deixa",
+   "encont",
+   "erika",
+   "filiac",
+   "futuro",
+   "hilton",
+   "lula",
+   "nosso",
+   "psol",
+   "reunia"
+  ],
+  "video_id": "gaDsd3L7KMQ",
+  "fotos": [
+   "File:Boulos diz que fim da escala 6X1 é prioridade do Governo.webm",
+   "File:Guilherme Boulos - Housing the Majority 02.jpg",
+   "File:Coletiva de Lula sobre a violência sofrida em 4 de março.webm",
+   "File:Guilherme Boulos - Housing the Majority 01.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.3.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.4.jpg"
   ]
  }
 ]
