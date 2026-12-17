@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-06T01:09:39.115624+00:00",
-  "manchete": "Sindicais pedem Marinho em 2027",
-  "titulo": "Centrais sindicais pedem permanência de Luiz Marinho no Ministério do Trabalho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/centrais-sindicais-pedem-permanencia-de-marinho-no-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "centra",
-   "lula",
-   "marinh",
-   "pedem",
-   "perman",
-   "sindic"
-  ],
-  "video_id": "M0nNIhRVTRA",
-  "fotos": [
-   "File:Comissão da Verdade tem acesso a documentos inéditos do Ministério do Trabalho.webm",
-   "File:Luiz Marinho e Lula.jpg",
-   "File:Luiz Marinho e Manuela d'Ávila.jpg",
-   "File:Fotos produzidas pelo Senado (37029915031).jpg",
-   "File:Imagens de Brasília (52652560341).jpg"
-  ]
- },
- {
   "data": "2026-12-06T01:39:16.304756+00:00",
   "manchete": "Governo prepara nova PEC de ajuste fiscal",
   "titulo": "Governo prepara nova PEC de ajuste fiscal com foco em emendas parlamentares",
@@ -12903,6 +12877,31 @@
   "video_id": "O_pqg_uGpbk",
   "fotos": [
    "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm"
+  ]
+ },
+ {
+  "data": "2026-12-17T16:10:34.983933+00:00",
+  "manchete": "Força Nacional do SUS vira lei permanente",
+  "titulo": "Lula sanciona lei que torna a Força Nacional do SUS permanente",
+  "categoria": "SAÚDE",
+  "links": [
+   "https://www.poder360.com.br/poder-saude/lula-sanciona-lei-que-torna-forca-nacional-do-sus-permanente/",
+   "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml"
+  ],
+  "tokens": [
+   "forca",
+   "govern",
+   "lei",
+   "lula",
+   "nacion",
+   "perman",
+   "sancio",
+   "sus",
+   "torna"
+  ],
+  "video_id": "S8WFrHgOyWE",
+  "fotos": [
+   "File:Orientação do Ministério da Saúde reduz quarentena por covid-19 para 7 dias.webm"
   ]
  }
 ]
