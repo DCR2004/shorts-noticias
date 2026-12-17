@@ -1,24 +1,5 @@
 [
  {
-  "data": "2026-12-05T19:09:14.482258+00:00",
-  "manchete": "Governo articula mudança em agências reguladoras",
-  "titulo": "Governo articula mudança em regras de indicações para agências reguladoras",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/o-que-esta-por-tras-da-manobra-do-governo-para-flexibilizar-indicacoes-nas-agencias/"
-  ],
-  "tokens": [
-   "agenci",
-   "flexib",
-   "govern",
-   "indica",
-   "manobr",
-   "tras"
-  ],
-  "video_id": "jEXBXWSYocA",
-  "fotos": []
- },
- {
   "data": "2026-12-05T19:39:39.847162+00:00",
   "manchete": "Lula fará live neste domingo e deve anunciar ministros",
   "titulo": "Lula fará transmissão ao vivo neste domingo com expectativa de anúncios",
@@ -12860,6 +12841,35 @@
    "File:President of Brazil Jair Bolsonaro - Duma.jpg",
    "File:Jair Bolsonaro paz e amor.jpg",
    "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T10:12:34.143893+00:00",
+  "manchete": "Câmara aprova reajuste de 21,5% para servidores",
+  "titulo": "Câmara aprova reajuste de 21,5% para servidores até 2030",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/camara-aprova-reajuste-de-215-para-os-proprios-servidores/",
+   "https://www.cartacapital.com.br/politica/camara-aprova-reajuste-de-2155-para-servidores-da-casa-ate-2030/"
+  ],
+  "tokens": [
+   "2030",
+   "21",
+   "5",
+   "55",
+   "aprova",
+   "ate",
+   "camara",
+   "casa",
+   "propri",
+   "reajus",
+   "servid"
+  ],
+  "video_id": "iSO7l16fTkA",
+  "fotos": [
+   "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
+   "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
+   "File:Regimento Interno da Câmara dos Deputados do Brasil(exposição).JPG"
   ]
  }
 ]
