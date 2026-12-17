@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-06T10:43:26.122537+00:00",
-  "manchete": "Suspeita de fraude em microcrédito da Caixa",
-  "titulo": "Fraude no microcrédito da Caixa envolve empresa ligada a Alcolumbre",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/empresa-de-aliado-de-alcolumbre-lucra-com-fraude-em-microcredito-da-caixa.shtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "aliado",
-   "caixa",
-   "empres",
-   "fraude",
-   "lucra",
-   "microc"
-  ],
-  "video_id": "XYpLIibVZYk",
-  "fotos": [
-   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
-   "File:-AoVivo- Lançamento do Crédito CAIXA Tem.webm",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg",
-   "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
-   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
-  ]
- },
- {
   "data": "2026-12-06T11:11:48.175245+00:00",
   "manchete": "Aliados avaliam ida de Kassab para ministério",
   "titulo": "Aliados avaliam ida de Gilberto Kassab para o Ministério das Cidades",
@@ -12972,6 +12945,36 @@
    "File:Supremo Tribunal Federal (5596638711).jpg",
    "File:Aeroporto de Brasília 1959-1.jpg",
    "File:Construção de Brasília 1959-27.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T19:41:43.682217+00:00",
+  "manchete": "Mendonça revoga medidas contra auditor da Receita",
+  "titulo": "STF: Mendonca revoga medidas de Moraes contra auditor da Receita",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-revoga-medidas-de-moraes-contra-auditor-da-receita-no-inquerito-das-fake-news.shtml",
+   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/inquerito-das-fake-news-mendonca-revoga-medidas-cautelares-impostas-por-moraes-contra-auditor-da-receita.ghtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-revoga-medidas-de-moraes-contra-auditor-da-receita-no-inquerito-das-fake-news.shtml"
+  ],
+  "tokens": [
+   "audito",
+   "cautel",
+   "fake",
+   "impost",
+   "inquer",
+   "medida",
+   "mendon",
+   "moraes",
+   "news",
+   "receit",
+   "revoga"
+  ],
+  "video_id": "Crh6CZ4a-CQ",
+  "fotos": [
+   "File:Assinada a nomeação de André Mendonça para o STF.webm",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00286.JPG",
+   "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
   ]
  }
 ]
