@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-06T01:39:16.304756+00:00",
-  "manchete": "Governo prepara nova PEC de ajuste fiscal",
-  "titulo": "Governo prepara nova PEC de ajuste fiscal com foco em emendas parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/governo-prepara-nova-etapa-do-ajuste-fiscal-com-corte-de-emendas/"
-  ],
-  "tokens": [
-   "ajuste",
-   "corte",
-   "emenda",
-   "etapa",
-   "fiscal",
-   "govern",
-   "nova",
-   "prepar"
-  ],
-  "video_id": "k9B8d-Sf9KQ",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 064.jpg"
-  ]
- },
- {
   "data": "2026-12-06T02:10:56.961816+00:00",
   "manchete": "Deputado federal desaparece em trilha na Bahia",
   "titulo": "Deputado federal José Rocha desaparece durante trilha na Bahia",
@@ -12902,6 +12879,56 @@
   "video_id": "S8WFrHgOyWE",
   "fotos": [
    "File:Orientação do Ministério da Saúde reduz quarentena por covid-19 para 7 dias.webm"
+  ]
+ },
+ {
+  "data": "2026-12-17T16:43:49.093360+00:00",
+  "manchete": "Lula confirma Padilha na Saúde",
+  "titulo": "Lula confirma Alexandre Padilha na Saúde para o próximo mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17433677",
+   "https://www.infomoney.com.br/politica/lula-mantem-padilha-na-saude-e-diz-que-ministeriado-esta-99-pronto/",
+   "https://revistaoeste.com/politica/padilha-permanece-como-ministro-da-saude-de-lula/",
+   "https://www.cartacapital.com.br/politica/lula-confirma-que-padilha-seguira-como-ministro-da-saude-no-novo-mandato/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml",
+   "https://www.cnnbrasil.com.br/politica/lula-anuncia-permanencia-de-padilha-no-ministerio-da-saude/",
+   "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
+   "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/17/lula-deve-anunciar-permanencia-de-padilha-como-ministro-da-saude-nesta-quinta.ghtml"
+  ],
+  "tokens": [
+   "99",
+   "alexan",
+   "anunci",
+   "cargo",
+   "confir",
+   "contin",
+   "decidi",
+   "deve",
+   "equipe",
+   "lula",
+   "mandat",
+   "mantem",
+   "minist",
+   "novo",
+   "padilh",
+   "perman",
+   "pronto",
+   "proxim",
+   "quinta",
+   "saude",
+   "seguir"
+  ],
+  "video_id": "AQZEyDSd-Zo",
+  "fotos": [
+   "File:Confira a mensagem de final de ano do ministro da Saúde.webm",
+   "File:COP30 - Alexandre Padilha 03.jpg",
+   "File:Alexandre Padilha (2013).jpg",
+   "File:Ministério da Saúde (49702074706).jpg",
+   "File:Ministério da Saúde (49702074856).jpg",
+   "File:Mais de 80 mil usuários já se declararam doadores de órgãos no Facebook.webm"
   ]
  }
 ]
