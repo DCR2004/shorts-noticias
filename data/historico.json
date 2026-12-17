@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-05T16:11:39.297244+00:00",
-  "manchete": "Alckmin deve manter comando da PF por ora",
-  "titulo": "Alckmin deve manter Andrei Rodrigues na PF por ora, diz CartaCapital",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/alckmin-deve-manter-atual-comando-da-pf-por-ora-apesar-de-planos-de-lula/"
-  ],
-  "tokens": [
-   "alckmi",
-   "apesar",
-   "atual",
-   "comand",
-   "deve",
-   "lula",
-   "manter",
-   "ora",
-   "planos"
-  ],
-  "video_id": "KExx4peJf2g",
-  "fotos": [
-   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
-   "File:Policia Rodoviaria Federal.jpg",
-   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
-   "File:Policia-federal-arg.JPG"
-  ]
- },
- {
   "data": "2026-12-05T16:42:37.371430+00:00",
   "manchete": "Gleisi Hoffmann é cotada para assumir a Secom",
   "titulo": "Gleisi Hoffmann é favorita para assumir a Secom no governo Lula",
@@ -12787,6 +12760,35 @@
   "video_id": "mWeDuXdKP9w",
   "fotos": [
    "File:Presidente Jair Bolsonaro cumpre agenda na Bahia e no Piauí.webm"
+  ]
+ },
+ {
+  "data": "2026-12-17T01:10:28.746116+00:00",
+  "manchete": "Imposto sobre exportação de petróleo prorrogado",
+  "titulo": "Governo prorroga imposto de 12 por cento sobre exportação de petróleo por dois meses",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/infra/governo-prorroga-por-dois-meses-imposto-sobre-exportacao-de-petroleo/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias",
+   "https://www.poder360.com.br/poder-economia/governo-prorroga-por-2-meses-imposto-sobre-exportacao-de-petroleo/"
+  ],
+  "tokens": [
+   "12",
+   "2",
+   "60",
+   "dois",
+   "estend",
+   "export",
+   "govern",
+   "impost",
+   "meses",
+   "petrol",
+   "prorro"
+  ],
+  "video_id": "u5wTZ-Xhsrk",
+  "fotos": [
+   "File:Ministerio da fazenda-7534.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6101.jpg"
   ]
  }
 ]
