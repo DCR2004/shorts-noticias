@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-05T15:12:50.099170+00:00",
-  "manchete": "Bolsonaro tem alta prevista para hoje",
-  "titulo": "Jair Bolsonaro tem alta hospitalar prevista para hoje, diz Michelle",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/05/bolsonaro-alta.ghtm"
-  ],
-  "tokens": [
-   "bolson",
-   "deixar",
-   "hospit",
-   "michel",
-   "recupe"
-  ],
-  "video_id": "B6t7KDExj0w",
-  "fotos": [
-   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS.jpg",
-   "File:Jair Bolsonaro S2.jpg"
-  ]
- },
- {
   "data": "2026-12-05T15:41:44.135048+00:00",
   "manchete": "Lula define núcleo e enfrenta disputa",
   "titulo": "Lula define núcleo do Planalto e enfrenta disputa por ministérios",
@@ -12783,6 +12761,36 @@
    "File:Guarda Civil Metropolitana de São Paulo - Comando Operacional Oeste-Centro 01.jpg",
    "File:Catedral da Sé, São Paulo, Brasil.jpg",
    "File:Teatro Municipal de São Paulo 8.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-17T00:09:44.670719+00:00",
+  "manchete": "Senado aprova créditos para Santas Casas e Apaes",
+  "titulo": "Senado aprova creditos tributarios para Santas Casas e Apaes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-manutencao-de-creditos-tributarios-para-santas-casas-e-apaes-em-derrota-para-governo.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-manutencao-de-creditos-tributarios-para-santas-casas-e-apaes-em-derrota-para-governo.shtml"
+  ],
+  "tokens": [
+   "apaes",
+   "aprova",
+   "casas",
+   "credit",
+   "derrot",
+   "govern",
+   "manute",
+   "santas",
+   "senado",
+   "tribut"
+  ],
+  "video_id": "AUqH9yJD5WU",
+  "fotos": [
+   "File:Esquecida pela história, Guerra do Contestado terminou há 100 anos - Senado Federal.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
+   "File:Sessão Especial - 200 anos da Confederação do Equador - Senadora Teresa Leitão.jpg",
+   "File:Entrega da medalha Roberto Lyra para a Senadora Tereza Leitão.jpg"
   ]
  }
 ]
