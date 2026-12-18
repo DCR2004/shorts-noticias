@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-06T20:39:21.866919+00:00",
-  "manchete": "Milei ataca Lula após cúpula do Mercosul",
-  "titulo": "Milei acusa Lula de protecionismo e de abraçar responsáveis por bombas na Argentina",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/mundo/milei-acusa-lula-de-querer-impor-protecionismo-e-prejudicar-o-mercosul",
-   "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-provocacao-milei-acusa-lula-de-ter-abracado-os-que-puseram-duas-bombas-na-argentina.shtml"
-  ],
-  "tokens": [
-   "abraca",
-   "acusa",
-   "argent",
-   "bombas",
-   "critic",
-   "discur",
-   "duas",
-   "impor",
-   "lula",
-   "mercos",
-   "milei",
-   "petist",
-   "prejud",
-   "protec",
-   "provoc",
-   "pusera",
-   "querer",
-   "unir"
-  ],
-  "video_id": "HJvm8KsGMjE",
-  "fotos": [
-   "File:2024-09-24 FGR Tarek William Saab informó que fue solicitada alerta roja de Interpol contra Javier Milei.webm",
-   "File:Nayib Bukele with Javier Milei, September 2024.jpg",
-   "File:Sérgio Amadeu defende Ley dos Medios para todos os países do Mercosul.webm",
-   "File:Javier Milei VIVA 24 (4).jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 31.jpg",
-   "File:LXIII Reunião Ordinária do Conselho do Mercado Comum e Cúpula de Chefes de Estado do Mercosul e Estados Associados 06-12-2023 - 43.jpg"
-  ]
- },
- {
   "data": "2026-12-06T21:09:23.147727+00:00",
   "manchete": "Governo quer zerar apostas on-line",
   "titulo": "Lula diz que governo vai zerar apostas on-line no Brasil",
@@ -13126,5 +13086,33 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg"
   ]
+ },
+ {
+  "data": "2026-12-18T11:42:16.982436+00:00",
+  "manchete": "Congresso derruba veto sobre emendas municipais",
+  "titulo": "Congresso derruba veto e libera emendas para municípios inadimplentes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml"
+  ],
+  "tokens": [
+   "91",
+   "congre",
+   "contas",
+   "derrub",
+   "emenda",
+   "inadim",
+   "libera",
+   "mesmo",
+   "munici",
+   "pequen",
+   "permit",
+   "presta",
+   "recebe",
+   "veto"
+  ],
+  "video_id": "Zc5_frOufiU",
+  "fotos": []
  }
 ]
