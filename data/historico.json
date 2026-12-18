@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-07T00:39:35.937045+00:00",
-  "manchete": "Prefeitura pede fim de ação sobre estátua da Havan",
-  "titulo": "Prefeitura de São Luís pede fim de ação contra estátua da Havan",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/prefeitura-de-sao-luis-pede-extincao-de-acao-contra-estatua-da-havan/",
-   "https://www.gazetadopovo.com.br/brasil/prefeitura-de-sao-luis-defende-estatua-da-havan-e-pede-fim-de-acao-do-ministerio-publico/"
-  ],
-  "tokens": [
-   "acao",
-   "defend",
-   "estatu",
-   "extinc",
-   "fim",
-   "havan",
-   "luis",
-   "minist",
-   "pede",
-   "prefei",
-   "public",
-   "sao"
-  ],
-  "video_id": "I-10mvYMV5A",
-  "fotos": [
-   "File:\"Nós estamos numa luta de resistência\", diz prefeita de Juiz de Fora no Alô Alô Brasil.webm",
-   "File:IBPA 11120 - Visita do presidente da Havan, Luciano Hang - 2018-01-31 - Joel Vargas-PMPA.jpg",
-   "File:Presidente Lula votou na manhã de domingo (6) em São Bernardo do Campo (SP).webm",
-   "File:IBPA 11123 - Visita do presidente da Havan, Luciano Hang - 2018-01-31 - Joel Vargas-PMPA.jpg",
-   "File:PALÁCIO LA RAVARDIÉRE - Prefeitura de São Luís (866993646).jpg",
-   "File:Prefeitura Municipal de São Luís - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-07T01:10:40.203855+00:00",
   "manchete": "Eisenkot forma governo e desafia Netanyahu",
   "titulo": "Ex-general Gadi Eisenkot forma novo governo e tenta tirar Netanyahu do poder em Israel",
@@ -13150,6 +13117,38 @@
   "video_id": "MV3LEdOkCJs",
   "fotos": [
    "File:Pacheco destaca acordo entre Senado e Bandeirantes para troca de conteúdos sobre o Bicentenário.webm"
+  ]
+ },
+ {
+  "data": "2026-12-18T15:39:59.852984+00:00",
+  "manchete": "Tarcísio e eleitos por SP são diplomados",
+  "titulo": "Tarcísio de Freitas e senadores eleitos por São Paulo são diplomados pelo TRE-SP",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/tarcisio-derrite-andre-do-prado-e-deputados-eleitos-por-sp-sao-diplomados-nesta-sexta-feira-pelo-tre.ghtml",
+   "https://www.infomoney.com.br/politica/tarcisio-senadores-e-deputados-eleitos-por-sao-paulo-sao-diplomados-nesta-sexta/"
+  ],
+  "tokens": [
+   "andre",
+   "deputa",
+   "derrit",
+   "diplom",
+   "eleito",
+   "paulo",
+   "prado",
+   "sao",
+   "senado",
+   "sexta",
+   "tarcis",
+   "tre"
+  ],
+  "video_id": "ZOfIRaGODm8",
+  "fotos": [
+   "File:Entenda a logística de abastecimento durante a pandemia da Covid-19.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 12.jpg",
+   "File:Capitão Derrite.jpg",
+   "File:Retratos Oficiais - Secretários de Estado de São Paulo em 2023 02.jpg"
   ]
  }
 ]
