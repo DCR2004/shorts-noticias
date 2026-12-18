@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-07T09:10:43.315734+00:00",
-  "manchete": "Governo envia PEC de ajuste fiscal ao Congresso",
-  "titulo": "Governo envia PEC de ajuste fiscal ao Congresso Nacional",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/governo-envia-pec-fiscal-nesta-2a-e-quer-aprovacao-neste-ano-veja-pontos"
-  ],
-  "tokens": [
-   "2026",
-   "ainda",
-   "aprova",
-   "envia",
-   "fiscal",
-   "govern",
-   "pec",
-   "pontos",
-   "quer"
-  ],
-  "video_id": "ft2WQndK6m8",
-  "fotos": [
-   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
-   "File:PalaciodoplanaltoFR.jpg",
-   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm",
-   "File:Palácio do Planalto em 2020.jpg"
-  ]
- },
- {
   "data": "2026-12-07T09:39:17.559864+00:00",
   "manchete": "Governo tenta acelerar pautas econômicas",
   "titulo": "Governo tenta acelerar pautas econômicas no Congresso",
@@ -13190,6 +13163,35 @@
    "File:Hamilton Mourão e Sergio Moro visitam Pacaraima (RR).webm",
    "File:Polícia Federal.png",
    "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm"
+  ]
+ },
+ {
+  "data": "2026-12-18T18:12:28.641330+00:00",
+  "manchete": "Congresso amplia emendas no Orçamento de 2027",
+  "titulo": "Congresso amplia emendas e aprova Orçamento de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vozes/guilherme-macalossi/congresso-amplia-farra-das-emendas-e-dribla-ajuste-fiscal/",
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "amplia",
+   "aprovo",
+   "congre",
+   "dribla",
+   "emenda",
+   "farra",
+   "fiscal",
+   "joga",
+   "mesmo"
+  ],
+  "video_id": "HjaQ0RtuaZo",
+  "fotos": [
+   "File:EBC tem central de videodifusão no Planalto.webm",
+   "File:Estrelinha-ametista-APA do Planalto Central-Guinancio.wildlife(001).jpg",
+   "File:Colibri serrirostris-APA do Planalto Central-Guinancio.wildlife(001).jpg",
+   "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
   ]
  }
 ]
