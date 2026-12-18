@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-06T19:39:40.297903+00:00",
-  "manchete": "Lula anuncia novos ministros na próxima semana",
-  "titulo": "Lula anuncia novos ministros e conversas com aliados a partir da próxima semana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-diz-que-comecara-a-anunciar-novos-ministros-ainda-nesta-semana",
-   "https://www.poder360.com.br/poder-governo/lula-anuncia-novos-ministros-a-partir-da-proxima-semana/"
-  ],
-  "tokens": [
-   "ainda",
-   "anunci",
-   "comeca",
-   "lula",
-   "minist",
-   "novos",
-   "partir",
-   "proxim",
-   "semana"
-  ],
-  "video_id": "YqIBMFSHPvc",
-  "fotos": [
-   "File:Segurança - Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:Luiz Inacio Lula da Silva and Juan Manuel Santos.jpg",
-   "File:Esplanada dos Ministerios a noite.jpg",
-   "File:Esplanada dos Ministérios - 50494787276.jpg"
-  ]
- },
- {
   "data": "2026-12-06T20:09:36.087560+00:00",
   "manchete": "PSOL continua na base de Lula",
   "titulo": "PSOL decide continuar na base de apoio ao governo Lula no Congresso",
@@ -13120,6 +13092,44 @@
    "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg",
    "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
    "File:Tribunal Superior Eleitoral in 11-09-2025 07.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T10:43:35.656310+00:00",
+  "manchete": "PF prende empresário ligado a Ibaneis Rocha",
+  "titulo": "Polícia Federal prende empresário ligado ao ex-governador Ibaneis Rocha",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-prende-empresario-apontado-como-intermediario-de-propina-de-vorcaro-para-ibaneis.shtml",
+   "https://revistaoeste.com/no-ponto/pf-prende-suspeito-de-intermediar-pagamentos-de-vorcaro-a-ibaneis/",
+   "https://www.cartacapital.com.br/sociedade/pf-prende-leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro/",
+   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml"
+  ],
+  "tokens": [
+   "aponta",
+   "brasil",
+   "elo",
+   "empres",
+   "ibanei",
+   "interm",
+   "invest",
+   "leonar",
+   "pagame",
+   "prende",
+   "preso",
+   "propin",
+   "suspei",
+   "valver",
+   "vorcar"
+  ],
+  "video_id": "TVMbOrilID0",
+  "fotos": [
+   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
+   "File:Boneco Governador Ibaneis Rocha (52592014399).jpg",
+   "File:Brasília sedia a 17ª Semana Nacional de Ciência e Tecnologia.webm",
+   "File:Boneco Governador Ibaneis Rocha (52591268897).jpg",
+   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
   ]
  }
 ]
