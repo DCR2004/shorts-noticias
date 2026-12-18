@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-07T02:41:31.942542+00:00",
-  "manchete": "Zelensky aceita encontro com Putin organizado por Lula",
-  "titulo": "Zelensky aceita reunião com Putin se Lula organizar encontro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/06/zelensky-encontro-putin-lula-entrevista.ghtm",
-   "https://g1.globo.com/fantastico/noticia/2026/12/06/os-ucranianos-querem-acabar-com-a-guerra-diz-zelensky-sobre-possivel-encontro-com-putin-organizado-por-lula.ghtml"
-  ],
-  "tokens": [
-   "acabar",
-   "encont",
-   "guerra",
-   "lula",
-   "organi",
-   "possiv",
-   "putin",
-   "querem",
-   "reunir",
-   "ucrani",
-   "zelens"
-  ],
-  "video_id": "VlL-g-zuUKo",
-  "fotos": [
-   "File:Phone Call of Ukraine President Volodymyr Zelenskyy to Philippines President Bongbong Marcos - 27 November 2025.webm",
-   "File:Volodymyr Zelenskyy, Radosław Sikorski.jpg",
-   "File:Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
-   "File:António Costa and Volodymyr Zelenskyy - 20241219.jpg",
-   "File:Putin at Russian Chapel, Vršič.jpg",
-   "File:Vladimir Putin with parents in 1985.jpg"
-  ]
- },
- {
   "data": "2026-12-07T09:10:43.315734+00:00",
   "manchete": "Governo envia PEC de ajuste fiscal ao Congresso",
   "titulo": "Governo envia PEC de ajuste fiscal ao Congresso Nacional",
@@ -13179,6 +13147,49 @@
    "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg",
    "File:Cachoeira de Brasília 1959-4.jpg",
    "File:Construção de Brasília 1959-24.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T17:43:24.448805+00:00",
+  "manchete": "Moraes arquiva inquérito contra Bolsonaro",
+  "titulo": "STF arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/moraes-arquiva-mais-um-inquerito-contra-bolsonaro/",
+   "https://www.gazetadopovo.com.br/republica/moraes-cobra-conclusao-da-pf-em-inquerito-contra-advogado-que-questionou-delacao-de-mauro-cid/",
+   "https://www.cnnbrasil.com.br/politica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml"
+  ],
+  "tokens": [
+   "advoga",
+   "arquiv",
+   "bolson",
+   "cid",
+   "cobra",
+   "conclu",
+   "delaca",
+   "falta",
+   "federa",
+   "inquer",
+   "interf",
+   "manda",
+   "mauro",
+   "moraes",
+   "polici",
+   "provas",
+   "questi",
+   "supost",
+   "suspei"
+  ],
+  "video_id": "LcGA9Mt_pR0",
+  "fotos": [
+   "File:Pronunciamento oficial do Presidente Jair Bolsonaro sobre COVID-19.webm",
+   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15687774320).jpg",
+   "File:Hamilton Mourão e Sergio Moro visitam Pacaraima (RR).webm",
+   "File:Polícia Federal.png",
+   "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm"
   ]
  }
 ]
