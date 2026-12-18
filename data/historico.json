@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-06T22:09:35.696171+00:00",
-  "manchete": "Senado vota projeto sobre bancos e políticos",
-  "titulo": "Senado vota projeto que criminaliza discriminação de bancos contra políticos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "bancos",
-   "discri",
-   "pauta",
-   "politi",
-   "projet",
-   "punir"
-  ],
-  "video_id": "ZnUAYenQzSI",
-  "fotos": [
-   "File:Médica detalha causas do alto número de cesarianas no Brasil.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15716252315).jpg",
-   "File:Exposição lembra 50 anos da tomada do poder por militares.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15210354465).jpg",
-   "File:Congresso Nacional do Brasil - Purple Day (4).jpg",
-   "File:Congresso Nacional do Brasil em noite de lua cheia.jpg"
-  ]
- },
- {
   "data": "2026-12-06T22:40:43.780633+00:00",
   "manchete": "Familia Bolsonaro avalia criar novo partido politico",
   "titulo": "Familia Bolsonaro avalia criar novo partido apos atritos com Valdemar Costa Neto",
@@ -13137,5 +13108,24 @@
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470902).jpg",
    "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
   ]
+ },
+ {
+  "data": "2026-12-18T13:09:46.672873+00:00",
+  "manchete": "Votação do Marco Legal da IA é adiada",
+  "titulo": "Câmara adia votação do Marco Legal da Inteligência Artificial para segunda-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/camara-adia-votacao-do-marco-legal-da-ia-para-2a-feira/"
+  ],
+  "tokens": [
+   "adia",
+   "camara",
+   "feira",
+   "legal",
+   "marco",
+   "votaca"
+  ],
+  "video_id": "C5MJS95xc80",
+  "fotos": []
  }
 ]
