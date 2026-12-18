@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-07T15:40:32.836476+00:00",
-  "manchete": "Mercado reduz previsão do PIB para 2027",
-  "titulo": "Mercado reduz PIB de 2027 e Tarcisio projeta cenario dificil",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.infomoney.com.br/politica/tarcisio-preve-crescimento-do-pib-perto-de-zero-em-2027-e-inflacao-de-55-a-6/",
-   "https://www.cartacapital.com.br/economia/mercado-eleva-inflacao-e-reduz-previsao-de-crescimento-do-pib-em-2027/",
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026"
-  ],
-  "tokens": [
-   "18",
-   "2026",
-   "2027",
-   "5",
-   "6",
-   "cresci",
-   "eleva",
-   "inflac",
-   "mercad",
-   "perto",
-   "pib",
-   "preve",
-   "previs",
-   "reduz",
-   "tarcis",
-   "zero"
-  ],
-  "video_id": "zSEMbD2416U",
-  "fotos": [
-   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
-   "File:Banco Central do Brasil 1966.jpg",
-   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm",
-   "File:Edifício sede do Banco Central do Brasil (16607833736).jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 08.jpg",
-   "File:Catedral da Sé, São Paulo, Brasil.jpg"
-  ]
- },
- {
   "data": "2026-12-07T16:10:25.763791+00:00",
   "manchete": "Tarcísio defende consenso em reforma do Judiciário",
   "titulo": "Tarcísio diz que direita pode apoiar reforma do Judiciário proposta pelo PT",
@@ -13249,6 +13211,45 @@
    "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, julho de 2021.jpg",
    "File:Agência do BRB (48991028416).jpg",
    "File:Banco de Brasília - panoramio.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T23:39:39.926367+00:00",
+  "manchete": "Pena de Débora do Batom cai para 9 anos",
+  "titulo": "STF reduz pena de Débora do Batom com base na Lei da Dosimetria",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-aplica-dosimetria-e-reduz-pena-de-debora-do-batom-de-14-anos-para-9-anos-e-6-meses.shtml",
+   "https://www.cartacapital.com.br/justica/moraes-reduz-a-pena-de-debora-do-batom-condenada-pelo-8-de-janeiro/",
+   "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-reduz-pena-debora-do-batom-com-base-lei-dosimetria/",
+   "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml"
+  ],
+  "tokens": [
+   "14",
+   "6",
+   "8",
+   "9",
+   "aplica",
+   "base",
+   "batom",
+   "conden",
+   "debora",
+   "dosime",
+   "janeir",
+   "lei",
+   "meses",
+   "moraes",
+   "pena",
+   "prisao",
+   "reduz",
+   "seis"
+  ],
+  "video_id": "34EvdXnBssk",
+  "fotos": [
+   "File:Michel Temer prestigia cerimônia de posse de Alexandre de Moraes no STF.webm",
+   "File:Alexandre de Moraes 03.jpg",
+   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm",
+   "File:Alexandre de Moraes 01.jpg"
   ]
  }
 ]
