@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-07T12:10:54.330556+00:00",
-  "manchete": "Governo anuncia novas medidas de ajuste fiscal",
-  "titulo": "Governo Lula anuncia novas medidas de ajuste fiscal nesta segunda-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-convoca-anuncio-de-novas-medidas-fiscais-para-a-tarde-desta-segunda.shtml"
-  ],
-  "tokens": [
-   "anunci",
-   "convoc",
-   "desta",
-   "fiscai",
-   "govern",
-   "lula",
-   "medida",
-   "novas",
-   "segund",
-   "tarde"
-  ],
-  "video_id": "rbMcDG9msUs",
-  "fotos": [
-   "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg",
-   "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
-   "File:Renan diz a Lula que ajuste fiscal precisa ser ampliado.webm"
-  ]
- },
- {
   "data": "2026-12-07T12:39:25.649292+00:00",
   "manchete": "Governo detalha plano de ajuste fiscal",
   "titulo": "Governo anuncia novo plano de ajuste fiscal nesta segunda-feira",
@@ -13223,6 +13192,44 @@
    "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
    "File:Jair Bolsonaro (cropped).jpg",
    "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T21:39:50.728130+00:00",
+  "manchete": "Erika Hilton e Boulos se filiam ao PT",
+  "titulo": "Erika Hilton e Guilherme Boulos se filiam ao PT em Sao Bernardo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula/",
+   "https://www.poder360.com.br/poder-partidos-politicos/ao-vivo-lula-vai-a-ato-de-filiacao-de-boulos-e-erika-hilton-ao-pt/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-recebe-erika-hilton-e-diz-que-pt-sabera-lidar-com-tamanho-dela.shtml"
+  ],
+  "tokens": [
+   "apoio",
+   "ato",
+   "boulos",
+   "buscar",
+   "dela",
+   "disput",
+   "erika",
+   "filiac",
+   "hilton",
+   "lidar",
+   "lula",
+   "prefei",
+   "previa",
+   "recebe",
+   "sabera",
+   "tamanh"
+  ],
+  "video_id": "qRUul7aGo1U",
+  "fotos": [
+   "File:O Jaraguá é Guarani! -GeografizandonaRua.webm",
+   "File:Conversatorio con Erika Hilton 07.jpg",
+   "File:Monorail switch moving (São Paulo Metro).webm",
+   "File:Conversatorio con Erika Hilton 01.jpg",
+   "File:Mural com referências a Lisboa e São Paulo no empório Arte Nata na Rua Frei Caneca, 1380 - bem perto da Avenida Paulista.jpg",
+   "File:Embutidos en una carniceria del Mercado Municipal de Sao Paulo.jpg"
   ]
  }
 ]
