@@ -1,47 +1,5 @@
 [
  {
-  "data": "2026-12-06T16:39:56.583937+00:00",
-  "manchete": "Lula chama de asneira fala de Macron sobre carne",
-  "titulo": "Lula rebate Macron sobre carne brasileira e critica líderes do Mercosul",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://mais.uol.com.br/v/17431430",
-   "https://www.poder360.com.br/poder-governo/lula-diz-que-macron-falou-asneira-sobre-carne-brasileira/",
-   "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
-   "https://www.gazetadopovo.com.br/vozes/paulo-briguet/nao-posso-reclamar-do-brasil/"
-  ],
-  "tokens": [
-   "asneir",
-   "botas",
-   "brasil",
-   "carne",
-   "chama",
-   "critic",
-   "defend",
-   "eua",
-   "fala",
-   "falou",
-   "lambe",
-   "lamber",
-   "lula",
-   "macron",
-   "mercos",
-   "nao",
-   "posso",
-   "rebate",
-   "reclam"
-  ],
-  "video_id": "FaxA_Iybi4Y",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
-   "File:Luiz Inácio Lula da Silva 03102008.jpg",
-   "File:Emmanuel Macron, President of France, at the 2026 World Economic Forum Annual Meeting.webm",
-   "File:Emmanuel Macron, 2017.06.22 (08).jpg",
-   "File:Brigitte Macron, Ursula von der Leyen and Emmanuel Macron in Nice, France - June 2025.jpg",
-   "File:EliseuVisconti-D738-Glorificação do Poder Legislativo – Cartão para o painel central do tríptico “Deveres da Cidade” do Palácio Pedro Ernesto – Rio de Janeiro.jpg"
-  ]
- },
- {
   "data": "2026-12-06T17:09:55.957314+00:00",
   "manchete": "Sete cidades têm eleições suplementares hoje",
   "titulo": "Sete municípios realizam eleições suplementares para prefeitos neste domingo",
@@ -13107,6 +13065,43 @@
    "File:Congresso Nacional (29532229682).jpg",
    "File:Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
    "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T01:40:35.671783+00:00",
+  "manchete": "Governadores eleitos sao diplomados em MG e AC",
+  "titulo": "Cleitinho Azevedo e Mailza Assis sao diplomados em Minas Gerais e no Acre",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/diplomacao-cleitinho-azevedo-governo-mg.ghtm",
+   "https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/12/17/deputados-estaduais-e-federais-senadores-e-governadora-eleitos-em-2026-sao-diplomados-no-acre.ghtml",
+   "https://www.cnnbrasil.com.br/politica/cleitinho-e-diplomado-governador-de-minas-gerais-pelo-tre/"
+  ],
+  "tokens": [
+   "2026",
+   "acre",
+   "azeved",
+   "cleiti",
+   "deputa",
+   "diplom",
+   "eleito",
+   "estadu",
+   "federa",
+   "gerais",
+   "govern",
+   "minas",
+   "sao",
+   "senado",
+   "tre"
+  ],
+  "video_id": "L5OMJNYt678",
+  "fotos": [
+   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
+   "File:Belo Horizonte, Brasil horizon view.jpg",
+   "File:ALÔ, ALÔ, CARNAVAL, filme nacional de 1935, restaurado em 2001, rodado na cidade do Rio de Janeiro.webm",
+   "File:Panorama de Belo Horizonte 2.0.jpg",
+   "File:Praça Rio Branco (Recife).jpg",
+   "File:Free Shop do Rio Branco compras e Turismo Moeda Dólar Americano, Uruguay - panoramio.jpg"
   ]
  }
 ]
