@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-06T15:11:55.583763+00:00",
-  "manchete": "Orleans e Bragança lança candidatura à Câmara",
-  "titulo": "Orleans e Bragança disputa Câmara e critica apoio do PL a Hugo Motta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/candidato-a-camara-orleans-ve-apoio-a-motta-como-traicao-ao-eleitor/"
-  ],
-  "tokens": [
-   "apoio",
-   "camara",
-   "candid",
-   "eleito",
-   "motta",
-   "orlean",
-   "traica"
-  ],
-  "video_id": "TEgQckhczOU",
-  "fotos": [
-   "File:Homenagem ao aniversário da Batalha Naval do Riachuelo - intervenção do ministro Ernesto Araújo.webm",
-   "File:Deputado Luiz Philippe de Orleans e Bragança.jpg",
-   "File:Dilma Rousseff se reúne com líderes no Palácio da Alvorada.webm",
-   "File:Luiz Philippe de Orléans e Bragança em março de 2019.jpg",
-   "File:Regimento Interno da Câmara dos Deputados do Brasil(exposição).JPG",
-   "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil)2.JPG"
-  ]
- },
- {
   "data": "2026-12-06T15:40:44.723124+00:00",
   "manchete": "Lula articula formação de governo",
   "titulo": "Lula inicia conversas com aliados para formar governo nesta semana",
@@ -13000,6 +12973,33 @@
    "File:Dario Durigan.jpg",
    "File:Cachoeira de Brasília 1959-2.jpg",
    "File:Construção de Brasília 1959-15.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T00:09:48.951257+00:00",
+  "manchete": "STF mantém cronograma da reforma tributária",
+  "titulo": "STF forma maioria para manter cronograma da reforma tributaria",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/",
+   "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml"
+  ],
+  "tokens": [
+   "adiame",
+   "cronog",
+   "forma",
+   "maiori",
+   "manter",
+   "reform",
+   "rejeit",
+   "stf",
+   "tribut"
+  ],
+  "video_id": "7POtJn9mPqU",
+  "fotos": [
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Antonio Dias Toffoli.jpg",
+   "File:Dias Toffoli 23set2010.jpg"
   ]
  }
 ]
