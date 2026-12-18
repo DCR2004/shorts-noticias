@@ -1,24 +1,5 @@
 [
  {
-  "data": "2026-12-07T01:40:56.823426+00:00",
-  "manchete": "PT e PL ensaiam aproximação na Câmara",
-  "titulo": "PT e PL ensaiam aproximação nos bastidores da Câmara dos Deputados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/pt-e-pl-ensaiam-um-flerte-inusitado-na-camara.shtml"
-  ],
-  "tokens": [
-   "camara",
-   "ensaia",
-   "flerte",
-   "inusit"
-  ],
-  "video_id": "7Ip6SWtM5Nw",
-  "fotos": [
-   "File:Valdemar Costa Neto 7 de Junho de 2005.jpg"
-  ]
- },
- {
   "data": "2026-12-07T02:10:06.601773+00:00",
   "manchete": "Pressão sobre bets no Congresso",
   "titulo": "Congresso é pressionado a votar medida provisória sobre jogos de azar",
@@ -13146,6 +13127,44 @@
    "File:Alexandre de Moraes toma posse no STF.webm",
    "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
    "File:Alexandre de Moraes 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T16:40:18.693204+00:00",
+  "manchete": "Arrecadação bate recorde de R$ 253,9 bi em novembro",
+  "titulo": "Arrecadação federal bate recorde e chega a R$ 253,9 bilhões em novembro",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/arrecadacao-federal-cresce-68-em-novembro-e-bate-recorde-para-o-mes-diz-receita.shtml",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/",
+   "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
+  ],
+  "tokens": [
+   "253",
+   "6",
+   "8",
+   "9",
+   "alcanc",
+   "arreca",
+   "bate",
+   "bilhoe",
+   "cresce",
+   "federa",
+   "mes",
+   "novemb",
+   "novo",
+   "receit",
+   "record",
+   "sobe"
+  ],
+  "video_id": "2yrKftKtvdg",
+  "fotos": [
+   "File:Imposto de Renda.webm",
+   "File:Agência da Receita Federal de Sousa (PB).jpg",
+   "File:Agência da Receita Federal de Campo Maior, Piauí, Brasil.JPG",
+   "File:Ministério da Fazenda 2017 03 15 1.jpg",
+   "File:Delegacia do Ministério da Fazenda de Aracaju.jpg"
   ]
  }
 ]
