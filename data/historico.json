@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-07T14:39:36.518270+00:00",
-  "manchete": "Racha na direita bolsonarista",
-  "titulo": "Eduardo Bolsonaro critica Nikolas Ferreira e questiona liderança de Tarcísio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/eduardo-bolsonaro-nikolas-ferreira-tarcisio-de-freitas.ghtm"
-  ],
-  "tokens": [
-   "ataca",
-   "eduard",
-   "guerra",
-   "lidera",
-   "nikola",
-   "questi",
-   "tarcis",
-   "tempos"
-  ],
-  "video_id": "37uE1JZljuY",
-  "fotos": [
-   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
-   "File:Eduardo Bolsonaro Green Card.jpg",
-   "File:Dr Seth Thévoz on The Life Story of David Lloyd George at the National Liberal Club.webm",
-   "File:Eduardo Bolsonaro (SP).jpg",
-   "File:20250404 crowd waiting for Nikolas Ferreira in Fórum da Liberdade in 2025.jpg",
-   "File:21.05.2025 - Nikolas Ferreira.jpg"
-  ]
- },
- {
   "data": "2026-12-07T15:40:32.836476+00:00",
   "manchete": "Mercado reduz previsão do PIB para 2027",
   "titulo": "Mercado reduz PIB de 2027 e Tarcisio projeta cenario dificil",
@@ -13228,6 +13200,55 @@
    "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T23:09:48.545889+00:00",
+  "manchete": "Fux homologa acordo para salvar o BRB",
+  "titulo": "STF homologa acordo de R$ 3 bilhões para socorrer o Banco de Brasília",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/economia/fux-homologa-acordo-para-socorrer-brb/",
+   "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
+   "https://www.cartacapital.com.br/economia/fux-homologa-acordo-que-preve-emprestimo-de-r-3-bilhoes-da-caixa-para-socorrer-o-brb/",
+   "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/"
+  ],
+  "tokens": [
+   "3",
+   "acordo",
+   "banco",
+   "bilhoe",
+   "brasil",
+   "brb",
+   "caixa",
+   "comand",
+   "credit",
+   "empres",
+   "federa",
+   "fux",
+   "gdf",
+   "govern",
+   "homolo",
+   "linha",
+   "manter",
+   "preve",
+   "public",
+   "salvar",
+   "sobrev",
+   "socorr",
+   "uniao",
+   "valida"
+  ],
+  "video_id": "pyyu90ihf9E",
+  "fotos": [
+   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (1).jpg",
+   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, julho de 2021.jpg",
+   "File:Agência do BRB (48991028416).jpg",
+   "File:Banco de Brasília - panoramio.jpg"
   ]
  }
 ]
