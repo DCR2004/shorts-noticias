@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-06T17:09:55.957314+00:00",
-  "manchete": "Sete cidades têm eleições suplementares hoje",
-  "titulo": "Sete municípios realizam eleições suplementares para prefeitos neste domingo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://tnonline.uol.com.br/noticias/cotidiano/sete-municipios-tem-eleicoes-suplementares-neste-domingo-1179675",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo"
-  ],
-  "tokens": [
-   "doming",
-   "eleico",
-   "munici",
-   "sete",
-   "suplem"
-  ],
-  "video_id": "LWAYrbom7g0",
-  "fotos": [
-   "File:PRIDE Sao Paulo - the largest in the world.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 16.jpg",
-   "File:Wiki Loves Minas Gerais.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 27.jpg",
-   "File:Municipal Market of São Paulo city.jpg",
-   "File:Mural com referências a Lisboa e São Paulo no empório Arte Nata na Rua Frei Caneca, 1380 - bem perto da Avenida Paulista.jpg"
-  ]
- },
- {
   "data": "2026-12-06T17:39:35.771386+00:00",
   "manchete": "Janones usa camisa de bet em live com Lula",
   "titulo": "Janones usa camisa de bet em live com Lula que criticava apostas",
@@ -13102,6 +13076,37 @@
    "File:Panorama de Belo Horizonte 2.0.jpg",
    "File:Praça Rio Branco (Recife).jpg",
    "File:Free Shop do Rio Branco compras e Turismo Moeda Dólar Americano, Uruguay - panoramio.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T02:10:39.280141+00:00",
+  "manchete": "Novo ministro da Defesa anunciado por Lula",
+  "titulo": "Lula anuncia Márcio Elias Rosa para o Ministério da Defesa",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-destaca-papel-das-forcas-armadas-na-defesa-da-democracia",
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml"
+  ],
+  "tokens": [
+   "armada",
+   "celebr",
+   "defesa",
+   "democr",
+   "destac",
+   "forcas",
+   "lula",
+   "minist",
+   "novo",
+   "papel"
+  ],
+  "video_id": "b2iSxy4-WUo",
+  "fotos": [
+   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
+   "File:Davi Alcolumbre e Jose Mucio.jpg",
+   "File:Reportagem do Repórter Brasil sobre o protesto em 20.jun.2013 em Brasília.webm",
+   "File:José Múcio - 2008.JPG",
+   "File:Reflexos do Planalto.jpg",
+   "File:Instalação do Superior Tribunal Eleitoral, em Brasilia (2).jpg"
   ]
  }
 ]
