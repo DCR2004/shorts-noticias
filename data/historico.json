@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-06T21:39:41.100238+00:00",
-  "manchete": "STF forma maioria para validar Lei da Dosimetria",
-  "titulo": "STF forma maioria para validar Lei da Dosimetria no Supremo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml"
-  ],
-  "tokens": [
-   "ala",
-   "alcolu",
-   "bolson",
-   "cerco",
-   "dosime",
-   "enquan",
-   "ganho",
-   "manter",
-   "moraes"
-  ],
-  "video_id": "PffhZbDHQeU",
-  "fotos": [
-   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
-   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
-   "File:STF é depredado por manifestantes.webm",
-   "File:Supreme Federal Court of Brazil.jpg",
-   "File:Supremo Tribunal Federal (1091707775).jpg",
-   "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg"
-  ]
- },
- {
   "data": "2026-12-06T22:09:35.696171+00:00",
   "manchete": "Senado vota projeto sobre bancos e políticos",
   "titulo": "Senado vota projeto que criminaliza discriminação de bancos contra políticos",
@@ -13120,6 +13089,53 @@
   "video_id": "-2UPcFOrGkI",
   "fotos": [
    "File:Deputado Federal Hugo Motta (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T12:40:21.361979+00:00",
+  "manchete": "Governo confirma salário mínimo de R$ 1.743",
+  "titulo": "Salário mínimo de 2027 é confirmado em mil setecentos e quarenta e três reais",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-r-1-743-em-2027-com-reajuste-de-752",
+   "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027/",
+   "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
+   "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml"
+  ],
+  "tokens": [
+   "1",
+   "2027",
+   "52",
+   "7",
+   "743",
+   "antes",
+   "benefi",
+   "confir",
+   "decret",
+   "deve",
+   "govern",
+   "inss",
+   "janeir",
+   "minimo",
+   "minist",
+   "muda",
+   "natal",
+   "orcame",
+   "outros",
+   "partir",
+   "pasep",
+   "pis",
+   "reajus",
+   "sair",
+   "salari",
+   "sera"
+  ],
+  "video_id": "5hwniVEm_S0",
+  "fotos": [
+   "File:Conheça o Palácio do Planalto, a sede do executivo federal.webm",
+   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470802).jpg",
+   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470902).jpg",
+   "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
   ]
  }
 ]
