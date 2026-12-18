@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-07T10:42:59.384508+00:00",
-  "manchete": "Governo envia PEC do ajuste fiscal ao Congresso",
-  "titulo": "Governo envia PEC do ajuste fiscal ao Congresso nesta segunda-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-deve-enviar-pec-do-ajuste-fiscal-ao-congresso-nesta-segunda-7/"
-  ],
-  "tokens": [
-   "7",
-   "ajuste",
-   "congre",
-   "deve",
-   "enviar",
-   "fiscal",
-   "govern",
-   "pec",
-   "segund"
-  ],
-  "video_id": "OzSRh8SvyJU",
-  "fotos": [
-   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm"
-  ]
- },
- {
   "data": "2026-12-07T11:10:53.625517+00:00",
   "manchete": "Ministros devem seguir plano de Lula",
   "titulo": "Ministros do Centrão devem seguir o programa de Lula, diz Teresa Leitão",
@@ -13197,6 +13173,32 @@
   "fotos": [
    "File:Lula, Mississippi.jpg",
    "File:LULA RESIDENTIAL HISTORIC DIST., HALL CTY.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T19:40:54.174593+00:00",
+  "manchete": "Lula sanciona lei de incentivo aos catadores",
+  "titulo": "Lula sanciona lei com incentivos fiscais para catadores de recicláveis",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-com-beneficios-fiscais-para-catadores-de-reciclaveis/",
+   "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml"
+  ],
+  "tokens": [
+   "amplia",
+   "benefi",
+   "catado",
+   "fiscai",
+   "incent",
+   "lei",
+   "lula",
+   "recicl",
+   "sancio"
+  ],
+  "video_id": "d4CLshiJosI",
+  "fotos": [
+   "File:Homless selling flowers in São Paulo downtown.jpg",
+   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
   ]
  }
 ]
