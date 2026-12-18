@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-06T21:09:23.147727+00:00",
-  "manchete": "Governo quer zerar apostas on-line",
-  "titulo": "Lula diz que governo vai zerar apostas on-line no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://tnonline.uol.com.br/noticias/parana/lula-diz-que-brasil-trabalha-para-zerar-apostas-on-line-1179696",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line"
-  ],
-  "tokens": [
-   "aposta",
-   "brasil",
-   "line",
-   "lula",
-   "trabal",
-   "zerar"
-  ],
-  "video_id": "SdGS3M34gcc",
-  "fotos": [
-   "File:Abraham Weintraub solicita investigação da Polícia Federal sobre supostos ataques em páginas do MEC.webm",
-   "File:Congresso Nacional Brasil.jpg",
-   "File:Congresso celebra os 200 anos da Independência do Brasil.webm"
-  ]
- },
- {
   "data": "2026-12-06T21:39:41.100238+00:00",
   "manchete": "STF forma maioria para validar Lei da Dosimetria",
   "titulo": "STF forma maioria para validar Lei da Dosimetria no Supremo",
@@ -13114,5 +13090,36 @@
   ],
   "video_id": "Zc5_frOufiU",
   "fotos": []
+ },
+ {
+  "data": "2026-12-18T12:13:55.741792+00:00",
+  "manchete": "Câmara aprova bancada cristã com voto de líderes",
+  "titulo": "Câmara aprova criação da bancada cristã com direito a voto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/camara-dos-deputados-aprova-criacao-de-bancada-crista/",
+   "https://g1.globo.com/politica/noticia/2026/12/18/camara-cria-bancada-crista-e-aumenta-participacao-de-liderancas-religiosas-com-voto-e-fala-em-reuniao-de-lideres.ghtml"
+  ],
+  "tokens": [
+   "aprova",
+   "aument",
+   "bancad",
+   "camara",
+   "cria",
+   "criaca",
+   "crista",
+   "deputa",
+   "fala",
+   "lidera",
+   "lidere",
+   "partic",
+   "religi",
+   "reunia",
+   "voto"
+  ],
+  "video_id": "-2UPcFOrGkI",
+  "fotos": [
+   "File:Deputado Federal Hugo Motta (cropped).jpg"
+  ]
  }
 ]
