@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-07T10:10:04.710237+00:00",
-  "manchete": "Lula negocia ministérios de 2027 com PSD e MDB",
-  "titulo": "Lula negocia ministérios de 2027 com PSD e MDB no Palácio do Planalto",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lula-negocia-ministerios-de-2027-com-cupulas-do-psd-e-do-mdb/"
-  ],
-  "tokens": [
-   "2027",
-   "cupula",
-   "lula",
-   "mdb",
-   "minist",
-   "negoci",
-   "psd"
-  ],
-  "video_id": "haQyYXX_7VM",
-  "fotos": [
-   "File:Gilberto Kassab (38973112205).jpg",
-   "File:Marta Suplicy x Gilberto Kassab.jpg",
-   "File:Baleia Rossi (PMDB-SP).jpg",
-   "File:Ministro da Cultura recebe deputado Baleia Rossi (PMDB-SP) (23274635316).jpg"
-  ]
- },
- {
   "data": "2026-12-07T10:42:59.384508+00:00",
   "manchete": "Governo envia PEC do ajuste fiscal ao Congresso",
   "titulo": "Governo envia PEC do ajuste fiscal ao Congresso nesta segunda-feira",
@@ -13197,6 +13172,31 @@
   "video_id": "9dCp560UrtA",
   "fotos": [
    "File:Marcha del Orgullo Gay celebra en las calles de Sao Paulo el fin de la era Bolsonaro.webm"
+  ]
+ },
+ {
+  "data": "2026-12-18T19:10:13.576990+00:00",
+  "manchete": "Congresso blinda verbas de federais e Defesa Civil",
+  "titulo": "Congresso blinda recursos de universidades e Defesa Civil contra cortes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-blinda-recursos-de-universidades-federais-e-defesa-civil-contra-contingenciamento.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-blinda-recursos-de-universidades-federais-e-defesa-civil-contra-contingenciamento.shtml"
+  ],
+  "tokens": [
+   "blinda",
+   "civil",
+   "congre",
+   "contin",
+   "defesa",
+   "federa",
+   "recurs",
+   "univer"
+  ],
+  "video_id": "WSjF7p5qZk0",
+  "fotos": [
+   "File:Lula, Mississippi.jpg",
+   "File:LULA RESIDENTIAL HISTORIC DIST., HALL CTY.jpg"
   ]
  }
 ]
