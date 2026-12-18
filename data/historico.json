@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-06T23:12:48.865895+00:00",
-  "manchete": "Erika Hilton critica Lei da Dosimetria no STF",
-  "titulo": "Erika Hilton critica julgamento da Lei da Dosimetria no STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/erika-hilton-stf-dosimetria.ghtm"
-  ],
-  "tokens": [
-   "bolson",
-   "dosime",
-   "erika",
-   "golpis",
-   "lei",
-   "maracu",
-   "soltar"
-  ],
-  "video_id": "AJhEi2S7N4w",
-  "fotos": [
-   "File:Conversatorio con Erika Hilton 07.jpg",
-   "File:Conversatorio con Erika Hilton 01.jpg",
-   "File:Supremo Tribunal Federal (1).jpg",
-   "File:Supreme Federal Court - Side.jpg"
-  ]
- },
- {
   "data": "2026-12-06T23:39:32.050031+00:00",
   "manchete": "Entidades cobram veto de Lula em projeto de animais",
   "titulo": "Entidades pedem veto de Lula a trecho sobre agro em projeto de animais",
@@ -13135,6 +13110,45 @@
    "File:Reunião da Embaixadora Elizabeth Frawley Bagley com o Ministro da Defesa, José Múcio (52720516887).jpg",
    "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
    "File:Reunião da Embaixadora Elizabeth Frawley Bagley com o Ministro da Defesa, José Múcio (52721524423).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T14:09:52.593699+00:00",
+  "manchete": "Fachin cobra solução do TSE e do STF sobre Deltan",
+  "titulo": "Fachin cobra fim de impasse no STF e no TSE sobre caso Deltan Dallagnol",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/apos-guerra-de-liminares-sobre-dallagnol-fachin-cobra-solucao-do-tse-e-pede-freio-a-decisoes-individuais-no-stf/",
+   "https://www.poder360.com.br/poder-justica/fachin-pede-ao-stf-e-ao-tse-que-encerrem-impasse-sobre-deltan/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-pede-fim-de-guerra-de-decisoes-sobre-deltan-e-cobra-fim-de-julgamento-no-tse.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-pede-fim-de-guerra-de-decisoes-sobre-deltan-e-cobra-fim-de-julgamento-no-tse.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "cobra",
+   "conclu",
+   "dallag",
+   "deciso",
+   "deltan",
+   "encerr",
+   "fachin",
+   "fim",
+   "freio",
+   "guerra",
+   "impass",
+   "indivi",
+   "julgam",
+   "limina",
+   "pede",
+   "soluca",
+   "stf",
+   "tse"
+  ],
+  "video_id": "ZhYoxzBSq9w",
+  "fotos": [
+   "File:Lula celebra a vitória e agradece o apoio do povo brasileiro e das mulheres.webm",
+   "File:Luiz Edson Fachin-12-05.2015.jpg",
+   "File:Edson Fachin.jpg"
   ]
  }
 ]
