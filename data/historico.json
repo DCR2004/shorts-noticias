@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-06T20:09:36.087560+00:00",
-  "manchete": "PSOL continua na base de Lula",
-  "titulo": "PSOL decide continuar na base de apoio ao governo Lula no Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/psol-decide-se-manter-na-base-aliada-de-lula/",
-   "https://www.cartacapital.com.br/politica/apos-embate-sobre-ajuste-fiscal-psol-decide-seguir-na-base-do-lula-4-e-diz-que-atuara-com-autonomia/"
-  ],
-  "tokens": [
-   "4",
-   "ajuste",
-   "aliada",
-   "apos",
-   "atuara",
-   "autono",
-   "base",
-   "decide",
-   "embate",
-   "fiscal",
-   "lula",
-   "manter",
-   "psol",
-   "seguir"
-  ],
-  "video_id": "os2wDYCNL8I",
-  "fotos": [
-   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
-   "File:Brazilian National Congress.jpg",
-   "File:Congresso Nacional.jpg"
-  ]
- },
- {
   "data": "2026-12-06T20:39:21.866919+00:00",
   "manchete": "Milei ataca Lula após cúpula do Mercosul",
   "titulo": "Milei acusa Lula de protecionismo e de abraçar responsáveis por bombas na Argentina",
@@ -13130,6 +13098,33 @@
    "File:Boneco Governador Ibaneis Rocha (52591268897).jpg",
    "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
    "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T11:12:31.682318+00:00",
+  "manchete": "Motta propõe isolar PL com apoio do PSOL",
+  "titulo": "Hugo Motta propõe isolar PL em troca de apoio do PSOL na Câmara dos Deputados",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/hugo-motta-propoe-ao-psol-isolar-pl-em-troca-de-apoio-a-reeleicao-na-camara.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/hugo-motta-propoe-ao-psol-isolar-pl-em-troca-de-apoio-a-reeleicao-na-camara.shtml"
+  ],
+  "tokens": [
+   "apoio",
+   "camara",
+   "hugo",
+   "isolar",
+   "motta",
+   "propoe",
+   "psol",
+   "reelei",
+   "troca"
+  ],
+  "video_id": "EiRA3Dni5aY",
+  "fotos": [
+   "File:Pazuello vai ao Congresso para falar sobre o combate à pandemia.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg"
   ]
  }
 ]
