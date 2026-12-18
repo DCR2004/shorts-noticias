@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-07T13:40:14.104445+00:00",
-  "manchete": "Governo Lula anuncia novo ajuste fiscal",
-  "titulo": "Governo Lula anuncia novo ajuste fiscal com corte de gastos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/governo-lula-novo-ajuste-fiscal-nesta-segunda-aperto-gastos/",
-   "https://www.poder360.com.br/poder-flash/lula-se-reune-com-trabuco-antes-de-anuncio-de-novo-ajuste-fiscal/",
-   "https://www.poder360.com.br/poder-economia/moretti-durigan-e-trabuco-divulgam-novo-ajuste-fiscal-nesta-2a/"
-  ],
-  "tokens": [
-   "ajuste",
-   "antes",
-   "anunci",
-   "aperto",
-   "divulg",
-   "duriga",
-   "feira",
-   "fiscal",
-   "gastos",
-   "govern",
-   "lula",
-   "morett",
-   "novo",
-   "reune",
-   "segund",
-   "trabuc"
-  ],
-  "video_id": "60vp01FRcLk",
-  "fotos": [
-   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
-   "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
-  ]
- },
- {
   "data": "2026-12-07T14:39:36.518270+00:00",
   "manchete": "Racha na direita bolsonarista",
   "titulo": "Eduardo Bolsonaro critica Nikolas Ferreira e questiona liderança de Tarcísio",
@@ -13228,6 +13194,40 @@
    "File:Viaduto que liga ponte Rio-Niterói a Linha Vermelha fica pronto em fevereiro.webm",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T22:39:36.673046+00:00",
+  "manchete": "Trabuco deixa Bradesco para assumir Fazenda",
+  "titulo": "Luiz Carlos Trabuco renuncia ao Bradesco para assumir Ministério da Fazenda",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/",
+   "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/",
+   "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml"
+  ],
+  "tokens": [
+   "alexan",
+   "assume",
+   "assumi",
+   "brades",
+   "confir",
+   "consel",
+   "deixa",
+   "fazend",
+   "gluher",
+   "presid",
+   "renunc",
+   "rumo",
+   "substi",
+   "trabuc"
+  ],
+  "video_id": "_srnVZvo-wg",
+  "fotos": [
+   "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg"
   ]
  }
 ]
