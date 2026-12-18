@@ -1,25 +1,5 @@
 [
  {
-  "data": "2026-12-06T22:40:43.780633+00:00",
-  "manchete": "Familia Bolsonaro avalia criar novo partido politico",
-  "titulo": "Familia Bolsonaro avalia criar novo partido apos atritos com Valdemar Costa Neto",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/familia-bolsonaro-criar-partido-proprio/"
-  ],
-  "tokens": [
-   "bolson",
-   "consid",
-   "deixar",
-   "famili",
-   "fundar",
-   "partid",
-   "propri"
-  ],
-  "video_id": "wC8dwFmJZ2E",
-  "fotos": []
- },
- {
   "data": "2026-12-06T23:12:48.865895+00:00",
   "manchete": "Erika Hilton critica Lei da Dosimetria no STF",
   "titulo": "Erika Hilton critica julgamento da Lei da Dosimetria no STF",
@@ -13127,5 +13107,34 @@
   ],
   "video_id": "C5MJS95xc80",
   "fotos": []
+ },
+ {
+  "data": "2026-12-18T13:40:26.281790+00:00",
+  "manchete": "Lula define novos chefes das Forças Armadas",
+  "titulo": "Lula encaminha troca nos comandos das Forças Armadas e na Defesa",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-encaminha-escolha-de-novos-chefes-militares-nome-para-exercito-esta-indefinido.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-encaminha-escolha-de-novos-chefes-militares-nome-para-exercito-esta-indefinido.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-encaminha-escolha-de-novos-chefes-militares-nome-para-exercito-esta-indefinido.shtml"
+  ],
+  "tokens": [
+   "chefes",
+   "encami",
+   "escolh",
+   "exerci",
+   "indefi",
+   "lula",
+   "milita",
+   "nome",
+   "novos"
+  ],
+  "video_id": "Li12h0ePNL4",
+  "fotos": [
+   "File:Um minuto de silêncio pelo Voepass 2283 (Presidente Lula).webm",
+   "File:Reunião da Embaixadora Elizabeth Frawley Bagley com o Ministro da Defesa, José Múcio (52720516887).jpg",
+   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
+   "File:Reunião da Embaixadora Elizabeth Frawley Bagley com o Ministro da Defesa, José Múcio (52721524423).jpg"
+  ]
  }
 ]
