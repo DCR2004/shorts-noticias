@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-07T09:39:17.559864+00:00",
-  "manchete": "Governo tenta acelerar pautas econômicas",
-  "titulo": "Governo tenta acelerar pautas econômicas no Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/para-evitar-congresso-oposicionista-lula-tenta-antecipar-agenda-economica"
-  ],
-  "tokens": [
-   "agenda",
-   "anteci",
-   "congre",
-   "econom",
-   "evitar",
-   "lula",
-   "oposic",
-   "tenta"
-  ],
-  "video_id": "L5JHFAXCRSY",
-  "fotos": [
-   "File:-AoVivo- Declaração no Palácio do Planalto.webm",
-   "File:Planalto panorama.jpg",
-   "File:Palácio do Planalto (8721928846).jpg"
-  ]
- },
- {
   "data": "2026-12-07T10:10:04.710237+00:00",
   "manchete": "Lula negocia ministérios de 2027 com PSD e MDB",
   "titulo": "Lula negocia ministérios de 2027 com PSD e MDB no Palácio do Planalto",
@@ -13192,6 +13167,36 @@
    "File:Estrelinha-ametista-APA do Planalto Central-Guinancio.wildlife(001).jpg",
    "File:Colibri serrirostris-APA do Planalto Central-Guinancio.wildlife(001).jpg",
    "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
+  ]
+ },
+ {
+  "data": "2026-12-18T18:40:08.861446+00:00",
+  "manchete": "Lula defende ajuste fiscal e nega cortes",
+  "titulo": "Lula defende ajuste fiscal em evento em Sao Paulo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/ao-lado-de-trabuco-lula-diz-que-ajuste-e-para-nao-gastar-mais-do-que-tem/",
+   "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "brasil",
+   "calcul",
+   "errar",
+   "ganha",
+   "gastar",
+   "lado",
+   "lula",
+   "nao",
+   "ningue",
+   "paga",
+   "pode",
+   "povo",
+   "trabuc"
+  ],
+  "video_id": "9dCp560UrtA",
+  "fotos": [
+   "File:Marcha del Orgullo Gay celebra en las calles de Sao Paulo el fin de la era Bolsonaro.webm"
   ]
  }
 ]
