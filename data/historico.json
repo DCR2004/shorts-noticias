@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-07T02:10:06.601773+00:00",
-  "manchete": "Pressão sobre bets no Congresso",
-  "titulo": "Congresso é pressionado a votar medida provisória sobre jogos de azar",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://c-level.folha.uol.com.br/negocios/2026/12/bets-e-movimentos-contra-apostas-pressionam-congresso-a-votar-proibicao-de-jogo-online.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/bets-e-movimentos-contra-apostas-pressionam-congresso-a-votar-proibicao-de-jogo-online.shtml"
-  ],
-  "tokens": [
-   "aposta",
-   "bets",
-   "congre",
-   "jogo",
-   "movime",
-   "online",
-   "pressi",
-   "proibi",
-   "votar"
-  ],
-  "video_id": "ymBX1FyzNL8",
-  "fotos": [
-   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
-   "File:Congresso Nacional Brasília.jpg",
-   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
-   "File:Bancada Feminina do Congresso Nacional.jpg",
-   "File:Posse do Senador Portinho em 2020.jpg",
-   "File:2024-06-06 CPIMJAE - CPI da Manipulação de Jogos e Apostas Esportivas (Maria Eduarda e Carlos).jpg"
-  ]
- },
- {
   "data": "2026-12-07T02:41:31.942542+00:00",
   "manchete": "Zelensky aceita encontro com Putin organizado por Lula",
   "titulo": "Zelensky aceita reunião com Putin se Lula organizar encontro",
@@ -13165,6 +13135,50 @@
    "File:Agência da Receita Federal de Campo Maior, Piauí, Brasil.JPG",
    "File:Ministério da Fazenda 2017 03 15 1.jpg",
    "File:Delegacia do Ministério da Fazenda de Aracaju.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T17:09:49.061640+00:00",
+  "manchete": "STF bloqueia bens de Ibaneis e Rueda",
+  "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/mendonca-bloqueia-bens-de-ibaneis-e-rueda-em-1-ato-apos-reassumir-relatoria-do-caso-master.htm",
+   "https://www.cartacapital.com.br/politica/stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda/",
+   "https://revistaoeste.com/politica/stf-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master/",
+   "https://www.gazetadopovo.com.br/republica/mendonca-bloqueia-bens-ibaneis-rueda-suspeita-ligacao-master/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-antonio-rueda.shtml"
+  ],
+  "tokens": [
+   "antoni",
+   "apos",
+   "ato",
+   "bens",
+   "bloque",
+   "brasil",
+   "caso",
+   "determ",
+   "ibanei",
+   "ligaca",
+   "master",
+   "mendon",
+   "presid",
+   "reassu",
+   "relato",
+   "rocha",
+   "rueda",
+   "stf",
+   "suspei",
+   "uniao"
+  ],
+  "video_id": "QvY5FD5z5VM",
+  "fotos": [
+   "File:Ministro da Justiça, André Mendonça.webm",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg",
+   "File:Marcha das Mulheres Negras em Brasília 2015.webm",
+   "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg",
+   "File:Cachoeira de Brasília 1959-4.jpg",
+   "File:Construção de Brasília 1959-24.jpg"
   ]
  }
 ]
