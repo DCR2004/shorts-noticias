@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-07T00:09:02.584364+00:00",
-  "manchete": "Paulo Dantas renuncia ao governo de Alagoas",
-  "titulo": "Paulo Dantas renuncia ao governo de Alagoas para assumir vaga no TCE",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/06/governador-de-alagoas-renuncia.ghtm"
-  ],
-  "tokens": [
-   "alagoa",
-   "assumi",
-   "dantas",
-   "govern",
-   "paulo",
-   "renunc",
-   "tce",
-   "vaga"
-  ],
-  "video_id": "OoQ0xU_LVbI",
-  "fotos": [
-   "File:Relator revoga prisão de motoboy investigado por atear fogo em estátua de Borba Gato 05.08.21.webm",
-   "File:Paulo dantas, governador de Alagoas.jpg",
-   "File:Wiki Convida Adriana Capretz (13 07 2022) - Afundamentos de solo em Maceió (1080p).webm",
-   "File:Danta in São Paulo Zoo.jpg",
-   "File:Presidente da Assembléia Legislativa de Alagoas Marcelo Victor Correia dos Santos.jpg",
-   "File:Palacete da Assembléia Legislativa do Estado de Alagoas, RELU (01).jpg"
-  ]
- },
- {
   "data": "2026-12-07T00:39:35.937045+00:00",
   "manchete": "Prefeitura pede fim de ação sobre estátua da Havan",
   "titulo": "Prefeitura de São Luís pede fim de ação contra estátua da Havan",
@@ -13151,6 +13123,33 @@
    "File:Nikolas Ferreira in 2023 (cropped).jpg",
    "File:2020-03-24 Pronunciamento do Presidente da República, Jair Bolsonaro em Rede Nacional de Rádio e Televisão - 49695919452 (cropped 2).jpg",
    "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T15:11:55.002593+00:00",
+  "manchete": "Alcolumbre adia fim da reeleicao",
+  "titulo": "Senado adia votacao sobre fim da reeleicao e agencias reguladoras para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/alcolumbre-adia-2027-fim-reeleicao-indicacoes-agencias-reguladoras/",
+   "https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "adia",
+   "agenci",
+   "alcolu",
+   "descar",
+   "fim",
+   "indica",
+   "mudanc",
+   "reelei",
+   "regula",
+   "votaca"
+  ],
+  "video_id": "MV3LEdOkCJs",
+  "fotos": [
+   "File:Pacheco destaca acordo entre Senado e Bandeirantes para troca de conteúdos sobre o Bicentenário.webm"
   ]
  }
 ]
