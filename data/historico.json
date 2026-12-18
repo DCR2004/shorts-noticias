@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-07T11:41:57.342671+00:00",
-  "manchete": "Juíza nega indenização do PT contra Flávio Bolsonaro",
-  "titulo": "Juiza nega processo do PT contra Flavio Bolsonaro por apelido",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/colunas/grande-angular/juiza-nega-condenar-flavio-por-chamar-o-pt-de-partido-dos-traficantes"
-  ],
-  "tokens": [
-   "chamar",
-   "conden",
-   "flavio",
-   "juiza",
-   "nega",
-   "partid",
-   "trafic"
-  ],
-  "video_id": "XFMAjh12f5I",
-  "fotos": [
-   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
-   "File:Partido dos Trabalhadores - Diretório Estadual de Mato Grosso 2024-9426.jpg",
-   "File:Dilma discursando em congresso do Partido dos Trabalhadores, em junho de 2017.jpg",
-   "File:Brasilia DF Brasil - Tribunal de Justiça DF - panoramio.jpg",
-   "File:TJDFT 2012.jpg"
-  ]
- },
- {
   "data": "2026-12-07T12:10:54.330556+00:00",
   "manchete": "Governo anuncia novas medidas de ajuste fiscal",
   "titulo": "Governo Lula anuncia novas medidas de ajuste fiscal nesta segunda-feira",
@@ -13212,6 +13186,43 @@
    "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
    "File:Palácio do Itamaraty 6.jpg",
    "File:Palácio do Itamaraty - iluminado - LGBTQIA+.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-18T21:10:31.011359+00:00",
+  "manchete": "Michelle Bolsonaro é diplomada senadora",
+  "titulo": "Michelle Bolsonaro recebe diploma de senadora no Distrito Federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/grande-angular/michelle-bolsonaro-e-diplomada-senadora-com-foto-do-ex-presidente",
+   "https://www.metropoles.com/colunas/grande-angular/deputada-de-nikolas-e-diplomada-com-foto-de-bolsonaro-e-plateia-reage",
+   "https://www.gazetadopovo.com.br/republica/bolsonaro-e-michelle-redefinem-estrategia-para-enfrentar-alcolumbre-na-disputa-pelo-senado/"
+  ],
+  "tokens": [
+   "alcolu",
+   "bolson",
+   "deputa",
+   "diplom",
+   "disput",
+   "enfren",
+   "estrat",
+   "foto",
+   "michel",
+   "nikola",
+   "platei",
+   "presid",
+   "reage",
+   "redefi",
+   "senado"
+  ],
+  "video_id": "LWrgPw_fMJA",
+  "fotos": [
+   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
+   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
+   "File:Pronunciamento do presidente da República Jair Bolsonaro (06-03-2020).webm",
+   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
+   "File:Jair Bolsonaro (cropped).jpg",
+   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 2.jpg"
   ]
  }
 ]
