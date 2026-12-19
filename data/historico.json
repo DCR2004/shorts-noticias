@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-07T22:41:07.173611+00:00",
-  "manchete": "Gilmar diverge sobre 2º turno no Rio",
-  "titulo": "STF divide votos sobre segundo turno no Rio de Janeiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/gilmar-mendes-diverge-de-zanin-e-defende-analise-de-pedido-por-2o-turno-no-rio/",
-   "https://www.poder360.com.br/poder-justica/gilmar-diverge-e-vota-para-analisar-pedido-de-2o-turno-no-rj/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diverge-e-vota-pela-continuidade-de-acao-no-stf-por-2o-turno-no-rj-placar-esta-2-a-1.shtml",
-   "https://www.cartacapital.com.br/politica/gilmar-mendes-diverge-de-zanin-e-vota-pela-analise-de-acao-sobre-2o-turno-no-rio/"
-  ],
-  "tokens": [
-   "1",
-   "2",
-   "acao",
-   "analis",
-   "contin",
-   "defend",
-   "diverg",
-   "gilmar",
-   "mendes",
-   "pedido",
-   "placar",
-   "rio",
-   "stf",
-   "turno",
-   "vota",
-   "zanin"
-  ],
-  "video_id": "S_LYxIdEalQ",
-  "fotos": [
-   "File:Gilmar Mendes 2016.jpg",
-   "File:ADPF 153 - Presidente do STF Cezar Peluso e ministro Gilmar Mendes.jpg",
-   "File:Posse do Doutor Cristiano Zanin Martins no STF (53092177075).jpg",
-   "File:17.06.2026 - Cristiano Zanin (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-07T23:09:53.703529+00:00",
   "manchete": "Cleitinho propõe secretaria em MG",
   "titulo": "Cleitinho Azevedo quer criar secretaria anticorrupção em Minas Gerais",
@@ -13232,6 +13195,39 @@
    "File:Sessão Solene em Homenagem ao dia Internacional da Conscientização do Autismo, Câmara dos Deputados, 2 de abril de 2012 (3).jpg",
    "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
    "File:Congresso Nacional do Brasil - Purple Day (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T11:40:38.291883+00:00",
+  "manchete": "Senado aponta fome e questiona verba Yanomami",
+  "titulo": "Senado aponta relatos de fome Yanomami e cobra contas de 1,8 bilhão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/relatorio-do-senado-aponta-volta-da-fome-na-terra-ianomami/",
+   "https://www.gazetadopovo.com.br/republica/relatorio-do-senado-aponta-volta-da-fome-em-territorio-yanomami-e-questiona-gastos-de-r-18-bilhao/"
+  ],
+  "tokens": [
+   "aponta",
+   "bilion",
+   "fome",
+   "gasto",
+   "ianoma",
+   "questi",
+   "relato",
+   "senado",
+   "terra",
+   "territ",
+   "volta",
+   "yanoma"
+  ],
+  "video_id": "pai8LOTNUWU",
+  "fotos": [
+   "File:Direitos Humanos - Ministra Damares Alves discursa na ONU (2022).webm",
+   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
+   "File:Terras indígenas (19-07-12).webm",
+   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
+   "File:Congresso Nacional (29532231602).jpg",
+   "File:Bandeira do Tribunal de Contas da União.png"
   ]
  }
 ]
