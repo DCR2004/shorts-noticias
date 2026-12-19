@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-07T22:12:09.097636+00:00",
-  "manchete": "Bolsonaro pede Vitor Hugo na defesa no STF",
-  "titulo": "Bolsonaro pede inclusão de Major Vitor Hugo na defesa no STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/bolsonaro-pede-que-deputado-do-pl-integre-sua-defesa-no-stf.ghtm",
-   "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-inclusao-do-deputado-eleito-major-vitor-hugo-na-sua-equipe-de-defesa-no-stf/",
-   "https://www.cartacapital.com.br/carta-capital/alem-da-dosimetria-a-proxima-cartada-da-defesa-de-bolsonaro-no-stf/"
-  ],
-  "tokens": [
-   "alem",
-   "bolson",
-   "cartad",
-   "defesa",
-   "deputa",
-   "dosime",
-   "eleito",
-   "equipe",
-   "hugo",
-   "inclus",
-   "integr",
-   "major",
-   "pede",
-   "proxim",
-   "stf",
-   "vitor"
-  ],
-  "video_id": "iO3_Iol5k3s",
-  "fotos": [
-   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
-   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
-   "File:Diário Oficial publica indicação de Alexandre de Moraes para ministro do STF.webm",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg",
-   "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
-   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg"
-  ]
- },
- {
   "data": "2026-12-07T22:41:07.173611+00:00",
   "manchete": "Gilmar diverge sobre 2º turno no Rio",
   "titulo": "STF divide votos sobre segundo turno no Rio de Janeiro",
@@ -13243,6 +13205,33 @@
    "File:Geraldo Alckmin TV A Crítica.jpg",
    "File:Dia das Comunicações - Marechal Rondon.webm",
    "File:Geraldo Alckmin (8533456890).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T11:11:59.789945+00:00",
+  "manchete": "Piso de R$ 6.500 para farmacêuticos avança",
+  "titulo": "Câmara avança com piso de 6.500 reais para farmacêuticos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/camara-avanca-com-projeto-de-piso-de-r-6-500-para-farmaceuticos/"
+  ],
+  "tokens": [
+   "500",
+   "6",
+   "avanca",
+   "camara",
+   "farmac",
+   "piso",
+   "projet"
+  ],
+  "video_id": "32MdakqqyDw",
+  "fotos": [
+   "File:Bolsonaro participa de homenagem ao Comando de Operações Especiais do Exército..webm",
+   "File:Empatia é ponto de partida para reflexões de seminário LGBT na Câmara dos Deputados (17783253440).jpg",
+   "File:Histórias do Brasil - Dois impeachments em apenas dez dias.webm",
+   "File:Sessão Solene em Homenagem ao dia Internacional da Conscientização do Autismo, Câmara dos Deputados, 2 de abril de 2012 (3).jpg",
+   "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
+   "File:Congresso Nacional do Brasil - Purple Day (1).jpg"
   ]
  }
 ]
