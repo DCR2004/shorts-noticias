@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-08T16:42:50.017267+00:00",
-  "manchete": "Lula veta projeto sobre síndrome de Tourette",
-  "titulo": "Lula veta projeto que equiparava síndrome de Tourette a deficiência",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/lula-veta-integralmente-projeto-que-equiparava-sindrome-de-tourette-a-deficiencia/",
-   "https://www.gazetadopovo.com.br/republica/lula-veta-reconhecimento-automatico-de-pessoas-com-sindrome-de-tourette-como-pcd/"
-  ],
-  "tokens": [
-   "automa",
-   "defici",
-   "equipa",
-   "integr",
-   "lula",
-   "pcd",
-   "pessoa",
-   "projet",
-   "reconh",
-   "sindro",
-   "touret",
-   "veta"
-  ],
-  "video_id": "L0Ve16diqlY",
-  "fotos": []
- },
- {
   "data": "2026-12-08T17:10:16.488396+00:00",
   "manchete": "TSE não deve avançar em ações contra Lula e Flávio",
   "titulo": "TSE avalia que ações contra Lula e Flavio Bolsonaro nao devem avancar",
@@ -13099,6 +13073,30 @@
    "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145434).jpg",
    "File:Margareth Menezes - Show de Cidadania 2000.jpg",
    "File:Margareth Menezes at 2025 Cannes Red Carpet for O Agente Secreto.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T23:42:07.142522+00:00",
+  "manchete": "Lula se irrita com pressão sobre ministérios",
+  "titulo": "Lula demonstra irritação com pressões para formação de ministério",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-se-irrita-com-pressao-para-indicar-ministros-de-novo-governo/"
+  ],
+  "tokens": [
+   "govern",
+   "indica",
+   "irrita",
+   "lula",
+   "minist",
+   "novo",
+   "pressa"
+  ],
+  "video_id": "ydc8Yn7mCGw",
+  "fotos": [
+   "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm",
+   "File:Rosângela Simões, Nayara Fernandes da Silva Leite, Criola.webm",
+   "File:Governo - Posse presidencial.webm"
   ]
  }
 ]
