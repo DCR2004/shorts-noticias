@@ -1,55 +1,5 @@
 [
  {
-  "data": "2026-12-08T15:39:22.902967+00:00",
-  "manchete": "Homem ameaça explodir carro no Itamaraty",
-  "titulo": "Homem ameaça explodir carro em frente ao Itamaraty em Brasilia",
-  "categoria": "SEGURANÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/homem-ameaca-explodir-carro-em-frente-ao-itamaraty/",
-   "https://www.infomoney.com.br/politica/pm-fecha-esplanada-dos-ministerios-apos-homem-ameacar-atear-fogo-ao-corpo-em-carro/",
-   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/df-homem-ameaca-explodir-veiculo-e-policia-fecha-vias-na-esplanada",
-   "https://www.metropoles.com/distrito-federal/homem-que-ameacou-explodir-carro-no-itamaraty-pediu-para-falar-com-deputado",
-   "https://www.cartacapital.com.br/politica/homem-ameaca-explodir-carro-em-frente-ao-itamaraty-em-brasilia/",
-   "https://www.cnnbrasil.com.br/politica/pm-interdita-via-em-frente-ao-itamaraty-apos-homem-ameacar-explodir-carro/",
-   "https://www.poder360.com.br/poder-flash/homem-ameaca-explosao-em-carro-na-frente-do-itamaraty/",
-   "https://revistaoeste.com/politica/homem-ameaca-explodir-veiculo-diante-do-itamaraty/"
-  ],
-  "tokens": [
-   "ameaca",
-   "apos",
-   "atear",
-   "brasil",
-   "carro",
-   "corpo",
-   "deputa",
-   "diante",
-   "esplan",
-   "explod",
-   "falar",
-   "fecha",
-   "fogo",
-   "frente",
-   "homem",
-   "interd",
-   "itamar",
-   "minist",
-   "pediu",
-   "polici",
-   "veicul",
-   "via",
-   "vias"
-  ],
-  "video_id": "MxT66nzkF04",
-  "fotos": [
-   "File:Abertura da exposição \"Centenário Mandela\" no palácio Itamaraty.webm",
-   "File:Palácio do Itamaraty 4.jpg",
-   "File:Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:Palácio do Itamaraty 3.jpg",
-   "File:Esplanada dos Ministérios (52232232753).jpg",
-   "File:Esplanada dos Ministérios (48205132557).jpg"
-  ]
- },
- {
   "data": "2026-12-08T16:12:30.126729+00:00",
   "manchete": "Câmara resiste a corte de emendas",
   "titulo": "Câmara resiste a corte de emendas e cobra Judiciário no pacote fiscal",
@@ -13127,6 +13077,40 @@
   "video_id": "V3NwoZhTjLM",
   "fotos": [
    "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm"
+  ]
+ },
+ {
+  "data": "2026-12-19T22:41:12.709343+00:00",
+  "manchete": "Justiça cobra detalhes sobre show de Roger Waters",
+  "titulo": "Justiça cobra detalhes do governo sobre show de Roger Waters na posse de Lula",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/",
+   "https://www.gazetadopovo.com.br/republica/vereador-aciona-justica-para-que-uniao-de-detalhes-sobre-show-de-rogers-waters/"
+  ],
+  "tokens": [
+   "aciona",
+   "detalh",
+   "govern",
+   "justic",
+   "lula",
+   "manda",
+   "posse",
+   "roger",
+   "rogers",
+   "show",
+   "uniao",
+   "veread",
+   "waters"
+  ],
+  "video_id": "4tn4EDHLt8o",
+  "fotos": [
+   "File:Let's Talk It Over with Frank Barat, Yanis Varoufakis, Roger Waters, Noura Erakat - DiEM25.webm",
+   "File:Roger Waters, May 18 2008.jpg",
+   "File:20 anos de Visibilidade Trans - limitações, mudanças e possibilidades.webm",
+   "File:180505 Roger Waters Gdansk Konstytucja KOD.jpg",
+   "File:Edifício do Centro Cultural da Justiça Federal - Rio de Janeiro - 20220911114940.jpg",
+   "File:Edifício do Centro Cultural da Justiça Federal - Rio de Janeiro - 20220911112938.jpg"
   ]
  }
 ]
