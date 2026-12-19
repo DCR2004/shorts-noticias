@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-07T18:39:33.952895+00:00",
-  "manchete": "Tarcísio critica polarização política",
-  "titulo": "Tarcisio critica polarizacao politica e questiona futuro em 2030",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/07/tarcisio-critica-polarizacao-ao-falar-de-2030-para-onde-esta-nos-levando.htm"
-  ],
-  "tokens": [
-   "2030",
-   "critic",
-   "falar",
-   "levand",
-   "polari",
-   "tarcis"
-  ],
-  "video_id": "bTrla5m5Zpg",
-  "fotos": [
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (46600211135).jpg",
-   "File:Palácio dos Bandeirantes 2018 052.jpg"
-  ]
- },
- {
   "data": "2026-12-07T19:09:43.938814+00:00",
   "manchete": "Valdemar viaja aos EUA para encontrar Eduardo",
   "titulo": "Valdemar Costa Neto viaja aos EUA para encontrar Eduardo Bolsonaro",
@@ -13260,6 +13238,36 @@
    "File:Proposições Remanescentes do Dia Anterior. Dep. Guilherme Boulos (PSOL - SP).jpg",
    "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
    "File:Guilherme Boulos (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T01:41:06.032176+00:00",
+  "manchete": "AGU processa Meta e TikTok por anúncios de bets",
+  "titulo": "AGU processa Meta e TikTok por anúncios de bets",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/economia/agu-processa-meta-e-tiktok-por-anuncios-de-bets/",
+   "https://www.cartacapital.com.br/justica/agu-vai-a-justica-contra-meta-e-tiktok-por-lucros-com-anuncios-de-bets/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
+  ],
+  "tokens": [
+   "agu",
+   "anunci",
+   "bets",
+   "justic",
+   "lucros",
+   "meta",
+   "proces",
+   "tiktok"
+  ],
+  "video_id": "8kC1vPnH67k",
+  "fotos": [
+   "File:Ministro da Advocacia-Geral da União, José Levi.webm",
+   "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg",
+   "File:Quinta Turma suspende ação contra ex-governador José Roberto Arruda até definição sobre perícia 24.9.webm",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909316).jpg",
+   "File:Brasilia DF Brasil - Tribunal de Justiça DF - panoramio.jpg",
+   "File:Divisa entre Distrito Federal e Goiás - Movimento em estradas- placas de sinalização, movimento de caminhões e carros (14998782281).jpg"
   ]
  }
 ]
