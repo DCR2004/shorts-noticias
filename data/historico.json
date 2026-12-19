@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-08T10:44:51.853160+00:00",
-  "manchete": "Valdemar defende Nikolas no PL",
-  "titulo": "Valdemar Costa Neto defende Nikolas Ferreira após críticas de filhos de Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-partidos-politicos/valdemar-sai-em-defesa-de-nikolas-apos-criticas-de-filhos-de-bolsonaro/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/valdemar-defende-nikolas-e-diz-que-ele-e-fiel-a-bolsonaro-em-meio-a-atrito-com-filhos-do-ex-presidente.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/valdemar-defende-nikolas-e-diz-que-ele-e-fiel-a-bolsonaro-em-meio-a-atrito-com-filhos-do-ex-presidente.shtml"
-  ],
-  "tokens": [
-   "apos",
-   "atrito",
-   "bolson",
-   "critic",
-   "defend",
-   "defesa",
-   "fiel",
-   "filhos",
-   "meio",
-   "nikola",
-   "presid",
-   "sai",
-   "valdem"
-  ],
-  "video_id": "EAhdwCFZGJs",
-  "fotos": [
-   "File:02.08.2023 - Nikolas Ferreira.jpg",
-   "File:Nikolas Ferreira in 2023 (cropped).jpg",
-   "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg",
-   "File:Logo cian Partido Liberal de Chile.png"
-  ]
- },
- {
   "data": "2026-12-08T11:11:57.546398+00:00",
   "manchete": "Ministro da Justiça presta depoimento na Câmara",
   "titulo": "Ministro da Justiça presta depoimento na Câmara sobre trocas na Polícia Federal",
@@ -13154,5 +13121,29 @@
   ],
   "video_id": "2gX-KQ838-g",
   "fotos": []
+ },
+ {
+  "data": "2026-12-19T17:39:29.797974+00:00",
+  "manchete": "STF discutirá auxílio de Brumadinho em janeiro",
+  "titulo": "STF marca audiência sobre Brumadinho no dia em que tragédia completa 8 anos",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desastre-fara-8-anos/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos"
+  ],
+  "tokens": [
+   "8",
+   "brumad",
+   "caso",
+   "desast",
+   "fara",
+   "stf",
+   "voltar"
+  ],
+  "video_id": "Kzf_2Cjfvjw",
+  "fotos": [
+   "File:Ministro Edson Fachin (3x4).jpg",
+   "File:Edson Fachin (3x4).jpg"
+  ]
  }
 ]
