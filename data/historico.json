@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-08T14:40:33.638298+00:00",
-  "manchete": "Lula acelera negociações com o Centrão",
-  "titulo": "Lula acelera negociações com o Centrão para aprovar ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/rui-costa-deve-ser-o-proximo-nome-confirmado-no-lula-4-presidente-vai-acelerar-negociacoes-com-centrao.ghtml",
-   "https://www.gazetadopovo.com.br/republica/fechado-com-centrao-o-que-esta-por-tras-da-negociacao-de-lula/"
-  ],
-  "tokens": [
-   "4",
-   "aceler",
-   "centra",
-   "confir",
-   "costa",
-   "deve",
-   "fechad",
-   "lula",
-   "negoci",
-   "nome",
-   "presid",
-   "proxim",
-   "rui",
-   "tras"
-  ],
-  "video_id": "WXvfY2FNuZA",
-  "fotos": [
-   "File:PM destaca \"papel extraordinário\" de empresário com \"grande visão\".webm",
-   "File:Rui Costa, Bruno Lage, Luís Filipe Vieira.png",
-   "File:Rui Costa-IMG 1757.jpg",
-   "File:Palacio do Planalto - Brasilia.jpg"
-  ]
- },
- {
   "data": "2026-12-08T15:09:56.788797+00:00",
   "manchete": "PT quer relatar novo ajuste fiscal na Câmara",
   "titulo": "PT quer relatoria de novo ajuste fiscal na Câmara",
@@ -13120,6 +13087,46 @@
    "File:Posse Ministro Paulo Pimenta.jpg",
    "File:Capsicum baccatum in Saúde flea market, São Paulo, Brazil.jpg",
    "File:Eleição estadual Rio Grande do Sul 2014 Senado.png"
+  ]
+ },
+ {
+  "data": "2026-12-19T21:39:51.401367+00:00",
+  "manchete": "Governo publica MP para socorrer o BRB",
+  "titulo": "Governo publica MP com regras para acordo que busca salvar o BRB",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
+   "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
+   "https://www.metropoles.com/colunas/grande-angular/lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf"
+  ],
+  "tokens": [
+   "acordo",
+   "apos",
+   "assina",
+   "brb",
+   "busca",
+   "fux",
+   "garant",
+   "govern",
+   "homolo",
+   "juridi",
+   "lula",
+   "medida",
+   "provis",
+   "public",
+   "regula",
+   "salvar",
+   "socorr",
+   "stf"
+  ],
+  "video_id": "sy8ly973-dE",
+  "fotos": [
+   "File:Economia - nova presidência na Caixa.webm",
+   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 5.jpg",
+   "File:I Jornada de Direito Processual Civil.jpg",
+   "File:Caixa Econômica Federal do SCS.jpg",
+   "File:Caixa Econômica Araçatuba.jpg"
   ]
  }
 ]
