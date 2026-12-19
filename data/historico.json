@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-07T21:40:13.168037+00:00",
-  "manchete": "Governo anuncia novo pacote fiscal",
-  "titulo": "Governo anuncia pacote fiscal com corte de gastos e limite em emendas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
-   "https://www.cartacapital.com.br/economia/com-cortes-em-emendas-e-gastos-publicos-governo-lula-apresenta-novo-pacote-fiscal/"
-  ],
-  "tokens": [
-   "100",
-   "ajuste",
-   "aprese",
-   "bilhoe",
-   "cortes",
-   "emenda",
-   "fiscal",
-   "gastos",
-   "govern",
-   "lula",
-   "novo",
-   "pacote",
-   "public",
-   "reduzi"
-  ],
-  "video_id": "5ZOVXi9RfMY",
-  "fotos": [
-   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
-   "File:Palácio do Planalto - 2 (8726935114).jpg",
-   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
-   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg",
-   "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
-   "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
-  ]
- },
- {
   "data": "2026-12-07T22:12:09.097636+00:00",
   "manchete": "Bolsonaro pede Vitor Hugo na defesa no STF",
   "titulo": "Bolsonaro pede inclusão de Major Vitor Hugo na defesa no STF",
@@ -13253,6 +13218,31 @@
    "File:Erika Hilton - maio de 2022.jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.5.jpg",
    "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.7.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T10:39:39.025224+00:00",
+  "manchete": "Nova rede segura na posse de Lula",
+  "titulo": "Governo usará nova rede de segurança na posse de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/rede-privativa-do-governo-e-avaliada-para-posse-e-novo-ministerio/"
+  ],
+  "tokens": [
+   "avalia",
+   "govern",
+   "minist",
+   "novo",
+   "posse",
+   "privat",
+   "rede"
+  ],
+  "video_id": "R1PaujxtnGg",
+  "fotos": [
+   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
+   "File:Geraldo Alckmin TV A Crítica.jpg",
+   "File:Dia das Comunicações - Marechal Rondon.webm",
+   "File:Geraldo Alckmin (8533456890).jpg"
   ]
  }
 ]
