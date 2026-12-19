@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-08T09:11:53.891608+00:00",
-  "manchete": "Lula define dois ministros para novo mandato",
-  "titulo": "Lula define dois ministros e negocia Esplanada para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-2/",
-   "https://www.cnnbrasil.com.br/politica/a-menos-de-um-mes-da-posse-lula-definiu-apenas-dois-ministros-da-esplanada/"
-  ],
-  "tokens": [
-   "apenas",
-   "defini",
-   "dois",
-   "esplan",
-   "foram",
-   "lula",
-   "mandat",
-   "mes",
-   "minist",
-   "posse"
-  ],
-  "video_id": "G74OXs6cdLc",
-  "fotos": [
-   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
-   "File:Palácio do Planalto (14091328829).jpg",
-   "File:Arquivo S - há 40 anos, ditadura fechava o Congresso.webm",
-   "File:Palácio do Planalto (14277980235).jpg",
-   "File:National Congress of Brazil.jpg",
-   "File:Congresso do Brasil.jpg"
-  ]
- },
- {
   "data": "2026-12-08T09:39:27.574405+00:00",
   "manchete": "Câmara vota PEC da maioridade penal nesta terça",
   "titulo": "Comissão da Câmara vota PEC que reduz maioridade penal para dezesseis anos",
@@ -13186,5 +13155,32 @@
    "File:Exclusiva de Jair Bolsonaro parcerias.webm",
    "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm"
   ]
+ },
+ {
+  "data": "2026-12-19T16:09:45.312744+00:00",
+  "manchete": "Moraes reduz penas de 107 condenados por atos golpistas",
+  "titulo": "Moraes reduz penas de mais condenados por atos golpistas no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.infomoney.com.br/mercados/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107/",
+   "https://www.metropoles.com/brasil/moraes-penas-condenados-casos"
+  ],
+  "tokens": [
+   "1",
+   "107",
+   "40",
+   "8",
+   "atos",
+   "casos",
+   "chega",
+   "conden",
+   "golpis",
+   "moraes",
+   "penas",
+   "reduz",
+   "total"
+  ],
+  "video_id": "jZZ6RYu-c_4",
+  "fotos": []
  }
 ]
