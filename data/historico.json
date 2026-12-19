@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-08T12:39:33.560751+00:00",
-  "manchete": "Secretários reagem à PEC do ajuste fiscal",
-  "titulo": "Secretários de Educação criticam PEC do governo e apontam riscos na merenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/secretarios-de-educacao-preparam-reacao-contra-pec-do-ajuste-fiscal/",
-   "https://g1.globo.com/economia/noticia/2026/12/08/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude.ghtml",
-   "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss"
-  ],
-  "tokens": [
-   "3",
-   "ajuste",
-   "benefi",
-   "cortar",
-   "defend",
-   "dez",
-   "educac",
-   "faria",
-   "fiscal",
-   "lima",
-   "mudanc",
-   "pec",
-   "pedem",
-   "preve",
-   "quer",
-   "reagem",
-   "revisa",
-   "saude",
-   "secret",
-   "trilho"
-  ],
-  "video_id": "99TDMUxDcRU",
-  "fotos": [
-   "File:Fenprof vai apresentar parecer ao Ministério da Educação.webm",
-   "File:Fachada do Ministério da Educação (MEC) (15837724253).jpg",
-   "File:Fachada do Ministério da Educação (MEC) (15835268074).jpg"
-  ]
- },
- {
   "data": "2026-12-08T13:10:50.354993+00:00",
   "manchete": "STF eleva salario medio de juizes federais",
   "titulo": "STF limita penduricalhos e eleva salarios de juizes federais",
@@ -13140,6 +13101,30 @@
    "File:“Nunca ganhei 1 centavo do Neymar”, revela David Brazil.webm",
    "File:Nikole Ferreira (cropped).jpg",
    "File:Nikolas Ferreira, vereador (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T19:40:45.787959+00:00",
+  "manchete": "Moraes solta ex-chefe da Polícia Civil do Rio",
+  "titulo": "Moraes revoga prisão preventiva de ex-chefe da Polícia Civil do Rio",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio"
+  ],
+  "tokens": [
+   "chefe",
+   "civil",
+   "moraes",
+   "polici",
+   "prisao",
+   "revoga",
+   "rio"
+  ],
+  "video_id": "k6nFrh4sXec",
+  "fotos": [
+   "File:Polícia do Senado Federal (6309360776).jpg",
+   "File:Polícia do Senado Federal (6478897123).jpg"
   ]
  }
 ]
