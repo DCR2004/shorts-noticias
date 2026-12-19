@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-08T02:09:44.072161+00:00",
-  "manchete": "Senado vota projeto sobre contas de políticos",
-  "titulo": "Senado vota projeto que pune recusa de banco a políticos e investigados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/senado-vota-nesta-terca-feira-projeto-que-pune-discriminacao-contra-politicos/"
-  ],
-  "tokens": [
-   "discri",
-   "feira",
-   "politi",
-   "projet",
-   "pune",
-   "senado",
-   "terca",
-   "vota"
-  ],
-  "video_id": "Qdnfajuoz5Q",
-  "fotos": [
-   "File:Presidente do parlamento português visita Senado para tratar do bicentenário da Independência.webm",
-   "File:Senado2006.jpg",
-   "File:STF decide manter Eduardo Cunha na prisão.webm",
-   "File:Dep. Dani Cunha.jpg",
-   "File:Eduardo Cunha.jpg",
-   "File:Eduardo Cunha e Claudia Cruz (crop).jpg"
-  ]
- },
- {
   "data": "2026-12-08T02:39:14.385144+00:00",
   "manchete": "Paulo Dantas vai para o Tribunal de Contas",
   "titulo": "Ex-governador de Alagoas Paulo Dantas e aprovado para o Tribunal de Contas",
@@ -13187,6 +13159,32 @@
    "File:Left to right- Helder Barbalho, Baleia Rossi, Alceu Moreira together in 2023 (52992242395).jpg",
    "File:São Paulo em 1985.webm",
    "File:CCJ Câmara dos Deputados (21466018090).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T15:09:39.425290+00:00",
+  "manchete": "Eduardo critica Nikolas Ferreira",
+  "titulo": "Eduardo Bolsonaro critica Nikolas Ferreira em video nas redes sociais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/eduardo-diz-que-nikolas-quer-evitar-confronto-com-bolsonaro/"
+  ],
+  "tokens": [
+   "bolson",
+   "confro",
+   "eduard",
+   "evitar",
+   "nikola",
+   "quer"
+  ],
+  "video_id": "sU-p1MvA4SM",
+  "fotos": [
+   "File:Eduardo Bolsonaro.ogg",
+   "File:Eduardo Bolsonaro em maio de 2019.jpg",
+   "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
+   "File:Eduardo Bolsonaro em abril de 2019.jpg",
+   "File:Lobbe Neto - Camara dos Deputados 03.jpg",
+   "File:Lobbe Neto - Camara dos Deputados 02.jpg"
   ]
  }
 ]
