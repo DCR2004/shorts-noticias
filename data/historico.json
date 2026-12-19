@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-08T10:10:07.774111+00:00",
-  "manchete": "Centrão quer cortes no Judiciário",
-  "titulo": "Centrão quer incluir Judiciário em cortes de gastos do governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
-   "https://www.gazetadopovo.com.br/economia/governo-lula-tenta-novamente-taxar-lci-lca-novo-pacote-ajuste-fiscal/"
-  ],
-  "tokens": [
-   "ajuste",
-   "articu",
-   "centra",
-   "fiscal",
-   "govern",
-   "inclui",
-   "judici",
-   "lca",
-   "lci",
-   "lula",
-   "novame",
-   "novo",
-   "pacote",
-   "resist",
-   "taxar",
-   "tenta",
-   "tribut"
-  ],
-  "video_id": "mzgx9MUBdew",
-  "fotos": [
-   "File:National Congress of Brazil in Brasília.jpg",
-   "File:Construção do Congresso Nacional 1959-1.jpg",
-   "File:Reflexos do Planalto.jpg"
-  ]
- },
- {
   "data": "2026-12-08T10:44:51.853160+00:00",
   "manchete": "Valdemar defende Nikolas no PL",
   "titulo": "Valdemar Costa Neto defende Nikolas Ferreira após críticas de filhos de Bolsonaro",
@@ -13168,5 +13133,26 @@
    "File:Aécio Neves, Aécio, Conselho Nacional de Justiça, Comissão de Constituição e Justiça, Senado Federal, Senado, Brasília, Brasil (19538848948).jpg",
    "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg"
   ]
+ },
+ {
+  "data": "2026-12-19T17:09:45.029011+00:00",
+  "manchete": "Congresso derruba veto e cria cadastro de torcedores",
+  "titulo": "Congresso derruba veto e cria Cadastro Nacional de Torcedores",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/congresso-derruba-veto-e-torna-obrigatorio-cadastro-nacional-de-torcedores/"
+  ],
+  "tokens": [
+   "cadast",
+   "congre",
+   "derrub",
+   "nacion",
+   "obriga",
+   "torced",
+   "torna",
+   "veto"
+  ],
+  "video_id": "2gX-KQ838-g",
+  "fotos": []
  }
 ]
