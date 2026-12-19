@@ -1,54 +1,5 @@
 [
  {
-  "data": "2026-12-07T19:40:00.551044+00:00",
-  "manchete": "Governo vai cobrar IOF de títulos isentos",
-  "titulo": "Governo vai cobrar IOF em títulos isentos de Imposto de Renda",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca/",
-   "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-cobrar-iof-de-titulos-de-lci-e-lca/",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nova-rodada-do-ajuste-fiscal-preve-revisao-de-beneficios-para-evitar-fraude/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "benefi",
-   "cobran",
-   "cobrar",
-   "confir",
-   "decret",
-   "evitar",
-   "fiscal",
-   "fraude",
-   "govern",
-   "impost",
-   "inclui",
-   "iof",
-   "isento",
-   "lca",
-   "lci",
-   "nova",
-   "novo",
-   "pacote",
-   "presid",
-   "preve",
-   "renda",
-   "revisa",
-   "rodada",
-   "taxar",
-   "titulo"
-  ],
-  "video_id": "Zf701twIvx4",
-  "fotos": [
-   "File:Secretaria Nacional do Consumidor oferece cursos on-line sobre mercado e planejamento financeiro.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6098.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6101.jpg",
-   "File:Fotos produzidas pelo Senado (37029925881).jpg",
-   "File:Fotos produzidas pelo Senado (37029920781).jpg"
-  ]
- },
- {
   "data": "2026-12-07T20:11:43.617895+00:00",
   "manchete": "Gilmar Mendes afasta obrigação de indicar mulher",
   "titulo": "Gilmar Mendes descarta obrigatoriedade de Lula indicar mulher para o STF",
@@ -13268,5 +13219,27 @@
    "File:Gilmar Mendes.jpg",
    "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg"
   ]
+ },
+ {
+  "data": "2026-12-19T02:41:10.874579+00:00",
+  "manchete": "Congresso aprova medidas e eleva despesas",
+  "titulo": "Congresso aprova medidas que elevam despesas e geram alerta fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml"
+  ],
+  "tokens": [
+   "aprova",
+   "beness",
+   "congre",
+   "contas",
+   "expect",
+   "pacote",
+   "piora",
+   "public"
+  ],
+  "video_id": "AFg45M67oIs",
+  "fotos": []
  }
 ]
