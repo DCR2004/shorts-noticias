@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-08T01:09:34.241484+00:00",
-  "manchete": "Disputa na Câmara: Luiz Philippe mantém candidatura",
-  "titulo": "Disputa na Câmara: Luiz Philippe mantém candidatura pelo PL",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/luiz-philippe-mantem-candidatura-a-presidencia-da-camara-e-chama-motta-de-fantoche-de-lula/"
-  ],
-  "tokens": [
-   "camara",
-   "candid",
-   "chama",
-   "fantoc",
-   "luiz",
-   "lula",
-   "mantem",
-   "motta",
-   "philip",
-   "presid"
-  ],
-  "video_id": "9EfymU4IoW0",
-  "fotos": [
-   "File:Presidente Michel Temer se reuniu com líderes da base aliada da Câmara dos Deputados.webm",
-   "File:Renuncias de diteitos de deputado federal (2).png",
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III (Speech) - 1 October 2012.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
-   "File:Lobbe Neto - Camara dos Deputados 03.jpg"
-  ]
- },
- {
   "data": "2026-12-08T01:40:09.642772+00:00",
   "manchete": "Crise no PL após aceno a Lula",
   "titulo": "Crise no PL após aceno de Valdemar Costa Neto a Lula",
@@ -13194,6 +13164,31 @@
   "fotos": [
    "File:2019 Final da Copa América 2019 - 48225221476.jpg",
    "File:Ex-presidente Jair Bolsonaro visita o Congresso Nacional - 54670306799.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T14:12:08.454128+00:00",
+  "manchete": "STF condena ex-assessor do TSE a 11 anos de prisão",
+  "titulo": "STF condena ex-assessor do TSE Eduardo Tagliaferro a 11 anos de prisão",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml"
+  ],
+  "tokens": [
+   "11",
+   "4",
+   "assess",
+   "conden",
+   "meses",
+   "moraes",
+   "prisao",
+   "stf",
+   "tse"
+  ],
+  "video_id": "YLKYFmkVc_w",
+  "fotos": [
+   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm"
   ]
  }
 ]
