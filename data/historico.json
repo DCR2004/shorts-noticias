@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-07T23:39:08.520483+00:00",
-  "manchete": "PEC fiscal exige divulgação de salários públicos",
-  "titulo": "Nova PEC fiscal exige divulgação de salários de agentes públicos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-fiscal-exigira-que-vencimentos-salariais-de-todos-os-agentes-publicos-sejam-divulgados.shtml"
-  ],
-  "tokens": [
-   "agente",
-   "divulg",
-   "exigir",
-   "fiscal",
-   "pec",
-   "public",
-   "salari",
-   "sejam",
-   "todos",
-   "vencim"
-  ],
-  "video_id": "IWR9vOJoJHY",
-  "fotos": [
-   "File:Ministério do Planejamento projeta salário mínimo de R$ 667 em 2013.webm",
-   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181414830).jpg",
-   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
-   "File:CMO - Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (15148339153).jpg",
-   "File:Supreme Federal Court - Justice Statue.jpg",
-   "File:National Congress of Brazil, Brasilia.jpg"
-  ]
- },
- {
   "data": "2026-12-08T00:12:21.751886+00:00",
   "manchete": "Governo propõe PEC para limitar gastos públicos",
   "titulo": "Governo envia PEC que limita gastos se dívida subir",
@@ -13211,5 +13181,31 @@
   ],
   "video_id": "RsJH-TGjS1s",
   "fotos": []
+ },
+ {
+  "data": "2026-12-19T12:41:19.131998+00:00",
+  "manchete": "Alckmin cobra atuação firme contra o crime",
+  "titulo": "Alckmin defende retomada de territórios dominados pelo crime organizado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/alckmin-diz-que-crime-organizado-nao-pode-ditar-regras-nos-territorios/"
+  ],
+  "tokens": [
+   "alckmi",
+   "crime",
+   "ditar",
+   "nao",
+   "organi",
+   "pode",
+   "regras",
+   "territ"
+  ],
+  "video_id": "v_QELm_pdps",
+  "fotos": [
+   "File:Vem Comigo - Visita Alckmin.webm",
+   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
+   "File:Polícia Federal terá novo Diretor-Geral.webm",
+   "File:01.01.2023 - Posse de Geraldo Alckmin, Ministro de Estado do Desenvolvimento, Indústria e Comércio (52626328956).jpg"
+  ]
  }
 ]
