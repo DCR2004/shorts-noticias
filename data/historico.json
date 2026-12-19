@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-08T02:39:14.385144+00:00",
-  "manchete": "Paulo Dantas vai para o Tribunal de Contas",
-  "titulo": "Ex-governador de Alagoas Paulo Dantas e aprovado para o Tribunal de Contas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/ex-governador-e-aprovado-para-o-tribunal-de-contas-de-alagoas/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml"
-  ],
-  "tokens": [
-   "alagoa",
-   "apos",
-   "aprova",
-   "contas",
-   "ganha",
-   "govern",
-   "jato",
-   "renunc",
-   "tramit",
-   "tribun",
-   "vaga"
-  ],
-  "video_id": "u8AjM-DSMao",
-  "fotos": [
-   "File:Policiais acusados da morte de ambulante em São Paulo serão julgados pelo tribunal do júri 28.09.webm",
-   "File:Paulo dantas, governador de Alagoas (cropped).jpg",
-   "File:-AoVivo- Entrega de unidades habitacionais no Residencial Oiticica I, em Maceió (AL).webm",
-   "File:Paulo Dantas Foto Oficial.jpg",
-   "File:Palacete da Assembléia Legislativa do Estado de Alagoas, RELU (02).jpg",
-   "File:Deputado Estadual de Alagoas Antonio Ribeiro de Albuquerque.jpg"
-  ]
- },
- {
   "data": "2026-12-08T09:11:53.891608+00:00",
   "manchete": "Lula define dois ministros para novo mandato",
   "titulo": "Lula define dois ministros e negocia Esplanada para 2027",
@@ -13185,6 +13152,39 @@
    "File:Eduardo Bolsonaro em abril de 2019.jpg",
    "File:Lobbe Neto - Camara dos Deputados 03.jpg",
    "File:Lobbe Neto - Camara dos Deputados 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T15:41:12.811391+00:00",
+  "manchete": "Bolsonaro pede ao STF para receber família no Natal",
+  "titulo": "Bolsonaro pede autorização ao STF para receber familiares no Natal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/bolsonaro-pede-a-moares-para-receber-familia-de-michelle-e-jair-renan-na-ceia-de-natal/",
+   "https://www.poder360.com.br/poder-gente/bolsonaro-pede-para-receber-jair-renan-e-familia-de-michelle-no-natal/",
+   "https://revistaoeste.com/politica/bolsonaro-pede-a-moraes-que-libere-visita-de-9-familiares-na-noite-de-natal/"
+  ],
+  "tokens": [
+   "9",
+   "bolson",
+   "ceia",
+   "famili",
+   "jair",
+   "libere",
+   "michel",
+   "moares",
+   "moraes",
+   "natal",
+   "noite",
+   "pede",
+   "recebe",
+   "renan",
+   "visita"
+  ],
+  "video_id": "MDTqxPhBEMw",
+  "fotos": [
+   "File:Exclusiva de Jair Bolsonaro parcerias.webm",
+   "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm"
   ]
  }
 ]
