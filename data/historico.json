@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-07T21:09:48.077280+00:00",
-  "manchete": "Diretor da Anvisa afastado",
-  "titulo": "Diretor da Anvisa é afastado após investigação da Polícia Federal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/sociedade/diretor-da-anvisa-e-afastado-apos-denuncias-de-favorecimento-a-empresas/",
-   "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-empresas",
-   "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml"
-  ],
-  "tokens": [
-   "afasta",
-   "anvisa",
-   "apos",
-   "comand",
-   "daniel",
-   "denunc",
-   "direto",
-   "empres",
-   "favore",
-   "fiscal",
-   "pereir"
-  ],
-  "video_id": "7u-71J12nyU",
-  "fotos": [
-   "File:Anvisa aprova vacina Coronavac para faixa etária de 6 a 17 anos.webm",
-   "File:Mapa Anvisa Vacinas Covid Nov 2020.png",
-   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
-   "File:Diretora da ANVISA Meiruze Freitas (52795736521).jpg",
-   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
-   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
-  ]
- },
- {
   "data": "2026-12-07T21:40:13.168037+00:00",
   "manchete": "Governo anuncia novo pacote fiscal",
   "titulo": "Governo anuncia pacote fiscal com corte de gastos e limite em emendas",
@@ -13247,6 +13214,45 @@
    "File:Espaço Cultural do STJ promove, lançamento do livro “Recurso Especial\".webm",
    "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165238558.jpg",
    "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165251114.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T10:13:37.926470+00:00",
+  "manchete": "Boulos e Erika Hilton se filiam ao PT",
+  "titulo": "Boulos e Erika Hilton deixam o PSOL e se filiam ao PT em ato com Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/boulos-erika-hilton-e-outras-liderancas-deixam-o-psol-e-se-filiam-ao-pt-em-ato-com-lula/",
+   "https://www.cartacapital.com.br/politica/em-ato-com-lula-boulos-e-erika-hilton-se-filiam-ao-pt/",
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml"
+  ],
+  "tokens": [
+   "ato",
+   "bernar",
+   "boulos",
+   "campo",
+   "deixam",
+   "erika",
+   "evento",
+   "filiac",
+   "filiam",
+   "guilhe",
+   "hilton",
+   "lado",
+   "lidera",
+   "lula",
+   "oficia",
+   "outras",
+   "psol",
+   "sao"
+  ],
+  "video_id": "Sl_c1kl1JOE",
+  "fotos": [
+   "File:O que Marx, Lenin e Trotsky pensariam da nova esquerda- - Guilherme Boulos.webm",
+   "File:Erika Hilton em 2019.jpg",
+   "File:Erika Hilton - maio de 2022.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.5.jpg",
+   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.7.jpg"
   ]
  }
 ]
