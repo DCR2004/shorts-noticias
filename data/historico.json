@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-08T11:40:48.888779+00:00",
-  "manchete": "Governo propõe imposto de 5% para big techs",
-  "titulo": "Governo propõe imposto de 5% sobre receita de big techs no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/governo-lula-quer-cobrar-5-sobre-receita-das-big-techs/",
-   "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml"
-  ],
-  "tokens": [
-   "5",
-   "atuam",
-   "big",
-   "brasil",
-   "cobrar",
-   "govern",
-   "impost",
-   "lula",
-   "propoe",
-   "quer",
-   "receit",
-   "techs"
-  ],
-  "video_id": "UyN0nz4BSnk",
-  "fotos": [
-   "File:Ministros falam sobre a situação do Rio Grande do Sul.webm",
-   "File:Posse Ministro Paulo Pimenta.jpg",
-   "File:Congresso em Brasília discute a utilização de substâncias químicas na natureza.webm",
-   "File:Capsicum baccatum in Saúde flea market, São Paulo, Brazil.jpg",
-   "File:Congresso Nacional (29532228922).jpg",
-   "File:Congresso Nacional (29018778513).jpg"
-  ]
- },
- {
   "data": "2026-12-08T12:10:07.106595+00:00",
   "manchete": "Lula sanciona lei de dívidas rurais com vetos",
   "titulo": "Lula sanciona com vetos lei que cria crédito para dívidas rurais",
@@ -13143,6 +13110,37 @@
    "File:Lei Rouanet - Verba de R$ 968 milhões para espetáculos foi desbloqueada pelo Ministério da Cultura.webm",
    "File:Ministério da Cultura - Arena Brasil (1).jpg",
    "File:Ministério da Cultura - FUNDO NACIONAL DA CULTURA.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T18:41:37.758362+00:00",
+  "manchete": "Governo quer adiar novos impostos para março",
+  "titulo": "Reforma tributária: governo quer adiar novos impostos para março de 2027",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml"
+  ],
+  "tokens": [
+   "acolhe",
+   "comece",
+   "confed",
+   "consum",
+   "federa",
+   "govern",
+   "impost",
+   "marco",
+   "novo",
+   "pedido",
+   "propor",
+   "reform",
+   "tribut"
+  ],
+  "video_id": "FCeAG-BvGUI",
+  "fotos": [
+   "File:BOLETIM REPÓRTER NBR 12h - 8 de novembro de 2017.webm",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762231320).jpg",
+   "File:Ministros visitam o Ceará para verificar a situação da Segurança Pública.webm",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762221690).jpg"
   ]
  }
 ]
