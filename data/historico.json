@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-07T17:47:18.136228+00:00",
-  "manchete": "Atrito entre Nikolas e filhos de Bolsonaro",
-  "titulo": "Crise no PL: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/o-que-explica-a-nova-briga-entre-nikolas-ferreira-e-eduardo-bolsonaro/",
-   "https://www.infomoney.com.br/politica/unfollow-e-cobrancas-entenda-a-briga-entre-nikolas-ferreira-e-os-filhos-de-bolsonaro/"
-  ],
-  "tokens": [
-   "bolson",
-   "briga",
-   "cobran",
-   "eduard",
-   "entend",
-   "explic",
-   "ferrei",
-   "filhos",
-   "nikola",
-   "nova",
-   "unfoll"
-  ],
-  "video_id": "ShEuDRr26JE",
-  "fotos": [
-   "File:FINALISTA DO PRÊMIO VLADIMIR HERZOG- Parou por quê? A reforma agrária no governo Bolsonaro.webm",
-   "File:10.07.2024 - Nikolas Ferreira.jpg",
-   "File:Caso Queiroz pode derrubar o clã Bolsonaro? -ContaTudoQueiroz.webm",
-   "File:14.07.2026 - Nikolas Ferreira.jpg",
-   "File:Eduardo Bolsonaro 2019.jpg",
-   "File:Eduardo Bolsonaro (54346294147).jpg"
-  ]
- },
- {
   "data": "2026-12-07T18:10:04.993264+00:00",
   "manchete": "TSE marca diplomação de Lula e Alckmin",
   "titulo": "TSE marca diplomação de Lula e Alckmin para quinta-feira",
@@ -13248,5 +13216,27 @@
    "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
    "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15689081659).jpg"
   ]
+ },
+ {
+  "data": "2026-12-19T00:39:35.869060+00:00",
+  "manchete": "Alencar Santana é novo líder na Câmara",
+  "titulo": "Lula anuncia Alencar Santana como líder do governo na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/",
+   "https://www.cnnbrasil.com.br/politica/lula-anuncia-deputado-alencar-santana-como-lider-do-governo/"
+  ],
+  "tokens": [
+   "alenca",
+   "anunci",
+   "camara",
+   "deputa",
+   "govern",
+   "lider",
+   "lula",
+   "santan"
+  ],
+  "video_id": "kbsCxE1hSOY",
+  "fotos": []
  }
 ]
