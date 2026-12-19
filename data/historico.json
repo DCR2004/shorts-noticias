@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-07T18:10:04.993264+00:00",
-  "manchete": "TSE marca diplomação de Lula e Alckmin",
-  "titulo": "TSE marca diplomação de Lula e Alckmin para quinta-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/tse-marca-diplomacao-de-lula-e-alckmin-para-quinta-feira/",
-   "https://www.cartacapital.com.br/politica/diplomacao-de-lula-e-alckmin-sera-realizada-nesta-quinta-feira/"
-  ],
-  "tokens": [
-   "alckmi",
-   "diplom",
-   "feira",
-   "lula",
-   "marca",
-   "quinta",
-   "realiz",
-   "sera",
-   "tse"
-  ],
-  "video_id": "clzcmUqngpI",
-  "fotos": [
-   "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 12.jpg",
-   "File:Brasilia 58 Anos.webm",
-   "File:Obras de construção de Brasília - Plano Piloto (1).jpg",
-   "File:Souvenir de Brasília- Barco.jpg"
-  ]
- },
- {
   "data": "2026-12-07T18:39:33.952895+00:00",
   "manchete": "Tarcísio critica polarização política",
   "titulo": "Tarcisio critica polarizacao politica e questiona futuro em 2030",
@@ -13238,5 +13209,57 @@
   ],
   "video_id": "kbsCxE1hSOY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-19T01:09:52.867799+00:00",
+  "manchete": "Lula critica emendas de R$ 68 bi e Boulos entra no PT",
+  "titulo": "Lula critica emendas parlamentares de 68 bilhões e filiação de Boulos ao PT",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-critica-r-68-bi-em-emendas-do-congresso-um-assalto.ghtm",
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
+   "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+   "https://revistaoeste.com/videos/oeste-cultura/os-alienigenas-chegam-no-dia-d/"
+  ],
+  "tokens": [
+   "2027",
+   "68",
+   "alieni",
+   "assalt",
+   "associ",
+   "boulos",
+   "briga",
+   "chega",
+   "chegam",
+   "classe",
+   "congre",
+   "critic",
+   "dado",
+   "emenda",
+   "erika",
+   "filiac",
+   "fundo",
+   "hilton",
+   "licao",
+   "lula",
+   "orcame",
+   "parlam",
+   "partid",
+   "primei",
+   "promet",
+   "psol",
+   "quase",
+   "valor"
+  ],
+  "video_id": "CdmqO6tBwng",
+  "fotos": [
+   "File:Guilherme Boulos- \"Bolsonaro passa, temos que ir para o embate de ideias\".webm",
+   "File:Proposições Remanescentes do Dia Anterior. Dep. Guilherme Boulos (PSOL - SP).jpg",
+   "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
+   "File:Guilherme Boulos (cropped).jpg"
+  ]
  }
 ]
