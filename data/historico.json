@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-08T01:40:09.642772+00:00",
-  "manchete": "Crise no PL após aceno a Lula",
-  "titulo": "Crise no PL após aceno de Valdemar Costa Neto a Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/aceno-do-presidente-do-pl-a-lula-cria-embaracos-a-candidatura-de-marinho-para-o-senado/"
-  ],
-  "tokens": [
-   "aceno",
-   "candid",
-   "cria",
-   "embara",
-   "lula",
-   "marinh",
-   "presid",
-   "senado"
-  ],
-  "video_id": "_dJ1Ym8FmDY",
-  "fotos": [
-   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
-   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
-   "File:África Agora- Cobertura Editorial em tempo de eleições com Luísa Rogério - VOA Português.webm",
-   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
-   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
-   "File:Senadores da 57ª Legislatura (52689302344).jpg"
-  ]
- },
- {
   "data": "2026-12-08T02:09:44.072161+00:00",
   "manchete": "Senado vota projeto sobre contas de políticos",
   "titulo": "Senado vota projeto que pune recusa de banco a políticos e investigados",
@@ -13189,6 +13161,32 @@
   "video_id": "YLKYFmkVc_w",
   "fotos": [
    "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm"
+  ]
+ },
+ {
+  "data": "2026-12-19T14:39:15.437274+00:00",
+  "manchete": "Movimentos buscam reorganizar oposição fora de partidos",
+  "titulo": "Movimentos articulam reorganização da oposição fora de partidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/brasil/cinco-movimentos-tentam-reorganizar-a-oposicao-a-lula-fora-dos-partidos/"
+  ],
+  "tokens": [
+   "cinco",
+   "fora",
+   "lula",
+   "movime",
+   "oposic",
+   "partid",
+   "reorga",
+   "tentam"
+  ],
+  "video_id": "0QQYXXdB21U",
+  "fotos": [
+   "File:Michel Temer fala sobre o cenário político no Brasil – MacroDay 2021.webm",
+   "File:Left to right- Helder Barbalho, Baleia Rossi, Alceu Moreira together in 2023 (52992242395).jpg",
+   "File:São Paulo em 1985.webm",
+   "File:CCJ Câmara dos Deputados (21466018090).jpg"
   ]
  }
 ]
