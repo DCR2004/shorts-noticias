@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-07T23:09:53.703529+00:00",
-  "manchete": "Cleitinho propõe secretaria em MG",
-  "titulo": "Cleitinho Azevedo quer criar secretaria anticorrupção em Minas Gerais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/07/cleitinho-propoe-criar-secretaria-anticorrupcao-em-mg-e-sugere-irmao-para-chefiar-pasta.ghtml",
-   "https://revistaoeste.com/politica/cleitinho-quer-criar-secretaria-anticorrupcao-com-irmao-no-comando/",
-   "https://www.cnnbrasil.com.br/politica/cleitinho-planeja-secretaria-anticorrupcao-em-mg-e-convida-irmao/",
-   "https://www.cartacapital.com.br/politica/cleitinho-convida-irmao-gemeo-para-comandar-secretaria-anticorrupcao-em-minas/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cleitinho-convida-irmao-gemeo-para-chefiar-secretaria-anticorrupcao-em-minas-gerais.shtml"
-  ],
-  "tokens": [
-   "antico",
-   "chefia",
-   "cleiti",
-   "comand",
-   "convid",
-   "criar",
-   "gemeo",
-   "gerais",
-   "irmao",
-   "minas",
-   "pasta",
-   "planej",
-   "propoe",
-   "quer",
-   "secret",
-   "sugere"
-  ],
-  "video_id": "EG2ljqB96K8",
-  "fotos": [
-   "File:Ministério da Saúde monitora caso suspeito de ebola em Belo Horizonte.webm",
-   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675441664).jpg",
-   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55675273266).jpg",
-   "File:Brazil Minas Gerais Legislative Assembly 2027.png",
-   "File:Brazil Minas Gerais Legislative 2023.png"
-  ]
- },
- {
   "data": "2026-12-07T23:39:08.520483+00:00",
   "manchete": "PEC fiscal exige divulgação de salários públicos",
   "titulo": "Nova PEC fiscal exige divulgação de salários de agentes públicos",
@@ -13229,5 +13190,26 @@
    "File:Congresso Nacional (29532231602).jpg",
    "File:Bandeira do Tribunal de Contas da União.png"
   ]
+ },
+ {
+  "data": "2026-12-19T12:12:17.759983+00:00",
+  "manchete": "Lula diz que ministerio esta 99% definido",
+  "titulo": "Lula afirma que ministerio esta quase pronto para o proximo mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/com-99-do-ministerio-pronto-lula-ainda-precisa-resolver-indefinicoes"
+  ],
+  "tokens": [
+   "99",
+   "ainda",
+   "indefi",
+   "lula",
+   "minist",
+   "precis",
+   "pronto",
+   "resolv"
+  ],
+  "video_id": "RsJH-TGjS1s",
+  "fotos": []
  }
 ]
