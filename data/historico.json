@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-08T12:10:07.106595+00:00",
-  "manchete": "Lula sanciona lei de dívidas rurais com vetos",
-  "titulo": "Lula sanciona com vetos lei que cria crédito para dívidas rurais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-vetos.htm",
-   "https://revistaoeste.com/politica/lula-sanciona-com-3-vetos-lei-que-renegocia-dividas-de-produtores-rurais/"
-  ],
-  "tokens": [
-   "3",
-   "divida",
-   "lei",
-   "lula",
-   "produt",
-   "renego",
-   "rurais",
-   "sancio",
-   "vetos"
-  ],
-  "video_id": "ltxPzWsYxys",
-  "fotos": [
-   "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm",
-   "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg",
-   "File:Cachoeira de Brasília 1959-3.jpg"
-  ]
- },
- {
   "data": "2026-12-08T12:39:33.560751+00:00",
   "manchete": "Secretários reagem à PEC do ajuste fiscal",
   "titulo": "Secretários de Educação criticam PEC do governo e apontam riscos na merenda",
@@ -13141,6 +13114,32 @@
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762231320).jpg",
    "File:Ministros visitam o Ceará para verificar a situação da Segurança Pública.webm",
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762221690).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T19:09:35.264796+00:00",
+  "manchete": "Neymar chama Nikolas de futuro presidente",
+  "titulo": "Neymar chama Nikolas Ferreira de futuro presidente em evento de póquer",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/neymar-chama-nikolas-ferreira-de-futuro-presidente-em-festa-de-poquer",
+   "https://www.poder360.com.br/poder-gente/neymar-chama-nikolas-ferreira-de-futuro-presidente/"
+  ],
+  "tokens": [
+   "chama",
+   "ferrei",
+   "festa",
+   "futuro",
+   "neymar",
+   "nikola",
+   "poquer",
+   "presid"
+  ],
+  "video_id": "bdOoud1gsmc",
+  "fotos": [
+   "File:“Nunca ganhei 1 centavo do Neymar”, revela David Brazil.webm",
+   "File:Nikole Ferreira (cropped).jpg",
+   "File:Nikolas Ferreira, vereador (cropped).jpg"
   ]
  }
 ]
