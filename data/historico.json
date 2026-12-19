@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-08T15:09:56.788797+00:00",
-  "manchete": "PT quer relatar novo ajuste fiscal na Câmara",
-  "titulo": "PT quer relatoria de novo ajuste fiscal na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/pt-reivindica-relatoria-do-ajuste-na-camara-em-recado-ao-mercado-sobre-responsabilidade-fiscal.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pt-reivindica-relatoria-do-ajuste-na-camara-em-recado-ao-mercado-sobre-responsabilidade-fiscal.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "camara",
-   "fiscal",
-   "mercad",
-   "recado",
-   "reivin",
-   "relato",
-   "respon"
-  ],
-  "video_id": "HTGQF9PqFBk",
-  "fotos": [
-   "File:Deputados pedem ao STF para suspender tramitação da Reforma da Previdência.webm",
-   "File:Lobbe Neto - Camara dos Deputados 02.jpg",
-   "File:Lobbe Neto - Camara dos Deputados 01.jpg",
-   "File:Pedro Uczai 03.jpg",
-   "File:Pedro Uczai 02.jpg"
-  ]
- },
- {
   "data": "2026-12-08T15:39:22.902967+00:00",
   "manchete": "Homem ameaça explodir carro no Itamaraty",
   "titulo": "Homem ameaça explodir carro em frente ao Itamaraty em Brasilia",
@@ -13127,6 +13099,34 @@
    "File:I Jornada de Direito Processual Civil.jpg",
    "File:Caixa Econômica Federal do SCS.jpg",
    "File:Caixa Econômica Araçatuba.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T22:09:13.654352+00:00",
+  "manchete": "Dino vota para manter norma do TSE sobre redes",
+  "titulo": "Dino vota para manter proibição de redes recomendarem perfis de campanha",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/dino-vota-para-manter-norma-do-tse-que-proibe-redes-sociais-de-recomendar-por-algoritmo-perfis-oficiais-de-campanha/"
+  ],
+  "tokens": [
+   "algori",
+   "campan",
+   "dino",
+   "manter",
+   "norma",
+   "oficia",
+   "perfis",
+   "proibe",
+   "recome",
+   "redes",
+   "sociai",
+   "tse",
+   "vota"
+  ],
+  "video_id": "V3NwoZhTjLM",
+  "fotos": [
+   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm"
   ]
  }
 ]
