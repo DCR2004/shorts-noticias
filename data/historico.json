@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-08T11:11:57.546398+00:00",
-  "manchete": "Ministro da Justiça presta depoimento na Câmara",
-  "titulo": "Ministro da Justiça presta depoimento na Câmara sobre trocas na Polícia Federal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/ministro-da-justica-presta-depoimento-hoje-na-camara-sobre-trocas-na-pf/",
-   "https://www.cnnbrasil.com.br/politica/ministro-da-justica-e-esperado-hoje-na-camara-para-explicar-trocas-na-pf/"
-  ],
-  "tokens": [
-   "camara",
-   "depoim",
-   "espera",
-   "explic",
-   "justic",
-   "minist",
-   "presta",
-   "trocas"
-  ],
-  "video_id": "McRUZRKZ8SE",
-  "fotos": [
-   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
-   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
-   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
-   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg"
-  ]
- },
- {
   "data": "2026-12-08T11:40:48.888779+00:00",
   "manchete": "Governo propõe imposto de 5% para big techs",
   "titulo": "Governo propõe imposto de 5% sobre receita de big techs no Brasil",
@@ -13144,6 +13117,32 @@
   "fotos": [
    "File:Ministro Edson Fachin (3x4).jpg",
    "File:Edson Fachin (3x4).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T18:10:23.222315+00:00",
+  "manchete": "Lula blinda Lei Rouanet de ajuste fiscal",
+  "titulo": "Lula sanciona lei e blinda Lei Rouanet de cortes do ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "blinda",
+   "comple",
+   "lei",
+   "lula",
+   "morett",
+   "plano",
+   "rouane",
+   "sancao"
+  ],
+  "video_id": "Z8I-iiudMc0",
+  "fotos": [
+   "File:Lei Rouanet - Verba de R$ 968 milhões para espetáculos foi desbloqueada pelo Ministério da Cultura.webm",
+   "File:Ministério da Cultura - Arena Brasil (1).jpg",
+   "File:Ministério da Cultura - FUNDO NACIONAL DA CULTURA.jpg"
   ]
  }
 ]
