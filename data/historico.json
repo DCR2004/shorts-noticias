@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-07T19:09:43.938814+00:00",
-  "manchete": "Valdemar viaja aos EUA para encontrar Eduardo",
-  "titulo": "Valdemar Costa Neto viaja aos EUA para encontrar Eduardo Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/07/valdemar-vai-aos-eua-para-encontrar-eduardo-em-meio-a-crise-no-pl.ghtm",
-   "https://www.cnnbrasil.com.br/politica/valdemar-viaja-aos-eua-nesta-semana-e-deve-encontrar-eduardo-bolsonaro/"
-  ],
-  "tokens": [
-   "bolson",
-   "crise",
-   "deve",
-   "eduard",
-   "encont",
-   "eua",
-   "meio",
-   "semana",
-   "valdem",
-   "viaja"
-  ],
-  "video_id": "Iy55-ERhn94",
-  "fotos": [
-   "File:BOLSONARO E A POLÍTICA NOS EXTREMOS - Vladimir Safatle.webm",
-   "File:Eduardo Bolsonaro (54347602810).jpg",
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm",
-   "File:Eduardo Bolsonaro CPAC 2022.jpg",
-   "File:Jair Bolsonaro, Carlos Bolsonaro, Hamilton Mourão e Michelle Bolsonaro.jpg",
-   "File:Carlos Bolsonaro durante Encontro Brasil-Rússia em 2022.jpg"
-  ]
- },
- {
   "data": "2026-12-07T19:40:00.551044+00:00",
   "manchete": "Governo vai cobrar IOF de títulos isentos",
   "titulo": "Governo vai cobrar IOF em títulos isentos de Imposto de Renda",
@@ -13268,6 +13237,36 @@
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909316).jpg",
    "File:Brasilia DF Brasil - Tribunal de Justiça DF - panoramio.jpg",
    "File:Divisa entre Distrito Federal e Goiás - Movimento em estradas- placas de sinalização, movimento de caminhões e carros (14998782281).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T02:09:15.109215+00:00",
+  "manchete": "STF aprova regra contra pautas-bomba",
+  "titulo": "STF aprova súmula contra pautas-bomba no Congresso e em estados",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
+   "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-barrar-pautas-bomba-do-congresso/"
+  ],
+  "tokens": [
+   "aprova",
+   "barrar",
+   "bomba",
+   "congre",
+   "forma",
+   "maiori",
+   "orcame",
+   "pautas",
+   "previs",
+   "proibe",
+   "regra",
+   "stf"
+  ],
+  "video_id": "cMT30Jqe10g",
+  "fotos": [
+   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
+   "File:Gilmar Mendes.jpg",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg"
   ]
  }
 ]
