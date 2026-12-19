@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-08T09:39:27.574405+00:00",
-  "manchete": "Câmara vota PEC da maioridade penal nesta terça",
-  "titulo": "Comissão da Câmara vota PEC que reduz maioridade penal para dezesseis anos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/comissao-vota-nesta-3a-pec-que-reduz-maioridade-penal-para-todos-os-crimes",
-   "https://www.cnnbrasil.com.br/politica/comissao-da-camara-retoma-hoje-votacao-de-pec-que-reduz-maioridade-penal/",
-   "https://g1.globo.com/politica/noticia/2026/12/08/camara-dos-deputados-deve-votar-reducao-maioridade-penal-para-todos-os-crimes-nesta-terca.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/12/08/deputados-do-pt-sao-contra-reducao-da-maioridade-penal-e-querem-negociar-alternativa.ghtml"
-  ],
-  "tokens": [
-   "altern",
-   "camara",
-   "comiss",
-   "crimes",
-   "deputa",
-   "deve",
-   "maiori",
-   "negoci",
-   "pec",
-   "penal",
-   "querem",
-   "reduca",
-   "reduz",
-   "retoma",
-   "sao",
-   "terca",
-   "todos",
-   "vota",
-   "votaca",
-   "votar"
-  ],
-  "video_id": "b82rNXExFcE",
-  "fotos": [
-   "File:Kleber Mendonça Filho-6499.jpg",
-   "File:Kleber Mendonça Filho-6484.jpg",
-   "File:Exposição do plano piloto de Brasília (1).jpg"
-  ]
- },
- {
   "data": "2026-12-08T10:10:07.774111+00:00",
   "manchete": "Centrão quer cortes no Judiciário",
   "titulo": "Centrão quer incluir Judiciário em cortes de gastos do governo Lula",
@@ -13182,5 +13142,31 @@
   ],
   "video_id": "jZZ6RYu-c_4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-19T16:39:14.255154+00:00",
+  "manchete": "CNJ cria grupo para analisar precatórios",
+  "titulo": "STF cria órgão no CNJ para analisar irregularidades em precatórios",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/"
+  ],
+  "tokens": [
+   "analis",
+   "cnj",
+   "cria",
+   "dentro",
+   "fachin",
+   "irregu",
+   "orgao",
+   "possiv",
+   "precat"
+  ],
+  "video_id": "8bXouAIIt48",
+  "fotos": [
+   "File:Vozes ancestrais- justiça e povos originários.webm",
+   "File:Aécio Neves, Aécio, Conselho Nacional de Justiça, Comissão de Constituição e Justiça, Senado Federal, Senado, Brasília, Brasil (19538848948).jpg",
+   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg"
+  ]
  }
 ]
