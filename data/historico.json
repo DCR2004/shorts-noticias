@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-08T13:10:50.354993+00:00",
-  "manchete": "STF eleva salario medio de juizes federais",
-  "titulo": "STF limita penduricalhos e eleva salarios de juizes federais",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/decisao-do-stf-sobre-penduricalhos-eleva-salario-medio-de-quase-metade-dos-juizes-federais/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-do-stf-de-limitar-penduricalhos-elevou-salario-de-metade-dos-juizes-federais.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-do-stf-de-limitar-penduricalhos-elevou-salario-de-metade-dos-juizes-federais.shtml"
-  ],
-  "tokens": [
-   "decisa",
-   "eleva",
-   "elevou",
-   "federa",
-   "juizes",
-   "limita",
-   "medio",
-   "metade",
-   "pendur",
-   "quase",
-   "salari",
-   "stf"
-  ],
-  "video_id": "p79f5Lb0MYA",
-  "fotos": [
-   "File:Pleno - STF mantém desmembramento em ação penal contra deputado federal baiano.webm",
-   "File:Aécio Neves, Aécio, Conselho Nacional de Justiça, Comissão de Constituição e Justiça, Senado Federal, Senado, Brasília, Brasil (19538848948).jpg",
-   "File:Vozes ancestrais- justiça e povos originários.webm",
-   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg"
-  ]
- },
- {
   "data": "2026-12-08T13:40:09.903543+00:00",
   "manchete": "Governo negocia cargos com o Centrão",
   "titulo": "Governo negocia cargos em agências reguladoras com o Centrão",
@@ -13125,6 +13093,37 @@
   "fotos": [
    "File:Polícia do Senado Federal (6309360776).jpg",
    "File:Polícia do Senado Federal (6478897123).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T20:09:15.768030+00:00",
+  "manchete": "Tarcísio explica lentidão em alagamentos",
+  "titulo": "Tarcisio explica demora para agua baixar em alagamentos no Alto Tiete",
+  "categoria": "BRASIL",
+  "links": [
+   "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/governador-tarcisio-de-freitas-aponta-reservatorios-cheios-e-nivel-do-tiete-para-demora-da-agua-baixar.ghtml"
+  ],
+  "tokens": [
+   "agua",
+   "aponta",
+   "baixar",
+   "cheios",
+   "demora",
+   "freita",
+   "govern",
+   "nivel",
+   "reserv",
+   "tarcis",
+   "tiete"
+  ],
+  "video_id": "sD22U8u8QzA",
+  "fotos": [
+   "File:Me perdi- Mogi das cruzes 2.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 08.jpg",
+   "File:Famílias de Aparecida, em São Paulo, recebem alimentos.webm",
+   "File:Rio Tietê Barra Bonita 150606 REFON.jpg",
+   "File:Rio Tietê seca 2021.jpg",
+   "File:Estação de Mogi das Cruzes.jpg"
   ]
  }
 ]
