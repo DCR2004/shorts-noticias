@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-08T00:12:21.751886+00:00",
-  "manchete": "Governo propõe PEC para limitar gastos públicos",
-  "titulo": "Governo envia PEC que limita gastos se dívida subir",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-economia/pec-limita-crescimento-real-dos-gastos-a-menos-de-18-se-divida-subir/"
-  ],
-  "tokens": [
-   "1",
-   "8",
-   "cresci",
-   "divida",
-   "gastos",
-   "limita",
-   "pec",
-   "real",
-   "subir"
-  ],
-  "video_id": "800ZTHMhwFo",
-  "fotos": [
-   "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6020.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg",
-   "File:Palacio do Planalto.jpeg",
-   "File:Palácio do Planalto reflexcao em Rosa.jpg"
-  ]
- },
- {
   "data": "2026-12-08T00:41:30.207634+00:00",
   "manchete": "Vice de SP se afasta após atritos com Nunes",
   "titulo": "Vice-prefeito de SP pede afastamento em meio a tensão com Nunes",
@@ -13206,6 +13178,33 @@
    "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
    "File:Polícia Federal terá novo Diretor-Geral.webm",
    "File:01.01.2023 - Posse de Geraldo Alckmin, Ministro de Estado do Desenvolvimento, Indústria e Comércio (52626328956).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T13:12:11.486700+00:00",
+  "manchete": "STF mantém gabinetes ativos durante o recesso",
+  "titulo": "STF manterá gabinetes ativos durante o recesso de fim de ano",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/stf-mantem-atividades-durante-recesso/",
+   "https://www.gazetadopovo.com.br/republica/ministros-do-stf-decidem-manter-plantao-coletivo-durante-o-recesso/"
+  ],
+  "tokens": [
+   "ativid",
+   "coleti",
+   "decide",
+   "mantem",
+   "manter",
+   "minist",
+   "planta",
+   "recess",
+   "stf"
+  ],
+  "video_id": "umnGJguodTo",
+  "fotos": [
+   "File:Fux fala sobre o papel dos 3 Poderes para a consolidação das instituições democráticas.webm",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51997705782.jpg"
   ]
  }
 ]
