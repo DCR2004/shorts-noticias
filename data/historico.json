@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-08T13:40:09.903543+00:00",
-  "manchete": "Governo negocia cargos com o Centrão",
-  "titulo": "Governo negocia cargos em agências reguladoras com o Centrão",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painelsa/2026/12/governo-costura-com-o-pp-e-tem-duas-cotadas-para-a-anm-e-a-anatel.shtml"
-  ],
-  "tokens": [
-   "anatel",
-   "anm",
-   "costur",
-   "cotada",
-   "duas",
-   "govern"
-  ],
-  "video_id": "Ys-CKkXUlg0",
-  "fotos": [
-   "File:Lula dá posse ao general Amaro no GSI.webm",
-   "File:Luiz Inácio Lula da Silva speaking.jpg",
-   "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
-   "File:Senador Ciro Nogueira foto oficial 2.jpg",
-   "File:Senador Ciro Nogueira foto oficial 2 (cropped).jpg",
-   "File:Marco Maia Gilberto Kassab.jpg"
-  ]
- },
- {
   "data": "2026-12-08T14:09:35.818813+00:00",
   "manchete": "Rossano Maranhão deve presidir o Banco do Brasil",
   "titulo": "Lula deve escolher Rossano Maranhão para presidir o Banco do Brasil",
@@ -13124,6 +13098,33 @@
    "File:Rio Tietê Barra Bonita 150606 REFON.jpg",
    "File:Rio Tietê seca 2021.jpg",
    "File:Estação de Mogi das Cruzes.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T20:39:46.260382+00:00",
+  "manchete": "Dallagnol sem gabinete no Senado",
+  "titulo": "Deltan Dallagnol sem gabinete no Senado após pedidos formais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/"
+  ],
+  "tokens": [
+   "alcolu",
+   "busca",
+   "dallag",
+   "deixa",
+   "enquan",
+   "gabine",
+   "reelei",
+   "votos"
+  ],
+  "video_id": "bUKpWKcC3FQ",
+  "fotos": [
+   "File:Ouvintes da Rádio Senado contam como é a situação das calçadas em suas cidades.webm",
+   "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165226925.jpg",
+   "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165245081.jpg",
+   "File:Senador Davi Alcolumbre (52757382146).jpg",
+   "File:Senador Davi Alcolumbre (52756845272).jpg"
   ]
  }
 ]
