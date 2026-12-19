@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-07T20:52:23.921344+00:00",
-  "manchete": "Alckmin estuda novas secretarias de segurança",
-  "titulo": "Geraldo Alckmin estuda novas secretarias para o Ministério da Segurança",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "articu",
-   "combat",
-   "criar",
-   "estado",
-   "estuda",
-   "faccoe",
-   "munici",
-   "secret"
-  ],
-  "video_id": "nn_Kx5UWhwQ",
-  "fotos": [
-   "File:Dilma Rousseff e Geraldo Alckmin se encontram para falar sobre a crise de água em São Paulo.webm"
-  ]
- },
- {
   "data": "2026-12-07T21:09:48.077280+00:00",
   "manchete": "Diretor da Anvisa afastado",
   "titulo": "Diretor da Anvisa é afastado após investigação da Polícia Federal",
@@ -13238,6 +13212,41 @@
    "File:Luiz Marinho e Manuela d'Ávila.jpg",
    "File:Fachada Tribunal de Contas da União - TCU (40014115302).jpg",
    "File:Tribunal de Contas da União.png"
+  ]
+ },
+ {
+  "data": "2026-12-19T09:42:43.982741+00:00",
+  "manchete": "TRE-PR justifica diplomação de Deltan a Dino",
+  "titulo": "TRE-PR explica a Flávio Dino por que diplomou Deltan Dallagnol",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/tre-responde-dino-e-justifica-diplomacao-de-deltan-dallagnol/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml",
+   "https://www.gazetadopovo.com.br/republica/apos-cobranca-de-dino-tre-pr-explica-diplomacao-de-deltan/"
+  ],
+  "tokens": [
+   "apos",
+   "cobran",
+   "comuni",
+   "dallag",
+   "decisa",
+   "deltan",
+   "dino",
+   "diplom",
+   "explic",
+   "inicio",
+   "justif",
+   "presid",
+   "respon",
+   "tre",
+   "turma"
+  ],
+  "video_id": "JB6SpzI5Eis",
+  "fotos": [
+   "File:Espaço Cultural do STJ promove, lançamento do livro “Recurso Especial\".webm",
+   "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165238558.jpg",
+   "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165251114.jpg"
   ]
  }
 ]
