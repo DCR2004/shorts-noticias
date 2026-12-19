@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-07T20:11:43.617895+00:00",
-  "manchete": "Gilmar Mendes afasta obrigação de indicar mulher",
-  "titulo": "Gilmar Mendes descarta obrigatoriedade de Lula indicar mulher para o STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/07/gilmar-mendes-descarta-que-lula-seja-obrigado-a-indicar-mulher-para-vaga-no-stf-em-2027.htm",
-   "https://www.cartacapital.com.br/cartaexpressa/e-complexo-diz-gilmar-mendes-em-meio-a-cobrancas-para-lula-indicar-uma-mulher-ao-stf/"
-  ],
-  "tokens": [
-   "2027",
-   "cobran",
-   "comple",
-   "descar",
-   "gilmar",
-   "indica",
-   "lula",
-   "meio",
-   "mendes",
-   "mulher",
-   "obriga",
-   "seja",
-   "stf",
-   "vaga"
-  ],
-  "video_id": "y16QlmFPxw8",
-  "fotos": [
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, Gilmar Mendes 2.jpg",
-   "File:Roberto Irineu Marinho Gilmar Mendes.jpg",
-   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
-   "File:Supremo Tribunal Federal (5944394217).jpg"
-  ]
- },
- {
   "data": "2026-12-07T20:52:23.921344+00:00",
   "manchete": "Alckmin estuda novas secretarias de segurança",
   "titulo": "Geraldo Alckmin estuda novas secretarias para o Ministério da Segurança",
@@ -13241,5 +13208,36 @@
   ],
   "video_id": "AFg45M67oIs",
   "fotos": []
+ },
+ {
+  "data": "2026-12-19T09:11:34.025232+00:00",
+  "manchete": "CGU retira menções a ministro em relatório",
+  "titulo": "CGU retira menções a Luiz Marinho de relatório sobre terra Yanomami",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml"
+  ],
+  "tokens": [
+   "cgu",
+   "govern",
+   "mencoe",
+   "minist",
+   "ong",
+   "parcer",
+   "pede",
+   "relato",
+   "retira",
+   "trabal"
+  ],
+  "video_id": "wfMh5kTy2Js",
+  "fotos": [
+   "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm",
+   "File:Luiz Marinho e Lula.jpg",
+   "File:Energia - Capitalização da Eletrobras.webm",
+   "File:Luiz Marinho e Manuela d'Ávila.jpg",
+   "File:Fachada Tribunal de Contas da União - TCU (40014115302).jpg",
+   "File:Tribunal de Contas da União.png"
+  ]
  }
 ]
