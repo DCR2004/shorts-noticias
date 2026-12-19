@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-07T16:10:25.763791+00:00",
-  "manchete": "Tarcísio defende consenso em reforma do Judiciário",
-  "titulo": "Tarcísio diz que direita pode apoiar reforma do Judiciário proposta pelo PT",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-que-direita-provavelmente-apoiaria-reforma-do-judiciario-proposta-pelo-pt.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-que-direita-provavelmente-apoiaria-reforma-do-judiciario-proposta-pelo-pt.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-que-direita-provavelmente-apoiaria-reforma-do-judiciario-proposta-pelo-pt.shtml"
-  ],
-  "tokens": [
-   "apoiar",
-   "direit",
-   "judici",
-   "propos",
-   "provav",
-   "reform",
-   "tarcis"
-  ],
-  "video_id": "mKB_CexX36A",
-  "fotos": [
-   "File:Julgamentos STF (10-04-13).webm",
-   "File:Supreme Federal Court.jpg",
-   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
-   "File:Supreme Federal Court Azul.jpg",
-   "File:Teatro Municipal de São Paulo 8.jpg",
-   "File:Palácio das Indústrias (São Paulo city).jpg"
-  ]
- },
- {
   "data": "2026-12-07T17:47:18.136228+00:00",
   "manchete": "Atrito entre Nikolas e filhos de Bolsonaro",
   "titulo": "Crise no PL: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
@@ -13250,6 +13221,32 @@
    "File:Alexandre de Moraes 03.jpg",
    "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm",
    "File:Alexandre de Moraes 01.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-19T00:09:50.403886+00:00",
+  "manchete": "Pomini barra no Planalto",
+  "titulo": "Analise do Planalto barra indicacao de Anderson Pomini para ministerio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/andreza-matais/cotado-para-ministro-pomini-nao-passa-em-analise-previa-do-planalto"
+  ],
+  "tokens": [
+   "analis",
+   "cotado",
+   "minist",
+   "nao",
+   "passa",
+   "planal",
+   "pomini",
+   "previa"
+  ],
+  "video_id": "dUGiVogigng",
+  "fotos": [
+   "File:Asari di rebḥar jar Madeira d Porto Santo, 2013.webm",
+   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15849283636).jpg",
+   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
+   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15689081659).jpg"
   ]
  }
 ]
