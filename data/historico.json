@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-09T09:42:47.221547+00:00",
-  "manchete": "Bolsa Família tem pagamento antecipado em dezembro",
-  "titulo": "Governo antecipa pagamento do Bolsa Família em dezembro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/governo-lula-antecipa-pagamento-do-bolsa-familia-em-dezembro/"
-  ],
-  "tokens": [
-   "anteci",
-   "bolsa",
-   "dezemb",
-   "famili",
-   "govern",
-   "lula",
-   "pagame"
-  ],
-  "video_id": "GQc8B-7AP-Q",
-  "fotos": [
-   "File:Barcos da Caixa chegam a populações ribeirinhas.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg",
-   "File:Caixa Econômica Federal do SCS.jpg",
-   "File:Caixa Econômica Araçatuba.jpg"
-  ]
- },
- {
   "data": "2026-12-09T10:16:23.988197+00:00",
   "manchete": "Jorge Oliveira assume a presidência do TCU",
   "titulo": "Jorge Oliveira assume a presidência do TCU em Brasília",
@@ -13006,6 +12980,47 @@
   "fotos": [
    "File:Itamaraty.jpg",
    "File:Itamaraty (47946683752).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T16:13:47.824911+00:00",
+  "manchete": "Lula defende ter ficado sentado ao ver Trump no G20",
+  "titulo": "Lula defende ter ficado sentado ao ver Donald Trump na cúpula do G20",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/ninguem-precisa-se-levantar-para-ninguem-diz-lula-sobre-trump/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/somos-um-bando-de-iguais-nao-gosto-de-lambecao-diz-lula-sobre-nao-ter-levantado-para-cumprimentar-trump.shtml",
+   "https://www.cnnbrasil.com.br/politica/nao-preciso-levantar-para-ninguem-ali-somos-um-bando-de-iguais-diz-lula-sobre-ignorar-chegada-de-trump-no-g20/",
+   "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml"
+  ],
+  "tokens": [
+   "ali",
+   "bando",
+   "chegad",
+   "critic",
+   "cumpri",
+   "g20",
+   "gosto",
+   "ignora",
+   "iguais",
+   "lambec",
+   "levant",
+   "lula",
+   "mas",
+   "nada",
+   "nao",
+   "ningue",
+   "precis",
+   "presid",
+   "somos",
+   "trump"
+  ],
+  "video_id": "UfhnhCkDA7o",
+  "fotos": [
+   "File:Donald Trump signs executive orders on February 4, 2025.webm",
+   "File:Kim Jong-un and Donald Trump impersonators.jpg",
+   "File:Olympic sprinter Fredrick Kerley tased by Miami Beach Police.webm",
+   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg"
   ]
  }
 ]
