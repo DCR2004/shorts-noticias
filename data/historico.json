@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T16:40:49.679261+00:00",
-  "manchete": "CCJ aprova pena de até 30 anos para homicídio",
-  "titulo": "CCJ do Senado aprova projeto que aumenta pena para homicidio de jovens",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/ccj-do-senado-aprova-pena-de-ate-30-anos-para-homicidio-de-criancas-e-adolescentes/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/ccj-do-senado-aprova-projeto-que-aumenta-penas-para-crimes-contra-criancas-e-adolescentes.ghtml"
-  ],
-  "tokens": [
-   "30",
-   "adoles",
-   "aprova",
-   "ate",
-   "aument",
-   "ccj",
-   "crianc",
-   "crimes",
-   "homici",
-   "pena",
-   "penas",
-   "projet",
-   "senado"
-  ],
-  "video_id": "XRdt_v3bNgA",
-  "fotos": [
-   "File:Oito fatos no Senado em 2016.webm",
-   "File:Damares Alves 2025.jpg",
-   "File:Direitos Humanos - Ministra Damares Alves discursa na ONU (2022).webm",
-   "File:Ministra Damares no MCTI (50567051373).jpg",
-   "File:Lembranças de Brasília 2023.jpg"
-  ]
- },
- {
   "data": "2026-12-09T17:09:40.918502+00:00",
   "manchete": "AGU cobra R$ 30 mi de influencers por bets",
   "titulo": "AGU cobra 30 milhões de influenciadores por propaganda ilegal de bets",
@@ -13003,6 +12970,35 @@
    "File:Canção de outro mundo - Ganga Bruta (1933, Humberto Mauro).webm",
    "File:Ibama 35 anos (53582106355).jpg",
    "File:Ibama 32 Anos (50969768191).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T23:10:33.605586+00:00",
+  "manchete": "TSE investiga Flávio Bolsonaro e Bruno Reis",
+  "titulo": "TSE abre investigação contra Flavio Bolsonaro e Bruno Reis",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-eleicoes-2026/tse-abre-acao-contra-flavio-e-bruno-reis-por-falta-de-onibus-no-2o-turno/"
+  ],
+  "tokens": [
+   "abre",
+   "acao",
+   "bruno",
+   "falta",
+   "flavio",
+   "onibus",
+   "reis",
+   "tse",
+   "turno"
+  ],
+  "video_id": "i2SVVcX-tDw",
+  "fotos": [
+   "File:Eleições 2026 - Amazonas organiza transporte gratuito para eleitores com deficiência.webm",
+   "File:Reis van de Heilige Bruno en zijn metgezellen naar la Chartreuse, RP-P-OB-42.694.jpg",
+   "File:San Salvador -.webm",
+   "File:Reis van de Heilige Bruno en zijn metgezellen naar la Chartreuse, RP-P-OB-42.695.jpg",
+   "File:Tomada da cidade de São Salvador século XVIII (panorâmico).jpg",
+   "File:China El Salvador Locator.jpg"
   ]
  }
 ]
