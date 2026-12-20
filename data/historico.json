@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-08T17:10:16.488396+00:00",
-  "manchete": "TSE não deve avançar em ações contra Lula e Flávio",
-  "titulo": "TSE avalia que ações contra Lula e Flavio Bolsonaro nao devem avancar",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/tse-acumula-32-acoes-contra-lula-e-flavio-mas-casos-nao-devem-avancar/"
-  ],
-  "tokens": [
-   "32",
-   "acoes",
-   "acumul",
-   "avanca",
-   "casos",
-   "devem",
-   "flavio",
-   "lula",
-   "mas",
-   "nao",
-   "tse"
-  ],
-  "video_id": "OHAEruuOPQA",
-  "fotos": [
-   "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm",
-   "File:Tribunal Superior Eleitoral.png",
-   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
-  ]
- },
- {
   "data": "2026-12-08T17:43:07.098369+00:00",
   "manchete": "Moraes proíbe visitas de Vitor Hugo a Bolsonaro",
   "titulo": "Moraes autoriza Vitor Hugo na defesa de Bolsonaro, mas proíbe visitas",
@@ -13098,5 +13070,27 @@
    "File:Rosângela Simões, Nayara Fernandes da Silva Leite, Criola.webm",
    "File:Governo - Posse presidencial.webm"
   ]
+ },
+ {
+  "data": "2026-12-20T00:09:23.133325+00:00",
+  "manchete": "Ex-governador do DF é alvo da Polícia Federal",
+  "titulo": "PF investiga ex-governador Ibaneis Rocha em fraude no BRB e Banco Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml"
+  ],
+  "tokens": [
+   "brb",
+   "empres",
+   "fraude",
+   "govern",
+   "preso",
+   "queria",
+   "suplen"
+  ],
+  "video_id": "0226YNwP5Fo",
+  "fotos": []
  }
 ]
