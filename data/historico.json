@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-08T18:40:49.102453+00:00",
-  "manchete": "Ajuste fiscal tem relator definido na Câmara",
-  "titulo": "Câmara define relator de projeto de ajuste fiscal e votação na quarta",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "define",
-   "deve",
-   "fiscal",
-   "motta",
-   "ocorre",
-   "projet",
-   "quarta",
-   "relato",
-   "texto",
-   "votaca"
-  ],
-  "video_id": "mVnfLDET3dI",
-  "fotos": [
-   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
-   "File:Claudio Cajado.jpg",
-   "File:Depclaudiocajado.jpg"
-  ]
- },
- {
   "data": "2026-12-08T19:10:23.819771+00:00",
   "manchete": "Comissão da Câmara vota PEC da Maioridade Penal",
   "titulo": "Camara analisa PEC que reduz maioridade penal para dezesseis anos",
@@ -13084,6 +13056,30 @@
    "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
    "File:João Carlos Bacelar e o deputado Bruno Reis na Lavagem do Bonfim 2012 (6714094133).jpg",
    "File:Bruno Reis (foto oficial para o TSE).png"
+  ]
+ },
+ {
+  "data": "2026-12-20T01:40:01.902479+00:00",
+  "manchete": "STF cria colegiado para suspender precatórios",
+  "titulo": "STF cria colegiado para suspender precatórios e OAB contesta medida",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios"
+  ],
+  "tokens": [
+   "colegi",
+   "cria",
+   "fachin",
+   "pagame",
+   "poder",
+   "precat",
+   "suspen"
+  ],
+  "video_id": "bgYYCMNrDns",
+  "fotos": [
+   "File:Vista lateral do Antigo Prédio da Ordem dos Advogados do Brasil.jpg",
+   "File:Ordem dos Advogados do Brasil - Natal - 20230921131351.jpg"
   ]
  }
 ]
