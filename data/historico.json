@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-09T15:16:20.331067+00:00",
-  "manchete": "Governo negocia limite de despesas no Congresso",
-  "titulo": "Governo Lula aceita negociar limite de despesas públicas no Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/governo-lula-aceita-discutir-limite-de-18-para-despesas/"
-  ],
-  "tokens": [
-   "1",
-   "8",
-   "aceita",
-   "despes",
-   "discut",
-   "govern",
-   "limite",
-   "lula"
-  ],
-  "video_id": "KLs_1xyQrF8",
-  "fotos": [
-   "File:Bicentenário da Independência- Randolfe defende democracia e diz que país tem \"sede de futuro\".webm",
-   "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
-   "File:Randolfe Rodrigues Ideli Salvatti e artistas.JPG"
-  ]
- },
- {
   "data": "2026-12-09T15:41:27.045529+00:00",
   "manchete": "Fim da prescrição para estupro e feminicídio",
   "titulo": "Senado aprova fim do prazo para punir estupro e feminicidio",
@@ -13010,6 +12985,42 @@
    "File:Trabalho em Revista, edição 303.webm",
    "File:Ministério do Trabalho e Emprego de Araripina.jpg",
    "File:Ministries Esplanade Brasilia.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T21:40:13.598586+00:00",
+  "manchete": "Mauro Vieira deixa o comando do Itamaraty",
+  "titulo": "Mauro Vieira deixa o Itamaraty e diz que Brasil saiu do isolamento",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+   "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml"
+  ],
+  "tokens": [
+   "agrade",
+   "brasil",
+   "deseja",
+   "desped",
+   "intern",
+   "isolam",
+   "itamar",
+   "lula",
+   "mauro",
+   "minist",
+   "saida",
+   "saiu",
+   "sorte",
+   "sucess",
+   "vieira"
+  ],
+  "video_id": "Fgf_vxtGo7k",
+  "fotos": [
+   "File:Discurso do Ministro Mauro Vieira durante almoço com Embaixadores do Grupo Africano.webm",
+   "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673610198.jpg",
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
+   "File:Secretary Blinken Meets with Brazilian Foreign Minister Mauro Vieira (52721863288).jpg",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg",
+   "File:Luiz Inácio Lula da Silva transparent.png"
   ]
  }
 ]
