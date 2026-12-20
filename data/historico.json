@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-09T15:41:27.045529+00:00",
-  "manchete": "Fim da prescrição para estupro e feminicídio",
-  "titulo": "Senado aprova fim do prazo para punir estupro e feminicidio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml",
-   "https://www.cnnbrasil.com.br/politica/projeto-que-acaba-com-prescricao-para-crime-de-estupro-avanca-no-senado/"
-  ],
-  "tokens": [
-   "acaba",
-   "aprova",
-   "avanca",
-   "crime",
-   "crimes",
-   "estupr",
-   "femini",
-   "prazo",
-   "prescr",
-   "projet",
-   "punir",
-   "senado"
-  ],
-  "video_id": "PG0Bg5-J-kg",
-  "fotos": [
-   "File:Em 190 anos de história, Senado teve papel decisivo na solução das grandes crises do Brasil.webm",
-   "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 13.jpg",
-   "File:2023-07-13 Senador Fabiano Contarato (PT-ES) e família 04.jpg",
-   "File:Senadora Leila Barros (2022).jpg",
-   "File:Rodrigo Rollemberg and Leila Barros (26457601381).jpg"
-  ]
- },
- {
   "data": "2026-12-09T16:10:56.340738+00:00",
   "manchete": "Acordo reduz corte de emendas no ajuste fiscal",
   "titulo": "Acordo entre governo e Congresso reduz corte de emendas em pacote fiscal",
@@ -13021,6 +12989,30 @@
    "File:Secretary Blinken Meets with Brazilian Foreign Minister Mauro Vieira (52721863288).jpg",
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg",
    "File:Luiz Inácio Lula da Silva transparent.png"
+  ]
+ },
+ {
+  "data": "2026-12-20T22:09:25.700948+00:00",
+  "manchete": "STF vai julgar emendas parlamentares",
+  "titulo": "STF prepara julgamento sobre emendas parlamentares e poder do Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento.htm"
+  ],
+  "tokens": [
+   "coloca",
+   "congre",
+   "discus",
+   "julgam",
+   "orcame",
+   "poder",
+   "prepar",
+   "stf"
+  ],
+  "video_id": "wICoaIp_e1M",
+  "fotos": [
+   "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
+   "File:Tribunal Supremo de Venezuela inicia revisión de resultados electorales.webm"
   ]
  }
 ]
