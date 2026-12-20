@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-08T18:10:31.296838+00:00",
-  "manchete": "Governo Lula define nova equipe",
-  "titulo": "Novos nomes definem rumo do governo Lula e debate sobre centro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/novos-nomes-definirao-se-governo-lula-caminha-ao-centro.shtml"
-  ],
-  "tokens": [
-   "caminh",
-   "centro",
-   "defini",
-   "govern",
-   "lula",
-   "nomes",
-   "novos"
-  ],
-  "video_id": "k9JqDiQqhb0",
-  "fotos": [
-   "File:Governo - Segurança reforçada em Brasília.webm",
-   "File:Esplanada dos Ministérios (52232498374).jpg",
-   "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG"
-  ]
- },
- {
   "data": "2026-12-08T18:40:49.102453+00:00",
   "manchete": "Ajuste fiscal tem relator definido na Câmara",
   "titulo": "Câmara define relator de projeto de ajuste fiscal e votação na quarta",
@@ -13080,6 +13054,36 @@
    "File:27th Annual Latin GRAMMY Awards - Press room - Anitta - JJxFile 0095.jpg",
    "File:27th Latin GRAMMY Awards - Red Carpet 0164 -Anitta (cropped 2).jpg",
    "File:Pronunciamento de Lula para o Dia do Trabalhador.webm"
+  ]
+ },
+ {
+  "data": "2026-12-20T01:10:08.677095+00:00",
+  "manchete": "TSE aceita ação contra Flávio Bolsonaro",
+  "titulo": "TSE admite ação contra Flávio Bolsonaro e prefeito de Salvador",
+  "categoria": "POLITICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/"
+  ],
+  "tokens": [
+   "acao",
+   "admite",
+   "bolson",
+   "flavio",
+   "onibus",
+   "prefei",
+   "reduca",
+   "salvad",
+   "tse",
+   "turno"
+  ],
+  "video_id": "2VYnUr-XtSg",
+  "fotos": [
+   "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
+   "File:CONOCE DEL ARTE EN EL SALVADOR - Historia y actualidad del Arte Salvadoreño.webm",
+   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
+   "File:João Carlos Bacelar e o deputado Bruno Reis na Lavagem do Bonfim 2012 (6714094133).jpg",
+   "File:Bruno Reis (foto oficial para o TSE).png"
   ]
  }
 ]
