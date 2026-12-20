@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-08T23:11:07.631309+00:00",
-  "manchete": "Marinho critica novo pacote fiscal do governo",
-  "titulo": "Rogério Marinho critica pacote fiscal de Lula e mudanças em emendas parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/rogerio-marinho-acusa-lula-de-poupar-judiciario-e-penalizar-congresso-em-pacote-fiscal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/lula-passa-a-bola-para-o-congresso.shtml"
-  ],
-  "tokens": [
-   "acusa",
-   "bola",
-   "congre",
-   "fiscal",
-   "judici",
-   "lula",
-   "marinh",
-   "pacote",
-   "passa",
-   "penali",
-   "poupar"
-  ],
-  "video_id": "tpazLeS3HX0",
-  "fotos": [
-   "File:Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
-   "File:Senador Rogerio Marinho (PL-RN) (52795763830).jpg",
-   "File:CPMF será um tributo momentâneo para retomar o crescimento no Brasil, afirma Edinho Silva.webm",
-   "File:Senador Rogerio Marinho (PL-RN) (52795372591).jpg",
-   "File:Congresso nacional do Brasil (Termo de Posse presidencial e vice-presiencial de 2019).jpg",
-   "File:Diário do Congresso Nacional (ANO LXXIV N° 1, QUARTA-FEIRA, 2 DE JANEIRO DE 2019).jpg"
-  ]
- },
- {
   "data": "2026-12-08T23:39:40.944622+00:00",
   "manchete": "Câmara aprova urgência de pacote fiscal do governo",
   "titulo": "Câmara aprova urgência de pacote fiscal do governo",
@@ -13064,5 +13032,25 @@
    "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
    "File:20250731 091348 pagenumber-3.png"
   ]
+ },
+ {
+  "data": "2026-12-20T11:39:58.758061+00:00",
+  "manchete": "Lula chama emendas de quase um assalto",
+  "titulo": "Lula critica emendas parlamentares e aponta tensão com o Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/analise-emendas-podem-criar-tensao-lula-congresso/"
+  ],
+  "tokens": [
+   "analis",
+   "congre",
+   "criar",
+   "emenda",
+   "lula",
+   "podem",
+   "tensao"
+  ],
+  "video_id": "8TVI8ePQv9g",
+  "fotos": []
  }
 ]
