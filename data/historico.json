@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-09T02:39:55.134815+00:00",
-  "manchete": "Defesa envia militares para incêndios no Pará",
-  "titulo": "Governo federal reforça combate a incêndios florestais no Pará",
-  "categoria": "BRASIL",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/ministerio-da-defesa-reforca-combate-a-incendios-no-para/",
-   "https://www.cartacapital.com.br/sociedade/defesa-amplia-efetivo-e-envia-120-militares-para-combater-incendios-no-para/"
-  ],
-  "tokens": [
-   "120",
-   "amplia",
-   "combat",
-   "defesa",
-   "efetiv",
-   "envia",
-   "incend",
-   "milita",
-   "minist",
-   "reforc"
-  ],
-  "video_id": "OldXa0Uq8xc",
-  "fotos": [
-   "File:STJ confirma ordem para ministério informar defesa de Lula sobre cooperação com EUA na Lava Jato.webm",
-   "File:Coletiva Cansipam Ministério da Defesa (49883988803).jpg",
-   "File:Forças Armadas realizam transporte de guerra- MANAUS - AM.webm",
-   "File:Coletiva Cansipam Ministério da Defesa (49884515001).jpg",
-   "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (1).jpg",
-   "File:Brinquedo - Avião Força Aérea Brasileira, Acervo do Museu Paulista da USP (10).jpg"
-  ]
- },
- {
   "data": "2026-12-09T09:12:56.280960+00:00",
   "manchete": "Congresso vota pacote de ajuste fiscal nesta quarta",
   "titulo": "Congresso vota pacote de ajuste fiscal nesta quarta-feira",
@@ -13033,6 +13002,31 @@
    "File:Tereza Cristina - 2019.jpg",
    "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
    "File:Deputado Federal Davi Alcolumbre.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T15:11:37.596988+00:00",
+  "manchete": "Lula critica empresários por ação sobre escala 6 por 1",
+  "titulo": "Lula lamenta ação de empresários no STF contra o fim da escala 6 por 1",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/"
+  ],
+  "tokens": [
+   "1",
+   "6",
+   "acoes",
+   "adiar",
+   "empres",
+   "fim",
+   "lament",
+   "lula"
+  ],
+  "video_id": "24N7bpCHmtE",
+  "fotos": [
+   "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm",
+   "File:Emblem of the Society Auxiliadora da Indústria Nacional (Brazil) 1831.jpg",
+   "File:Emblema da Sociedade Auxiliadora da Industria Nacional 1831.png"
   ]
  }
 ]
