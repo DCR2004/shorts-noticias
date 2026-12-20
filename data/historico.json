@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-09T12:09:25.291132+00:00",
-  "manchete": "Moro anuncia esposa para secretaria no Parana",
-  "titulo": "Sergio Moro anuncia Rosangela Moro para secretaria no Parana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-a-esposa-rosangela-moro-secretaria-de-politicas-sociais-do-parana.ghtml",
-   "https://www.cartacapital.com.br/politica/moro-anuncia-esposa-e-mais-sete-nomes-para-compor-secretariado-no-parana/"
-  ],
-  "tokens": [
-   "anunci",
-   "comand",
-   "compor",
-   "esposa",
-   "moro",
-   "nomes",
-   "parana",
-   "politi",
-   "rosang",
-   "secret",
-   "sergio",
-   "sete",
-   "sociai"
-  ],
-  "video_id": "cZcr_o2RWXI",
-  "fotos": [
-   "File:Hamilton Mourão e Sergio Moro visitam Pacaraima (RR).webm",
-   "File:Sergio F Moro Signature.jpg",
-   "File:Kite flown in Curitiba.webm",
-   "File:Sergio Moro Judas2.jpg",
-   "File:Dep. Rosângela Moro.jpg",
-   "File:VIN06948.jpg"
-  ]
- },
- {
   "data": "2026-12-09T12:38:57.155154+00:00",
   "manchete": "Flávio consta como presente em sessão do Senado",
   "titulo": "Flávio Bolsonaro consta como presente em sessão do Senado",
@@ -13022,6 +12988,42 @@
   "fotos": [
    "File:Donald Trump swearing in ceremony.jpg",
    "File:Donald Trump RNC July 2016.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T18:40:16.415587+00:00",
+  "manchete": "Mauro Vieira deixa o Itamaraty e Faleiro assume",
+  "titulo": "Mauro Vieira se despede do Itamaraty e Audo Faleiro assume em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula-em-post.ghtm",
+   "https://www.metropoles.com/brasil/mauro-vieira-fala-em-gratidao-a-lula-apos-anuncio-de-troca-no-itamaraty",
+   "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/",
+   "https://www.poder360.com.br/poder-governo/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula/"
+  ],
+  "tokens": [
+   "agrade",
+   "anunci",
+   "apos",
+   "desped",
+   "fala",
+   "faleir",
+   "gratid",
+   "honra",
+   "itamar",
+   "lula",
+   "mauro",
+   "profun",
+   "troca",
+   "vieira"
+  ],
+  "video_id": "1Fraa1-_50o",
+  "fotos": [
+   "File:Discurso de posse do novo Secretário-Geral das Relações Exteriores, Emb. Fernando Simas Magalhães.webm",
+   "File:Mauro Vieira e Julie Bishop.jpg",
+   "File:Mauro Vieira, Minister of External Relations, Brazil at the Supporting Syria conference (24189260243).jpg",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg",
+   "File:Ministério das Relações Exteriores - 50494988356.jpg"
   ]
  }
 ]
