@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T11:39:41.226355+00:00",
-  "manchete": "PF afasta dirigentes da Santa Casa de Londrina",
-  "titulo": "Operação da PF afasta dirigentes da Santa Casa de Londrina",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/09/pf-investiga-desvio-na-saude-e-afasta-dirigentes-de-santa-casa.ghtm",
-   "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-apura-desvio-de-r-16-milhoes-do-ministerio-da-saude-e-afasta-dirigentes"
-  ],
-  "tokens": [
-   "16",
-   "afasta",
-   "apura",
-   "casa",
-   "desvio",
-   "dirige",
-   "invest",
-   "londri",
-   "milhoe",
-   "minist",
-   "santa",
-   "saude"
-  ],
-  "video_id": "WSvwAk4Kxk4",
-  "fotos": [
-   "File:Polícia Federal terá novo Diretor-Geral.webm",
-   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg",
-   "File:Ministério da Saúde fará balanço das ações no Amazonas.webm",
-   "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg",
-   "File:Ministério da Saúde (49702074706).jpg",
-   "File:Ministério da Saúde (49702074856).jpg"
-  ]
- },
- {
   "data": "2026-12-09T12:09:25.291132+00:00",
   "manchete": "Moro anuncia esposa para secretaria no Parana",
   "titulo": "Sergio Moro anuncia Rosangela Moro para secretaria no Parana",
@@ -13027,6 +12994,34 @@
    "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145454).jpg",
    "File:Esplanada dos Ministérios - 50494787276.jpg",
    "File:Esplanada dos Ministerios a noite.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T18:10:11.355960+00:00",
+  "manchete": "Lula diz por que faltou a jantar de Trump",
+  "titulo": "Lula explica por que faltou a jantar de Donald Trump",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-diz-que-nao-quis-se-misturar-com-donos-de-big-techs-em-jantar-de-trump/",
+   "https://www.poder360.com.br/poder-governo/lula-diz-que-nao-queria-se-misturar-com-convidados-do-jantar-de-trump/"
+  ],
+  "tokens": [
+   "big",
+   "convid",
+   "donos",
+   "jantar",
+   "lula",
+   "mistur",
+   "nao",
+   "queria",
+   "quis",
+   "techs",
+   "trump"
+  ],
+  "video_id": "vfl4xFoAS10",
+  "fotos": [
+   "File:Donald Trump swearing in ceremony.jpg",
+   "File:Donald Trump RNC July 2016.jpg"
   ]
  }
 ]
