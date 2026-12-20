@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-08T22:40:01.936631+00:00",
-  "manchete": "TRE aprova contas de Michelle Bolsonaro",
-  "titulo": "TRE aprova contas de campanha de Michelle Bolsonaro com ressalvas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/tre-aprova-com-ressalvas-contas-da-campanha-de-michelle-bolsonaro/",
-   "https://g1.globo.com/politica/noticia/2026/12/08/tre-aprova-com-ressalvas-contas-da-campanha-de-michelle-bolsonaro-ao-senado.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "bolson",
-   "campan",
-   "contas",
-   "michel",
-   "ressal",
-   "senado",
-   "tre"
-  ],
-  "video_id": "nvrLkCf2-IM",
-  "fotos": [
-   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
-   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
-   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm",
-   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
-   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 9.jpg",
-   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 7.jpg"
-  ]
- },
- {
   "data": "2026-12-08T23:11:07.631309+00:00",
   "manchete": "Marinho critica novo pacote fiscal do governo",
   "titulo": "Rogério Marinho critica pacote fiscal de Lula e mudanças em emendas parlamentares",
@@ -13064,6 +13035,34 @@
    "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6008.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6108.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T11:10:44.718949+00:00",
+  "manchete": "STF entra em recesso em meio a racha interno",
+  "titulo": "STF entra em recesso com ministros trabalhando e racha por liminares",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-em-meio-a-guerra-de-liminares-e-sem-revezamento-na-presidencia/"
+  ],
+  "tokens": [
+   "entra",
+   "guerra",
+   "limina",
+   "meio",
+   "presid",
+   "recess",
+   "reveza",
+   "stf"
+  ],
+  "video_id": "I5T52KF2e2o",
+  "fotos": [
+   "File:África Agora- \"O Tribunal Supremo parece uma casa de gangsters\", diz Rafael Marques.webm",
+   "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
+   "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
+   "File:Supreme Federal Court - Statue.jpg",
+   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
+   "File:20250731 091348 pagenumber-3.png"
   ]
  }
 ]
