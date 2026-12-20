@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-09T16:10:56.340738+00:00",
-  "manchete": "Acordo reduz corte de emendas no ajuste fiscal",
-  "titulo": "Acordo entre governo e Congresso reduz corte de emendas em pacote fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/governo-acena-com-liberacao-de-emendas-para-aprovar-ajuste/",
-   "https://www.gazetadopovo.com.br/republica/congresso-governo-acordo-reduzir-corte-emendas-ajuste-fiscal/",
-   "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/09/analise-emendas-congresso.ghtml"
-  ],
-  "tokens": [
-   "acena",
-   "acordo",
-   "ajuste",
-   "analis",
-   "aprova",
-   "congre",
-   "corte",
-   "deve",
-   "emenda",
-   "espera",
-   "fecham",
-   "fiscal",
-   "govern",
-   "libera",
-   "menor",
-   "reduzi"
-  ],
-  "video_id": "QCo44y7lg6g",
-  "fotos": [
-   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489969.jpg",
-   "File:Deputado Federal Hugo Motta (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-09T16:40:49.679261+00:00",
   "manchete": "CCJ aprova pena de até 30 anos para homicídio",
   "titulo": "CCJ do Senado aprova projeto que aumenta pena para homicidio de jovens",
@@ -13013,6 +12976,33 @@
   "fotos": [
    "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
    "File:Tribunal Supremo de Venezuela inicia revisión de resultados electorales.webm"
+  ]
+ },
+ {
+  "data": "2026-12-20T22:39:15.240336+00:00",
+  "manchete": "Mauro Mendes vira réu por contrabando",
+  "titulo": "Mauro Mendes e filho viram réus por contrabando de mercúrio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/mauro-mendes-e-filho-se-tornam-reus-contrabando-de-mercurio-em-rotas-internacionais.ghtml"
+  ],
+  "tokens": [
+   "contra",
+   "filho",
+   "govern",
+   "intern",
+   "mauro",
+   "mendes",
+   "mercur",
+   "reus",
+   "rotas",
+   "tornam"
+  ],
+  "video_id": "x0BviGC0ceI",
+  "fotos": [
+   "File:Canção de outro mundo - Ganga Bruta (1933, Humberto Mauro).webm",
+   "File:Ibama 35 anos (53582106355).jpg",
+   "File:Ibama 32 Anos (50969768191).jpg"
   ]
  }
 ]
