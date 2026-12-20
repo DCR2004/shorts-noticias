@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-09T01:39:56.496776+00:00",
-  "manchete": "Governo propõe taxa de 5% sobre big techs",
-  "titulo": "Governo propõe taxa de 5% sobre big techs para financiar jornalismo e SUS",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/proposta-do-governo-destina-parte-da-taxacao-das-big-techs-a-sustentabilidade-do-jornalismo.shtml",
-   "https://www.cartacapital.com.br/politica/governo-propoe-taxar-big-techs-em-5-e-destinar-parte-dos-recursos-ao-jornalismo/"
-  ],
-  "tokens": [
-   "5",
-   "big",
-   "destin",
-   "govern",
-   "jornal",
-   "parte",
-   "propoe",
-   "propos",
-   "recurs",
-   "susten",
-   "taxaca",
-   "taxar",
-   "techs"
-  ],
-  "video_id": "PumibPlY4YI",
-  "fotos": [
-   "File:Antivacinismo é um tipo de conspiração- - Pedro Pimenta.webm",
-   "File:Entrevistas Diversas (15980955311).jpg",
-   "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
-   "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta (cropped).jpg",
-   "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
-   "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg"
-  ]
- },
- {
   "data": "2026-12-09T02:09:23.645102+00:00",
   "manchete": "Ala de Boulos deixa o PSOL rumo ao PT",
   "titulo": "Corrente interna do PSOL ligada a Guilherme Boulos anuncia saída para o PT",
@@ -13039,6 +13005,31 @@
    "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
    "File:FINALISTA DO PRÊMIO VLADIMIR HERZOG- Parou por quê? A reforma agrária no governo Bolsonaro.webm",
    "File:Eduardo Bolsonaro Green Card.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T14:09:52.442364+00:00",
+  "manchete": "Senado pode votar marco legal da IA nesta terça",
+  "titulo": "Senado marca sessão e pode votar marco da inteligência artificial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/senado-marca-sessao-na-semana-do-natal-e-pode-voltar-a-votar-marco-da-ia/"
+  ],
+  "tokens": [
+   "marca",
+   "marco",
+   "natal",
+   "pode",
+   "semana",
+   "senado",
+   "sessao",
+   "voltar",
+   "votar"
+  ],
+  "video_id": "mkVz5ERfOqg",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 112.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 039.jpg"
   ]
  }
 ]
