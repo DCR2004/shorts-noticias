@@ -1,63 +1,5 @@
 [
  {
-  "data": "2026-12-09T09:12:56.280960+00:00",
-  "manchete": "Congresso vota pacote de ajuste fiscal nesta quarta",
-  "titulo": "Congresso vota pacote de ajuste fiscal nesta quarta-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/senado-vota-pec-do-ajuste-fiscal-nesta-4a-feira/",
-   "https://www.poder360.com.br/poder-congresso/senado-vota-nesta-4a-feira-limite-de-10-para-descontos-em-livros/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mauricio-portugal-ribeiro/2026/12/a-frase-que-faltava-entrou-na-pec-do-ajuste-fiscal.shtml",
-   "https://www.cnnbrasil.com.br/politica/todos-pela-educacao-critica-uso-de-verba-do-fundeb-em-pec-do-ajuste-fiscal/",
-   "https://www.cartacapital.com.br/economia/dolar-subiu-e-bolsa-caiu-apos-pec-do-ajuste-fiscal-porque-o-mercado-queria-ganhar-por-7-a-1-avalia-professor/"
-  ],
-  "tokens": [
-   "1",
-   "10",
-   "7",
-   "ajuste",
-   "apos",
-   "avalia",
-   "bolsa",
-   "caiu",
-   "camara",
-   "critic",
-   "descon",
-   "devem",
-   "dolar",
-   "educac",
-   "entrou",
-   "faltav",
-   "feira",
-   "fiscal",
-   "frase",
-   "fundeb",
-   "ganhar",
-   "limite",
-   "livros",
-   "mercad",
-   "pacote",
-   "pec",
-   "profes",
-   "quarta",
-   "queria",
-   "senado",
-   "subiu",
-   "todos",
-   "uso",
-   "verba",
-   "vota",
-   "votar"
-  ],
-  "video_id": "ng-pVp0sykY",
-  "fotos": [
-   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
-   "File:2024-11-12, Senado Federal do Brasil - 395.jpg"
-  ]
- },
- {
   "data": "2026-12-09T09:42:47.221547+00:00",
   "manchete": "Bolsa Família tem pagamento antecipado em dezembro",
   "titulo": "Governo antecipa pagamento do Bolsa Família em dezembro",
@@ -13027,6 +12969,43 @@
    "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm",
    "File:Emblem of the Society Auxiliadora da Indústria Nacional (Brazil) 1831.jpg",
    "File:Emblema da Sociedade Auxiliadora da Industria Nacional 1831.png"
+  ]
+ },
+ {
+  "data": "2026-12-20T15:40:22.798358+00:00",
+  "manchete": "Lula define nomes do novo ministério",
+  "titulo": "Lula confirma novos nomes para o governo em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
+   "https://www.metropoles.com/brasil/lula-confirma-faleiro-no-itamaraty-marinho-esther-e-margareth-permanecem",
+   "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml"
+  ],
+  "tokens": [
+   "3",
+   "audo",
+   "confir",
+   "cultur",
+   "dweck",
+   "esther",
+   "faleir",
+   "gestao",
+   "itamar",
+   "luiz",
+   "lula",
+   "margar",
+   "marinh",
+   "meneze",
+   "minist",
+   "perman",
+   "trabal",
+   "troca"
+  ],
+  "video_id": "HX8zsBOTchw",
+  "fotos": [
+   "File:Itamaraty.jpg",
+   "File:Itamaraty (47946683752).jpg"
   ]
  }
 ]
