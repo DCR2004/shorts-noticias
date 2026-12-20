@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T00:39:05.112091+00:00",
-  "manchete": "Mercado precisa de Rivotril, diz Boulos",
-  "titulo": "Boulos diz que mercado precisa tomar Rivotril e critica oscilações",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-brasil/mercado-esta-nervosinho-e-precisa-de-rivotril-diz-boulos/",
-   "https://www.cartacapital.com.br/politica/boulos-diz-que-mercado-precisa-tomar-rivotril-para-ficar-menos-nervosinho/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/mercado-precisa-tomar-rivotril-porque-fica-nervosinho-toda-hora-diz-boulos-sobre-ajuste-fiscal.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "boulos",
-   "fica",
-   "ficar",
-   "fiscal",
-   "hora",
-   "mercad",
-   "nervos",
-   "precis",
-   "rivotr",
-   "toda",
-   "tomar"
-  ],
-  "video_id": "x3l3dWZISD4",
-  "fotos": [
-   "File:O Jaraguá é Guarani! -GeografizandonaRua.webm",
-   "File:Guilherme Boulos - Housing the Majority (17030633147).jpg",
-   "File:Guilherme Boulos na Frente Povo Sem Medo.jpg",
-   "File:Anuncio Rio2016.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
-  ]
- },
- {
   "data": "2026-12-09T01:09:19.867786+00:00",
   "manchete": "Acordo pode reduzir corte em emendas parlamentares",
   "titulo": "Congresso e governo negociam corte menor em emendas parlamentares",
@@ -13054,6 +13021,31 @@
    "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
    "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
    "File:Senadores da 57ª Legislatura (52689302344).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T13:12:46.203570+00:00",
+  "manchete": "Sâmia Bomfim diz que Psol não vai morrer",
+  "titulo": "Samia Bomfim diz que Psol nao vai morrer apos saida de Boulos e Erika Hilton",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/apos-saida-de-boulos-e-erika-hilton-samia-diz-que-psol-nao-vai-morrer/"
+  ],
+  "tokens": [
+   "apos",
+   "boulos",
+   "erika",
+   "hilton",
+   "morrer",
+   "nao",
+   "psol",
+   "saida",
+   "samia"
+  ],
+  "video_id": "yPqWAjkmdRc",
+  "fotos": [
+   "File:Visão Panorâmica de São Bernardo do Campo.jpg",
+   "File:São Bernardo do Campo (São Paulo).jpg"
   ]
  }
 ]
