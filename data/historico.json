@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-08T23:39:40.944622+00:00",
-  "manchete": "Câmara aprova urgência de pacote fiscal do governo",
-  "titulo": "Câmara aprova urgência de pacote fiscal do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml"
-  ],
-  "tokens": [
-   "aceler",
-   "aprova",
-   "arreca",
-   "aument",
-   "camara",
-   "govern",
-   "lula",
-   "medida",
-   "pacote",
-   "votaca"
-  ],
-  "video_id": "k9DisDOhoOQ",
-  "fotos": [
-   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
-   "File:Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
-  ]
- },
- {
   "data": "2026-12-09T00:10:22.284950+00:00",
   "manchete": "Senado aprova projeto que criminaliza celular em presídios",
   "titulo": "Senado aprova projeto que criminaliza uso de celular em presídios",
@@ -13052,5 +13025,29 @@
   ],
   "video_id": "8TVI8ePQv9g",
   "fotos": []
+ },
+ {
+  "data": "2026-12-20T12:09:52.085351+00:00",
+  "manchete": "Congresso estende prazo para votar marco da IA",
+  "titulo": "Congresso estende prazo para votar marco da inteligência artificial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/pra-comecar-a-semana/2026/12/20/congresso-estende-trabalhos-ate-2-para-votar-marco-da-ia-antes-do-recesso.htm"
+  ],
+  "tokens": [
+   "antes",
+   "ate",
+   "congre",
+   "estend",
+   "marco",
+   "recess",
+   "trabal",
+   "votar"
+  ],
+  "video_id": "G4L_opD6nLY",
+  "fotos": [
+   "File:Lobbe Neto - Camara dos Deputados 01.jpg",
+   "File:ImgNoticia-1541105351563-SergioMoro-Portal-Camara-dos-Deputados-2018.jpg"
+  ]
  }
 ]
