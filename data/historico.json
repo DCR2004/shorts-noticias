@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T14:41:10.950651+00:00",
-  "manchete": "Janja defende mulheres no STF",
-  "titulo": "Janja defende mulheres no STF e secretaria contra violência de gênero",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/janja-defende-mulheres-no-stf-e-secretaria-contra-violencia-de-genero/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/janja-defende-que-mulheres-ocupem-vagas-no-stf.ghtml"
-  ],
-  "tokens": [
-   "cadeir",
-   "defend",
-   "evento",
-   "femini",
-   "genero",
-   "janja",
-   "mulher",
-   "ocupem",
-   "secret",
-   "stf",
-   "violen"
-  ],
-  "video_id": "dNkXOcKTwv4",
-  "fotos": [
-   "File:V ambulanti z dr Orlom- Prof. Dr. Janja Ocvirk.webm",
-   "File:15.11.2026 - Luiz Inácio Lula da Silva, Bongbong Marcos, Liza Araneta Marcos, and Rosângela Lula da Silva at the 49th ASEAN Summit in Manila, Philippines.jpg",
-   "File:Marcha das Mulheres Negras em Brasília 2015.webm",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859197040).jpg",
-   "File:Exposição do plano piloto de Brasília (5).jpg",
-   "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg",
-   "File:Janja e Ministério das Mulheres- Campanha Ligue 180.webm"
-  ]
- },
- {
   "data": "2026-12-09T15:16:20.331067+00:00",
   "manchete": "Governo negocia limite de despesas no Congresso",
   "titulo": "Governo Lula aceita negociar limite de despesas públicas no Congresso",
@@ -13006,5 +12973,43 @@
   ],
   "video_id": "lXcb_5_0Rg4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-20T21:09:52.370751+00:00",
+  "manchete": "Lula critica empresários por tentativa de adiar 5x2",
+  "titulo": "Lula critica empresários por tentativa de adiar nova escala de trabalho 5x2",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/lula-ataca-empresarios-por-tentarem-adiar-escala-5x2-no-stf/",
+   "https://www.cartacapital.com.br/politica/lula-comemora-escala-5x2-e-lamenta-tentativa-de-empresarios-de-retardar-a-mudanca/",
+   "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml"
+  ],
+  "tokens": [
+   "2",
+   "5",
+   "5x2",
+   "adiar",
+   "ataca",
+   "atrapa",
+   "comemo",
+   "critic",
+   "empres",
+   "escala",
+   "lament",
+   "lula",
+   "mudanc",
+   "retard",
+   "stf",
+   "tentar",
+   "tentat"
+  ],
+  "video_id": "xiEeNbV41aY",
+  "fotos": [
+   "File:Cuestionan peritaje electoral del Tribunal Supremo venezolano.webm",
+   "File:Supremo Tribunal Federal2.jpg",
+   "File:Trabalho em Revista, edição 303.webm",
+   "File:Ministério do Trabalho e Emprego de Araripina.jpg",
+   "File:Ministries Esplanade Brasilia.jpg"
+  ]
  }
 ]
