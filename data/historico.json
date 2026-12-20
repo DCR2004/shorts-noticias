@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-08T20:11:02.376429+00:00",
-  "manchete": "Lula deve manter Jorge Messias na AGU",
-  "titulo": "Lula deve manter Jorge Messias na AGU antes de definir vaga no STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-deve-manter-messias-na-agu-enquanto-nao-define-indicacao-ao-supremo/"
-  ],
-  "tokens": [
-   "agu",
-   "define",
-   "deve",
-   "enquan",
-   "indica",
-   "lula",
-   "manter",
-   "messia",
-   "nao",
-   "suprem"
-  ],
-  "video_id": "26dSrEKKvKc",
-  "fotos": [
-   "File:Ministro da Advocacia-Geral da União, José Levi.webm",
-   "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg"
-  ]
- },
- {
   "data": "2026-12-08T21:10:03.000122+00:00",
   "manchete": "Pacote fiscal pode atingir 55% do agro, diz CNA",
   "titulo": "Pacote fiscal pode afetar 55% dos produtores rurais, diz CNA",
@@ -13093,6 +13067,35 @@
    "File:Entrevista senador Plínio Valério (54703918922).jpg",
    "File:Manaus commercial port, Brazil 06.jpg",
    "File:Architecture in Manaus, Brazil. March 2024 01.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T09:14:43.753570+00:00",
+  "manchete": "Governo prevê 8 anos para asfaltar BR-319",
+  "titulo": "Governo prevê 8 anos para asfaltar BR-319 e cita danos na Amazônia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/ambiente/2026/12/governo-lula-preve-8-anos-para-pavimentar-br-319-e-reconhece-danos-irreversiveis-ao-ambiente.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/governo-lula-preve-8-anos-para-pavimentar-br-319-e-reconhece-danos-irreversiveis-ao-ambiente.shtml"
+  ],
+  "tokens": [
+   "319",
+   "8",
+   "ambien",
+   "danos",
+   "govern",
+   "irreve",
+   "lula",
+   "pavime",
+   "preve",
+   "reconh"
+  ],
+  "video_id": "k01EnZsO_rY",
+  "fotos": [
+   "File:Manaus tem ala exclusiva para tratar a comunidade indígena.webm",
+   "File:Porto Velho, Rondônia, Brasil.jpg",
+   "File:'Metrobus' do Porto levanta velhos carris e uniformiza Avenida da Boavista.webm",
+   "File:50 - ESTAÇÃO TURISMO 2ª EDIÇÃO - PORTO VELHO SHOPPING 2023.jpg"
   ]
  }
 ]
