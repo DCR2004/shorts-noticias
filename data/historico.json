@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-09T02:09:23.645102+00:00",
-  "manchete": "Ala de Boulos deixa o PSOL rumo ao PT",
-  "titulo": "Corrente interna do PSOL ligada a Guilherme Boulos anuncia saída para o PT",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml",
-   "https://revistaoeste.com/politica/mulher-de-boulos-anuncia-saida-de-grupo-do-psol-para-o-pt/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/grupo-de-boulos-anuncia-saida-do-psol-e-ida-para-o-pt.shtml"
-  ],
-  "tokens": [
-   "anunci",
-   "boulos",
-   "grupo",
-   "ida",
-   "mulher",
-   "psol",
-   "saida"
-  ],
-  "video_id": "wIS6cUx2GxQ",
-  "fotos": [
-   "File:Aula pública- Estudantes pela Democracia - Guilherme Boulos.webm",
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.1.jpg",
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.2.jpg"
-  ]
- },
- {
   "data": "2026-12-09T02:39:55.134815+00:00",
   "manchete": "Defesa envia militares para incêndios no Pará",
   "titulo": "Governo federal reforça combate a incêndios florestais no Pará",
@@ -13030,6 +13003,36 @@
   "fotos": [
    "File:2025-11-06, Senado Federal do Brasil - 112.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 039.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T14:42:08.318425+00:00",
+  "manchete": "Tereza Cristina de olho no Senado",
+  "titulo": "Tereza Cristina busca apoio na esquerda para presidência do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/tereza-cristina-aposta-em-votos-da-esquerda-para-superar-direita-raiz-na-disputa-pelo-senado/"
+  ],
+  "tokens": [
+   "aposta",
+   "cristi",
+   "direit",
+   "disput",
+   "esquer",
+   "raiz",
+   "senado",
+   "supera",
+   "tereza",
+   "votos"
+  ],
+  "video_id": "x0gNIhTLhNg",
+  "fotos": [
+   "File:Chuvas em Minas Gerais.webm",
+   "File:2022 Cerimônia alusiva a Regularização Fundiária.jpg",
+   "File:PSD-Congresso- Reações dos partidos.webm",
+   "File:Tereza Cristina - 2019.jpg",
+   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
+   "File:Deputado Federal Davi Alcolumbre.jpg"
   ]
  }
 ]
