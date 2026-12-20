@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-09T10:39:21.915856+00:00",
-  "manchete": "Câmara aprova urgência de pacote fiscal",
-  "titulo": "Camara aprova urgencia para projeto do pacote fiscal que taxa big techs",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/pacote-fiscal-camara-aprova-urgencia-para-pl-que-taxa-big-techs",
-   "https://www.gazetadopovo.com.br/economia/camara-aprova-urgencia-de-projeto-de-ajuste-fiscal-que-taxa-big-techs-e-bancos/",
-   "https://www.cartacapital.com.br/politica/camara-aprova-urgencia-para-projeto-do-pacote-fiscal-do-governo-lula/",
-   "https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "aprova",
-   "bancos",
-   "big",
-   "camara",
-   "congre",
-   "fiscal",
-   "govern",
-   "lula",
-   "pacote",
-   "projet",
-   "semana",
-   "taxa",
-   "techs",
-   "tentar",
-   "urgenc"
-  ],
-  "video_id": "RnkBmGHFcEY",
-  "fotos": [
-   "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
-   "File:Deputado Federal Hugo Motta.jpg"
-  ]
- },
- {
   "data": "2026-12-09T11:12:22.266069+00:00",
   "manchete": "Prefeito de Rio Bonito é morto a tiros no RJ",
   "titulo": "Prefeito de Rio Bonito, Marcos Abrahão, é morto a tiros no RJ",
@@ -13023,5 +12988,26 @@
    "File:Ministério da Fazenda Aracaju Sergipe 20220411-8739.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg"
   ]
+ },
+ {
+  "data": "2026-12-20T17:09:03.591826+00:00",
+  "manchete": "Lula anuncia novos nomes para o governo",
+  "titulo": "Lula anuncia novos ministros e promete afastamento por corrupção",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/vou-anunciar-todo-mundo-de-uma-vez-diz-lula-sobre-novos-ministros/"
+  ],
+  "tokens": [
+   "anunci",
+   "lula",
+   "minist",
+   "mundo",
+   "novos",
+   "todo",
+   "vez",
+   "vou"
+  ],
+  "video_id": "jLnckgN2NIs",
+  "fotos": []
  }
 ]
