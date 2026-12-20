@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-08T21:39:23.617077+00:00",
-  "manchete": "Agro critica pacote fiscal do governo federal",
-  "titulo": "Bancada do agro articula oposicao contra pacote fiscal do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/bancada-do-agro-articula-reacao-contra-tarifaco-fiscal-do-governo/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancada-do-agro-chama-pacote-de-lula-de-tarifaco-fiscal-e-tenta-mobilizar-oposicao.shtml"
-  ],
-  "tokens": [
-   "agro",
-   "articu",
-   "bancad",
-   "chama",
-   "fiscal",
-   "govern",
-   "lula",
-   "mobili",
-   "oposic",
-   "pacote",
-   "reacao",
-   "tarifa",
-   "tenta"
-  ],
-  "video_id": "8nZXp_IJgPQ",
-  "fotos": [
-   "File:Ministra Tereza Cristina apresenta agronegócio brasileiro ao Oriente Médio.webm",
-   "File:Reunião com o - Deputado Pedro Lupion DEM PR (51188107361).jpg",
-   "File:Reunião com o - Deputado Pedro Lupion DEM PR (51189169055).jpg",
-   "File:2022 Cerimônia alusiva a Regularização Fundiária.jpg",
-   "File:Tereza Cristina - 2019.jpg"
-  ]
- },
- {
   "data": "2026-12-08T22:12:40.964135+00:00",
   "manchete": "Governo do DF quer federalizar ou privatizar o BRB",
   "titulo": "Governo do DF envia projeto para federalizar ou privatizar o BRB",
@@ -13084,6 +13051,29 @@
   "fotos": [
    "File:Arrival Honors for President Luiz Inácio Lula da Silva of Brazil in the Philippines - hosted by President Bongbong Marcos - 14 November 2026.webm",
    "File:Conheça Jair Bolsonaro, candidato à reeleição no Brasil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-20T10:09:59.952708+00:00",
+  "manchete": "MCMV terá obras industrializadas",
+  "titulo": "Governo planeja industrializar obras do Minha Casa, Minha Vida",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/governo-lula-quer-industrializar-obras-do-minha-casa-minha-vida/"
+  ],
+  "tokens": [
+   "casa",
+   "govern",
+   "indust",
+   "lula",
+   "minha",
+   "obras",
+   "quer",
+   "vida"
+  ],
+  "video_id": "meDsdLy3E0g",
+  "fotos": [
+   "File:Em Bangladesh, ONU realiza uma das maiores operações de sua história contra o cólera.webm"
   ]
  }
 ]
