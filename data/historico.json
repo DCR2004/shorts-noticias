@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-09T14:10:49.054259+00:00",
-  "manchete": "Lula cobra regulação contra misoginia na internet",
-  "titulo": "Lula cobra responsabilidade de plataformas digitais contra misoginia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/alckmin-le-discurso-de-lula-e-cobra-plataformas-digitais-por-misoginia/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/discurso-de-lula-lido-por-alckmin-cobra-responsabilidade-de-plataformas-digitais-no-combate-a-violencia-contra-mulheres.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "cobra",
-   "combat",
-   "digita",
-   "discur",
-   "lido",
-   "lula",
-   "misogi",
-   "mulher",
-   "plataf",
-   "respon",
-   "violen"
-  ],
-  "video_id": "P2PUX_iPT3Y",
-  "fotos": [
-   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg"
-  ]
- },
- {
   "data": "2026-12-09T14:41:10.950651+00:00",
   "manchete": "Janja defende mulheres no STF",
   "titulo": "Janja defende mulheres no STF e secretaria contra violência de gênero",
@@ -13015,5 +12985,26 @@
    "File:Centenário das Relações Diplomáticas Brasil-Polônia. 27.05.2020..webm",
    "File:Brasília DF Brasil - Ministério das Relações Exteriores, Palácio do Itamaraty - panoramio.jpg"
   ]
+ },
+ {
+  "data": "2026-12-20T20:39:53.566386+00:00",
+  "manchete": "Governo pede votação do PL da Misoginia",
+  "titulo": "Governo pede votação do PL da Misoginia na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/apos-critica-lider-do-governo-pede-votacao-de-projeto-sobre-misoginia.ghtm"
+  ],
+  "tokens": [
+   "apos",
+   "critic",
+   "govern",
+   "lider",
+   "misogi",
+   "pede",
+   "tabata",
+   "votaca"
+  ],
+  "video_id": "lXcb_5_0Rg4",
+  "fotos": []
  }
 ]
