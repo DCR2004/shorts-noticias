@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-09T10:16:23.988197+00:00",
-  "manchete": "Jorge Oliveira assume a presidência do TCU",
-  "titulo": "Jorge Oliveira assume a presidência do TCU em Brasília",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/jorge-oliveira-assume-presidencia-do-tcu-nesta-quarta-feira-9/",
-   "https://www.cnnbrasil.com.br/politica/jorge-oliveira-toma-posse-como-presidente-do-tcu-nesta-quarta-feira-9/"
-  ],
-  "tokens": [
-   "9",
-   "assume",
-   "feira",
-   "jorge",
-   "olivei",
-   "posse",
-   "presid",
-   "quarta",
-   "tcu",
-   "toma"
-  ],
-  "video_id": "bKI6gMjJreY",
-  "fotos": [
-   "File:Antonio Anastasia 45- Confiança nos mineiros e mineiras.webm",
-   "File:Jorge Oliveira em 24 de junho de 2019.jpg",
-   "File:Pronunciamento oficial do Presidente Jair Bolsonaro sobre COVID-19.webm",
-   "File:Floriano Peixoto Vieira Neto, Jair Bolsonaro e Jorge Antonio de Oliveira Francisco.jpg",
-   "File:Antonio Anastasia (Medalha Santos Dumont).jpg",
-   "File:Antonio Anastasia Odelmo Leão (49614586758).jpg"
-  ]
- },
- {
   "data": "2026-12-09T10:39:21.915856+00:00",
   "manchete": "Câmara aprova urgência de pacote fiscal",
   "titulo": "Camara aprova urgencia para projeto do pacote fiscal que taxa big techs",
@@ -13021,6 +12990,38 @@
    "File:Kim Jong-un and Donald Trump impersonators.jpg",
    "File:Olympic sprinter Fredrick Kerley tased by Miami Beach Police.webm",
    "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T16:40:00.384546+00:00",
+  "manchete": "Governo vai propor ao STF adiamento da reforma",
+  "titulo": "Governo vai propor ao STF adiamento da reforma tributária para março de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
+   "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
+  ],
+  "tokens": [
+   "adapta",
+   "adiame",
+   "ajuda",
+   "aponta",
+   "empres",
+   "entida",
+   "medias",
+   "pais",
+   "pequen",
+   "possiv",
+   "princi",
+   "reform",
+   "sabe",
+   "tribut"
+  ],
+  "video_id": "F311bNL76mM",
+  "fotos": [
+   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8739.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg"
   ]
  }
 ]
