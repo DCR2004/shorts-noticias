@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-08T17:43:07.098369+00:00",
-  "manchete": "Moraes proíbe visitas de Vitor Hugo a Bolsonaro",
-  "titulo": "Moraes autoriza Vitor Hugo na defesa de Bolsonaro, mas proíbe visitas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/moraes-aceita-deputado-eleito-como-advogado-de-bolsonaro-mas-proibe-visitas/",
-   "https://www.cartacapital.com.br/cartaexpressa/moraes-autoriza-major-vitor-hugo-a-ser-advogado-de-bolsonaro-mas-proibe-visita/",
-   "https://g1.globo.com/politica/noticia/2026/12/08/moraes-autoriza-deputado-a-integrar-defesa-de-bolsonaro-mas-proibe-visitas-ao-ex-presidente.ghtml"
-  ],
-  "tokens": [
-   "aceita",
-   "advoga",
-   "autori",
-   "bolson",
-   "defesa",
-   "deputa",
-   "eleito",
-   "hugo",
-   "integr",
-   "major",
-   "mas",
-   "moraes",
-   "presid",
-   "proibe",
-   "visita",
-   "vitor"
-  ],
-  "video_id": "D6qDk4MQkSI",
-  "fotos": [
-   "File:Rose diz que 'vasculhou' biografia de Moraes e não tem 'restrição' à indicação ao STF.webm",
-   "File:President of Brazil Jair Bolsonaro - Duma.jpg",
-   "File:Pronunciamento do presidente da República Jair Bolsonaro em 24-03-2020.webm",
-   "File:Jair Bolsonaro paz e amor.jpg",
-   "File:Dep. Major Vitor Hugo no plenário.jpg",
-   "File:EB - 48382174436.jpg"
-  ]
- },
- {
   "data": "2026-12-08T18:10:31.296838+00:00",
   "manchete": "Governo Lula define nova equipe",
   "titulo": "Novos nomes definem rumo do governo Lula e debate sobre centro",
@@ -13092,5 +13054,32 @@
   ],
   "video_id": "0226YNwP5Fo",
   "fotos": []
+ },
+ {
+  "data": "2026-12-20T00:40:37.406639+00:00",
+  "manchete": "Lula destaca nova escala de trabalho",
+  "titulo": "Lula comemora primeira semana de escala de trabalho 5 por 2",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-posta-video-de-trabalhadores-celebrando-escala-5-x-2-ao-som-de-anitta/"
+  ],
+  "tokens": [
+   "2",
+   "5",
+   "anitta",
+   "celebr",
+   "escala",
+   "lula",
+   "posta",
+   "som",
+   "trabal"
+  ],
+  "video_id": "rMXK_vq9C6k",
+  "fotos": [
+   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
+   "File:27th Annual Latin GRAMMY Awards - Press room - Anitta - JJxFile 0095.jpg",
+   "File:27th Latin GRAMMY Awards - Red Carpet 0164 -Anitta (cropped 2).jpg",
+   "File:Pronunciamento de Lula para o Dia do Trabalhador.webm"
+  ]
  }
 ]
