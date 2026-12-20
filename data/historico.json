@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-09T00:10:22.284950+00:00",
-  "manchete": "Senado aprova projeto que criminaliza celular em presídios",
-  "titulo": "Senado aprova projeto que criminaliza uso de celular em presídios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/senado-aprova-projeto-que-torna-crime-o-uso-de-celular-por-presos"
-  ],
-  "tokens": [
-   "aprova",
-   "celula",
-   "crime",
-   "presos",
-   "projet",
-   "senado",
-   "torna",
-   "uso"
-  ],
-  "video_id": "VehywuFK0mA",
-  "fotos": [
-   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm",
-   "File:200 anos do Senado Federal (53454234104).jpg",
-   "File:BRASIL EM PAUTA - Hamilton Mourão, vice-presidente da República.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 399.jpg",
-   "File:O Vice-Presidente, General Antônio Hamilton Martins Mourão, visita os estandes (52087671218).jpg",
-   "File:O Vice-Presidente, General Antônio Hamilton Martins Mourão, visita os estandes (52087620516).jpg"
-  ]
- },
- {
   "data": "2026-12-09T00:39:05.112091+00:00",
   "manchete": "Mercado precisa de Rivotril, diz Boulos",
   "titulo": "Boulos diz que mercado precisa tomar Rivotril e critica oscilações",
@@ -13048,6 +13020,40 @@
   "fotos": [
    "File:Lobbe Neto - Camara dos Deputados 01.jpg",
    "File:ImgNoticia-1541105351563-SergioMoro-Portal-Camara-dos-Deputados-2018.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T12:41:07.605734+00:00",
+  "manchete": "Tereza Cristina na disputa do Senado",
+  "titulo": "Tereza Cristina se lança à presidência do Senado e divide a direita",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/tereza-diz-que-pode-ter-votos-que-marinho-nao-tera-no-senado.ghtm",
+   "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml"
+  ],
+  "tokens": [
+   "atrair",
+   "comand",
+   "cristi",
+   "disput",
+   "entrev",
+   "leia",
+   "marinh",
+   "nao",
+   "pode",
+   "senado",
+   "tera",
+   "tereza",
+   "votari",
+   "votos"
+  ],
+  "video_id": "ZTL6W6C7AEY",
+  "fotos": [
+   "File:Ministra da Agricultura, Tereza Cristina.webm",
+   "File:Tereza Cristina (politician) in 2025 Plenário do Senado.jpg",
+   "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
+   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
+   "File:Senadores da 57ª Legislatura (52689302344).jpg"
   ]
  }
 ]
