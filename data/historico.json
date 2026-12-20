@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-09T01:09:19.867786+00:00",
-  "manchete": "Acordo pode reduzir corte em emendas parlamentares",
-  "titulo": "Congresso e governo negociam corte menor em emendas parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/08/lider-do-governo-sinaliza-acordo-para-reduzir-o-tamanho-do-corte-das-emendas-parlamentares.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-fecha-acordo-com-governo-para-reduzir-corte-em-emendas-de-r-17-bi-para-r-11-bi.shtml"
-  ],
-  "tokens": [
-   "11",
-   "17",
-   "acordo",
-   "congre",
-   "corte",
-   "emenda",
-   "fecha",
-   "govern",
-   "lider",
-   "parlam",
-   "reduzi",
-   "sinali",
-   "tamanh"
-  ],
-  "video_id": "8TIoQ87gRn0",
-  "fotos": [
-   "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
-   "File:Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
-   "File:Questões da independência (c- Paulo Pimenta) - Bicentenário da Independência do BR -7 - Historiar-Se.webm",
-   "File:16-11-2014 - Palácio do Planalto (15210645243).jpg",
-   "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta.jpg",
-   "File:Entrevistas Diversas (15951862226).jpg"
-  ]
- },
- {
   "data": "2026-12-09T01:39:56.496776+00:00",
   "manchete": "Governo propõe taxa de 5% sobre big techs",
   "titulo": "Governo propõe taxa de 5% sobre big techs para financiar jornalismo e SUS",
@@ -13046,6 +13012,33 @@
   "fotos": [
    "File:Visão Panorâmica de São Bernardo do Campo.jpg",
    "File:São Bernardo do Campo (São Paulo).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-20T13:38:58.471177+00:00",
+  "manchete": "Flávio arrecada R$ 30 mil em lives nos EUA",
+  "titulo": "Flávio Bolsonaro arrecada mais de 30 mil reais em lives nos Estados Unidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/flavio-recebe-r-30-mil-em-doacoes-de-apoiadores-desde-ida-aos-eua/"
+  ],
+  "tokens": [
+   "30",
+   "apoiad",
+   "desde",
+   "doacoe",
+   "eua",
+   "flavio",
+   "ida",
+   "mil",
+   "recebe"
+  ],
+  "video_id": "CbIKMvycV4U",
+  "fotos": [
+   "File:Flávio Bolsonaro cita ministro ao aventar possibilidade de anulação do resultado das eleições.webm",
+   "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
+   "File:FINALISTA DO PRÊMIO VLADIMIR HERZOG- Parou por quê? A reforma agrária no governo Bolsonaro.webm",
+   "File:Eduardo Bolsonaro Green Card.jpg"
   ]
  }
 ]
