@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-09T13:11:35.959321+00:00",
-  "manchete": "Relator propoe CBS de 10,5%",
-  "titulo": "Relator propoe aliquota de 10,5% para imposto sobre consumo",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml"
-  ],
-  "tokens": [
-   "10",
-   "5",
-   "aliquo",
-   "comiss",
-   "consum",
-   "deve",
-   "govern",
-   "impost",
-   "novo",
-   "propoe",
-   "quarta",
-   "reduzi",
-   "relato",
-   "senado",
-   "votar"
-  ],
-  "video_id": "GoAXY2efMYE",
-  "fotos": [
-   "File:Anunciadas medidas para fortalecer sistema de geração de energia no país.webm",
-   "File:Eduardo Braga (8185771012).jpg",
-   "File:Esquecida pela história, Guerra do Contestado terminou há 100 anos - Senado Federal.webm",
-   "File:Eduardo Braga (2) (8185771426).jpg",
-   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
-   "File:2024-11-12, Senado Federal do Brasil - 407.jpg"
-  ]
- },
- {
   "data": "2026-12-09T13:40:09.811407+00:00",
   "manchete": "Governo nega oferta de verba por voto em pacote",
   "titulo": "Governo oferece verba da saúde por voto em pacote fiscal, dizem parlamentares",
@@ -13017,5 +12982,33 @@
   ],
   "video_id": "4USfQNELIl4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-20T19:39:13.869837+00:00",
+  "manchete": "Projeto restringe dinheiro em espécie na Câmara",
+  "titulo": "Projeto que restringe uso de dinheiro em espécie avança na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/projeto-que-amplia-controle-estatal-sobre-dinheiro-em-especie-avanca-na-camara-recursos-podem-ser-confiscados/"
+  ],
+  "tokens": [
+   "amplia",
+   "avanca",
+   "camara",
+   "confis",
+   "contro",
+   "dinhei",
+   "especi",
+   "estata",
+   "podem",
+   "projet",
+   "recurs"
+  ],
+  "video_id": "8zUda9i5WCM",
+  "fotos": [
+   "File:Discurso de Nikolas Ferreira (PL-MG) sobre mulheres trans no Dia Internacional da Mulher - Plenário da Câmara dos Deputados - 2023-03-08.webm",
+   "File:Julia Zanatta.jpg",
+   "File:Julia Zanatta 01.jpg"
+  ]
  }
 ]
