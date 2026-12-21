@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-10T12:10:04.370818+00:00",
-  "manchete": "Fux retira pedido sobre escala cinco por dois",
-  "titulo": "Fux cancela pedido e julgamento da escala cinco por dois volta ao plenário virtual",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-5x2-ao-plenario-fisico-do-stf.htm",
-   "https://www.metropoles.com/brasil/fux-cancela-pedido-para-julgar-escala-5x2-no-plenario-fisico-do-stf",
-   "https://g1.globo.com/politica/noticia/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-escala-5x2-ao-plenario-fisico-do-stf.ghtml"
-  ],
-  "tokens": [
-   "5x2",
-   "cancel",
-   "escala",
-   "fisico",
-   "fux",
-   "julgam",
-   "julgar",
-   "levar",
-   "pedido",
-   "plenar",
-   "retira",
-   "stf"
-  ],
-  "video_id": "NaPyUzJ94JI",
-  "fotos": [
-   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 1.jpg",
-   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg"
-  ]
- },
- {
   "data": "2026-12-10T12:39:33.763728+00:00",
   "manchete": "Ciro Nogueira assume secretaria em Teresina",
   "titulo": "Ciro Nogueira é nomeado secretário em Teresina",
@@ -12820,6 +12788,39 @@
   "fotos": [
    "File:20250731 091348 pagenumber-1.png",
    "File:20250731 091348 pagenumber-2.png"
+  ]
+ },
+ {
+  "data": "2026-12-21T18:09:42.752021+00:00",
+  "manchete": "MDB tera tres ministerios com Lula",
+  "titulo": "MDB tera tres ministerios no governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/renan-filho-jader-e-isnaldo-bulhoes-serao-ministros-do-lula-4/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/um-acordo-sem-constituicao.shtml"
+  ],
+  "tokens": [
+   "4",
+   "acordo",
+   "bulhoe",
+   "consti",
+   "convid",
+   "fecha",
+   "filho",
+   "isnald",
+   "jader",
+   "lula",
+   "mdb",
+   "minist",
+   "renan",
+   "serao"
+  ],
+  "video_id": "3rKwhaMi6g4",
+  "fotos": [
+   "File:Palacio da Alvorada Exterior.JPG",
+   "File:Palacio da Alvorada Restoration.JPG"
   ]
  }
 ]
