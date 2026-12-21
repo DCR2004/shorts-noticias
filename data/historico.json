@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-09T23:09:53.947791+00:00",
-  "manchete": "Câmara aprova CNH para jovens de 16 anos",
-  "titulo": "Comissão da Câmara aprova projeto que permite jovens de 16 anos dirigirem",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-permissao-para-que-maiores-de-16-anos-dirijam/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/comissao-na-camara-aprova-projeto-que-autoriza-jovens-de-16-anos-a-dirigir-com-permissao-especial-entenda.ghtml"
-  ],
-  "tokens": [
-   "16",
-   "aprova",
-   "autori",
-   "camara",
-   "comiss",
-   "dirigi",
-   "dirija",
-   "entend",
-   "especi",
-   "jovens",
-   "maiore",
-   "permis",
-   "projet"
-  ],
-  "video_id": "cNCHHAqrakk",
-  "fotos": [
-   "File:Capilla Aureo Bis.jpg",
-   "File:Euonymus japonica Aureo Marginata 0zz.jpg"
-  ]
- },
- {
   "data": "2026-12-09T23:39:35.564099+00:00",
   "manchete": "Senado aprova tributação de streaming e cota",
   "titulo": "Senado aprova tributacao de streaming e cota para filmes brasileiros",
@@ -12869,6 +12839,32 @@
    "File:Geraldo Alckmin (8532349687).jpg",
    "File:Geraldo Alckmin in 2006.jpg",
    "File:Lula é reeleito presidente da República.webm"
+  ]
+ },
+ {
+  "data": "2026-12-21T11:39:22.319591+00:00",
+  "manchete": "Lula retoma reuniões com o Centrão",
+  "titulo": "Lula retoma reuniões com o Centrão para definir Esplanada",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/"
+  ],
+  "tokens": [
+   "antes",
+   "centra",
+   "desenh",
+   "deve",
+   "esplan",
+   "fechar",
+   "lula",
+   "natal",
+   "retoma",
+   "reunio",
+   "tenta"
+  ],
+  "video_id": "dsJy8bC5fAM",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm"
   ]
  }
 ]
