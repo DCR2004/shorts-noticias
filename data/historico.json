@@ -1,52 +1,5 @@
 [
  {
-  "data": "2026-12-09T21:39:35.225837+00:00",
-  "manchete": "Relator altera regras do pacote de ajuste fiscal",
-  "titulo": "Relator muda ajuste fiscal e inclui imposto de 5% sobre LCI e LCA",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/pl-do-ajuste-relator-inclui-imposto-do-pecado-e-tira-tributacao-do-agro/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-de-ajuste-na-camara-vai-poupar-agro-de-imposto-maior-e-fixar-ir-de-5-para-lci-e-lca.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml"
-  ],
-  "tokens": [
-   "5",
-   "agro",
-   "ajuste",
-   "atende",
-   "big",
-   "camara",
-   "deve",
-   "digita",
-   "empres",
-   "exclui",
-   "fixa",
-   "govern",
-   "impost",
-   "inclui",
-   "lca",
-   "lci",
-   "maior",
-   "mantem",
-   "pecado",
-   "poupa",
-   "projet",
-   "relato",
-   "taxaca",
-   "techs",
-   "tira",
-   "tribut",
-   "varejo"
-  ],
-  "video_id": "zlnd0SeH31Y",
-  "fotos": [
-   "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
-   "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
-   "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
-  ]
- },
- {
   "data": "2026-12-09T22:11:04.921103+00:00",
   "manchete": "Relator propõe liberar vapes para arrecadar",
   "titulo": "Relator inclui liberação de cigarros eletrônicos em pacote fiscal",
@@ -12921,6 +12874,31 @@
   "fotos": [
    "File:Diretor-geral da PF fala com Datena sobre cooperação internacional no combate ao crime.webm",
    "File:Polícia Federal tem novo diretor-geral.webm"
+  ]
+ },
+ {
+  "data": "2026-12-21T10:09:29.779714+00:00",
+  "manchete": "Mendonça relaxa medidas de alvos do INSS",
+  "titulo": "Ministro do STF relaxa medidas cautelares de alvos da Operação Sem Desconto",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/colunas/ramiro-brites/mendonca-relaxou-medidas-contra-23-alvos-da-pf-por-fraudes-no-inss-em-2026"
+  ],
+  "tokens": [
+   "2026",
+   "23",
+   "alvos",
+   "fraude",
+   "inss",
+   "medida",
+   "mendon",
+   "relaxo"
+  ],
+  "video_id": "zqNamLY5Sx8",
+  "fotos": [
+   "File:Brasil em Dia - 28 de abril de 2020.webm",
+   "File:André Mendonça 2011.jpg",
+   "File:André Mendonça em coletiva de imprensa durante as eleições (2020).jpg"
   ]
  }
 ]
