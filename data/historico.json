@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-10T02:39:32.545290+00:00",
-  "manchete": "Relator da PEC do ajuste altera cortes",
-  "titulo": "Relator da PEC retira corte no fundo partidário e prevê doação de PJ",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/"
-  ],
-  "tokens": [
-   "ajuste",
-   "campan",
-   "doacao",
-   "fundo",
-   "partid",
-   "pec",
-   "poupa",
-   "preve",
-   "relato"
-  ],
-  "video_id": "1nxtr5IqCF0",
-  "fotos": [
-   "File:Camilo Santana PT.jpg",
-   "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
-   "File:Foto oficial 2 de Davi Alcolumbre (recorte II).jpg"
-  ]
- },
- {
   "data": "2026-12-10T09:10:21.332497+00:00",
   "manchete": "Câmara aprova pacote fiscal com novos impostos",
   "titulo": "Câmara aprova pacote fiscal com aumento de impostos para bancos e big techs",
@@ -12843,6 +12817,36 @@
    "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761893276).jpg",
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762123663).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T15:10:32.898307+00:00",
+  "manchete": "STF discute regras para decisões monocráticas",
+  "titulo": "STF inicia julgamento para definir limites de decisões individuais dos ministros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+   "https://g1.globo.com/politica/noticia/2026/12/21/guerra-de-liminares-stf-comeca-a-discutir-nesta-segunda-regras-que-evitem-decisoes-individuais-conflitantes.ghtml"
+  ],
+  "tokens": [
+   "comeca",
+   "confli",
+   "deciso",
+   "discut",
+   "evitem",
+   "guerra",
+   "indivi",
+   "julgam",
+   "limina",
+   "monocr",
+   "regras",
+   "segund",
+   "stf"
+  ],
+  "video_id": "QVAmkpRreUs",
+  "fotos": [
+   "File:Presidência do Senado - Gilmar Mendes, presidente do TSE, e senador Romero Jucá, 2016 (27386543423).jpg",
+   "File:Gilmar Mendes e Celso de Mello.jpg"
   ]
  }
 ]
