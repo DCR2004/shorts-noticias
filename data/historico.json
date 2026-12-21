@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-10T13:39:51.740026+00:00",
-  "manchete": "Câmara rejeita legalização de cigarros eletrônicos",
-  "titulo": "Câmara retira liberação de cigarros eletrônicos do ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/apos-pressao-camara-retira-liberacao-de-cigarros-eletronicos-do-ajuste-fiscal/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "apos",
-   "camara",
-   "cigarr",
-   "eletro",
-   "fiscal",
-   "legali",
-   "libera",
-   "partid",
-   "pressa",
-   "rejeit",
-   "resist",
-   "retira"
-  ],
-  "video_id": "IcAtRoDt0_M",
-  "fotos": [
-   "File:Anvisa nega autorização para importação da Sputnik V.webm",
-   "File:Tabata Amaral (49092147656).jpg",
-   "File:Tabata Amaral em março de 2019.jpg"
-  ]
- },
- {
   "data": "2026-12-10T15:12:05.527303+00:00",
   "manchete": "Rafael Fonteles pede o MEC a Lula",
   "titulo": "Rafael Fonteles pede o MEC a Lula e abre disputa com Camilo Santana",
@@ -12837,6 +12806,35 @@
    "File:Flávia Morais (11).jpg",
    "File:Congresso Nacional.jpg",
    "File:Congresso Nacional Brasil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T19:39:55.875359+00:00",
+  "manchete": "Adiada votação do PL da Misoginia e IA para 2027",
+  "titulo": "Camara adia votacao do PL da Misoginia e do marco da IA para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-amarga-derrota-ao-ter-votacao-do-pl-da-misoginia-adiada-para-2027/",
+   "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "adiada",
+   "amarga",
+   "camara",
+   "derrot",
+   "fevere",
+   "govern",
+   "misogi",
+   "regula",
+   "votaca"
+  ],
+  "video_id": "4P4Z5b-AKwU",
+  "fotos": [
+   "File:Hugo Motta em fevereiro de 2015.jpg",
+   "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg",
+   "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta.jpg",
+   "File:Entrevistas Diversas (15951862226).jpg"
   ]
  }
 ]
