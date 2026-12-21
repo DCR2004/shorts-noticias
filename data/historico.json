@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-09T21:09:13.222671+00:00",
-  "manchete": "Relator da LDO recua sobre emendas",
-  "titulo": "Relator da LDO recua e permite congelamento de emendas em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/economia/relator-da-ldo-recua-de-tentativa-de-blindar-emendas-contra-congelamento-em-2027/",
-   "https://www.poder360.com.br/poder-congresso/ao-vivo-cmo-vota-relatorio-final-da-ldo-de-2027/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/relator-recua-e-permite-que-governo-contingencie-emendas-na-ldo-de-2027.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml"
-  ],
-  "tokens": [
-   "2027",
-   "blinda",
-   "cmo",
-   "congel",
-   "contin",
-   "emenda",
-   "final",
-   "govern",
-   "ldo",
-   "pagame",
-   "permit",
-   "proibi",
-   "propoe",
-   "recua",
-   "relato",
-   "tentat",
-   "vota"
-  ],
-  "video_id": "IZ7PBJUehgo",
-  "fotos": [
-   "File:Washington Fora d’Horas- Restos mortais do general Bakalof, vítima do 27 de Maio entregues à familia.webm",
-   "File:Stamp of Brazil - 1982 - Colnect 261398 - Tribute to Brigadeiros Eduardo Gomes.jpeg",
-   "File:Sérgio Moro e Lindberg Farias debatem sobre Lava Jato.webm",
-   "File:Tenente de Artilharia Eduardo Gomes com o distintivo de Observador Aéreo da E Av M.jpg",
-   "File:Dep. Lindbergh Farias.jpg",
-   "File:Senador Lindbergh por Lula 2018.jpg"
-  ]
- },
- {
   "data": "2026-12-09T21:39:35.225837+00:00",
   "manchete": "Relator altera regras do pacote de ajuste fiscal",
   "titulo": "Relator muda ajuste fiscal e inclui imposto de 5% sobre LCI e LCA",
@@ -12938,6 +12898,29 @@
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg",
    "File:Troféu Palácio dos Bandeirantes do Campeonato Paulista.jpg",
    "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671421).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T09:42:09.893709+00:00",
+  "manchete": "Crise na PF e articulação no STF",
+  "titulo": "Delegados da PF denunciam articulação para manter Andrei Rodrigues no cargo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/delegados-denunciam-articulacao-entre-o-governo-e-stf-para-proteger-diretor-da-pf/"
+  ],
+  "tokens": [
+   "articu",
+   "delega",
+   "denunc",
+   "direto",
+   "govern",
+   "proteg",
+   "stf"
+  ],
+  "video_id": "7nf2L4_o9V8",
+  "fotos": [
+   "File:Diretor-geral da PF fala com Datena sobre cooperação internacional no combate ao crime.webm",
+   "File:Polícia Federal tem novo diretor-geral.webm"
   ]
  }
 ]
