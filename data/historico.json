@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T18:41:43.110856+00:00",
-  "manchete": "Senado vota projeto sobre contas de políticos",
-  "titulo": "Senado vota projeto que pune recusa de bancos a políticos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/no-dia-de-combate-a-corrupcao-senado-retoma-votacao-de-projeto-que-protege-politicos-de-restricoes-bancarias/",
-   "https://www.gazetadopovo.com.br/economia/bancos-discriminacao-bancaria-senado-projeto-protege-politicos-investigados/"
-  ],
-  "tokens": [
-   "aceler",
-   "alcolu",
-   "bancar",
-   "combat",
-   "corrup",
-   "discri",
-   "invest",
-   "politi",
-   "projet",
-   "proteg",
-   "restri",
-   "retoma",
-   "senado",
-   "votaca"
-  ],
-  "video_id": "jsL8m67_nM4",
-  "fotos": [
-   "File:Senador Davi Alcolumbre (52757382146).jpg",
-   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53511568787).jpg",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512894985).jpg"
-  ]
- },
- {
   "data": "2026-12-09T19:11:06.753093+00:00",
   "manchete": "Moraes manda Cid devolver passaportes",
   "titulo": "Moraes manda Mauro Cid devolver passaportes entregues por engano",
@@ -12979,6 +12946,34 @@
    "File:Luiz Inácio Lula da Silva 03102008.jpg",
    "File:05.08.2025 - Reunião Plenária Ordinária do Conselho Nacional de Segurança Alimentar e Nutricional (Consea) - 54702681048.jpg",
    "File:28.02.2023 - Cerimônia de reinstalação do Conselho Nacional de Segurança Alimentar e Nutricional – CONSEA (52717645161).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T01:11:22.237008+00:00",
+  "manchete": "Lula deve manter restrições em indulto de Natal",
+  "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
+   "https://www.gazetadopovo.com.br/republica/lula-deve-excluir-condenados-pelo-8-de-janeiro-do-indulto-de-natal/"
+  ],
+  "tokens": [
+   "8",
+   "bolson",
+   "conden",
+   "deve",
+   "exclui",
+   "fora",
+   "indult",
+   "janeir",
+   "lula",
+   "manter",
+   "natal"
+  ],
+  "video_id": "5tKf4bFWtJ8",
+  "fotos": [
+   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
+   "File:Maduro acude al Tribunal Supremo.webm"
   ]
  }
 ]
