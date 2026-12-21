@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-09T17:39:58.995920+00:00",
-  "manchete": "Nunes pede reunião com Lula por empréstimos",
-  "titulo": "Prefeito Ricardo Nunes pede reunião com Lula para destravar empréstimos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/nunes-pede-audiencia-com-lula-para-destravar-r-2-bilhoes-em-emprestimos-e-acusa-governo-federal-de-boicote.ghtml"
-  ],
-  "tokens": [
-   "2",
-   "acusa",
-   "audien",
-   "bilhoe",
-   "boicot",
-   "destra",
-   "empres",
-   "federa",
-   "govern",
-   "lula",
-   "nunes",
-   "pede"
-  ],
-  "video_id": "ncgOC_xvTsU",
-  "fotos": [
-   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
-   "File:Reunião com Prefeito Municipal de São Paulo, Ricardo Nunes mais participantes.jpg",
-   "File:Monorail switch moving (São Paulo Metro).webm",
-   "File:Ricardo Nunes em Coletiva de Imprensa.jpg",
-   "File:Homless selling flowers in São Paulo downtown.jpg",
-   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
-  ]
- },
- {
   "data": "2026-12-09T18:11:30.119551+00:00",
   "manchete": "Senado diz ao STF que Flávio não avisou viagem",
   "titulo": "Senado informa ao STF que Flavio Bolsonaro nao comunicou viagem aos Estados Unidos",
@@ -13001,5 +12969,29 @@
    "File:Avistamiento de aves en el Río Santa Catarina 03.webm",
    "File:Cyclone Catarina from the ISS on March 26 2004.JPG"
   ]
+ },
+ {
+  "data": "2026-12-21T00:09:26.289884+00:00",
+  "manchete": "Governo diz ampliar recursos para deficiência",
+  "titulo": "Governo Lula amplia recursos para rede de cuidados à pessoa com deficiência",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml"
+  ],
+  "tokens": [
+   "60",
+   "amplia",
+   "cuidad",
+   "defici",
+   "govern",
+   "lula",
+   "pessoa",
+   "recurs",
+   "rede"
+  ],
+  "video_id": "1RNKmMYFxI4",
+  "fotos": []
  }
 ]
