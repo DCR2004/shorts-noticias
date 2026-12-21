@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-10T02:09:52.100449+00:00",
-  "manchete": "Lula se reúne com presidente do União Brasil",
-  "titulo": "Lula recebe Antonio Rueda e sela aproximação com o União Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml"
-  ],
-  "tokens": [
-   "brasil",
-   "fala",
-   "govern",
-   "havia",
-   "lula",
-   "presid",
-   "recebe",
-   "relaca",
-   "rompid",
-   "sigla",
-   "uniao",
-   "zerar"
-  ],
-  "video_id": "LKV5i4G7GhE",
-  "fotos": [
-   "File:Livros da biblioteca do Palácio da Alvorada passam por processo de preservação 4 vezes por ano.webm",
-   "File:Álex Márquez, Ángel Piqueras, Diogo Moreira, and José Antonio Rueda at Estrella Galicia pavilion during 2025 Dutch TT (cropped).jpg",
-   "File:José Antonio Rueda. FIM CEV Repsol Albacete 2019.jpg",
-   "File:Palácio da Alvorada (6).jpg",
-   "File:Palácio da Alvorada - Capela (1).jpg"
-  ]
- },
- {
   "data": "2026-12-10T02:39:32.545290+00:00",
   "manchete": "Relator da PEC do ajuste altera cortes",
   "titulo": "Relator da PEC retira corte no fundo partidário e prevê doação de PJ",
@@ -12847,5 +12814,35 @@
   ],
   "video_id": "MVuBWP8U4co",
   "fotos": []
+ },
+ {
+  "data": "2026-12-21T14:41:26.868742+00:00",
+  "manchete": "Adiamento da reforma tributária pode custar R$ 11 bi",
+  "titulo": "Adiamento da reforma tributaria pode ter impacto de ate 11 bilhoes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/",
+   "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
+  ],
+  "tokens": [
+   "11",
+   "3",
+   "adiame",
+   "adiar",
+   "ate",
+   "fiscal",
+   "govern",
+   "impact",
+   "pode",
+   "reform",
+   "segund",
+   "tribut"
+  ],
+  "video_id": "O7wVZv7W1uE",
+  "fotos": [
+   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761893276).jpg",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762123663).jpg"
+  ]
  }
 ]
