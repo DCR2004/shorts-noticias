@@ -1,54 +1,5 @@
 [
  {
-  "data": "2026-12-09T22:11:04.921103+00:00",
-  "manchete": "Relator propõe liberar vapes para arrecadar",
-  "titulo": "Relator inclui liberação de cigarros eletrônicos em pacote fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto.shtml",
-   "https://www.poder360.com.br/poder-congresso/relator-taxa-lci-e-lca-e-libera-vapes-em-pl-de-ajuste-fiscal/",
-   "https://www.infomoney.com.br/politica/relator-inclui-liberacao-de-cigarros-eletronicos-em-projeto-do-pacote-fiscal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-do-ajuste-fiscal-propoe-liberar-cigarro-eletronico-e-saches-de-nicotina-para-arrecadar-imposto.shtml",
-   "https://www.cnnbrasil.com.br/politica/relator-do-ajuste-fiscal-propoe-tributar-lci-e-lca-e-liberar-vapes/",
-   "https://www.metropoles.com/brasil/relator-do-ajuste-fiscal-propoe-liberar-venda-de-cigarros-eletronicos",
-   "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-legaliza-cigarro-eletronico-e-retira-ir-sobre-alta-renda-do-agronegocio.ghtml"
-  ],
-  "tokens": [
-   "agrone",
-   "ajuste",
-   "alta",
-   "arreca",
-   "big",
-   "cigarr",
-   "eletro",
-   "fiscal",
-   "impost",
-   "inclui",
-   "lca",
-   "lci",
-   "legali",
-   "libera",
-   "nicoti",
-   "pacote",
-   "projet",
-   "propoe",
-   "relato",
-   "renda",
-   "retira",
-   "saches",
-   "taxa",
-   "taxaca",
-   "techs",
-   "tribut",
-   "vapes",
-   "venda"
-  ],
-  "video_id": "zqdb5on2Seg",
-  "fotos": [
-   "File:Anvisa faz comunicado sobre a vacina Sputnik V - 29-04-2021.webm"
-  ]
- },
- {
   "data": "2026-12-09T22:39:38.479117+00:00",
   "manchete": "Governo formaliza acordo para o trem-bala",
   "titulo": "Governo formaliza acordo para tentar tirar trem-bala do papel",
@@ -12899,6 +12850,31 @@
    "File:Brasil em Dia - 28 de abril de 2020.webm",
    "File:André Mendonça 2011.jpg",
    "File:André Mendonça em coletiva de imprensa durante as eleições (2020).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T10:43:47.592528+00:00",
+  "manchete": "Câmara pode mudar regras de emendas",
+  "titulo": "Câmara analisa novas regras para emendas parlamentares após aprovação de verba",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/camara-mudancas-regras-emendas-parlamentares/"
+  ],
+  "tokens": [
+   "57",
+   "aprova",
+   "camara",
+   "depois",
+   "emenda",
+   "mudar",
+   "pode",
+   "regras",
+   "repass"
+  ],
+  "video_id": "xjKzSi1LfIE",
+  "fotos": [
+   "File:Brasilia National Congress Buildings.jpg",
+   "File:Congresso Nacional do Brasil - Purple Day (2).jpg"
   ]
  }
 ]
