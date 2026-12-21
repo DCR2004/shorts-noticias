@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T20:40:57.840487+00:00",
-  "manchete": "Brasil não espera declaração conjunta no G20",
-  "titulo": "Brasil não vê acordo no G20 em Miami e Lula fará críticas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/09/brasil-esta-disposto-a-contrariar-eua-e-barrar-declaracao-conjunta-do-g-20.htm",
-   "https://www.poder360.com.br/poder-governo/brasil-nao-ve-declaracao-conjunta-no-g20-e-lula-levara-criticas/"
-  ],
-  "tokens": [
-   "barrar",
-   "brasil",
-   "conjun",
-   "contra",
-   "critic",
-   "declar",
-   "dispos",
-   "eua",
-   "fara",
-   "g20",
-   "lula",
-   "nao"
-  ],
-  "video_id": "r47mvRVfMTo",
-  "fotos": [
-   "File:PDVSA negocia la venta de petróleo con los Estados Unidos (2026).webm",
-   "File:Lago Pippin, Copper Center, Alaska, Estados Unidos, 2017-08-22, DD 115-118 PAN.jpg",
-   "File:G20ヨハネスブルグ・サミット 高市総理.webm",
-   "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 05-07 PAN.jpg",
-   "File:G20 ACWG Rome, 2014.jpeg",
-   "File:2024 Alpina B3 (G20) IMG 0707.jpg"
-  ]
- },
- {
   "data": "2026-12-09T21:09:13.222671+00:00",
   "manchete": "Relator da LDO recua sobre emendas",
   "titulo": "Relator da LDO recua e permite congelamento de emendas em 2027",
@@ -12944,6 +12911,33 @@
    "File:Presidente Café Filho recebe a Miss Brasil Emília Barreto 01.jpg",
    "File:Apr2024. Terminal Rodoviário Gov. José Rollemberg Leite, Aracaju, Sergipe 03.jpg",
    "File:Cinemark Riomar Aracaju - 03.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T09:09:40.216330+00:00",
+  "manchete": "Gestão Tarcisio escolhe OS para contrato de R$ 632 mi",
+  "titulo": "Gestao Tarcisio escolhe OS sem experiencia para contrato de R$ 632 milhoes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/artur-rodrigues/2026/12/21/gestao-tarcisio-escolhe-os-com-endereco-de-imobiliaria-para-gerir-r-632-mi.htm"
+  ],
+  "tokens": [
+   "632",
+   "endere",
+   "escolh",
+   "gerir",
+   "gestao",
+   "imobil",
+   "tarcis"
+  ],
+  "video_id": "dexQbTkjt7I",
+  "fotos": [
+   "File:Governo não vai aceitar obras em estradas com baixa qualidade.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg",
+   "File:A luta dos Guarani contra o Palácio dos Bandeirantes.webm",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg",
+   "File:Troféu Palácio dos Bandeirantes do Campeonato Paulista.jpg",
+   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671421).jpg"
   ]
  }
 ]
