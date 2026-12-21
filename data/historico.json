@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-10T20:40:05.368796+00:00",
-  "manchete": "Câmara do DF aprova venda ou federalização do BRB",
-  "titulo": "Camara do DF aprova venda ou federalizacao do BRB apos crise",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/economia/camara-do-df-autoriza-venda-ou-federalizacao-do-brb/",
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb"
-  ],
-  "tokens": [
-   "aprova",
-   "autori",
-   "brb",
-   "camara",
-   "federa",
-   "projet",
-   "venda",
-   "vender"
-  ],
-  "video_id": "Dypij7nDjjU",
-  "fotos": [
-   "File:Justiça e Polícia Federal reafirmam compromisso com a modernização e capacitação de profissionais.webm",
-   "File:Banco de Brasília - panoramio.jpg",
-   "File:Agência do BRB (48991028416).jpg",
-   "File:Câmara Legislativa do Distrito Federal 2012.jpg",
-   "File:2025-03-13 Câmara Legislativa do Distrito Federal, Sessão Ordinária, 04.jpg"
-  ]
- },
- {
   "data": "2026-12-10T21:11:27.332770+00:00",
   "manchete": "Alerj adia reajuste de salário do governador",
   "titulo": "Alerj adia votacao de projeto que aumenta salario do governador do Rio",
@@ -12823,6 +12795,35 @@
    "File:Pronunciamento de Natal do Presidente Lula em 2023.webm",
    "File:Eunício Oliveira, Valdir Raupp e Magno Malta.jpg",
    "File:Magno Malta.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T23:40:10.011097+00:00",
+  "manchete": "Prefeita de São Luís lidera ranking da AtlasIntel",
+  "titulo": "Esmênia Miranda lidera ranking de aprovação de prefeitos da AtlasIntel",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/prefeita-de-sao-luis-e-a-mais-aprovada-das-capitais-diz-atlasintel/",
+   "https://www.cartacapital.com.br/cartaexpressa/atlasintel-esmenia-miranda-de-sao-luis-lidera-ranking-de-aprovacao-de-prefeitos-veja-a-lista/"
+  ],
+  "tokens": [
+   "aprova",
+   "atlasi",
+   "capita",
+   "esmeni",
+   "lidera",
+   "lista",
+   "luis",
+   "mirand",
+   "prefei",
+   "rankin",
+   "sao"
+  ],
+  "video_id": "KgaL7y64w2E",
+  "fotos": [
+   "File:Mandingas voltam a arrastar multidões em São Vicente.webm",
+   "File:Travessa Couto Fernandes 60 Centro São Luís 2025-6016 (pcorr, crop).jpg",
+   "File:São Luís Cathedral, interior.jpg"
   ]
  }
 ]
