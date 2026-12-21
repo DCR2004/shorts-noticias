@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T22:39:38.479117+00:00",
-  "manchete": "Governo formaliza acordo para o trem-bala",
-  "titulo": "Governo formaliza acordo para tentar tirar trem-bala do papel",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/sao-paulo/governo-formaliza-acordo-para-tirar-do-papel-trem-bala-do-rio-a-sao-paulo",
-   "https://g1.globo.com/politica/noticia/2026/12/09/governo-federal-quer-desengavetar-projeto-de-trem-bala-que-liga-sao-paulo-e-rio-de-janeiro.ghtml"
-  ],
-  "tokens": [
-   "acordo",
-   "bala",
-   "deseng",
-   "federa",
-   "formal",
-   "govern",
-   "janeir",
-   "liga",
-   "papel",
-   "paulo",
-   "projet",
-   "quer",
-   "rio",
-   "sao",
-   "tirar",
-   "trem"
-  ],
-  "video_id": "ZfasDxZYXMI",
-  "fotos": [
-   "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
-   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg"
-  ]
- },
- {
   "data": "2026-12-09T23:09:53.947791+00:00",
   "manchete": "Câmara aprova CNH para jovens de 16 anos",
   "titulo": "Comissão da Câmara aprova projeto que permite jovens de 16 anos dirigirem",
@@ -12875,6 +12842,33 @@
   "fotos": [
    "File:Brasilia National Congress Buildings.jpg",
    "File:Congresso Nacional do Brasil - Purple Day (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T11:12:15.023469+00:00",
+  "manchete": "Lula confirma oito ministros para novo governo",
+  "titulo": "Lula confirma oito ministros para o quarto mandato e define nova equipe",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/quem-tera-poder-no-governo-lula-4-veja-os-ministros-confirmados-e-cotados/",
+   "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/"
+  ],
+  "tokens": [
+   "4",
+   "confir",
+   "cotado",
+   "govern",
+   "lula",
+   "minist",
+   "poder",
+   "tera"
+  ],
+  "video_id": "0Pab-VPnXhQ",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
+   "File:Geraldo Alckmin (8532349687).jpg",
+   "File:Geraldo Alckmin in 2006.jpg",
+   "File:Lula é reeleito presidente da República.webm"
   ]
  }
 ]
