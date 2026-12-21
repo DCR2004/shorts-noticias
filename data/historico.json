@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-10T12:39:33.763728+00:00",
-  "manchete": "Ciro Nogueira assume secretaria em Teresina",
-  "titulo": "Ciro Nogueira é nomeado secretário em Teresina",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/pi/piaui/noticia/2026/12/10/ciro-secretario-de-relacoes.ghtml"
-  ],
-  "tokens": [
-   "ciro",
-   "instit",
-   "noguei",
-   "nomead",
-   "prefei",
-   "relaco",
-   "secret",
-   "teresi"
-  ],
-  "video_id": "qGYrv_ShaWI",
-  "fotos": [
-   "File:Chuvas no Piauí.webm",
-   "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
-   "File:De Teresina à São Luís (Estação Ferroviária de Caxias será restaurada e readequada).webm",
-   "File:Ciro Nogueira Filho 2013.jpg",
-   "File:Palacete da Fundação Wall Ferraz.JPG",
-   "File:Biblioteca Municipal de Teresina.JPG"
-  ]
- },
- {
   "data": "2026-12-10T13:10:01.956650+00:00",
   "manchete": "PF faz nova fase de operação contra venda de sentenças",
   "titulo": "PF cumpre mandados em operação que investiga venda de sentenças",
@@ -12821,6 +12793,48 @@
   "fotos": [
    "File:Palacio da Alvorada Exterior.JPG",
    "File:Palacio da Alvorada Restoration.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-21T18:40:09.213127+00:00",
+  "manchete": "STF adia reforma tributária para março de 2027",
+  "titulo": "STF adia início da cobrança da reforma tributária para março de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "https://revistaoeste.com/politica/reforma-tributaria-toffoli-adia-cobranca-de-novos-impostos-e-fachin-marca-sessao-no-stf/",
+   "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "acordo",
+   "adia",
+   "adiada",
+   "cbs",
+   "cobran",
+   "dois",
+   "fachin",
+   "homolo",
+   "ibs",
+   "impost",
+   "marca",
+   "marco",
+   "meses",
+   "novos",
+   "reform",
+   "sessao",
+   "toffol",
+   "tribut",
+   "valida"
+  ],
+  "video_id": "-DGxPJNN2Tg",
+  "fotos": [
+   "File:AGU cria grupo para combater latifundiários que desmatam ilegalmente a Floresta Amazônica.webm",
+   "File:Dias Toffoli em outubro de 2019.jpg",
+   "File:Dias Toffoli em setembro de 2018 (recorte).jpg",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762139283).jpg",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762109909).jpg"
   ]
  }
 ]
