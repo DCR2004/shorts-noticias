@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-10T17:42:15.060570+00:00",
-  "manchete": "Camilo retira trecho sobre escala 6 por 1",
-  "titulo": "Camilo Santana retira mudança na escala 6 por 1 do pacote fiscal no Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/camilo-diz-ter-incluido-mudanca-na-escala-6-x-1-de-boa-fe/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/planalto-ve-ruido-de-comunicacao-em-mudanca-na-escala-5x2-incluida-por-camilo-no-ajuste-fiscal.shtml"
-  ],
-  "tokens": [
-   "1",
-   "5x2",
-   "6",
-   "ajuste",
-   "boa",
-   "camilo",
-   "comuni",
-   "escala",
-   "fiscal",
-   "inclui",
-   "mudanc",
-   "planal",
-   "ruido"
-  ],
-  "video_id": "cW1nHKvWMQc",
-  "fotos": [
-   "File:Eduardo Braga-SEI (7678701900).jpg",
-   "File:Eduardo Braga (1) (8185731537).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 161.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 233.jpg"
-  ]
- },
- {
   "data": "2026-12-10T18:09:43.867166+00:00",
   "manchete": "PGR quer PF investigando instituto de Mendonça",
   "titulo": "PGR defende investigação de instituto ligado a André Mendonça no STF",
@@ -12830,5 +12798,34 @@
    "File:CearaInter2016.jpg",
    "File:Bandeira de Varjota – Ceará.png"
   ]
+ },
+ {
+  "data": "2026-12-21T21:13:06.089931+00:00",
+  "manchete": "Congresso aprova criação de vagas na Justiça Federal",
+  "titulo": "Congresso aprova criação de vagas de juiz federal e postos técnicos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-aprova-criacao-de-48-cargos-de-juiz-federal-em-cinco-dos-seis-tribunais-regionais-federais.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-aprova-criacao-de-48-cargos-de-juiz-federal-em-cinco-dos-seis-tribunais-regionais-federais.shtml",
+   "https://www.poder360.com.br/poder-congresso/camara-aprova-proposta-que-cria-48-cargos-de-juiz-em-tribunal-federal/"
+  ],
+  "tokens": [
+   "48",
+   "aprova",
+   "camara",
+   "cargos",
+   "cinco",
+   "congre",
+   "cria",
+   "criaca",
+   "federa",
+   "juiz",
+   "propos",
+   "region",
+   "seis",
+   "tribun"
+  ],
+  "video_id": "iyGcA_nv5cg",
+  "fotos": []
  }
 ]
