@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-09T20:10:09.769361+00:00",
-  "manchete": "PF envia ao STF relatorios sobre ministros",
-  "titulo": "Delegados da PF enviam ao STF relatorios com indicios de crimes de ministros",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/pf-envia-ao-stf-relatorios-rejeitados-por-andrei-e-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-envia-ao-stf-relatorios-rejeitados-por-andrei-e-ve-indicios-de-crimes-de-moraes-toffoli-e-kassio.shtml"
-  ],
-  "tokens": [
-   "andrei",
-   "crimes",
-   "envia",
-   "indici",
-   "kassio",
-   "moraes",
-   "rejeit",
-   "relato",
-   "stf",
-   "toffol"
-  ],
-  "video_id": "fIDX5ngsxpg",
-  "fotos": [
-   "File:Polícia Federal tem novo diretor-geral.webm",
-   "File:Policia-federal-arg-2.JPG",
-   "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm",
-   "File:Policia Federal Indec.jpg"
-  ]
- },
- {
   "data": "2026-12-09T20:40:57.840487+00:00",
   "manchete": "Brasil não espera declaração conjunta no G20",
   "titulo": "Brasil não vê acordo no G20 em Miami e Lula fará críticas",
@@ -12946,5 +12917,33 @@
   ],
   "video_id": "GHzVj1kZ2e8",
   "fotos": []
+ },
+ {
+  "data": "2026-12-21T02:39:24.972963+00:00",
+  "manchete": "Carro de prefeita de Aracaju é alvo de tiros",
+  "titulo": "Carro da prefeita de Aracaju Emília Corrêa é alvo de tiros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/prefeita-de-aracaju-diz-que-seu-carro-foi-alvo-de-tiros-nao-houve-feridos/",
+   "https://g1.globo.com/se/sergipe/noticia/2026/12/20/carro-em-que-estava-a-prefeita-de-aracaju-e-alvo-de-tiros.ghtml"
+  ],
+  "tokens": [
+   "alvo",
+   "aracaj",
+   "carro",
+   "estava",
+   "ferido",
+   "houve",
+   "nao",
+   "prefei",
+   "tiros"
+  ],
+  "video_id": "J_P28AJ0luE",
+  "fotos": [
+   "File:Presidente Juscelino Kubitschek recebe a Miss Brasil Emília Barreto 03.jpg",
+   "File:Presidente Café Filho recebe a Miss Brasil Emília Barreto 01.jpg",
+   "File:Apr2024. Terminal Rodoviário Gov. José Rollemberg Leite, Aracaju, Sergipe 03.jpg",
+   "File:Cinemark Riomar Aracaju - 03.jpg"
+  ]
  }
 ]
