@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-10T19:11:57.813246+00:00",
-  "manchete": "Lula e Alckmin são diplomados pelo TSE",
-  "titulo": "Lula e Alckmin recebem diploma do TSE nesta quinta-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/ao-vivo-tse-realiza-diplomacao-da-chapa-lula-alckmin/",
-   "https://www.bbc.com/portuguese/articles/cv62ywnkw6xyo?at_medium=RSS&at_campaign=rss",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-diploma-de-eleito-no-tse-entenda-cerimonia-e-significado-do-ato.shtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "ato",
-   "cerimo",
-   "chapa",
-   "diplom",
-   "eleito",
-   "entend",
-   "lula",
-   "posse",
-   "presid",
-   "realiz",
-   "recebe",
-   "signif",
-   "tse"
-  ],
-  "video_id": "QoaoWXQX-dE",
-  "fotos": [
-   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 07.jpg",
-   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 03.jpg",
-   "File:CCJ - Comissão de Constituição, Justiça e Cidadania - sabatina Kassio Nunes Marques 02.jpg",
-   "File:Lula celebra a vitória e agradece o apoio do povo brasileiro e das mulheres.webm"
-  ]
- },
- {
   "data": "2026-12-10T19:39:46.461715+00:00",
   "manchete": "PT será oposição ao governo Cleitinho em MG",
   "titulo": "PT oficializa oposição ao governo de Cleitinho Azevedo em Minas Gerais",
@@ -12821,6 +12785,32 @@
    "File:Daniel Vilela na Praça Cívica.jpg",
    "File:Governo do Piauí - Logotipo.jpg",
    "File:Parque Nacional de Sete Cidades - Piauí.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T22:09:10.621211+00:00",
+  "manchete": "STF autoriza inquérito contra Hugo Motta",
+  "titulo": "STF autoriza inquérito contra Hugo Motta na investigação do Banco Master",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml"
+  ],
+  "tokens": [
+   "atende",
+   "autori",
+   "caso",
+   "inquer",
+   "master",
+   "mendon",
+   "motta",
+   "pedido"
+  ],
+  "video_id": "PbZ7mSsnzng",
+  "fotos": [
+   "File:Justiça e Segurança Pública tem novo ministro.webm",
+   "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm"
   ]
  }
 ]
