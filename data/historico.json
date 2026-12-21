@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-10T11:10:09.853887+00:00",
-  "manchete": "Leo Moraes tem 82% de aprovação em Porto Velho",
-  "titulo": "Prefeito de Porto Velho Leo Moraes tem 82 porcento de aprovacao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-pesquisas/prefeito-de-porto-velho-leo-moraes-e-aprovado-por-821/",
-   "https://revistaoeste.com/politica/administracao-de-leo-moraes-em-porto-velho-ro-tem-82-de-aprovacao-mostra-pesquisa/",
-   "https://www.cartacapital.com.br/politica/pesquisa-aponta-82-de-aprovacao-ao-prefeito-leo-moraes-em-porto-velho/"
-  ],
-  "tokens": [
-   "1",
-   "82",
-   "admini",
-   "aponta",
-   "aprova",
-   "leo",
-   "moraes",
-   "mostra",
-   "pesqui",
-   "porto",
-   "prefei",
-   "velho"
-  ],
-  "video_id": "mbBQFYf0xq0",
-  "fotos": [
-   "File:'Metrobus' do Porto levanta velhos carris e uniformiza Avenida da Boavista.webm",
-   "File:Leo de Brito.jpg",
-   "File:Boletim UFPR (30-05-22).webm",
-   "File:IV EPETH - @leo zanini-245.jpg",
-   "File:Porto Velho, Rondônia, Brasil.jpg",
-   "File:50 - ESTAÇÃO TURISMO 2ª EDIÇÃO - PORTO VELHO SHOPPING 2023.jpg"
-  ]
- },
- {
   "data": "2026-12-10T11:39:54.249324+00:00",
   "manchete": "Governo prorroga desoneração de combustíveis",
   "titulo": "Governo prorroga desoneração da gasolina e do etanol até o final de 2026",
@@ -12828,6 +12794,36 @@
    "File:Entrevista com líderes da Câmara após reunião com Temer (34755858534).jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T17:10:04.378662+00:00",
+  "manchete": "MDB terá três ministérios e liderança no Congresso",
+  "titulo": "Lula define cargos do MDB na Esplanada dos Ministérios para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-da-3-ministerios-e-lideranca-do-governo-no-congresso-para-o-mdb",
+   "https://www.poder360.com.br/poder-governo/lula-discute-ministerios-com-cotados-do-mdb-e-republicanos/"
+  ],
+  "tokens": [
+   "3",
+   "congre",
+   "cotado",
+   "discut",
+   "govern",
+   "lidera",
+   "lula",
+   "mdb",
+   "minist",
+   "republ"
+  ],
+  "video_id": "I5fcZ3_AUWo",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
+   "File:Convenção MDB Nacional 2022.jpg",
+   "File:Logo MDB 2022.png",
+   "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
+   "File:Palácio da Alvorada brasilia.jpg"
   ]
  }
 ]
