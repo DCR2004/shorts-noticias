@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-09T18:11:30.119551+00:00",
-  "manchete": "Senado diz ao STF que Flávio não avisou viagem",
-  "titulo": "Senado informa ao STF que Flavio Bolsonaro nao comunicou viagem aos Estados Unidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/senado-diz-ao-stf-que-flavio-foi-aos-eua-sem-autorizacao-e-confirma-suspensao-de-emendas/",
-   "https://www.poder360.com.br/poder-congresso/senado-diz-que-flavio-nao-pediu-autorizacao-para-sair-do-pais/",
-   "https://www.cnnbrasil.com.br/politica/senado-diz-ao-stf-que-flavio-nao-comunicou-saida-do-pais-e-bloqueia-emendas/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml"
-  ],
-  "tokens": [
-   "autori",
-   "bloque",
-   "bolson",
-   "comuni",
-   "confir",
-   "deixar",
-   "emenda",
-   "eua",
-   "flavio",
-   "nao",
-   "pais",
-   "pediu",
-   "saida",
-   "sair",
-   "senado",
-   "stf",
-   "suspen"
-  ],
-  "video_id": "IGTWS0Z2m54",
-  "fotos": [
-   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
-   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm",
-   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg",
-   "File:Lembranças de Brasília em forma de souvenir.jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (3).jpg"
-  ]
- },
- {
   "data": "2026-12-09T18:41:43.110856+00:00",
   "manchete": "Senado vota projeto sobre contas de políticos",
   "titulo": "Senado vota projeto que pune recusa de bancos a políticos",
@@ -12993,5 +12953,32 @@
   ],
   "video_id": "1RNKmMYFxI4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-21T00:39:49.414609+00:00",
+  "manchete": "Entidades pedem taxação de ultraprocessados",
+  "titulo": "Entidades pedem a Lula taxação de ultraprocessados e apoio à agroecologia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-pedem-a-lula-taxacao-de-ultraprocessados-e-mais-verba-para-agroecologia.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-pedem-a-lula-taxacao-de-ultraprocessados-e-mais-verba-para-agroecologia.shtml"
+  ],
+  "tokens": [
+   "agroec",
+   "entida",
+   "lula",
+   "pedem",
+   "taxaca",
+   "ultrap",
+   "verba"
+  ],
+  "video_id": "DlkwpH0BMcs",
+  "fotos": [
+   "File:Vídeo institucional da 4ª Conferência Nacional de Segurança Alimentar e Nutricional.webm",
+   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
+   "File:Luiz Inácio Lula da Silva 03102008.jpg",
+   "File:05.08.2025 - Reunião Plenária Ordinária do Conselho Nacional de Segurança Alimentar e Nutricional (Consea) - 54702681048.jpg",
+   "File:28.02.2023 - Cerimônia de reinstalação do Conselho Nacional de Segurança Alimentar e Nutricional – CONSEA (52717645161).jpg"
+  ]
  }
 ]
