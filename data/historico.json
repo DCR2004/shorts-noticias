@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-10T15:39:18.657920+00:00",
-  "manchete": "Câmara aprova ajuste fiscal",
-  "titulo": "Camara aprova projeto que eleva impostos sobre bancos e titulos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-de-lula-que-eleva-impostos-sobre-bancos-titulos-do-agro-e-big-techs/",
-   "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/09/camara-aprova-texto-base-de-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-como-votaram-os-deputados.ghtml"
-  ],
-  "tokens": [
-   "agro",
-   "aprova",
-   "aument",
-   "bancos",
-   "big",
-   "camara",
-   "deputa",
-   "eleva",
-   "impost",
-   "lula",
-   "projet",
-   "taxa",
-   "techs",
-   "titulo",
-   "votara"
-  ],
-  "video_id": "mSf9BSlPqAk",
-  "fotos": [
-   "File:Plenário do Senado Federal.jpg"
-  ]
- },
- {
   "data": "2026-12-10T17:42:15.060570+00:00",
   "manchete": "Camilo retira trecho sobre escala 6 por 1",
   "titulo": "Camilo Santana retira mudança na escala 6 por 1 do pacote fiscal no Senado",
@@ -12834,6 +12802,33 @@
    "File:Agenda-Brasil - Ministro Bento Albuquerque fala das entregas do Ministério de Minas e Energia.webm",
    "File:Seminário - Ministério de Minas e Energia (48683971747).jpg",
    "File:Imagens de Brasília (52653040848).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T20:40:38.088497+00:00",
+  "manchete": "Guimarães assumirá secretaria no Ceará",
+  "titulo": "Ministro José Guimarães vai assumir secretaria no Ceará em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/sem-ministerio-e-mandato-em-2027-guimaraes-assumira-secretaria-no-ceara",
+   "https://www.poder360.com.br/poder-governo/com-mdb-na-sri-guimaraes-assumira-secretaria-no-ceara/"
+  ],
+  "tokens": [
+   "2027",
+   "assumi",
+   "ceara",
+   "guimar",
+   "mandat",
+   "mdb",
+   "minist",
+   "secret",
+   "sri"
+  ],
+  "video_id": "v_ujJdTOnkc",
+  "fotos": [
+   "File:Moreno quer ganhar alento para o resto do campeonato frente ao Sporting.webm",
+   "File:CearaInter2016.jpg",
+   "File:Bandeira de Varjota – Ceará.png"
   ]
  }
 ]
