@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-12-09T19:39:56.223919+00:00",
-  "manchete": "STF valida consulta a indígenas em obras",
-  "titulo": "STF mantém exigência de consulta prévia a indígenas em obras públicas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/stf-mantem-exigencia-de-consulta-previa-a-indigenas-em-obras-publicas/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/stf-decide-que-e-constitucional-convencao-que-exige-consulta-previa-a-indigenas-sobre-obras-em-seus-territorios.ghtml",
-   "https://www.poder360.com.br/poder-justica/stf-valida-exigencia-de-consulta-a-indigenas-para-obras/",
-   "https://www.cartacapital.com.br/justica/stf-retoma-julgamento-sobre-consulta-a-indigenas-e-quilombolas-em-grandes-obras/"
-  ],
-  "tokens": [
-   "consti",
-   "consul",
-   "conven",
-   "decide",
-   "exige",
-   "exigen",
-   "grande",
-   "indige",
-   "julgam",
-   "mantem",
-   "obras",
-   "previa",
-   "public",
-   "quilom",
-   "retoma",
-   "stf",
-   "territ",
-   "valida"
-  ],
-  "video_id": "qzq_D_B24yE",
-  "fotos": [
-   "File:Luiz Fux destaca que devemos aprender com a história para superar nossos problemas.webm",
-   "File:Luiz Fux-2012.jpg",
-   "File:Eunício defende 'celeridade' na tramitação da indicação de Moraes ao STF.webm",
-   "File:Posse Fux 1.jpg",
-   "File:Kukenan Roraima GS.jpg",
-   "File:Roraima3 (79).JPG"
-  ]
- },
- {
   "data": "2026-12-09T20:10:09.769361+00:00",
   "manchete": "PF envia ao STF relatorios sobre ministros",
   "titulo": "Delegados da PF enviam ao STF relatorios com indicios de crimes de ministros",
@@ -12963,6 +12922,29 @@
    "teto"
   ],
   "video_id": "kf8hkp6WTd0",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-21T02:09:37.091066+00:00",
+  "manchete": "Arthur Lira busca novo espaço no Senado",
+  "titulo": "Arthur Lira busca novo espaco no Senado apos deixar presidencia da Camara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "camara",
+   "candid",
+   "cortej",
+   "lira",
+   "protag",
+   "reposi",
+   "senado",
+   "tenta"
+  ],
+  "video_id": "GHzVj1kZ2e8",
   "fotos": []
  }
 ]
