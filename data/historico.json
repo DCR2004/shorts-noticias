@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-10T10:39:15.198821+00:00",
-  "manchete": "Flávio Bolsonaro quer acordo com PGR e notificação nos EUA",
-  "titulo": "Flávio Bolsonaro pede acordo com PGR e intimação nos Estados Unidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-pede-a-moraes-suspensao-de-processo-por-suposta-calunia-contra-lula/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/defesa-de-flavio-negocia-acordo-com-pgr-sobre-calunia-contra-lula-e-pede-que-senador-seja-notificado-em-miami.ghtml"
-  ],
-  "tokens": [
-   "acordo",
-   "bolson",
-   "caluni",
-   "defesa",
-   "envolv",
-   "flavio",
-   "lula",
-   "miami",
-   "moraes",
-   "negoci",
-   "notifi",
-   "pede",
-   "pgr",
-   "proces",
-   "seja",
-   "senado",
-   "suspen"
-  ],
-  "video_id": "loqvHIqA_Q0",
-  "fotos": []
- },
- {
   "data": "2026-12-10T11:10:09.853887+00:00",
   "manchete": "Leo Moraes tem 82% de aprovação em Porto Velho",
   "titulo": "Prefeito de Porto Velho Leo Moraes tem 82 porcento de aprovacao",
@@ -12817,6 +12786,48 @@
   "fotos": [
    "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
    "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T16:39:57.505348+00:00",
+  "manchete": "Votação do Marco Legal da IA é adiada",
+  "titulo": "Câmara dos Deputados adia votação do Marco Legal da Inteligência Artificial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://c-level.folha.uol.com.br/ia/2026/12/camara-adia-votacao-de-marco-legal-da-ia-devido-a-cisao-na-base-governista-e-pressao-de-big-techs.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/camara-adia-votacao-de-marco-legal-da-ia-devido-a-cisao-na-base-governista-e-pressao-de-big-techs.shtml",
+   "https://www.poder360.com.br/poder-congresso/camara-adia-marco-da-ia-para-fevereiro-apos-pressao-de-big-techs/",
+   "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia",
+   "https://www.poder360.com.br/poder-flash/deputados-discutem-se-adiam-o-pl-da-ia-apos-pedido-de-big-techs/"
+  ],
+  "tokens": [
+   "adia",
+   "adiar",
+   "apos",
+   "avalia",
+   "base",
+   "big",
+   "camara",
+   "cisao",
+   "decide",
+   "deputa",
+   "devido",
+   "fevere",
+   "govern",
+   "impass",
+   "legal",
+   "marco",
+   "pedido",
+   "pressa",
+   "techs",
+   "votaca"
+  ],
+  "video_id": "Tm9qZ9KR0a8",
+  "fotos": [
+   "File:Deputado Aguinaldo Ribeiro.jpg",
+   "File:Entrevista com líderes da Câmara após reunião com Temer (34755858534).jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg"
   ]
  }
 ]
