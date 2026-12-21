@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-10T01:09:51.249798+00:00",
-  "manchete": "Congresso articula aumento para servidores",
-  "titulo": "Congresso articula aumento para servidores e vota novo ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/congresso-articula-aumento-para-servidores-enquanto-discute-ajuste-fiscal.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-articula-aumento-para-servidores-enquanto-discute-ajuste-fiscal.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "articu",
-   "aument",
-   "congre",
-   "discut",
-   "enquan",
-   "fiscal",
-   "servid"
-  ],
-  "video_id": "eZ8fDh6LZjk",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 009.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 156.jpg",
-   "File:Senador Davi Alcolumbre (52756845272).jpg",
-   "File:Davi Alcolumbre (3x4).jpg"
-  ]
- },
- {
   "data": "2026-12-10T01:39:14.125898+00:00",
   "manchete": "STF julgará denúncia contra Juscelino Filho",
   "titulo": "STF vai julgar denúncia contra Juscelino Filho na próxima terça",
@@ -12839,5 +12812,41 @@
   ],
   "video_id": "M1aSmmnQ5ac",
   "fotos": []
+ },
+ {
+  "data": "2026-12-21T13:40:33.521296+00:00",
+  "manchete": "STF avalia limite de decisões monocráticas",
+  "titulo": "STF discute limites para decisoes individuais de ministros apos impasse",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml",
+   "https://www.poder360.com.br/poder-justica/fachin-convoca-stf-para-definir-se-ministros-podem-anular-atos-de-colegas/"
+  ],
+  "tokens": [
+   "anular",
+   "atos",
+   "colega",
+   "convoc",
+   "decidi",
+   "decisa",
+   "defini",
+   "extrao",
+   "fachin",
+   "minist",
+   "pode",
+   "podem",
+   "sessao",
+   "stf"
+  ],
+  "video_id": "jMK54fdsZY8",
+  "fotos": [
+   "File:Mensagem do presidente do STF, Luiz Fux - 9º Prêmio AMAERJ Patrícia Acioli de Direitos Humanos.webm",
+   "File:Supremo Tribunal Federal (1091707775).jpg",
+   "File:Supremo Tribunal Federal (1).jpg",
+   "File:Entrevistas Diversas (15427640734).jpg",
+   "File:Entrevistas Diversas (29096756427).jpg",
+   "File:Para Renan, decisão de Fux é incompatível com a separação dos Poderes.webm"
+  ]
  }
 ]
