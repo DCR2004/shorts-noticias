@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-09T23:39:35.564099+00:00",
-  "manchete": "Senado aprova tributação de streaming e cota",
-  "titulo": "Senado aprova tributacao de streaming e cota para filmes brasileiros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/ilustrada/2026/12/senado-aprova-pl-de-regulacao-das-plataformas-de-streaming-no-pais.shtml",
-   "https://www.metropoles.com/brasil/senado-aprova-tributacao-de-streaming-e-cota-para-producoes-brasileiras",
-   "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/senado-aprova-pl-de-regulacao-das-plataformas-de-streaming-no-pais.shtml",
-   "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-regulamenta-e-tributa-plataformas-de-streaming/"
-  ],
-  "tokens": [
-   "3",
-   "aprova",
-   "ate",
-   "brasil",
-   "conteu",
-   "contri",
-   "cota",
-   "nacion",
-   "pais",
-   "plataf",
-   "produc",
-   "projet",
-   "regula",
-   "senado",
-   "stream",
-   "tribut"
-  ],
-  "video_id": "qwW5-8RATgk",
-  "fotos": [
-   "File:Na Semana Nacional de Museus, conheça tesouros em exposição no Senado.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
-   "File:Margareth Menezes - Show de Cidadania 2000.jpg",
-   "File:Margareth Menezes at 2025 Cannes Red Carpet for O Agente Secreto.jpg"
-  ]
- },
- {
   "data": "2026-12-10T00:09:41.389377+00:00",
   "manchete": "PEC do ajuste fiscal avança no Congresso",
   "titulo": "PEC do Ajuste Fiscal prevê corte de gastos e debate doações de empresas",
@@ -12865,6 +12826,30 @@
   "video_id": "dsJy8bC5fAM",
   "fotos": [
    "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm"
+  ]
+ },
+ {
+  "data": "2026-12-21T12:11:39.207148+00:00",
+  "manchete": "Câmara pode votar marco legal da IA nesta segunda",
+  "titulo": "Câmara dos Deputados pode votar nesta segunda-feira o marco legal da IA",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/camara-pode-votar-nesta-segunda-a-regulamentacao-da-inteligencia-artificial/"
+  ],
+  "tokens": [
+   "artifi",
+   "camara",
+   "inteli",
+   "pode",
+   "regula",
+   "segund",
+   "votar"
+  ],
+  "video_id": "2Ff98CK9fig",
+  "fotos": [
+   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
   ]
  }
 ]
