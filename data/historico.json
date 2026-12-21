@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-10T00:39:38.722638+00:00",
-  "manchete": "Congresso analisa propostas de ajuste fiscal",
-  "titulo": "Câmara e Senado analisam propostas de ajuste fiscal do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/",
-   "https://g1.globo.com/politica/noticia/2026/12/09/pacote-de-ajuste-fiscal-entenda-discussao-na-camara-e-no-senado.ghtml",
-   "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira/"
-  ],
-  "tokens": [
-   "agora",
-   "ajuste",
-   "analis",
-   "cada",
-   "camara",
-   "devem",
-   "entend",
-   "feira",
-   "fiscal",
-   "lula",
-   "pacote",
-   "propos",
-   "quarta",
-   "senado",
-   "textos",
-   "tramit",
-   "vao",
-   "votar"
-  ],
-  "video_id": "-errAwd_5Jw",
-  "fotos": [
-   "File:Projeto Anticrime é aprovado na Câmara.webm",
-   "File:Deputado Vermelho.jpg",
-   "File:Camilo Santana Governador (recorte).jpg",
-   "File:Camilo Santana Governador.jpg"
-  ]
- },
- {
   "data": "2026-12-10T01:09:51.249798+00:00",
   "manchete": "Congresso articula aumento para servidores",
   "titulo": "Congresso articula aumento para servidores e vota novo ajuste fiscal",
@@ -12847,5 +12809,35 @@
    "File:STF - Julgamento das algemas, 7-8-2008 - Marco Aurélio e Gilmar Mendes.jpg",
    "File:Presidência do Senado - Gilmar Mendes, Romero Jucá e Renan Calheiros, junho de 2016 (27386542773).jpg"
   ]
+ },
+ {
+  "data": "2026-12-21T13:09:28.545038+00:00",
+  "manchete": "STF debate limites de decisões monocráticas",
+  "titulo": "STF convoca sessão para debater limites de decisões monocráticas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-marca-sessao-para-analisar-decisoes-monocraticas.htm",
+   "https://www.gazetadopovo.com.br/republica/guerra-decisoes-monocraticas-fachin-convocar-sessao-extraordinaria-stf/",
+   "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
+  ],
+  "tokens": [
+   "apos",
+   "convoc",
+   "deciso",
+   "despac",
+   "extrao",
+   "fachin",
+   "guerra",
+   "integr",
+   "leia",
+   "leva",
+   "limina",
+   "monocr",
+   "pauta",
+   "sessao",
+   "stf"
+  ],
+  "video_id": "M1aSmmnQ5ac",
+  "fotos": []
  }
 ]
