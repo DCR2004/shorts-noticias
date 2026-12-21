@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-10T09:10:21.332497+00:00",
-  "manchete": "Câmara aprova pacote fiscal com novos impostos",
-  "titulo": "Câmara aprova pacote fiscal com aumento de impostos para bancos e big techs",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/camara-aprova-pacote-que-aumenta-cobranca-sobre-bancos-e-servicos-digitais/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
-   "https://revistaoeste.com/politica/camara-aprova-novo-pacote-fiscal-de-lula-texto-vai-ao-senado/",
-   "https://www.cartacapital.com.br/politica/camara-do-rio-aprova-em-1o-turno-projeto-que-preve-cobranca-de-taxa-a-turistas/"
-  ],
-  "tokens": [
-   "aprova",
-   "aument",
-   "bancos",
-   "camara",
-   "cobran",
-   "digita",
-   "fiscal",
-   "govern",
-   "lula",
-   "pacote",
-   "preve",
-   "projet",
-   "rio",
-   "senado",
-   "servic",
-   "taxa",
-   "texto",
-   "turist",
-   "turno"
-  ],
-  "video_id": "fdWcaM5E-cU",
-  "fotos": [
-   "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg"
-  ]
- },
- {
   "data": "2026-12-10T10:09:46.938213+00:00",
   "manchete": "Senado adia votação da PEC do ajuste fiscal",
   "titulo": "Senado adia votacao da PEC do ajuste fiscal apos impasse",
@@ -12848,5 +12811,32 @@
    "File:Presidência do Senado - Gilmar Mendes, presidente do TSE, e senador Romero Jucá, 2016 (27386543423).jpg",
    "File:Gilmar Mendes e Celso de Mello.jpg"
   ]
+ },
+ {
+  "data": "2026-12-21T15:39:37.466170+00:00",
+  "manchete": "Casos de Flávio Bolsonaro e Lulinha ficam para 2027",
+  "titulo": "Inqueritos de Flavio Bolsonaro e Lulinha chegam a 2027 pendentes no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-com-inqueritos-de-flavio-e-lulinha-pendentes-para-2027-relembre-casos/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/inqueritos-de-lulinha-e-flavio-no-stf-chegam-a-2027-com-pendencias-e-conclusao-indefinida.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "casos",
+   "chegam",
+   "conclu",
+   "entra",
+   "flavio",
+   "indefi",
+   "inquer",
+   "lulinh",
+   "penden",
+   "recess",
+   "relemb",
+   "stf"
+  ],
+  "video_id": "AP6fr_soEl0",
+  "fotos": []
  }
 ]
