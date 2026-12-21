@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-10T10:09:46.938213+00:00",
-  "manchete": "Senado adia votação da PEC do ajuste fiscal",
-  "titulo": "Senado adia votacao da PEC do ajuste fiscal apos impasse",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/senado-adia-votacao-da-pec-do-ajuste-fiscal-apos-divergencias/",
-   "https://www.cartacapital.com.br/politica/senado-adia-votacao-da-pec-que-limita-crescimento-dos-gastos-publicos/",
-   "https://www.cnnbrasil.com.br/politica/ajuste-fiscal-senado-adia-votacao-de-pec-com-acoes-de-contencao-de-gastos/",
-   "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml"
-  ],
-  "tokens": [
-   "10h",
-   "acordo",
-   "adia",
-   "ajuste",
-   "apos",
-   "corte",
-   "cresci",
-   "despes",
-   "diverg",
-   "emenda",
-   "fiscal",
-   "fundeb",
-   "gastos",
-   "limita",
-   "limite",
-   "menor",
-   "parlam",
-   "pec",
-   "preve",
-   "public",
-   "reduca",
-   "senado",
-   "votaca"
-  ],
-  "video_id": "rE_-CwRgmyo",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 168.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 177.jpg"
-  ]
- },
- {
   "data": "2026-12-10T10:39:15.198821+00:00",
   "manchete": "Flávio Bolsonaro quer acordo com PGR e notificação nos EUA",
   "titulo": "Flávio Bolsonaro pede acordo com PGR e intimação nos Estados Unidos",
@@ -12838,5 +12795,28 @@
   ],
   "video_id": "AP6fr_soEl0",
   "fotos": []
+ },
+ {
+  "data": "2026-12-21T16:09:40.220568+00:00",
+  "manchete": "Fabio Mitidieri lidera o Consorcio Nordeste",
+  "titulo": "Fabio Mitidieri e eleito presidente do Consorcio Nordeste",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/governador-de-sergipe-e-eleito-presidente-do-consorcio-nordeste",
+   "https://www.cartacapital.com.br/politica/governador-de-sergipe-e-eleito-presidente-do-consorcio-nordeste/"
+  ],
+  "tokens": [
+   "consor",
+   "eleito",
+   "govern",
+   "nordes",
+   "presid",
+   "sergip"
+  ],
+  "video_id": "IeKbnjqtf4Y",
+  "fotos": [
+   "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
+   "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
+  ]
  }
 ]
