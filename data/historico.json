@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-10T18:09:43.867166+00:00",
-  "manchete": "PGR quer PF investigando instituto de Mendonça",
-  "titulo": "PGR defende investigação de instituto ligado a André Mendonça no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/10/pgr-defende-abertura-de-investigacao-da-pf-contra-instituto-ligado-a-andre-mendonca.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-defende-investigacao-de-instituto-fundado-por-mendonca-em-caso-de-venda-de-influencia-em-tribunais.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-defende-investigacao-de-instituto-fundado-por-mendonca-em-caso-de-venda-de-influencia-em-tribunais.shtml"
-  ],
-  "tokens": [
-   "andre",
-   "caso",
-   "defend",
-   "federa",
-   "fundad",
-   "influe",
-   "instit",
-   "invest",
-   "ligado",
-   "mendon",
-   "pgr",
-   "polici",
-   "tribun",
-   "venda"
-  ],
-  "video_id": "avKh5Nl3iKE",
-  "fotos": [
-   "File:Assinada a nomeação de André Mendonça para o STF.webm",
-   "File:André Mendonça 2011.jpg",
-   "File:Polícia Federal envia equipe para conflito agrário no Maranhão.webm",
-   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg",
-   "File:Mounted police of the Argentine Federal Police.JPG"
-  ]
- },
- {
   "data": "2026-12-10T19:11:57.813246+00:00",
   "manchete": "Lula e Alckmin são diplomados pelo TSE",
   "titulo": "Lula e Alckmin recebem diploma do TSE nesta quinta-feira",
@@ -12827,5 +12792,35 @@
   ],
   "video_id": "iyGcA_nv5cg",
   "fotos": []
+ },
+ {
+  "data": "2026-12-21T21:39:50.199805+00:00",
+  "manchete": "Rafael Fonteles lidera aprovação de governadores",
+  "titulo": "Rafael Fonteles lidera ranking de aprovação de governadores no Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/rafael-fonteles-pt-lidera-ranking-de-aprovacao-de-governadores/",
+   "https://www.cartacapital.com.br/politica/atlas-rafael-fonteles-do-piaui-registra-a-maior-aprovacao-entre-governadores-no-brasil/"
+  ],
+  "tokens": [
+   "aprova",
+   "atlas",
+   "brasil",
+   "fontel",
+   "govern",
+   "lidera",
+   "maior",
+   "piaui",
+   "rafael",
+   "rankin",
+   "regist"
+  ],
+  "video_id": "ucK6x0-gxTc",
+  "fotos": [
+   "File:Daniel Vilela na UFG.jpg",
+   "File:Daniel Vilela na Praça Cívica.jpg",
+   "File:Governo do Piauí - Logotipo.jpg",
+   "File:Parque Nacional de Sete Cidades - Piauí.jpg"
+  ]
  }
 ]
