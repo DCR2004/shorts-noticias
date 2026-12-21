@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-09T19:11:06.753093+00:00",
-  "manchete": "Moraes manda Cid devolver passaportes",
-  "titulo": "Moraes manda Mauro Cid devolver passaportes entregues por engano",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/moraes-manda-cid-devolver-passaportes-entregues-por-equivoco/",
-   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/moraes-aponta-erro-da-justica-do-df-e-manda-mauro-cid-devolver-passaportes-a-justica-do-rio.ghtml"
-  ],
-  "tokens": [
-   "aponta",
-   "cid",
-   "devolv",
-   "entreg",
-   "equivo",
-   "erro",
-   "justic",
-   "manda",
-   "mauro",
-   "moraes",
-   "passap",
-   "rio"
-  ],
-  "video_id": "w3XtyzlvyqI",
-  "fotos": [
-   "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm",
-   "File:Mauro Cid, 2023.jpg",
-   "File:Valquiria Niterói, Tatiana dos Santos, Criola.webm",
-   "File:Mauro Cid, 2022.jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (2).jpg",
-   "File:Vista Geral do Museu de Arte Contemporânea de Niterói... MAC.jpg"
-  ]
- },
- {
   "data": "2026-12-09T19:39:56.223919+00:00",
   "manchete": "STF valida consulta a indígenas em obras",
   "titulo": "STF mantém exigência de consulta prévia a indígenas em obras públicas",
@@ -12975,5 +12942,27 @@
    "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
    "File:Maduro acude al Tribunal Supremo.webm"
   ]
+ },
+ {
+  "data": "2026-12-21T01:40:43.116640+00:00",
+  "manchete": "Adiamento da pauta do Simples para 2027",
+  "titulo": "Governo adia votação do teto do Simples Nacional para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/governo-consegue-adiar-pauta-bomba-de-aumento-do-teto-do-simples-para-2027"
+  ],
+  "tokens": [
+   "2027",
+   "adiar",
+   "aument",
+   "bomba",
+   "conseg",
+   "govern",
+   "pauta",
+   "simple",
+   "teto"
+  ],
+  "video_id": "kf8hkp6WTd0",
+  "fotos": []
  }
 ]
