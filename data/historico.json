@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-10T01:39:14.125898+00:00",
-  "manchete": "STF julgará denúncia contra Juscelino Filho",
-  "titulo": "STF vai julgar denúncia contra Juscelino Filho na próxima terça",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/09/stf-marca-julgamento-de-ex-ministro-das-comunicacoes-de-lula-por-corrupcao.ghtm"
-  ],
-  "tokens": [
-   "denunc",
-   "desvio",
-   "emenda",
-   "filho",
-   "julgar",
-   "juscel",
-   "stf"
-  ],
-  "video_id": "1_Io8oN-6zU",
-  "fotos": [
-   "File:Deputado Federal visita o MCTIC (49653154056).jpg",
-   "File:Fotos oficiais do Ministro de Estado das Comunicações Juscelino Filho (52682904289).jpg"
-  ]
- },
- {
   "data": "2026-12-10T02:09:52.100449+00:00",
   "manchete": "Lula se reúne com presidente do União Brasil",
   "titulo": "Lula recebe Antonio Rueda e sela aproximação com o União Brasil",
@@ -12848,5 +12825,27 @@
    "File:Entrevistas Diversas (29096756427).jpg",
    "File:Para Renan, decisão de Fux é incompatível com a separação dos Poderes.webm"
   ]
+ },
+ {
+  "data": "2026-12-21T14:10:43.411986+00:00",
+  "manchete": "Camara analisa marco da IA nesta segunda-feira",
+  "titulo": "Camara analisa marco legal da inteligencia artificial nesta segunda",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/ao-vivo-camara-analisa-marco-da-ia/",
+   "https://www.gazetadopovo.com.br/republica/sob-pressao-camara-pode-votar-marco-ia-ultima-sessao-ano/"
+  ],
+  "tokens": [
+   "analis",
+   "camara",
+   "marco",
+   "pode",
+   "pressa",
+   "sessao",
+   "ultima",
+   "votar"
+  ],
+  "video_id": "MVuBWP8U4co",
+  "fotos": []
  }
 ]
