@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-10T15:12:05.527303+00:00",
-  "manchete": "Rafael Fonteles pede o MEC a Lula",
-  "titulo": "Rafael Fonteles pede o MEC a Lula e abre disputa com Camilo Santana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/rafael-fonteles-pediu-mec-a-lula-e-deve-abrir-disputa-presidencial-com-camilo-santana.shtml"
-  ],
-  "tokens": [
-   "abrir",
-   "camilo",
-   "deve",
-   "disput",
-   "fontel",
-   "lula",
-   "mec",
-   "pediu",
-   "presid",
-   "rafael",
-   "santan"
-  ],
-  "video_id": "wqppqLAXNH4",
-  "fotos": [
-   "File:Professores do ensino artístico protestam junto ao Ministério da Educação.webm",
-   "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54119348579).jpg",
-   "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54119286018).jpg",
-   "File:Fachada do Ministério da Educação (MEC) (16271551659).jpg"
-  ]
- },
- {
   "data": "2026-12-10T15:39:18.657920+00:00",
   "manchete": "Câmara aprova ajuste fiscal",
   "titulo": "Camara aprova projeto que eleva impostos sobre bancos e titulos",
@@ -12835,6 +12806,34 @@
    "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg",
    "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta.jpg",
    "File:Entrevistas Diversas (15951862226).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T20:12:02.667741+00:00",
+  "manchete": "Projeto limita poder do governo sobre biodiesel",
+  "titulo": "Projeto de lei na Camara limita poder do governo sobre mistura de biodiesel",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/projeto-de-lei-limita-poder-do-governo-sobre-mistura-do-diesel/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/projeto-regula-mistura-do-biodiesel-no-diesel-e-limita-poderes-do-governo.shtml"
+  ],
+  "tokens": [
+   "biodie",
+   "diesel",
+   "govern",
+   "lei",
+   "limita",
+   "mistur",
+   "poder",
+   "podere",
+   "projet",
+   "regula"
+  ],
+  "video_id": "-XjGE4PSN1Q",
+  "fotos": [
+   "File:Agenda-Brasil - Ministro Bento Albuquerque fala das entregas do Ministério de Minas e Energia.webm",
+   "File:Seminário - Ministério de Minas e Energia (48683971747).jpg",
+   "File:Imagens de Brasília (52653040848).jpg"
   ]
  }
 ]
