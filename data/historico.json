@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-10T20:09:41.582107+00:00",
-  "manchete": "Centrão articula regras para barrar redes sociais",
-  "titulo": "Centrão articula mudanças nas regras eleitorais para barrar redes sociais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/centrao-faz-forca-tarefa-para-barrar-novos-fenomenos-eleitorais-das-redes-sociais/"
-  ],
-  "tokens": [
-   "barrar",
-   "centra",
-   "eleito",
-   "faz",
-   "fenome",
-   "forca",
-   "novos",
-   "redes",
-   "sociai",
-   "tarefa"
-  ],
-  "video_id": "saixHMkiUqI",
-  "fotos": [
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
-   "File:Nikole Ferreira (cropped).jpg",
-   "File:Nikolas Ferreira, vereador (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-10T20:40:05.368796+00:00",
   "manchete": "Câmara do DF aprova venda ou federalização do BRB",
   "titulo": "Camara do DF aprova venda ou federalizacao do BRB apos crise",
@@ -12820,6 +12792,37 @@
    "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
    "File:Discurso do presidente Lula durante os ataques de 8 de janeiro.webm",
    "File:Ciro Nogueira Filho 2013.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T23:15:54.784097+00:00",
+  "manchete": "Senado aprova negociação coletiva de servidores",
+  "titulo": "Senado aprova negociação coletiva para servidores públicos e texto volta à Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/senado-amplia-papel-de-associacoes-em-negociacao-coletiva-de-servidores-e-texto-volta-a-camara.shtml",
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/senado-aprova-negociacao-coletiva-para-servidores-projeto-volta-a-camara.ghtm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-amplia-papel-de-associacoes-em-negociacao-coletiva-de-servidores-e-texto-volta-a-camara.shtml"
+  ],
+  "tokens": [
+   "amplia",
+   "aprova",
+   "associ",
+   "camara",
+   "coleti",
+   "negoci",
+   "papel",
+   "projet",
+   "senado",
+   "servid",
+   "texto",
+   "volta"
+  ],
+  "video_id": "eTZEpXKGAT0",
+  "fotos": [
+   "File:Pronunciamento de Natal do Presidente Lula em 2023.webm",
+   "File:Eunício Oliveira, Valdir Raupp e Magno Malta.jpg",
+   "File:Magno Malta.jpg"
   ]
  }
 ]
