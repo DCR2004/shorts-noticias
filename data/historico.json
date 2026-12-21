@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-10T11:39:54.249324+00:00",
-  "manchete": "Governo prorroga desoneração de combustíveis",
-  "titulo": "Governo prorroga desoneração da gasolina e do etanol até o final de 2026",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/10/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol.htm",
-   "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/",
-   "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
-   "https://www.poder360.com.br/poder-economia/governo-federal-prorroga-desoneracao-de-gasolina-e-etanol-para-o-fim-do-ano/"
-  ],
-  "tokens": [
-   "2026",
-   "31",
-   "ate",
-   "desone",
-   "dezemb",
-   "etanol",
-   "federa",
-   "fim",
-   "final",
-   "gasoli",
-   "govern",
-   "prorro"
-  ],
-  "video_id": "uzEI5Fbbm3U",
-  "fotos": [
-   "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm",
-   "File:Ministério da Fazenda 2017 03 15 1.jpg",
-   "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
-   "File:Delegacia do Ministério da Fazenda de Aracaju.jpg"
-  ]
- },
- {
   "data": "2026-12-10T12:10:04.370818+00:00",
   "manchete": "Fux retira pedido sobre escala cinco por dois",
   "titulo": "Fux cancela pedido e julgamento da escala cinco por dois volta ao plenário virtual",
@@ -12824,6 +12791,35 @@
    "File:Logo MDB 2022.png",
    "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
    "File:Palácio da Alvorada brasilia.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-21T17:39:18.317924+00:00",
+  "manchete": "Moraes reduz penas de 134 condenados",
+  "titulo": "STF reduz penas de condenados por atos golpistas com base em nova lei",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
+   "https://g1.globo.com/politica/noticia/2026/12/21/dosimetria-moraes-assinou-reducao-de-pena-de-134-condenados-por-atos-golpistas.ghtml"
+  ],
+  "tokens": [
+   "134",
+   "27",
+   "assino",
+   "atos",
+   "conden",
+   "dosime",
+   "golpis",
+   "moraes",
+   "pena",
+   "penas",
+   "reduca",
+   "reduz"
+  ],
+  "video_id": "STaspVZtmxs",
+  "fotos": [
+   "File:20250731 091348 pagenumber-1.png",
+   "File:20250731 091348 pagenumber-2.png"
   ]
  }
 ]
