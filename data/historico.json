@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-10T23:12:28.372838+00:00",
-  "manchete": "STF mantém prisões em esquema do INSS",
-  "titulo": "STF nega soltura de Careca do INSS e ex-presidente",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/mendonca-nega-pedido-de-revogacao-da-prisao-preventiva-do-careca-do-inss/",
-   "https://www.gazetadopovo.com.br/brasil/mendonca-nega-prisao-domiciliar-careca-inss-ex-presidente-orgao/",
-   "https://g1.globo.com/politica/noticia/2026/12/10/mendonca-nega-prisao-domiciliar-ao-careca-do-inss-e-a-ex-presidente-do-orgao.ghtml"
-  ],
-  "tokens": [
-   "careca",
-   "domici",
-   "inss",
-   "mendon",
-   "nega",
-   "orgao",
-   "pedido",
-   "presid",
-   "preven",
-   "prisao",
-   "revoga"
-  ],
-  "video_id": "xSqVAttetbc",
-  "fotos": [
-   "File:Ministro da Justiça, André Mendonça.webm",
-   "File:André Luiz de Almeida Mendonça.jpg",
-   "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 04.jpg",
-   "File:Polícia Federal.png"
-  ]
- },
- {
   "data": "2026-12-10T23:39:08.563970+00:00",
   "manchete": "STF pode ter código de ética em 2027",
   "titulo": "STF deve discutir proposta de código de ética para ministros em 2027",
@@ -12820,6 +12788,34 @@
    "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
    "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg",
    "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T02:10:44.176809+00:00",
+  "manchete": "Economia piorou para 43 por cento, diz Datafolha",
+  "titulo": "Pesquisa Datafolha aponta menor indice de melhora economica no governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml"
+  ],
+  "tokens": [
+   "16",
+   "3",
+   "datafo",
+   "econom",
+   "lula",
+   "marca",
+   "melhor",
+   "meses",
+   "pior",
+   "ultimo"
+  ],
+  "video_id": "3-BLLJpYZu0",
+  "fotos": [
+   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
+   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg",
+   "File:NA ITÁLIA, LULA VOLTA A COBRAR REDUÇÃO DOS JUROS.webm"
   ]
  }
 ]
