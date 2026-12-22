@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-11T11:42:27.969679+00:00",
-  "manchete": "Rio de Janeiro aprova taxa diária para turistas",
-  "titulo": "Câmara do Rio aprova taxa de turismo para visitantes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/camara-do-rio-de-janeiro-aprova-taxa-de-ate-r-20-por-dia-para-turistas/",
-   "https://www.cartacapital.com.br/sociedade/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade/",
-   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade"
-  ],
-  "tokens": [
-   "20",
-   "aprova",
-   "ate",
-   "camara",
-   "cidade",
-   "hosped",
-   "janeir",
-   "rio",
-   "taxa",
-   "turist"
-  ],
-  "video_id": "TC4YAy8mMq4",
-  "fotos": [
-   "File:Padre Lancellotti comenta no Alô Alô Brasil decisão da prefeitura de SP para centro de convivência.webm",
-   "File:At Rio de Janeiro 2019 204.jpg",
-   "File:Rio de Janeiro na década de 60 - Sol no Labirinto.webm",
-   "File:Reimont presidindo sessão na Câmara Municipal do Rio de Janeiro.jpg",
-   "File:No Dia do Taxista, motoristas recebem mais 150 autonomias - Prefeitura do Rio de Janeiro.jpg",
-   "File:Predio da Prefeitura do Rio de Janeiro. Cidade Nova. - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-11T12:09:50.059367+00:00",
   "manchete": "Valdemar viaja aos EUA para reunião com Bolsonaros",
   "titulo": "Valdemar Costa Neto viaja aos EUA para reunião com Bolsonaros",
@@ -12701,6 +12669,41 @@
   "video_id": "QXL1Dxb95uI",
   "fotos": [
    "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm"
+  ]
+ },
+ {
+  "data": "2026-12-22T14:39:27.840576+00:00",
+  "manchete": "STF tem 2 a 1 contra decisões individuais",
+  "titulo": "STF tem placar de 2 a 1 para limitar decisões monocráticas",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/zanin-acompanha-gilmar-e-stf-tem-placar-de-2-a-1-contra-guerra-de-liminares/",
+   "https://www.metropoles.com/brasil/zanin-acompanha-gilmar-e-stf-tem-2-a-1-para-limitar-decisoes-monocraticas",
+   "https://www.cnnbrasil.com.br/politica/zanin-vota-para-impedir-ministros-do-stf-de-derrubar-decisoes-de-colegas-placar-e-de-2x1/"
+  ],
+  "tokens": [
+   "1",
+   "2",
+   "acompa",
+   "colega",
+   "deciso",
+   "derrub",
+   "gilmar",
+   "guerra",
+   "impedi",
+   "limina",
+   "limita",
+   "minist",
+   "monocr",
+   "placar",
+   "stf",
+   "vota",
+   "zanin"
+  ],
+  "video_id": "xv7hPuf-g3I",
+  "fotos": [
+   "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
+   "File:Novo Código de Processo Civil pode reduzir tempo de processos em 50%, diz Fux.webm"
   ]
  }
 ]
