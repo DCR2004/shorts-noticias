@@ -1,47 +1,5 @@
 [
  {
-  "data": "2026-12-11T14:12:11.444676+00:00",
-  "manchete": "Congresso aprova taxação de big techs",
-  "titulo": "Congresso aprova imposto de 5% sobre big techs no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/11/congresso-aprova-taxacao-das-big-techs.htm",
-   "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-   "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
-   "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml"
-  ],
-  "tokens": [
-   "18",
-   "agro",
-   "apos",
-   "aprova",
-   "big",
-   "bilhoe",
-   "camara",
-   "congre",
-   "consum",
-   "entend",
-   "govern",
-   "mudanc",
-   "mudar",
-   "pode",
-   "projet",
-   "receit",
-   "regula",
-   "senado",
-   "taxa",
-   "taxaca",
-   "techs",
-   "titulo",
-   "usuari"
-  ],
-  "video_id": "jkr7LDF6qF8",
-  "fotos": [
-   "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
-   "File:Batalha do Jenipapo (Câmara dos Deputados).jpg"
-  ]
- },
- {
   "data": "2026-12-11T14:42:08.237123+00:00",
   "manchete": "Câmara aprova retorno de doação empresarial",
   "titulo": "Câmara aprova volta do financiamento de campanhas eleitorais por empresas",
@@ -12685,6 +12643,33 @@
    "respei"
   ],
   "video_id": "pBBW0ojgDU0",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-22T17:09:10.176449+00:00",
+  "manchete": "Moraes reduz penas de 220 condenados do 8 de janeiro",
+  "titulo": "Alexandre de Moraes reduz penas de 220 condenados pelos atos de 8 de janeiro",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/moraes-reduz-penas-de-220-condenados-pelo-8-de-janeiro/",
+   "https://www.cartacapital.com.br/politica/moraes-reduz-a-pena-de-golpista-que-destruiu-relogio-de-dom-joao-vi-no-8-de-janeiro/"
+  ],
+  "tokens": [
+   "220",
+   "8",
+   "conden",
+   "destru",
+   "dom",
+   "golpis",
+   "janeir",
+   "joao",
+   "moraes",
+   "pena",
+   "penas",
+   "reduz",
+   "relogi"
+  ],
+  "video_id": "8j53eH8Pqpw",
   "fotos": []
  }
 ]
