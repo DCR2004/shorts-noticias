@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-10T22:39:19.068596+00:00",
-  "manchete": "Lula anuncia projeto sobre supersalários",
-  "titulo": "Lula anuncia envio de projeto sobre supersalarios ao Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-promete-enviar-proposta-sobre-supersalarios-e-critica-fundo-eleitoral/",
-   "https://www.metropoles.com/brasil/lula-diz-que-enviara-ao-congresso-nesta-semana-projeto-sobre-supersalarios",
-   "https://www.cnnbrasil.com.br/politica/lula-anuncia-envio-de-projeto-sobre-supersalarios-ao-congresso-nesta-semana/"
-  ],
-  "tokens": [
-   "anunci",
-   "congre",
-   "critic",
-   "eleito",
-   "enviar",
-   "envio",
-   "fundo",
-   "lula",
-   "projet",
-   "promet",
-   "propos",
-   "semana",
-   "supers"
-  ],
-  "video_id": "gPnn5i1cMjg",
-  "fotos": [
-   "File:Vem Comigo - Posse TSE (09-02-2018).webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 18.jpg",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 20.jpg"
-  ]
- },
- {
   "data": "2026-12-10T23:12:28.372838+00:00",
   "manchete": "STF mantém prisões em esquema do INSS",
   "titulo": "STF nega soltura de Careca do INSS e ex-presidente",
@@ -12821,6 +12789,37 @@
    "File:2025-11-06, Senado Federal do Brasil - 081.jpg",
    "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
    "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T01:39:26.254198+00:00",
+  "manchete": "MDB pede cassação de Arthur Lira",
+  "titulo": "MDB pede cassacao de Arthur Lira por fraude em autodeclaracao racial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml"
+  ],
+  "tokens": [
+   "camara",
+   "cassac",
+   "cota",
+   "lira",
+   "negros",
+   "pede",
+   "presid",
+   "renan",
+   "ridicu",
+   "tentat",
+   "uso"
+  ],
+  "video_id": "vUbIIX7Zx9o",
+  "fotos": [
+   "File:Eduardo Cunha, Renan Calheiros e Rodrigo Rollemberg.jpg",
+   "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg"
   ]
  }
 ]
