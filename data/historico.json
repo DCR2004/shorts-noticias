@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-11T01:39:37.885415+00:00",
-  "manchete": "STF vota proposta sobre policiais em gabinetes",
-  "titulo": "STF vai analisar proposta que proíbe policiais em gabinetes de ministros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml"
-  ],
-  "tokens": [
-   "discut",
-   "fachin",
-   "funcio",
-   "gabine",
-   "marca",
-   "milita",
-   "minist",
-   "polici",
-   "proibi",
-   "propos",
-   "sessao",
-   "stf"
-  ],
-  "video_id": "8PBHpZybEIU",
-  "fotos": [
-   "File:Brasil em Dia - 28 de abril de 2020.webm",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51997705782.jpg",
-   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51998715601.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 44.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 09.jpg"
-  ]
- },
- {
   "data": "2026-12-11T02:09:56.464637+00:00",
   "manchete": "Fachin envia relatórios da PF sobre ministros à PGR",
   "titulo": "Fachin envia relatórios da PF sobre ministros do STF para a PGR",
@@ -12720,5 +12688,68 @@
   ],
   "video_id": "wcfQwDf2-8Q",
   "fotos": []
+ },
+ {
+  "data": "2026-12-22T10:39:42.300613+00:00",
+  "manchete": "Roberto Cidade tem pior aprovação",
+  "titulo": "Pesquisa Quaest aponta pior índice de aprovação para governador",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/am/amazonas/noticia/2026/12/22/quaest-roberto-cidade-tem-o-pior-indice-de-aprovacao-entre-governadores-do-brasil.ghtml",
+   "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
+   "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
+   "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
+   "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/22/gaeco-mira-nucleo-regional-do-pcc-que-atua-em-franca-sp-e-mais-11-cidades.ghtml",
+   "https://g1.globo.com/mg/minas-gerais/videos-bom-dia-minas/playlist/videos-bom-dia-minas-de-terca-feira-22-de-dezembro-de-2026.ghtml",
+   "https://www.gazetadopovo.com.br/economia/brasil-pode-levar-dez-anos-para-retomar-selo-de-bom-pagador-internacional/",
+   "https://www.gazetadopovo.com.br/economia/grau-de-investimento-divida-publica/"
+  ],
+  "tokens": [
+   "11",
+   "2026",
+   "22",
+   "aprova",
+   "assist",
+   "atua",
+   "bom",
+   "brasil",
+   "campin",
+   "cidade",
+   "dez",
+   "dezemb",
+   "dilma",
+   "fazer",
+   "feira",
+   "franca",
+   "gaeco",
+   "gestao",
+   "govern",
+   "indice",
+   "intern",
+   "levar",
+   "minas",
+   "mira",
+   "nucleo",
+   "pagado",
+   "pcc",
+   "perdid",
+   "pior",
+   "piraci",
+   "pode",
+   "precis",
+   "quaest",
+   "recupe",
+   "region",
+   "retoma",
+   "robert",
+   "selo",
+   "terca",
+   "videos"
+  ],
+  "video_id": "25wTKE4OnxI",
+  "fotos": [
+   "File:Noite no Teatro Amazonas (cropped).jpg",
+   "File:The port in Tabatinga, Amazonas, Brazil 09.jpg"
+  ]
  }
 ]
