@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-11T19:12:38.350443+00:00",
-  "manchete": "Governo define regras da escala 5x2",
-  "titulo": "Fim da escala 6x1: governo define regras de salários e folgas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/governo-altera-novamente-regras-5x2-manter-salarios-compensar-folgas/",
-   "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "6x1",
-   "altera",
-   "compen",
-   "define",
-   "escala",
-   "fim",
-   "folgas",
-   "govern",
-   "manter",
-   "novame",
-   "portar",
-   "regras",
-   "salari"
-  ],
-  "video_id": "R0sRz15RWLg",
-  "fotos": [
-   "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm",
-   "File:Luiz Marinho em ato contra a condenação do ex-presidente Lula.jpg",
-   "File:Trabalho em Revista, edição 303.webm",
-   "File:Recebe em audiência o prefeito de São Bernardo do Campo (SP), Luiz Marinho. (16502499301).jpg",
-   "File:Ministério do Trabalho e Emprego de Araripina.jpg"
-  ]
- },
- {
   "data": "2026-12-11T19:40:36.182765+00:00",
   "manchete": "Dino envia pedido de investigação ao STF",
   "titulo": "STF recebe pedido para investigar instituto ligado a André Mendonça",
@@ -12594,6 +12559,32 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg",
    "File:Policia Rodoviaria Federal.jpg",
    "File:Policia-federal-arg.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-22T22:14:59.647830+00:00",
+  "manchete": "Congresso aprova lei contra obsolescência",
+  "titulo": "Congresso aprova projeto que proíbe obsolescência programada",
+  "categoria": "TECNOLOGIA",
+  "links": [
+   "https://www.infomoney.com.br/politica/celulares-feitos-para-durar-menos-o-que-muda-com-projeto-aprovado-no-congresso/",
+   "https://www.gazetadopovo.com.br/republica/congresso-aprova-projeto-contra-obsolescencia-programada-produtos/"
+  ],
+  "tokens": [
+   "aprova",
+   "celula",
+   "congre",
+   "durar",
+   "feitos",
+   "muda",
+   "obsole",
+   "produt",
+   "progra",
+   "projet"
+  ],
+  "video_id": "zTh4ZjAdb1Y",
+  "fotos": [
+   "File:Lula dá posse ao general Amaro no GSI.webm"
   ]
  }
 ]
