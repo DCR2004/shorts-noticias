@@ -1,52 +1,5 @@
 [
  {
-  "data": "2026-12-11T01:09:04.421520+00:00",
-  "manchete": "Ministro critica trecho sobre escala 6x1 em PEC",
-  "titulo": "Ministro critica alteracao da escala 6 por 1 na PEC do ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/ministro-critica-jabuti-da-6x1-na-pec-do-ajuste-fiscal-era-elefante.ghtm",
-   "https://www.cnnbrasil.com.br/politica/ministro-diz-que-nao-foi-consultado-sobre-jabuti-da-6x1-em-pec-do-ajuste/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nao-era-jabuti-era-elefante-diz-ministro-de-lula-sobre-tentativa-de-lider-do-pt-de-alterar-6x1-em-pacote-de-ajuste.shtml",
-   "https://www.cnnbrasil.com.br/politica/transparencia-internacional-critica-doacoes-na-pec-do-ajuste-fiscal/",
-   "https://www.gazetadopovo.com.br/republica/camilo-santana-recua-de-jabuti-na-pec-do-ajuste-fiscal-que-restringia-folgas-remuneradas/"
-  ],
-  "tokens": [
-   "1",
-   "6",
-   "6x1",
-   "ajuste",
-   "altera",
-   "camilo",
-   "consul",
-   "critic",
-   "doacoe",
-   "elefan",
-   "fiscal",
-   "folgas",
-   "intern",
-   "jabuti",
-   "lider",
-   "lula",
-   "minist",
-   "nao",
-   "pec",
-   "recua",
-   "remune",
-   "restri",
-   "santan",
-   "tentat",
-   "transp"
-  ],
-  "video_id": "nKA3t4imvPs",
-  "fotos": [
-   "File:Luiz Marinho e Rui Falcão 2017.jpg",
-   "File:Luiz Marinho em Esquenta para Greve Geral na Praça da Sé.jpg",
-   "File:Passarela (2) (10461348483).jpg",
-   "File:Eduardo Souto de Moura - Braga Stadium 13 (6010597138).jpg"
-  ]
- },
- {
   "data": "2026-12-11T01:39:37.885415+00:00",
   "manchete": "STF vota proposta sobre policiais em gabinetes",
   "titulo": "STF vai analisar proposta que proíbe policiais em gabinetes de ministros",
@@ -12746,5 +12699,26 @@
   "fotos": [
    "File:26.08.2026 - Quebra-Queixo com Davi Alcolumbre e Hugo Motta - 55490146224.jpg"
   ]
+ },
+ {
+  "data": "2026-12-22T10:11:27.783915+00:00",
+  "manchete": "Impasses na posse de 4 senadores",
+  "titulo": "Questionamentos judiciais ameaçam posse de quatro senadores eleitos em outubro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/impasses-na-posse-de-4-senadores-podem-favorecer-reeleicao-de-alcolumbre/"
+  ],
+  "tokens": [
+   "4",
+   "alcolu",
+   "favore",
+   "impass",
+   "podem",
+   "posse",
+   "reelei",
+   "senado"
+  ],
+  "video_id": "wcfQwDf2-8Q",
+  "fotos": []
  }
 ]
