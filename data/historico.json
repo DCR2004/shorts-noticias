@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-11T02:39:21.730621+00:00",
-  "manchete": "Gilmar libera ação sobre chefia da PF",
-  "titulo": "STF vai julgar afastamento da chefia da Polícia Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/10/gilmar-libera-acao-que-julga-afastamento-de-andrei-da-pf.ghtm",
-   "https://www.cartacapital.com.br/justica/gilmar-mendes-libera-para-julgamento-decisao-de-mendonca-sobre-andrei-rodrigues/"
-  ],
-  "tokens": [
-   "acao",
-   "afasta",
-   "andrei",
-   "decisa",
-   "gilmar",
-   "julga",
-   "julgam",
-   "libera",
-   "mendes",
-   "mendon",
-   "rodrig"
-  ],
-  "video_id": "W-E23j2JLRo",
-  "fotos": [
-   "File:Gilmar Mendes.jpg",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 59.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 14.jpg"
-  ]
- },
- {
   "data": "2026-12-11T09:09:24.262396+00:00",
   "manchete": "Câmara vota PEC do ajuste fiscal nesta sexta",
   "titulo": "Câmara analisa segundo turno da PEC do ajuste fiscal nesta sexta-feira",
@@ -12747,6 +12717,36 @@
    "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg",
    "File:Ato pró-Flávio Bolsonaro em Campinas - 24.10.2026.6.jpg",
    "File:Supremo Tribunal Federal (5944394217).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T11:41:53.983835+00:00",
+  "manchete": "Senado aprova 48 vagas de desembargador",
+  "titulo": "Senado aprova criação de 48 cargos de desembargador federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/senado-aprova-criacao-de-48-cargos-de-desembargador-federal/",
+   "https://www.gazetadopovo.com.br/republica/senado-aprova-criacao-de-48-cargos-de-desembargador-federal-e-mais-de-1-500-cargos-tecnicos/"
+  ],
+  "tokens": [
+   "1",
+   "48",
+   "500",
+   "aprova",
+   "cargos",
+   "criaca",
+   "desemb",
+   "federa",
+   "senado",
+   "tecnic"
+  ],
+  "video_id": "63ft2aSGM2Y",
+  "fotos": [
+   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
+   "File:Foto oficial de Plínio Valério.jpg",
+   "File:Foto oficial de Plínio Valério (cropped).jpg",
+   "File:Entrevista com Eduardo Girão.jpg",
+   "File:Entrevistas - Senador Eduardo Girão (Novo-CE) (54291502591).jpg"
   ]
  }
 ]
