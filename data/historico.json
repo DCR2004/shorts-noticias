@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-11T00:09:41.908130+00:00",
-  "manchete": "Pesquisa Ipsos-Ipec aponta avaliação do governo",
-  "titulo": "Nova pesquisa Ipsos-Ipec aponta variação na avaliação do governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/a-avaliacao-do-governo-lula-em-nova-pesquisa-ipsos-ipec/",
-   "https://g1.globo.com/politica/noticia/2026/12/10/ipsos-ipec-avaliacao-governo-lula-dezembro.ghtml"
-  ],
-  "tokens": [
-   "27",
-   "34",
-   "38",
-   "avalia",
-   "bom",
-   "consid",
-   "govern",
-   "ipec",
-   "ipsos",
-   "lula",
-   "nova",
-   "otimo",
-   "pesqui",
-   "pessim",
-   "regula",
-   "ruim"
-  ],
-  "video_id": "LFhpGCbGDGs",
-  "fotos": []
- },
- {
   "data": "2026-12-11T00:39:14.045101+00:00",
   "manchete": "Milei chama Lula de corrupto e critica aproximação com Irã",
   "titulo": "Milei chama Lula de corrupto e intensifica crise diplomática",
@@ -12816,6 +12786,41 @@
    "File:Luiz Inacio Lula da Silva and Juan Manuel Santos.jpg",
    "File:Pinacoteca de São Paulo 6.jpg",
    "File:Municipal Market of São Paulo city.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T09:11:26.796023+00:00",
+  "manchete": "Mendonça suspende julgamento no STF",
+  "titulo": "STF suspende julgamento sobre guerra de liminares",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/mendonca-pede-vista-e-suspende-julgamento-sobre-guerra-de-liminares/",
+   "https://www.gazetadopovo.com.br/republica/mendonca-suspende-julgamento-sobre-guerra-de-liminares-apos-contronto-direto-entre-fux-e-gilmar/",
+   "https://www.cnnbrasil.com.br/politica/fux-rebate-criticas-de-gilmar-e-vota-contra-proposta-que-impede-ministros-de-derrubar-decisoes-de-colegas/"
+  ],
+  "tokens": [
+   "apos",
+   "diverg",
+   "farpas",
+   "fux",
+   "gilmar",
+   "guerra",
+   "julgam",
+   "limina",
+   "mendon",
+   "pede",
+   "stf",
+   "suspen",
+   "troca",
+   "vista"
+  ],
+  "video_id": "GwwtXqBtxaw",
+  "fotos": [
+   "File:Vem Comigo - Posse TSE (09-02-2018).webm",
+   "File:Luiz Fux-2012-edit.jpg",
+   "File:Luiz Fux.jpg",
+   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
+   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg"
   ]
  }
 ]
