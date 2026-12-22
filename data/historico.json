@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-11T13:15:05.150217+00:00",
-  "manchete": "STF julga fim da escala seis por um na segunda",
-  "titulo": "STF julga regras da escala cinco por dois na próxima segunda-feira",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/fachin-marca-julgamento-do-fim-da-escala-6-x-1-para-2a-feira/",
-   "https://www.gazetadopovo.com.br/republica/fachin-marca-julgamento-da-escala-5-2-as-vesperas-da-reducao-da-jornada/"
-  ],
-  "tokens": [
-   "1",
-   "2",
-   "5",
-   "6",
-   "escala",
-   "fachin",
-   "feira",
-   "fim",
-   "jornad",
-   "julgam",
-   "marca",
-   "primei",
-   "reduca",
-   "vesper"
-  ],
-  "video_id": "gjETQpoL30I",
-  "fotos": [
-   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565184).jpg"
-  ]
- },
- {
   "data": "2026-12-11T13:42:32.002854+00:00",
   "manchete": "PF investiga servidor do STF por repasses",
   "titulo": "PF investiga servidor do STF por suspeita de repasse de R$ 256 mil",
@@ -12696,6 +12664,34 @@
    "File:15-08-17 Seminário com Ministro do STF Luiz Fux.webm",
    "File:Defense of Malacca by André Furtado De Mendonça, 1606.jpg",
    "File:2024-06-24 Sessão solene de entrega do Título de Cidadão Honorário do Estado do Paraná a André Mendonça 07.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T16:10:36.604911+00:00",
+  "manchete": "Valdemar aposta em saída de Tarcísio",
+  "titulo": "Valdemar aposta em saída de Tarcísio de Freitas do Republicanos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/valdemar-aposta-em-saida-de-tarcisio-do-republicanos-mas-nao-o-convidara-para-o-pl.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/valdemar-aposta-em-saida-de-tarcisio-do-republicanos-mas-nao-o-convidara-para-o-pl.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/valdemar-aposta-em-saida-de-tarcisio-do-republicanos-mas-nao-o-convidara-para-o-pl.shtml"
+  ],
+  "tokens": [
+   "aposta",
+   "convid",
+   "mas",
+   "nao",
+   "republ",
+   "saida",
+   "tarcis",
+   "valdem"
+  ],
+  "video_id": "obcOuHuqBxQ",
+  "fotos": [
+   "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm",
+   "File:Reunião de Secretariado em São Sebastião Local São Sebastião Data 23 02 23 Crédito Vinicius Freitas Governo do Estado de São Paulo (52706747788).jpg",
+   "File:Trump le da una última oferta al régimen cubano y la dictadura responde retadora.webm",
+   "File:Transmissão de cargo no Palácio dos Bandeirantes - Tarcísio e Garcia.jpg"
   ]
  }
 ]
