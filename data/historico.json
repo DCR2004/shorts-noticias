@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-11T15:40:42.902273+00:00",
-  "manchete": "STF vota sobre exigência de impacto financeiro",
-  "titulo": "STF vota para barrar pautas-bomba e exigir impacto orçamentário em novas leis",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/fachin-e-gilmar-votam-para-barrar-leis-que-criem-gastos-sem-estimar-impacto",
-   "https://www.gazetadopovo.com.br/republica/fachin-vota-a-favor-de-sumula-vinculante-de-gilmar-mendes-contra-pautas-bomba/"
-  ],
-  "tokens": [
-   "barrar",
-   "bomba",
-   "criem",
-   "estima",
-   "fachin",
-   "favor",
-   "gastos",
-   "gilmar",
-   "impact",
-   "leis",
-   "mendes",
-   "pautas",
-   "propos",
-   "sumula",
-   "vincul",
-   "vota",
-   "votam"
-  ],
-  "video_id": "yv668Dl8Qo4",
-  "fotos": []
- },
- {
   "data": "2026-12-11T16:09:40.054256+00:00",
   "manchete": "Lula negocia cargos com MDB e PP",
   "titulo": "Lula recebe líderes do MDB e PP para definir cargos da Esplanada",
@@ -12649,5 +12617,39 @@
    "File:2024-10-22 Felicio Ramuth em reunião com Helene Budliger Arteida, 003.jpg",
    "File:2024-10-22 Felicio Ramuth em reunião com Helene Budliger Arteida, 007.jpg"
   ]
+ },
+ {
+  "data": "2026-12-22T18:39:43.548901+00:00",
+  "manchete": "Câmara usa globo de bingo para sortear gabinetes",
+  "titulo": "Câmara dos Deputados usa globo de bingo para sortear gabinetes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/camara-usa-globo-de-bingo-para-sortear-93-gabinetes-de-deputados.ghtm",
+   "https://www.poder360.com.br/poder-congresso/veja-a-distribuicao-de-todos-os-gabinetes-da-camara/",
+   "https://www.poder360.com.br/poder-congresso/camara-sorteia-93-gabinetes-para-novos-deputados-federais/",
+   "https://www.gazetadopovo.com.br/republica/camara-aprova-mudancas-regras-distribuicao-emendas-bancada/"
+  ],
+  "tokens": [
+   "93",
+   "aprova",
+   "bancad",
+   "bingo",
+   "camara",
+   "deputa",
+   "distri",
+   "emenda",
+   "federa",
+   "gabine",
+   "globo",
+   "mudanc",
+   "novos",
+   "regras",
+   "sortea",
+   "sortei",
+   "todos",
+   "usa"
+  ],
+  "video_id": "K1mgy-KgUFE",
+  "fotos": []
  }
 ]
