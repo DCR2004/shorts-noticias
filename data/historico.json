@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-11T13:42:32.002854+00:00",
-  "manchete": "PF investiga servidor do STF por repasses",
-  "titulo": "PF investiga servidor do STF por suspeita de repasse de R$ 256 mil",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-suspeito-de-receber-r-256-mil-de-operador-e-atuou-nos-gabinetes-de-3-ministros.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-suspeito-de-receber-r-256-mil-de-operador-e-atuou-nos-gabinetes-de-3-ministros.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/servidor-do-stf-e-suspeito-de-receber-r-256-mil-de-operador-e-atuou-nos-gabinetes-de-3-ministros.shtml"
-  ],
-  "tokens": [
-   "256",
-   "3",
-   "atuou",
-   "gabine",
-   "mil",
-   "minist",
-   "operad",
-   "recebe",
-   "servid",
-   "stf",
-   "suspei"
-  ],
-  "video_id": "RXkmHdpDkRc",
-  "fotos": [
-   "File:Cristiano Zanin Martins - Coletiva de Imprensa (13.07.2017).webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35048878454).jpg",
-   "File:Michel Temer prestigia cerimônia de posse de Alexandre de Moraes no STF.webm",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35719230732).jpg",
-   "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
-   "File:Alexandre de Moraes 02.jpg"
-  ]
- },
- {
   "data": "2026-12-11T14:12:11.444676+00:00",
   "manchete": "Congresso aprova taxação de big techs",
   "titulo": "Congresso aprova imposto de 5% sobre big techs no Brasil",
@@ -12693,5 +12660,31 @@
    "File:Trump le da una última oferta al régimen cubano y la dictadura responde retadora.webm",
    "File:Transmissão de cargo no Palácio dos Bandeirantes - Tarcísio e Garcia.jpg"
   ]
+ },
+ {
+  "data": "2026-12-22T16:39:52.753977+00:00",
+  "manchete": "Marcos Pereira recusa convite de Lula",
+  "titulo": "Marcos Pereira recusa convite de Lula para ministério",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
+   "https://www.cnnbrasil.com.br/politica/marcos-pereira-diz-ter-recusado-convite-de-lula-para-assumir-ministerio-em-respeito-ao-eleitor-de-centro-direita/"
+  ],
+  "tokens": [
+   "assumi",
+   "centro",
+   "convit",
+   "direit",
+   "eleito",
+   "lula",
+   "marcos",
+   "minist",
+   "pereir",
+   "recusa",
+   "recuso",
+   "respei"
+  ],
+  "video_id": "pBBW0ojgDU0",
+  "fotos": []
  }
 ]
