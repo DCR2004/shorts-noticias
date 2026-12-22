@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-11T17:13:26.064065+00:00",
-  "manchete": "CGU vê suspeitas em emendas de parlamentares",
-  "titulo": "CGU aponta suspeitas em R$ 3,9 milhões em emendas parlamentares",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/bruno-luiz/boulos-benedita-e-mais-6-cgu-ve-suspeitas-em-emendas-de-r-39-milhoes"
-  ],
-  "tokens": [
-   "3",
-   "6",
-   "9",
-   "benedi",
-   "boulos",
-   "cgu",
-   "emenda",
-   "milhoe",
-   "suspei"
-  ],
-  "video_id": "N2B21N9ghm4",
-  "fotos": [
-   "File:Ministro da Controladoria-Geral da União, Wagner do Rosário.webm",
-   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52890040498).jpg",
-   "File:Benedita da Silva - História Oral- PT 40 Anos.webm",
-   "File:OUVIDORIA DA TRENSURB RECEBE NOVO TREINAMENTO DE CAPACITAÇÃO PROMOVIDO PELA CONTROLADORIA-GERAL DA UNIÃO (52889973395).jpg",
-   "File:Benedita da Silva e Marco Maia.jpg",
-   "File:Benedita da Silva em novembro de 2015.jpg"
-  ]
- },
- {
   "data": "2026-12-11T17:50:15.012830+00:00",
   "manchete": "Tarcísio pede desculpas por falta de água no litoral",
   "titulo": "Tarcisio pede desculpas por falta de agua na Baixada Santista",
@@ -12606,6 +12577,35 @@
   "fotos": [
    "File:Entrevistas Diversas (33317612900).jpg",
    "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 46.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T20:09:54.248317+00:00",
+  "manchete": "Carlos defende ida de Flávio aos EUA após PF",
+  "titulo": "Carlos Bolsonaro defende ida de Flávio aos EUA após operação da PF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/cartaexpressa/carlos-bolsonaro-defende-a-fuga-de-flavio-para-os-eua-apos-operacao-da-pf/",
+   "https://www.metropoles.com/brasil/carlos-diz-que-casa-de-flavio-esta-de-cabeca-para-baixo-apos-operacao"
+  ],
+  "tokens": [
+   "apos",
+   "baixo",
+   "bolson",
+   "cabeca",
+   "carlos",
+   "casa",
+   "defend",
+   "eua",
+   "flavio",
+   "fuga",
+   "operac"
+  ],
+  "video_id": "RjzHAk0fGSQ",
+  "fotos": [
+   "File:Candidatos à presidência já votaram. Lula em São Paulo e Flávio, no Rio.webm",
+   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
+   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
   ]
  }
 ]
