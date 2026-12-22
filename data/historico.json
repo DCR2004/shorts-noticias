@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-10T21:39:35.708941+00:00",
-  "manchete": "Senado aprova pacote fiscal e PEC de ajuste",
-  "titulo": "Senado aprova texto-base do pacote fiscal e PEC de ajuste",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/saiba-como-cada-senador-votou-no-pl-do-pacote-fiscal/",
-   "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-senador-nos-2-turnos-da-pec-do-pacote-fiscal/",
-   "https://www.gazetadopovo.com.br/republica/como-cada-senador-votou-na-pec-de-ajuste-fiscal-de-lula/",
-   "https://www.cartacapital.com.br/economia/saiba-como-votou-cada-senador-na-pec-do-ajuste-fiscal/"
-  ],
-  "tokens": [
-   "2",
-   "ajuste",
-   "cada",
-   "fiscal",
-   "lula",
-   "pacote",
-   "pec",
-   "senado",
-   "turnos",
-   "votou"
-  ],
-  "video_id": "YGrPPDakF3I",
-  "fotos": []
- },
- {
   "data": "2026-12-10T22:10:08.373987+00:00",
   "manchete": "Chefes da Receita e PGFN mantidos por Trabuco",
   "titulo": "Fazenda confirma permanência na Receita e PGFN para gestão Trabuco",
@@ -12822,5 +12796,35 @@
   ],
   "video_id": "ifk2igd0MEI",
   "fotos": []
+ },
+ {
+  "data": "2026-12-22T00:39:43.423205+00:00",
+  "manchete": "Fachin barra comando de Moraes no STF",
+  "titulo": "Fachin fica na presidência do STF no recesso e impede Moraes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/cartaexpressa/fachin-segue-na-presidencia-do-stf-no-recesso-e-barra-comando-temporario-de-moraes/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fachin-afasta-moraes-da-presidencia-e-salva-stf-do-vexame.shtml"
+  ],
+  "tokens": [
+   "afasta",
+   "barra",
+   "comand",
+   "fachin",
+   "moraes",
+   "presid",
+   "recess",
+   "salva",
+   "segue",
+   "stf",
+   "tempor",
+   "vexame"
+  ],
+  "video_id": "sV2RGizeiL4",
+  "fotos": [
+   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
+   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
+   "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg"
+  ]
  }
 ]
