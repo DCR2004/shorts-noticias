@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-10T22:10:08.373987+00:00",
-  "manchete": "Chefes da Receita e PGFN mantidos por Trabuco",
-  "titulo": "Fazenda confirma permanência na Receita e PGFN para gestão Trabuco",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.poder360.com.br/poder-economia/trabuco-mantera-chefes-da-receita-e-da-pgfn-confirma-fazenda/",
-   "https://g1.globo.com/politica/noticia/2026/12/10/ministerio-da-fazenda-confirma-permanencia-de-chefes-da-receita-federal-e-da-pgfn-na-gestao-trabuco.ghtml",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-mantera-barreirinhas-e-anelize-na-fazenda/"
-  ],
-  "tokens": [
-   "aneliz",
-   "barrei",
-   "chefes",
-   "confir",
-   "fazend",
-   "federa",
-   "gestao",
-   "manter",
-   "minist",
-   "perman",
-   "pgfn",
-   "receit",
-   "trabuc"
-  ],
-  "video_id": "EWov-lEF8Hk",
-  "fotos": [
-   "File:BOLETIM REPÓRTER NBR 12h - 8 de novembro de 2017.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
-   "File:Imposto de Renda.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg",
-   "File:Agência da Receita Federal de Sousa (PB).jpg",
-   "File:Agência da Receita Federal de Campo Maior, Piauí, Brasil.JPG"
-  ]
- },
- {
   "data": "2026-12-10T22:39:19.068596+00:00",
   "manchete": "Lula anuncia projeto sobre supersalários",
   "titulo": "Lula anuncia envio de projeto sobre supersalarios ao Congresso",
@@ -12825,6 +12790,37 @@
    "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
    "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
    "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T01:11:37.762106+00:00",
+  "manchete": "Alcolumbre cobra retaliação à UE",
+  "titulo": "Alcolumbre cobra retaliação do governo contra restrições da UE à carne",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/alcolumbre-cobra-reacao-de-lula-a-restricoes-da-ue-a-carne-brasileira",
+   "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml"
+  ],
+  "tokens": [
+   "alcolu",
+   "brasil",
+   "carne",
+   "chama",
+   "cobra",
+   "defend",
+   "injust",
+   "lula",
+   "presid",
+   "reacao",
+   "restri",
+   "senado"
+  ],
+  "video_id": "V0DLEc3UHhQ",
+  "fotos": [
+   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
+   "File:2025-11-06, Senado Federal do Brasil - 081.jpg",
+   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
+   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
   ]
  }
 ]
