@@ -1,67 +1,5 @@
 [
  {
-  "data": "2026-12-11T09:09:24.262396+00:00",
-  "manchete": "Câmara vota PEC do ajuste fiscal nesta sexta",
-  "titulo": "Câmara analisa segundo turno da PEC do ajuste fiscal nesta sexta-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/camara-analisa-pec-do-ajuste-fiscal-em-2-turno-nesta-sexta",
-   "https://www.cnnbrasil.com.br/politica/camara-deve-finalizar-votacao-da-pec-do-ajuste-fiscal-nesta-sexta-11/",
-   "https://revistaoeste.com/politica/camara-conclui-votacao-do-projeto-de-ajuste-fiscal-do-governo-lula/",
-   "https://www.gazetadopovo.com.br/economia/camara-aprova-pec-do-ajuste-fiscal-de-lula-em-primeiro-turno/",
-   "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/10/pec-do-ajuste-fiscal-texto-que-limita-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-e-aprovado-em-primeiro-turno-como-votaram-os-deputados.ghtml",
-   "https://www.cnnbrasil.com.br/politica/como-votaram-os-deputados-na-analise-do-texto-base-da-pec-do-ajuste-fiscal/",
-   "https://www.cartacapital.com.br/politica/camara-dos-deputados-aprova-pec-do-ajuste-fiscal/",
-   "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
-   "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ala-do-governo-lula-critica-conducao-de-camilo-na-pec-do-ajuste-fiscal-e-liga-alerta-sobre-casa-civil.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ala-do-governo-lula-critica-conducao-de-camilo-na-pec-do-ajuste-fiscal-e-liga-alerta-sobre-casa-civil.shtml",
-   "https://www.cnnbrasil.com.br/politica/agora-camara-analise-propostas-fiscais/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal"
-  ],
-  "tokens": [
-   "11",
-   "2",
-   "agora",
-   "ajuste",
-   "ala",
-   "alerta",
-   "analis",
-   "aprova",
-   "base",
-   "camara",
-   "camilo",
-   "casa",
-   "civil",
-   "comeca",
-   "conclu",
-   "conduc",
-   "corte",
-   "critic",
-   "deputa",
-   "deve",
-   "discut",
-   "finali",
-   "fiscal",
-   "gastos",
-   "govern",
-   "liga",
-   "lula",
-   "pec",
-   "primei",
-   "projet",
-   "propos",
-   "senado",
-   "sexta",
-   "texto",
-   "turno",
-   "votaca",
-   "votara"
-  ],
-  "video_id": "k2wufDiJiEQ",
-  "fotos": []
- },
- {
   "data": "2026-12-11T09:41:57.539959+00:00",
   "manchete": "Reginaldo Lopes cotado para a Secom",
   "titulo": "Lula deve nomear Reginaldo Lopes para a Secom e Gleisi para o Desenvolvimento Social",
@@ -12747,6 +12685,41 @@
    "File:Foto oficial de Plínio Valério (cropped).jpg",
    "File:Entrevista com Eduardo Girão.jpg",
    "File:Entrevistas - Senador Eduardo Girão (Novo-CE) (54291502591).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T12:14:01.994568+00:00",
+  "manchete": "Troca no Itamaraty não muda política externa",
+  "titulo": "Celso Amorim diz que troca no Itamaraty não muda política externa",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-internacional/amorim-diz-que-troca-no-itamaraty-nao-deve-mudar-politica-externa/",
+   "https://g1.globo.com/politica/noticia/2026/12/22/celso-amorim-diz-que-troca-no-mre-e-renovacao-normal-muda-estilo-e-enfase-mas-nao-deve-alterar-politica-externa.ghtml"
+  ],
+  "tokens": [
+   "altera",
+   "amorim",
+   "celso",
+   "deve",
+   "enfase",
+   "estilo",
+   "extern",
+   "itamar",
+   "mas",
+   "mre",
+   "muda",
+   "mudar",
+   "nao",
+   "normal",
+   "politi",
+   "renova",
+   "troca"
+  ],
+  "video_id": "cc2ivbWQEV4",
+  "fotos": [
+   "File:Discurso de posse do embaixador Ernesto Araújo, ministro de estado das Relações Exteriores.webm",
+   "File:CRE - Comissão de Relações Exteriores e Defesa Nacional (27417724435).jpg",
+   "File:CRE - Comissão de Relações Exteriores e Defesa Nacional (25581556491).jpg"
   ]
  }
 ]
