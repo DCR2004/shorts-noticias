@@ -1,54 +1,5 @@
 [
  {
-  "data": "2026-12-11T19:40:36.182765+00:00",
-  "manchete": "Dino envia pedido de investigação ao STF",
-  "titulo": "STF recebe pedido para investigar instituto ligado a André Mendonça",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/dino-atende-pgr-pede-fachin-investigar-instituto-mendonca-socio/",
-   "https://www.poder360.com.br/poder-justica/dino-envia-a-fachin-pedido-para-investigar-instituto-ligado-a-mendonca/",
-   "https://revistaoeste.com/politica/dino-encaminha-a-fachin-pedido-de-investigacao-que-pode-atingir-mendonca/",
-   "https://www.cartacapital.com.br/justica/caso-master-dino-envia-a-fachin-suspeitas-envolvendo-andre-mendonca-em-investigacao/",
-   "https://www.cnnbrasil.com.br/politica/dino-envia-a-fachin-investigacao-sobre-instituto-ligado-a-andre-mendonca/",
-   "https://g1.globo.com/politica/noticia/2026/12/11/dino-ve-indicios-contra-mendonca-e-envia-para-fachin-caso-sobre-investigacao-de-instituto.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-envia-a-fachin-pedido-de-investigacao-de-instituto-fundado-por-mendonca.shtml"
-  ],
-  "tokens": [
-   "andre",
-   "atende",
-   "atingi",
-   "caso",
-   "dino",
-   "encami",
-   "envia",
-   "envolv",
-   "fachin",
-   "fundad",
-   "indici",
-   "instit",
-   "invest",
-   "ligado",
-   "master",
-   "mendon",
-   "pede",
-   "pedido",
-   "pgr",
-   "pode",
-   "socio",
-   "suspei",
-   "teve"
-  ],
-  "video_id": "orI3yY5CRoY",
-  "fotos": [
-   "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
-   "File:Flavio dino.jpg",
-   "File:Polícia Rodoviária Federal faz operação no feriado de Páscoa.webm",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 20.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 13.jpg",
-   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15849283636).jpg"
-  ]
- },
- {
   "data": "2026-12-11T20:09:44.959233+00:00",
   "manchete": "Cármen nega depoimento oral de Gilmar Mendes",
   "titulo": "STF: Cármen Lúcia nega depoimento presencial de Gilmar Mendes pedido por Moro",
@@ -12585,6 +12536,35 @@
   "video_id": "zTh4ZjAdb1Y",
   "fotos": [
    "File:Lula dá posse ao general Amaro no GSI.webm"
+  ]
+ },
+ {
+  "data": "2026-12-22T22:39:30.042919+00:00",
+  "manchete": "Malaifa defende Nikolas e critica filhos de Bolsonaro",
+  "titulo": "Silas Malafaia defende Nikolas Ferreira e critica filhos de Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/malafaia-defende-nikolas-e-diz-que-filhos-de-bolsonaro-nao-seriam-nada-sem-o-pai/",
+   "https://www.poder360.com.br/poder-congresso/sao-o-que-sao-porque-tem-o-nome-de-bolsonaro-diz-malafaia/"
+  ],
+  "tokens": [
+   "bolson",
+   "defend",
+   "filhos",
+   "malafa",
+   "nada",
+   "nao",
+   "nikola",
+   "nome",
+   "pai",
+   "sao",
+   "seriam"
+  ],
+  "video_id": "6BxSvg-dndE",
+  "fotos": [
+   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
+   "File:Silas Malafaia na Comissão de Direitos Humanos 1.JPG",
+   "File:Silas Malafaia em abril de 2019.jpg"
   ]
  }
 ]
