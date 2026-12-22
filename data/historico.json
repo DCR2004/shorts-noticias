@@ -1,50 +1,5 @@
 [
  {
-  "data": "2026-12-11T12:38:57.416903+00:00",
-  "manchete": "Lula e Alckmin são diplomados pelo TSE",
-  "titulo": "Lula e Alckmin são diplomados pelo TSE para o quarto mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-vai-a-festa-na-casa-de-advogado-apos-diplomacao-no-tse/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/leia-a-integra-do-discurso-de-lula-na-diplomacao-no-tse.shtml",
-   "https://www.gazetadopovo.com.br/republica/lula-e-diplomado-pelo-tse-se-emociona-e-diz-encerrar-ciclo-politico/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-e-diplomado-e-manda-recados-em-cerimonia-no-tse-tem-quem-pensava-que-podia-estar-dando-posse-a-outra-pessoa.shtml"
-  ],
-  "tokens": [
-   "brasil",
-   "cerimo",
-   "ciclo",
-   "dando",
-   "depois",
-   "diplom",
-   "discur",
-   "emocio",
-   "encerr",
-   "estar",
-   "festa",
-   "integr",
-   "leia",
-   "lula",
-   "manda",
-   "outra",
-   "pensav",
-   "pessoa",
-   "podia",
-   "politi",
-   "posse",
-   "recado",
-   "tse"
-  ],
-  "video_id": "pb5H0ilzxfI",
-  "fotos": [
-   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
-   "File:Geraldo Alckmin TV A Crítica.jpg",
-   "File:Geraldo Alckmin (8533456890).jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 - 54765265193.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg"
-  ]
- },
- {
   "data": "2026-12-11T13:15:05.150217+00:00",
   "manchete": "STF julga fim da escala seis por um na segunda",
   "titulo": "STF julga regras da escala cinco por dois na próxima segunda-feira",
@@ -12704,6 +12659,43 @@
    "File:Mulheres Indígenas vão à Brasília lutar por seus territórios.webm",
    "File:22.02.2023 - Reunião com ministros (52705730753).jpg",
    "File:22.02.2023 - Reunião com ministros (52705243721).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T15:45:30.262451+00:00",
+  "manchete": "STF avalia restringir decisões monocráticas",
+  "titulo": "STF discute regras para limitar decisões individuais de ministros",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/zanin-acompanha-gilmar-decisoes-monocraticas-vista-mendonca/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas",
+   "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml"
+  ],
+  "tokens": [
+   "2x1",
+   "acompa",
+   "andre",
+   "apesar",
+   "deciso",
+   "gilmar",
+   "indivi",
+   "julgam",
+   "mendon",
+   "minist",
+   "monocr",
+   "pediu",
+   "placar",
+   "restri",
+   "suspen",
+   "vista",
+   "vota",
+   "zanin"
+  ],
+  "video_id": "dbHLjpCCSL8",
+  "fotos": [
+   "File:15-08-17 Seminário com Ministro do STF Luiz Fux.webm",
+   "File:Defense of Malacca by André Furtado De Mendonça, 1606.jpg",
+   "File:2024-06-24 Sessão solene de entrega do Título de Cidadão Honorário do Estado do Paraná a André Mendonça 07.jpg"
   ]
  }
 ]
