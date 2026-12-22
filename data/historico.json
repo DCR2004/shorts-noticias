@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-11T16:09:40.054256+00:00",
-  "manchete": "Lula negocia cargos com MDB e PP",
-  "titulo": "Lula recebe líderes do MDB e PP para definir cargos da Esplanada",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-recebe-lideres-do-mdb-e-pp-em-meio-a-definicao-de-cargos-com-centrao/"
-  ],
-  "tokens": [
-   "cargos",
-   "centra",
-   "defini",
-   "lidere",
-   "lula",
-   "mdb",
-   "meio",
-   "recebe"
-  ],
-  "video_id": "k2rhi6paCoo",
-  "fotos": [
-   "File:Negacionismo eleitoral no Alvorada em 2022.webm",
-   "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
-   "File:Palácio da Alvorada brasilia.jpg"
-  ]
- },
- {
   "data": "2026-12-11T16:39:48.002815+00:00",
   "manchete": "Flávio Bolsonaro nega retorno ao Brasil",
   "titulo": "Flávio Bolsonaro descarta retorno ao Brasil e fala sobre Valdemar Costa Neto",
@@ -12651,5 +12626,32 @@
   ],
   "video_id": "K1mgy-KgUFE",
   "fotos": []
+ },
+ {
+  "data": "2026-12-22T19:10:01.935248+00:00",
+  "manchete": "Trabuco define nomes para equipe da Fazenda",
+  "titulo": "Trabuco leva nomes para equipe da Fazenda ao presidente Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml"
+  ],
+  "tokens": [
+   "equipe",
+   "fazend",
+   "levara",
+   "lula",
+   "nomes",
+   "pessoa",
+   "santor",
+   "trabuc"
+  ],
+  "video_id": "yacyomKHH7I",
+  "fotos": [
+   "File:Ministerio da Fazenda.jpg",
+   "File:Ministerio da fazenda-7519.jpg",
+   "File:Memorial J Kubitschek Brasilia 2009.jpg",
+   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg"
+  ]
  }
 ]
