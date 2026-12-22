@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-11T17:50:15.012830+00:00",
-  "manchete": "Tarcísio pede desculpas por falta de água no litoral",
-  "titulo": "Tarcisio pede desculpas por falta de agua na Baixada Santista",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/tarcisio-pede-desculpas-a-populacao-por-problemas-no-abastecimento-de-agua-na-baixada-santista-coragem-para-enfrentar-isso.ghtml",
-   "https://www.metropoles.com/sao-paulo/tarcisio-admite-problema-no-abastecimento-da-baixada-no-verao-e-se-desculpa"
-  ],
-  "tokens": [
-   "abaste",
-   "admite",
-   "agua",
-   "baixad",
-   "corage",
-   "descul",
-   "enfren",
-   "pede",
-   "popula",
-   "proble",
-   "santis",
-   "tarcis",
-   "verao"
-  ],
-  "video_id": "J9mDkXgL-lk",
-  "fotos": [
-   "File:Viaduto que liga ponte Rio-Niterói a Linha Vermelha fica pronto em fevereiro.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg",
-   "File:360° Parque Sabesp por Tiê.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg",
-   "File:Caminhão Sabesp abastece hospital em Porto Alegre.png",
-   "File:Sabesp - Unidade de Negócio Oeste 02.jpg"
-  ]
- },
- {
   "data": "2026-12-11T18:11:55.454515+00:00",
   "manchete": "Moraes vota por prisão de ex-assessor do TSE",
   "titulo": "Moraes vota para condenar ex-assessor do TSE a 11 anos de prisão",
@@ -12606,6 +12572,28 @@
    "File:Candidatos à presidência já votaram. Lula em São Paulo e Flávio, no Rio.webm",
    "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
    "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T20:42:17.300785+00:00",
+  "manchete": "Dino suspende julgamento da reforma tributária",
+  "titulo": "Dino interrompe julgamento do STF sobre adiamento da reforma tributária",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/dino-interrompe-julgamento-sobre-adiamento-da-reforma-tributaria/"
+  ],
+  "tokens": [
+   "adiame",
+   "dino",
+   "interr",
+   "julgam",
+   "reform",
+   "tribut"
+  ],
+  "video_id": "paSyjG-YLRo",
+  "fotos": [
+   "File:Toffoli aniversario da constituição.jpg",
+   "File:Dias Toffoli em setembro de 2018.jpg"
   ]
  }
 ]
