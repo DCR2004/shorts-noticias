@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-11T14:42:08.237123+00:00",
-  "manchete": "Câmara aprova retorno de doação empresarial",
-  "titulo": "Câmara aprova volta do financiamento de campanhas eleitorais por empresas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-financiamento-de-campanhas-eleitorais-por-empresas-11-anos-apos-proibicao.shtml"
-  ],
-  "tokens": [
-   "11",
-   "apos",
-   "aprova",
-   "camara",
-   "campan",
-   "eleito",
-   "empres",
-   "financ",
-   "proibi"
-  ],
-  "video_id": "mropxNRTTzw",
-  "fotos": []
- },
- {
   "data": "2026-12-11T15:10:10.904124+00:00",
   "manchete": "Fachin discute retomada do caso Master",
   "titulo": "STF define retomada de julgamento sobre o caso Master",
@@ -12671,5 +12647,38 @@
   ],
   "video_id": "8j53eH8Pqpw",
   "fotos": []
+ },
+ {
+  "data": "2026-12-22T17:39:21.025746+00:00",
+  "manchete": "Wagner minimiza fala de Haddad sobre PT",
+  "titulo": "Jaques Wagner minimiza fala de Haddad sobre PT do Nordeste",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml",
+   "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/22/wagner-e-jeronimo-atacam-haddad-por-fala-de-sumico-do-ne-em-2018-ciume.htm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml"
+  ],
+  "tokens": [
+   "2018",
+   "ciume",
+   "critic",
+   "fala",
+   "haddad",
+   "jaques",
+   "jeroni",
+   "moment",
+   "nordes",
+   "sumico",
+   "wagner"
+  ],
+  "video_id": "bXec0O3B6T0",
+  "fotos": [
+   "File:Ministro Jaques Wagner comenta ações do governo sobre processo de impedimento.webm",
+   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3525619519.jpg",
+   "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
+   "File:Governador Jaques Wagner recebe Deputados Luis Bassuma, Fátima Nunes e Paulo Rangel - 3526426114.jpg",
+   "File:Jeronimo Rodrigues e Lídice em 2018.jpg"
+  ]
  }
 ]
