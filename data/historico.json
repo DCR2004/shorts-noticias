@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-11T02:09:56.464637+00:00",
-  "manchete": "Fachin envia relatórios da PF sobre ministros à PGR",
-  "titulo": "Fachin envia relatórios da PF sobre ministros do STF para a PGR",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/brasil/master-fachin-envia-a-pgr-relatorios-da-pf-sobre-quatro-ministros-do-stf",
-   "https://www.cartacapital.com.br/justica/fachin-pede-que-pgr-se-manifeste-sobre-relatorios-da-pf-envolvendo-ministros-do-stf/",
-   "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml"
-  ],
-  "tokens": [
-   "envia",
-   "envolv",
-   "fachin",
-   "manife",
-   "marque",
-   "master",
-   "mendon",
-   "minist",
-   "moraes",
-   "nunes",
-   "pede",
-   "pgr",
-   "quatro",
-   "relato",
-   "stf",
-   "toffol"
-  ],
-  "video_id": "YugDAHDDV9M",
-  "fotos": [
-   "File:Justiça e Segurança Pública tem novo ministro.webm",
-   "File:Ministro Edson Fachin (3x4).jpg",
-   "File:Alexandre de Moraes toma posse no STF.webm",
-   "File:Edson Fachin (3x4).jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 49.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 40.jpg"
-  ]
- },
- {
   "data": "2026-12-11T02:39:21.730621+00:00",
   "manchete": "Gilmar libera ação sobre chefia da PF",
   "titulo": "STF vai julgar afastamento da chefia da Polícia Federal",
@@ -12750,6 +12712,41 @@
   "fotos": [
    "File:Noite no Teatro Amazonas (cropped).jpg",
    "File:The port in Tabatinga, Amazonas, Brazil 09.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-22T11:13:55.745384+00:00",
+  "manchete": "PF investiga Flávio Bolsonaro e Willer Tomaz",
+  "titulo": "Polícia Federal cumpre mandados contra Flávio Bolsonaro e Willer Tomaz",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://c-level.folha.uol.com.br/negocios/2026/12/pf-faz-buscas-em-operacao-contra-flavio-bolsonaro-e-willer-tomaz.shtml",
+   "https://noticias.uol.com.br/colunas/fabio-serapiao/2026/12/22/pf-cumpre-mandados-em-investigacao-sobre-flavio-bolsonaro-e-willer-tomaz.htm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pf-faz-buscas-em-operacao-contra-flavio-bolsonaro-e-willer-tomaz.shtml",
+   "https://revistaoeste.com/politica/pf-deflagra-operacao-contra-flavio-e-willer-tomaz/",
+   "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-faz-operacao-em-investigacao-que-mira-flavio-bolsonaro-e-willer-tomaz"
+  ],
+  "tokens": [
+   "alvos",
+   "bolson",
+   "busca",
+   "buscas",
+   "deflag",
+   "escrit",
+   "faz",
+   "flavio",
+   "invest",
+   "mira",
+   "operac",
+   "sao",
+   "tomaz",
+   "willer"
+  ],
+  "video_id": "ynW-iThCsc0",
+  "fotos": [
+   "File:Pedro Guimarães, Jair Bolsonaro e Flávio Bolsonaro.jpg",
+   "File:Ato pró-Flávio Bolsonaro em Campinas - 24.10.2026.6.jpg",
+   "File:Supremo Tribunal Federal (5944394217).jpg"
   ]
  }
 ]
