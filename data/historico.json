@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-11T12:09:50.059367+00:00",
-  "manchete": "Valdemar viaja aos EUA para reunião com Bolsonaros",
-  "titulo": "Valdemar Costa Neto viaja aos EUA para reunião com Bolsonaros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/11/sob-artilharia-valdemar-viaja-aos-eua-para-falar-com-bolsonaros-sobre-sucessao-e-cargos-no-pl.htm"
-  ],
-  "tokens": [
-   "artilh",
-   "bolson",
-   "cargos",
-   "eua",
-   "falar",
-   "sucess",
-   "valdem",
-   "viaja"
-  ],
-  "video_id": "YbOcE33HkIs",
-  "fotos": [
-   "File:EDUARDO BOLSONARO DESABAFA APÓS DEPUTADOS FORJAREM GOLPE DENTRO DO PSL.webm",
-   "File:Eduardo Bolsonaro by Gage Skidmore.jpg",
-   "File:Eduardo Bolsonaro 2019 (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-11T12:38:57.416903+00:00",
   "manchete": "Lula e Alckmin são diplomados pelo TSE",
   "titulo": "Lula e Alckmin são diplomados pelo TSE para o quarto mandato",
@@ -12704,6 +12679,31 @@
   "fotos": [
    "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
    "File:Novo Código de Processo Civil pode reduzir tempo de processos em 50%, diz Fux.webm"
+  ]
+ },
+ {
+  "data": "2026-12-22T15:10:16.268905+00:00",
+  "manchete": "Jose Guimaraes deixa ministerio",
+  "titulo": "Ministro Jose Guimaraes anuncia saida do ministerio por motivo de saude",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/guimaraes-diz-que-deixa-ministerio-por-motivo-de-saude-pasta-ira-para-mdb.htm"
+  ],
+  "tokens": [
+   "deixa",
+   "guimar",
+   "ira",
+   "mdb",
+   "minist",
+   "motivo",
+   "pasta",
+   "saude"
+  ],
+  "video_id": "NVZvJN5sHOs",
+  "fotos": [
+   "File:Mulheres Indígenas vão à Brasília lutar por seus territórios.webm",
+   "File:22.02.2023 - Reunião com ministros (52705730753).jpg",
+   "File:22.02.2023 - Reunião com ministros (52705243721).jpg"
   ]
  }
 ]
