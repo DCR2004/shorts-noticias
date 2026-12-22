@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-11T18:39:31.810210+00:00",
-  "manchete": "MDB acerta cargos com Lula",
-  "titulo": "MDB acerta ficar com Comunicações e Transportes com Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-se-reune-com-lula-e-acerta-ficar-com-comunicacoes-e-transportes.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mdb-se-reune-com-lula-e-acerta-ficar-com-comunicacoes-e-transportes.shtml"
-  ],
-  "tokens": [
-   "acerta",
-   "comuni",
-   "ficar",
-   "lula",
-   "mdb",
-   "reune",
-   "transp"
-  ],
-  "video_id": "i14LUchkGFo",
-  "fotos": [
-   "File:-AoVivo- Medidas de Fomento à Produção e ao Uso Sustentável do Biometano.webm",
-   "File:Palacio da Alvorada Exterior.JPG",
-   "File:Strengthening Bonds- U S Army 14th MDB & JASDF 35th AC&W SQ Forge Friendships with Friendly English Chat (971151).webm",
-   "File:Palácio da Alvorada - Capela (2).jpg",
-   "File:Convenção MDB Nacional 2022.jpg",
-   "File:Pedro Moraes.jpg"
-  ]
- },
- {
   "data": "2026-12-11T19:12:38.350443+00:00",
   "manchete": "Governo define regras da escala 5x2",
   "titulo": "Fim da escala 6x1: governo define regras de salários e folgas",
@@ -12593,5 +12565,35 @@
   ],
   "video_id": "MYkQpgY2yJ4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-22T21:40:25.387231+00:00",
+  "manchete": "STF autoriza inquérito contra Hugo Motta",
+  "titulo": "STF autoriza inquérito contra Hugo Motta no caso do Banco Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/investigado-no-caso-master-motta-nega-irregularidades/",
+   "https://www.cartacapital.com.br/politica/motta-alega-nao-temer-investigacao-da-pf-no-caso-master/"
+  ],
+  "tokens": [
+   "alega",
+   "caso",
+   "invest",
+   "irregu",
+   "master",
+   "motta",
+   "nao",
+   "nega",
+   "temer"
+  ],
+  "video_id": "AJr4YnTykBk",
+  "fotos": [
+   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
+   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg",
+   "File:Policia Rodoviaria Federal.jpg",
+   "File:Policia-federal-arg.JPG"
+  ]
  }
 ]
