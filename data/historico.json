@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-10T21:11:27.332770+00:00",
-  "manchete": "Alerj adia reajuste de salário do governador",
-  "titulo": "Alerj adia votacao de projeto que aumenta salario do governador do Rio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/alerj-adia-votacao-de-projeto-que-aumenta-em-r-15-mil-o-salario-do-governador/",
-   "https://www.cnnbrasil.com.br/politica/alerj-adia-votacao-de-projeto-que-reajusta-salario-do-governador/"
-  ],
-  "tokens": [
-   "15",
-   "adia",
-   "alerj",
-   "aument",
-   "govern",
-   "mil",
-   "projet",
-   "reajus",
-   "salari",
-   "votaca"
-  ],
-  "video_id": "VpWvg-1_wBY",
-  "fotos": [
-   "File:Audiência sobre o Caso Mário Alves- Depoimento do ex-major Jacarandá.webm",
-   "File:Assembléia Legislativa do Rio de Janeiro.jpg",
-   "File:Assembléia Legislativa da cidade do Rio de Janeiro.jpg",
-   "File:Douglas Ruas 2023.png",
-   "File:Secretário Estadual RJ Douglas Ruas (2).jpg"
-  ]
- },
- {
   "data": "2026-12-10T21:39:35.708941+00:00",
   "manchete": "Senado aprova pacote fiscal e PEC de ajuste",
   "titulo": "Senado aprova texto-base do pacote fiscal e PEC de ajuste",
@@ -12825,5 +12795,32 @@
    "File:Travessa Couto Fernandes 60 Centro São Luís 2025-6016 (pcorr, crop).jpg",
    "File:São Luís Cathedral, interior.jpg"
   ]
+ },
+ {
+  "data": "2026-12-22T00:10:31.041780+00:00",
+  "manchete": "Câmara aprova regras para segurança em academias",
+  "titulo": "Câmara aprova projeto que exige educador físico e desfibrilador em academias",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-e-desfibrilador-em-academias/",
+   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-obriga-presenca-de-educador-fisico-e-desfibrilador-em-academias/"
+  ],
+  "tokens": [
+   "academ",
+   "aprova",
+   "camara",
+   "desfib",
+   "educac",
+   "educad",
+   "exige",
+   "fisica",
+   "fisico",
+   "obriga",
+   "presen",
+   "profis",
+   "projet"
+  ],
+  "video_id": "ifk2igd0MEI",
+  "fotos": []
  }
 ]
