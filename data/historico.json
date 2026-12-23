@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-12T01:11:02.236824+00:00",
-  "manchete": "Mendonça critica pedido de investigação da PGR",
-  "titulo": "Andre Mendonca classifica pedido de investigacao como intimidacao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/andre-mendonca-reclama-de-tentativa-de-intimidacao-de-dino/",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/11/mendonca-nota-instituto-iter.ghtml"
-  ],
-  "tokens": [
-   "andre",
-   "dino",
-   "instit",
-   "intimi",
-   "invest",
-   "iter",
-   "mendon",
-   "pedido",
-   "pgr",
-   "reage",
-   "reclam",
-   "tentat"
-  ],
-  "video_id": "kvwP72RxhYQ",
-  "fotos": [
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 01.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 15.jpg"
-  ]
- },
- {
   "data": "2026-12-12T01:39:06.005920+00:00",
   "manchete": "Ação no STF contra emenda do ajuste fiscal",
   "titulo": "PSOL e OAB acionam STF contra emenda do ajuste fiscal",
@@ -12597,6 +12568,35 @@
    "File:Marco Rubio by Gage Skidmore 10.jpg",
    "File:Dennis Baxley and Marco Rubio.jpg",
    "File:Brasil seguirá defendendo seus interesses comerciais, afirma embaixador Mauro Vieira.webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T09:40:58.459287+00:00",
+  "manchete": "PT escolhe Rubens Pereira Jr. para liderar Câmara",
+  "titulo": "PT escolhe Rubens Pereira Junior para liderar bancada na Câmara em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/pt-escolhe-rubens-pereira-jr-para-liderar-bancada-na-camara-em-2027/",
+   "https://www.cnnbrasil.com.br/politica/pt-confirma-rubens-pereira-jr-como-lider-do-partido-na-camara-a-partir-de-fevereiro-de-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "bancad",
+   "camara",
+   "confir",
+   "escolh",
+   "fevere",
+   "lider",
+   "lidera",
+   "partid",
+   "partir",
+   "pereir",
+   "rubens"
+  ],
+  "video_id": "VKLJ_gp3OJU",
+  "fotos": [
+   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
+   "File:2023-08-08 Rubens Pereira Júnior (cropped).jpg"
   ]
  }
 ]
