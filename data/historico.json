@@ -1,50 +1,5 @@
 [
  {
-  "data": "2026-12-12T10:42:00.874835+00:00",
-  "manchete": "Congresso promulga PEC do ajuste fiscal",
-  "titulo": "Congresso promulga PEC do ajuste fiscal e libera doação empresarial",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-   "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/",
-   "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
-   "https://www.cartacapital.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-   "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "aprova",
-   "camara",
-   "campan",
-   "congre",
-   "consti",
-   "desidr",
-   "emenda",
-   "empres",
-   "financ",
-   "fiscal",
-   "gastos",
-   "govern",
-   "libera",
-   "lula",
-   "origin",
-   "pec",
-   "promul",
-   "relaca",
-   "segue",
-   "segund",
-   "texto",
-   "trava",
-   "turno"
-  ],
-  "video_id": "pc4_sYs9a9Q",
-  "fotos": [
-   "File:Hugo Motta em fevereiro de 2015.jpg",
-   "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg"
-  ]
- },
- {
   "data": "2026-12-12T11:12:22.633903+00:00",
   "manchete": "Oposição discute criação de bloco no Senado",
   "titulo": "Oposição articula bloco para garantir comissões no Senado",
@@ -12608,5 +12563,32 @@
   ],
   "video_id": "BOBF46WPWGM",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T13:09:52.861106+00:00",
+  "manchete": "PF investiga advogado por ameaças a Lula",
+  "titulo": "Polícia Federal investiga advogado que ameaçou Lula e apoiadores",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/policia-federal-abre-inquerito-para-investigar-advogado-que-incitou-morte-de-lula-e-apoiadores-na-posse-de-5-de-janeiro.ghtml"
+  ],
+  "tokens": [
+   "abre",
+   "advoga",
+   "ameaco",
+   "apoiad",
+   "federa",
+   "inquer",
+   "invest",
+   "lula",
+   "matar",
+   "polici"
+  ],
+  "video_id": "48W-xudMQj8",
+  "fotos": [
+   "File:Testemunho de empresário pode pôr em risco o governo de Jair Bolsonaro.webm",
+   "File:Anuncio Rio2016.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
+  ]
  }
 ]
