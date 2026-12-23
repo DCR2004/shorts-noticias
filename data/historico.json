@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-12T00:09:35.268755+00:00",
-  "manchete": "Lula convida Kassab e Domingos Neto",
-  "titulo": "Lula convida Kassab e Domingos Neto para ministerios no quarto mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-convida-kassab-e-domingos-neto-para-cidades-e-agricultura/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml"
-  ],
-  "tokens": [
-   "acerta",
-   "agricu",
-   "cidade",
-   "convid",
-   "doming",
-   "espaco",
-   "govern",
-   "kassab",
-   "lula",
-   "mdb",
-   "minist",
-   "neto",
-   "psd"
-  ],
-  "video_id": "MXCNo7nRKog",
-  "fotos": [
-   "File:Michel Temer participa de troca da guarda presidencial no Palácio do Planalto.webm",
-   "File:Frédérique Vidal - Gilberto Kassab (1).jpg",
-   "File:Gilberto Kassab & Jacques Biot (38973114225).jpg",
-   "File:Vistas de Brasília - Palácio da Alvorada (1).jpg",
-   "File:Palácio da Alvorada (2).jpg"
-  ]
- },
- {
   "data": "2026-12-12T00:40:40.991674+00:00",
   "manchete": "Aneel aprova Tarifa Hora Certa",
   "titulo": "Conta de Luz Tera Cobranca por Horario de Consumo Decidida pela Aneel",
@@ -12570,5 +12536,73 @@
   ],
   "video_id": "dIeo-WwOOK4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T02:39:36.710651+00:00",
+  "manchete": "PF investiga Flávio Bolsonaro por lavagem",
+  "titulo": "PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro",
+  "categoria": "POLITICA",
+  "links": [
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/resumao-diario-do-jn-pf-investiga-flavio-bolsonaro-e-willer-tomaz-por-lavagem-de-dinheiro-em-plataformas-de-apostas-brasil-e-eua-fecham-acordo-para-retomar-negociacoes-sobre-economia-e-crime-organizado.ghtml",
+   "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
+   "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
+   "https://www.cnnbrasil.com.br/internacional/acordo-sobre-embaixadores-abre-caminho-para-retomada-de-negociacoes-com-eua-diz-itamaraty/",
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/pf-investiga-flavio-bolsonaro-e-willer-tomaz-por-lavagem-de-dinheiro-em-plataformas-de-apostas-esportivas.ghtml",
+   "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-alvo-pf-suspeita-lavagem-dinheiro-setor-apostas/",
+   "https://g1.globo.com/pr/parana/noticia/2026/12/22/operacao-lavagem-dinheiro-parana.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml",
+   "https://www.cartacapital.com.br/politica/viagens-em-jatinhos-e-suspeitas-de-lavagem-de-dinheiro-a-relacao-entre-flavio-bolsonaro-e-willer-tomaz/"
+  ],
+  "tokens": [
+   "abre",
+   "acordo",
+   "advoga",
+   "alvo",
+   "alvos",
+   "aposta",
+   "ate",
+   "bolson",
+   "brasil",
+   "caminh",
+   "crime",
+   "diario",
+   "dinhei",
+   "econom",
+   "elos",
+   "embaix",
+   "entend",
+   "escrit",
+   "esport",
+   "eua",
+   "fecham",
+   "flavio",
+   "invest",
+   "itamar",
+   "jatinh",
+   "lavage",
+   "liga",
+   "moment",
+   "negoci",
+   "operac",
+   "organi",
+   "parana",
+   "plataf",
+   "relaca",
+   "resuma",
+   "retoma",
+   "segund",
+   "senado",
+   "setor",
+   "suspei",
+   "tambem",
+   "tomaz",
+   "viagen",
+   "willer"
+  ],
+  "video_id": "cit09q8yJT0",
+  "fotos": [
+   "File:Panteón de la Policía Federal Argentina, frente.jpg",
+   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15689081819).jpg"
+  ]
  }
 ]
