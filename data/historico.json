@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-11T23:40:46.347310+00:00",
-  "manchete": "Código de ética no STF pode ter adesão individual",
-  "titulo": "Fachin fala sobre código de ética no STF e vaga aberta",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-codigo-de-etica-no-stf-poderia-ser-instituido-por-adesao-individual.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-codigo-de-etica-no-stf-poderia-ser-instituido-por-adesao-individual.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-codigo-de-etica-no-stf-poderia-ser-instituido-por-adesao-individual.shtml"
-  ],
-  "tokens": [
-   "adesao",
-   "codigo",
-   "etica",
-   "fachin",
-   "indivi",
-   "instit",
-   "poderi",
-   "stf"
-  ],
-  "video_id": "d3hUTIqb1aA",
-  "fotos": [
-   "File:STJN- suspensas ações sobre o plantio de cannabis para fins medicinais.webm",
-   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (25137082427).jpg",
-   "File:São Paulo em 1985.webm",
-   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (25137082647).jpg",
-   "File:Catedral Metropolitana de Sao Paulo, Brasil.jpg",
-   "File:Catedral da Sé em São Paulo.jpg"
-  ]
- },
- {
   "data": "2026-12-12T00:09:35.268755+00:00",
   "manchete": "Lula convida Kassab e Domingos Neto",
   "titulo": "Lula convida Kassab e Domingos Neto para ministerios no quarto mandato",
@@ -12576,5 +12546,29 @@
    "File:Papeleta Republicanos congr 2011 VLC.jpeg",
    "File:Negacionismo eleitoral no Alvorada em 2022.webm"
   ]
+ },
+ {
+  "data": "2026-12-23T02:09:42.870838+00:00",
+  "manchete": "Fux e Gilmar Mendes batem boca no STF",
+  "titulo": "STF: julgamento sobre liminares é adiado após embate entre Fux e Gilmar",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/fux-critica-gilmar-mendes-em-votacao-que-tenta-colocar-fim-a-guerra-de-liminares-no-stf.ghtml"
+  ],
+  "tokens": [
+   "coloca",
+   "critic",
+   "fim",
+   "fux",
+   "gilmar",
+   "guerra",
+   "limina",
+   "mendes",
+   "stf",
+   "tenta",
+   "votaca"
+  ],
+  "video_id": "dIeo-WwOOK4",
+  "fotos": []
  }
 ]
