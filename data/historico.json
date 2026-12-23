@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-11T23:09:41.519740+00:00",
-  "manchete": "PGR pede adiamento do fim da escala 6x1",
-  "titulo": "PGR pede adiamento do fim da escala 6x1 e STF vota nesta semana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/pgr-pede-para-adiar-inicio-da-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pgr-pede-para-adiar-inicio-da-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira.shtml"
-  ],
-  "tokens": [
-   "5x2",
-   "6x1",
-   "adiar",
-   "escala",
-   "feira",
-   "fim",
-   "inicia",
-   "pede",
-   "pgr",
-   "previs",
-   "quarta",
-   "transi"
-  ],
-  "video_id": "9TC78OqJXmU",
-  "fotos": [
-   "File:Paulo Gonet em sessão do TSE no dia 14.02.2023.jpg",
-   "File:Paulo Gonet, Ricardo Lewandowski e Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792278).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803802).jpg"
-  ]
- },
- {
   "data": "2026-12-11T23:40:46.347310+00:00",
   "manchete": "Código de ética no STF pode ter adesão individual",
   "titulo": "Fachin fala sobre código de ética no STF e vaga aberta",
@@ -12551,6 +12520,61 @@
   "video_id": "2l_o4yHwr8Q",
   "fotos": [
    "File:Congresso celebra os 200 anos da Independência do Brasil.webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T01:39:57.759766+00:00",
+  "manchete": "Lula aceita indicação do Republicanos",
+  "titulo": "Lula aceita indicação do Republicanos para o Ministério de Portos e Aeroportos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml",
+   "https://www.gazetadopovo.com.br/vozes/luis-ernesto-lacombe/lula-e-seus-40-ministros-quem-sobrevivera/",
+   "https://www.gazetadopovo.com.br/republica/apos-critica-tarcisio-republicanos-nega-convite-ministerio-lula/",
+   "https://www.cartacapital.com.br/politica/presidente-do-partido-de-tarcisio-diz-ter-recusado-convite-de-lula-para-ser-ministro/",
+   "https://www.cartacapital.com.br/politica/ministro-defende-frente-ampla-com-lealdade-a-lula-no-congresso/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/presidente-do-corinthians-defende-a-lula-indicacao-de-carvalho-para-ministerio-da-justica.shtml"
+  ],
+  "tokens": [
+   "100",
+   "40",
+   "aceita",
+   "ampla",
+   "apos",
+   "articu",
+   "carval",
+   "congre",
+   "convit",
+   "corint",
+   "critic",
+   "defend",
+   "for",
+   "frente",
+   "govern",
+   "indica",
+   "justic",
+   "lealda",
+   "lula",
+   "minist",
+   "nega",
+   "nomeac",
+   "partid",
+   "politi",
+   "presid",
+   "recusa",
+   "republ",
+   "resist",
+   "sobrev",
+   "tarcis",
+   "tirar"
+  ],
+  "video_id": "QutVv_RS93s",
+  "fotos": [
+   "File:Ser republicano no Brasil República - Heloisa Starling.webm",
+   "File:Papeleta Republicanos congr 2011 VLC.jpeg",
+   "File:Negacionismo eleitoral no Alvorada em 2022.webm"
   ]
  }
 ]
