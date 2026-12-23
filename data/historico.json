@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-12T01:39:06.005920+00:00",
-  "manchete": "Ação no STF contra emenda do ajuste fiscal",
-  "titulo": "PSOL e OAB acionam STF contra emenda do ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/deputada-do-psol-aciona-o-stf-contra-emenda-do-ajuste-fiscal/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-do-psol-e-oab-capixaba-vao-ao-stf-contra-emenda-do-ajuste-fiscal.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-do-psol-e-oab-capixaba-vao-ao-stf-contra-emenda-do-ajuste-fiscal.shtml"
-  ],
-  "tokens": [
-   "aciona",
-   "ajuste",
-   "capixa",
-   "deputa",
-   "emenda",
-   "fiscal",
-   "oab",
-   "psol",
-   "stf",
-   "vao"
-  ],
-  "video_id": "R0aJ0JmhUvU",
-  "fotos": [
-   "File:Fernanda Melchionna em março de 2019.jpg",
-   "File:Fernanda Melchionna em março de 2019 (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-12T02:10:13.874305+00:00",
   "manchete": "Paulo Pimenta assumirá a Previdência Social",
   "titulo": "Paulo Pimenta vai assumir Ministério da Previdência, dizem aliados",
@@ -12597,6 +12569,37 @@
   "fotos": [
    "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
    "File:2023-08-08 Rubens Pereira Júnior (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T10:10:59.066412+00:00",
+  "manchete": "Equipe de Trabuco testa autonomia diante do PT",
+  "titulo": "Especialistas avaliam autonomia de Trabuco na Fazenda sob governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nomes-cotados-para-a-fazenda-sao-teste-de-autonomia-de-trabuco-diante-de-lula-e-do-pt-dizem-especialistas/",
+   "https://www.gazetadopovo.com.br/opiniao/editoriais/mais-um-vexame-de-lula-diante-do-mundo/"
+  ],
+  "tokens": [
+   "autono",
+   "cotado",
+   "diante",
+   "especi",
+   "fazend",
+   "lula",
+   "mundo",
+   "nomes",
+   "sao",
+   "teste",
+   "trabuc",
+   "vexame"
+  ],
+  "video_id": "adWn2GldCng",
+  "fotos": [
+   "File:Ministério da Fazenda e deputados discutem novo regime fiscal.webm",
+   "File:Planalto panorama.jpg",
+   "File:Presidente Lula recebe primeiro-ministro de Cabo Verde.webm",
+   "File:Palacio do Planalto.jpeg"
   ]
  }
 ]
