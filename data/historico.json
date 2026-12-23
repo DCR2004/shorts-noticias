@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-12T19:09:34.559494+00:00",
-  "manchete": "Governo pede ao STF rejeição de ação sobre 5x2",
-  "titulo": "Governo pede ao STF rejeição de ação contra nova jornada de trabalho",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/agu-pede-ao-supremo-que-rejeite-acao-sobre-o-fim-da-6-x-1/",
-   "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/"
-  ],
-  "tokens": [
-   "1",
-   "6",
-   "acao",
-   "adia",
-   "agu",
-   "envia",
-   "fim",
-   "govern",
-   "pede",
-   "pedido",
-   "rejeit",
-   "stf",
-   "suprem"
-  ],
-  "video_id": "nN8ZlUqgSyc",
-  "fotos": []
- },
- {
   "data": "2026-12-12T19:41:40.313353+00:00",
   "manchete": "Atrações da posse de Lula são anunciadas",
   "titulo": "Janja anuncia Zeca Pagodinho e Tom Morello para posse de Lula",
@@ -12561,6 +12534,37 @@
    "File:2024 - Reunião com Wellington Dias, Ministro do Desenvolvimento e Assistência Social.jpg",
    "File:Brasília Memorial dos Povos Indígenas 2009.jpg",
    "File:Cachoeira de Brasília 1959-3.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T21:41:07.709870+00:00",
+  "manchete": "Reginaldo Lopes vai para a Secom",
+  "titulo": "Reginaldo Lopes vai assumir a Secretaria de Comunicação do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/reginaldo-lopes-vai-comandar-a-comunicacao-do-lula-4/",
+   "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-como-ministro-da-secretaria-de-comunicacao-da-presidencia.ghtml"
+  ],
+  "tokens": [
+   "4",
+   "anunci",
+   "comand",
+   "comuni",
+   "lopes",
+   "lula",
+   "minist",
+   "presid",
+   "regina",
+   "secret"
+  ],
+  "video_id": "MqwV_gDCzK4",
+  "fotos": [
+   "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm",
+   "File:Reginaldo Lopes em junho de 2018.jpg",
+   "File:2023-06-15 FRENTE PARLAMENTAR, Reginaldo Lopes 02.jpg",
+   "File:Palacio do Planalto - Brasilia.jpg",
+   "File:Palácio do Planalto (8721928846).jpg",
+   "File:Entrevista FPA com Reginaldo Lopes.webm"
   ]
  }
 ]
