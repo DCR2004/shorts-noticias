@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-12T12:10:20.715513+00:00",
-  "manchete": "Brasil espera paz em Israel com Eisenkot",
-  "titulo": "Brasil avalia reaproximação com Israel após chegada de Gadi Eisenkot",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml"
-  ],
-  "tokens": [
-   "apos",
-   "brasil",
-   "cumpri",
-   "eisenk",
-   "espera",
-   "govern",
-   "israel",
-   "medio",
-   "netany",
-   "novo",
-   "orient",
-   "paz",
-   "queda",
-   "trabal"
-  ],
-  "video_id": "S_3WM-PNEsg",
-  "fotos": [
-   "File:Discurso de posse do novo Secretário-Geral das Relações Exteriores, Emb. Fernando Simas Magalhães.webm",
-   "File:Itamaraty.jpg",
-   "File:Palácio do Itamaraty completa 50 anos de inauguração.webm",
-   "File:Ministério das Relações Exteriores - 50494988356.jpg",
-   "File:Palácio do Itamaraty, Brasília, Brasil.jpg",
-   "File:Palácio do Itamaraty 2.jpg"
-  ]
- },
- {
   "data": "2026-12-12T12:42:08.718039+00:00",
   "manchete": "Ônibus mais caros em Juiz de Fora",
   "titulo": "Prefeitura de Juiz de Fora aumenta passagem de ônibus em 60%",
@@ -12580,5 +12545,46 @@
   ],
   "video_id": "9Vi9oZ09NsY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T14:40:44.124142+00:00",
+  "manchete": "Brasil e EUA encerram impasse diplomático",
+  "titulo": "Brasil e EUA fecham acordo sobre embaixadores e encerram impasse",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/mundo/brasil-e-eua-fecham-acordo-e-encerram-impasse-sobre-embaixadores/",
+   "https://www.infomoney.com.br/politica/brasil-e-eua-fecham-acordo-sobre-embaixadores-apos-meses-de-impasse-diplomatico/",
+   "https://www.gazetadopovo.com.br/mundo/novo-embaixador-eua-diz-ansioso-conhecer-brasil-apos-governos-lula-trump-resolverem-impasse/",
+   "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"
+  ],
+  "tokens": [
+   "aceita",
+   "acordo",
+   "ansios",
+   "apos",
+   "brasil",
+   "conhec",
+   "diplom",
+   "embaix",
+   "encerr",
+   "eua",
+   "fecham",
+   "govern",
+   "impass",
+   "lula",
+   "meses",
+   "novo",
+   "paises",
+   "resolv",
+   "trump"
+  ],
+  "video_id": "MlIkBORbq9U",
+  "fotos": [
+   "File:Argentina- entrevista coletiva à imprensa.webm",
+   "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52672316672.jpg",
+   "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673108134.jpg",
+   "File:State Department Flag.jpg",
+   "File:United States Department of State headquarters.jpg"
+  ]
  }
 ]
