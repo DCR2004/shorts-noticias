@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-12T13:10:14.875369+00:00",
-  "manchete": "Fachin envia relatórios da PF à PGR",
-  "titulo": "Fachin envia relatórios da Polícia Federal sobre o caso Master à PGR",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/carolina-brigido-ala-do-stf-quer-esvaziar-mendonca-e-fux-no-caso-master/",
-   "https://revistaoeste.com/politica/fachin-quer-transparencia-no-stf/",
-   "https://www.gazetadopovo.com.br/republica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-crise-debaixo-do-tapete/"
-  ],
-  "tokens": [
-   "ala",
-   "brigid",
-   "caroli",
-   "caso",
-   "coloca",
-   "crise",
-   "cuida",
-   "debaix",
-   "esvazi",
-   "fachin",
-   "fux",
-   "imagem",
-   "master",
-   "mendon",
-   "nao",
-   "quer",
-   "stf",
-   "tapete",
-   "transp"
-  ],
-  "video_id": "XN4nOfUTs3I",
-  "fotos": [
-   "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
-   "File:Luiz Edson Fachin sabatina.jpg"
-  ]
- },
- {
   "data": "2026-12-12T13:39:19.877225+00:00",
   "manchete": "TSE julga recurso sobre Marina JHC",
   "titulo": "TSE marca julgamento sobre candidatura de Marina JHC ao Senado",
@@ -12589,5 +12551,27 @@
   "fotos": [
    "File:Polícia Rodoviária Federal faz operação no feriado de Páscoa.webm"
   ]
+ },
+ {
+  "data": "2026-12-23T15:42:04.904350+00:00",
+  "manchete": "PSB apoia reeleição de Alcolumbre no Senado",
+  "titulo": "PSB apoia reeleição de Davi Alcolumbre para a presidência do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/psb-declara-apoio-a-reeleicao-de-alcolumbre-para-a-presidencia-do-senado",
+   "https://www.cnnbrasil.com.br/politica/psb-declara-apoio-a-reeleicao-de-alcolumbre-no-senado/",
+   "https://www.poder360.com.br/poder-congresso/psb-declara-apoio-a-reeleicao-de-alcolumbre-no-senado/"
+  ],
+  "tokens": [
+   "alcolu",
+   "apoio",
+   "declar",
+   "presid",
+   "psb",
+   "reelei",
+   "senado"
+  ],
+  "video_id": "doMlokOFdYY",
+  "fotos": []
  }
 ]
