@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-12T17:10:17.544941+00:00",
-  "manchete": "Cleitinho corta verba estatal do Carnaval de BH",
-  "titulo": "Cleitinho retira patrocínio de estatal para o Carnaval de Belo Horizonte",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/cleitinho-retira-r-15-milhoes-de-patrocinio-de-estatal-para-carnaval-de-bh.ghtm",
-   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/cleitinho-anuncia-retirada-de-patrocinio-de-r-15-milhoes-de-estatal-para-carnaval-de-bh.ghtml"
-  ],
-  "tokens": [
-   "15",
-   "anunci",
-   "carnav",
-   "cleiti",
-   "estata",
-   "milhoe",
-   "patroc",
-   "retira"
-  ],
-  "video_id": "R4TePFTe_ZY",
-  "fotos": [
-   "File:Grupo Rouge faz mega show em Belo Horizonte.webm",
-   "File:Senadores da 57ª Legislatura (52689522963).jpg",
-   "File:26.11.2026 - Reunião com o Governador eleito de Minas Gerais, Senador Cleitinho (55674268172).jpg",
-   "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
-   "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
-  ]
- },
- {
   "data": "2026-12-12T17:41:05.921483+00:00",
   "manchete": "Lula rejeita adiamento da jornada 5x2",
   "titulo": "Lula critica pedido de adiamento da jornada 5x2 e cobra dialogo",
@@ -12551,5 +12523,30 @@
    "File:Alexandre Silveira e José Alencar.jpg",
    "File:Alexandre Silveira e Lula.jpg"
   ]
+ },
+ {
+  "data": "2026-12-23T19:39:47.500447+00:00",
+  "manchete": "Minas Gerais aciona o STF por dívida",
+  "titulo": "Minas Gerais aciona o STF para pedir abatimento de dívida com a União",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/23/mg-cobra-analise-de-ativos-pela-uniao-e-pede-ao-stf-abatimento-de-divida-do-estado.ghtml"
+  ],
+  "tokens": [
+   "35",
+   "8",
+   "abatim",
+   "analis",
+   "ativos",
+   "bilhoe",
+   "cobra",
+   "divida",
+   "estado",
+   "pede",
+   "stf",
+   "uniao"
+  ],
+  "video_id": "rHPb2l_Xb4E",
+  "fotos": []
  }
 ]
