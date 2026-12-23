@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-12T18:09:47.831219+00:00",
-  "manchete": "Lula defende PEC do Ajuste Fiscal",
-  "titulo": "Lula defende PEC do Ajuste Fiscal e garante que não haverá cortes em benefícios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios/",
-   "https://www.cartacapital.com.br/carta-capital/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios/",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios"
-  ],
-  "tokens": [
-   "ajuste",
-   "aprova",
-   "benefi",
-   "defend",
-   "fiscal",
-   "lula",
-   "nega",
-   "reduca"
-  ],
-  "video_id": "kdCTW-ug-v8",
-  "fotos": []
- },
- {
   "data": "2026-12-12T18:39:32.761442+00:00",
   "manchete": "Federação do centrão busca espaço no governo Lula",
   "titulo": "Federação do centrão busca espaço no governo Lula em troca de apoio",
@@ -12548,6 +12525,38 @@
   "video_id": "YCc8ryMlgYo",
   "fotos": [
    "File:-AoVivo- Declaração no Palácio do Planalto.webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T20:39:08.669055+00:00",
+  "manchete": "Benedita assume Ministério da Pessoa Idosa",
+  "titulo": "Lula cria Ministerio da Pessoa Idosa e nomeia Benedita da Silva",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-confirma-benedita-em-ministerio-voltado-para-idosos/",
+   "https://www.metropoles.com/brasil/lula-cria-ministerio-da-pessoa-idosa-e-anuncia-benedita-da-silva-no-comando",
+   "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-benedita-da-silva-vai-chefiar-o-ministerio-dos-idosos.ghtml"
+  ],
+  "tokens": [
+   "anunci",
+   "benedi",
+   "chefia",
+   "comand",
+   "confir",
+   "cria",
+   "direit",
+   "idosa",
+   "idosos",
+   "lula",
+   "minist",
+   "pessoa",
+   "protec",
+   "silva",
+   "voltad"
+  ],
+  "video_id": "I9Mgp_ji_AI",
+  "fotos": [
+   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm"
   ]
  }
 ]
