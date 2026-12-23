@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-12T02:39:39.096100+00:00",
-  "manchete": "Disputa pela presidência da Caixa",
-  "titulo": "Disputa pela presidência da Caixa Econômica Federal movimenta bastidores",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml"
-  ],
-  "tokens": [
-   "acordo",
-   "caixa",
-   "feito",
-   "govern",
-   "indica",
-   "lira",
-   "lula",
-   "motta",
-   "presid",
-   "reivin",
-   "repeti"
-  ],
-  "video_id": "8M7q4Z9mvBM",
-  "fotos": [
-   "File:Auxílio emergencial- Caixa orienta quem teve pedido negado.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414308.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
-   "File:Senado Federal do Brasil Fotos produzidas pelo Senado (16633140182).jpg"
-  ]
- },
- {
   "data": "2026-12-12T09:12:41.353396+00:00",
   "manchete": "MP Eleitoral apoia diplomação de Lahesio Bonfim",
   "titulo": "MP Eleitoral defende diplomação de Lahesio Bonfim no Senado pelo Maranhão",
@@ -12604,5 +12573,32 @@
   ],
   "video_id": "iyJliqe-NP4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T11:11:15.460145+00:00",
+  "manchete": "Governo apoia Alcolumbre no Senado",
+  "titulo": "Governo decide apoiar Davi Alcolumbre na eleição do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/opiniao/bom-dia/na-alegria-na-tristeza-e-no-impeachment-os-casamentos-por-conveniencia-nas-eleicoes-do-senado/"
+  ],
+  "tokens": [
+   "alegri",
+   "casame",
+   "conven",
+   "eleico",
+   "impeac",
+   "senado",
+   "triste"
+  ],
+  "video_id": "e49bpOvEdqw",
+  "fotos": [
+   "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm",
+   "File:Foto oficial de Davi Alcolumbre (v. Flickr).jpg",
+   "File:Presidente do parlamento português visita Senado para tratar do bicentenário da Independência.webm",
+   "File:Davi Alcolumbre (3x4).jpg",
+   "File:Senador Rogerio Marinho (PL-RN) (52795763830).jpg",
+   "File:Senador Rogerio Marinho (PL-RN) (52795372591).jpg"
+  ]
  }
 ]
