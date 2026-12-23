@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-12T11:40:03.031770+00:00",
-  "manchete": "Valdemar se encontra com Flávio e Eduardo nos EUA",
-  "titulo": "Valdemar viaja aos EUA e se encontra com Flavio e Eduardo Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml"
-  ],
-  "tokens": [
-   "bolson",
-   "comand",
-   "defend",
-   "eduard",
-   "encont",
-   "eua",
-   "flavio",
-   "ideolo",
-   "orgao",
-   "pedem",
-   "valdem"
-  ],
-  "video_id": "9CZyNJsvhKQ",
-  "fotos": [
-   "File:Candidatos à presidência já votaram. Lula em São Paulo e Flávio, no Rio.webm",
-   "File:Deputado Eduardo Bolsonaro em plenário.jpg",
-   "File:Rangel destaca alinhamento político com Bolsonaro e Ratinho Jr.webm",
-   "File:Logo nuevo Partido Liberal de Chile.png",
-   "File:María Luisa Candia Torrents Hija de Daniel Candia, fundador del Partido Liberal (1887) y Mercedes Torrents.jpg",
-   "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 129-133 PAN.jpg"
-  ]
- },
- {
   "data": "2026-12-12T12:10:20.715513+00:00",
   "manchete": "Brasil espera paz em Israel com Eisenkot",
   "titulo": "Brasil avalia reaproximação com Israel após chegada de Gadi Eisenkot",
@@ -12584,6 +12551,34 @@
    "turist"
   ],
   "video_id": "-HEQbXFx4GI",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-23T14:10:47.624706+00:00",
+  "manchete": "Datafolha aponta pior avaliacao de Lula",
+  "titulo": "Datafolha aponta pior avaliacao de fim de mandato para Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml"
+  ],
+  "tokens": [
+   "3",
+   "36",
+   "39",
+   "apos",
+   "avalia",
+   "brasil",
+   "datafo",
+   "fim",
+   "lula",
+   "mandat",
+   "melhor",
+   "pior"
+  ],
+  "video_id": "9Vi9oZ09NsY",
   "fotos": []
  }
 ]
