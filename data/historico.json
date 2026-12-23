@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-12T15:40:02.295752+00:00",
-  "manchete": "Secretaria recua após fatiar gastos em SP",
-  "titulo": "Secretaria de Tarcisio recua apos fatiar gastos e abre apuracao",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/secretaria-de-tarcisio-recua-apos-fatiar-gastos-para-contratar-sem-licitacao-e-abre-apuracao.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretaria-de-tarcisio-recua-apos-fatiar-gastos-para-contratar-sem-licitacao-e-abre-apuracao.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/secretaria-de-tarcisio-recua-apos-fatiar-gastos-para-contratar-sem-licitacao-e-abre-apuracao.shtml"
-  ],
-  "tokens": [
-   "abre",
-   "apos",
-   "apurac",
-   "contra",
-   "fatiar",
-   "gastos",
-   "licita",
-   "recua",
-   "secret",
-   "tarcis"
-  ],
-  "video_id": "KNfBhGF4nfo",
-  "fotos": [
-   "File:Governo não vai aceitar obras em estradas com baixa qualidade.webm",
-   "File:Logo do Palácio dos Bandeirantes.png",
-   "File:A luta dos Guarani contra o Palácio dos Bandeirantes.webm",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671421).jpg",
-   "File:São Bento Monastery, São Paulo downtown, Brazil.jpg",
-   "File:Monasterio de São Bento, São Paulo, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-12T16:09:17.027865+00:00",
   "manchete": "Lula diz ter pedido recuo em trecho da PEC",
   "titulo": "Lula diz que pediu a Camilo Santana para retirar trecho da PEC do ajuste",
@@ -12565,5 +12533,32 @@
   ],
   "video_id": "Vb3piilkHHg",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T18:09:34.277878+00:00",
+  "manchete": "Lula assina decreto de indulto natalino",
+  "titulo": "Lula assina decreto de indulto natalino e exclui golpistas e crimes financeiros",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/23/lula-concede-indulto-e-deixa-de-fora-lideres-de-faccoes-e-condenados-por-atos-golpistas.ghtml"
+  ],
+  "tokens": [
+   "assina",
+   "atos",
+   "conden",
+   "crimes",
+   "decret",
+   "deixa",
+   "financ",
+   "fora",
+   "golpis",
+   "indult",
+   "lula",
+   "organi"
+  ],
+  "video_id": "Gtw5wzx3TQ8",
+  "fotos": [
+   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
+  ]
  }
 ]
