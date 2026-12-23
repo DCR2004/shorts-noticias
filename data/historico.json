@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-12T13:39:19.877225+00:00",
-  "manchete": "TSE julga recurso sobre Marina JHC",
-  "titulo": "TSE marca julgamento sobre candidatura de Marina JHC ao Senado",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/al/alagoas/noticia/2026/12/12/tse-marca-julgamento-de-recurso-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml"
-  ],
-  "tokens": [
-   "impedi",
-   "jhc",
-   "julgam",
-   "marca",
-   "marina",
-   "pode",
-   "posse",
-   "recurs",
-   "senado",
-   "tse"
-  ],
-  "video_id": "CD8pKTU4-yo",
-  "fotos": [
-   "File:1000 dias de Governo- Confira as entregas em Alagoas.webm",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
-   "File:Rota de Fuga.webm",
-   "File:Tribunal Superior Eleitoral in 28-08-2025 13.jpg",
-   "File:Canoas paraguayas dando abordagem ao monitor ALAGOAS, nas proximidades das baterias do Timbó..jpg",
-   "File:Monitor-encouraçado-Alagoas-no-Rio-de-Janeiro.jpg"
-  ]
- },
- {
   "data": "2026-12-12T14:11:03.323227+00:00",
   "manchete": "Advogado critica suposta interferência do STF",
   "titulo": "Cotado para a Justiça, Marco Aurélio Carvalho critica supostos vetos do STF",
@@ -12573,5 +12543,36 @@
   ],
   "video_id": "doMlokOFdYY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T16:09:26.886088+00:00",
+  "manchete": "PF indicia Paulo Guedes por criptomoedas",
+  "titulo": "Paulo Guedes é indiciado pela PF em investigação sobre criptomoedas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml",
+   "https://www.poder360.com.br/poder-justica/pf-indicia-paulo-guedes-em-investigacao-sobre-fraude-com-criptoativos/",
+   "https://www.metropoles.com/colunas/tacio-lorran/pf-indicia-paulo-guedes-e-outros-14-por-esquema-de-piramide-financeira",
+   "https://www.infomoney.com.br/politica/pf-indicia-paulo-guedes-em-investigacao-sobre-suposta-fraude-com-criptoativos/"
+  ],
+  "tokens": [
+   "14",
+   "cripto",
+   "esquem",
+   "financ",
+   "fraude",
+   "guedes",
+   "indici",
+   "invest",
+   "outros",
+   "paulo",
+   "pirami",
+   "supost"
+  ],
+  "video_id": "f_qU7W5IXso",
+  "fotos": [
+   "File:Paulo Guedes fala sobre as perspectivas econômicas do Brasil na CEO Conference 2022 - BTG Pactual.webm"
+  ]
  }
 ]
