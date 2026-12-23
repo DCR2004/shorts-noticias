@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-12T20:41:35.041872+00:00",
-  "manchete": "Dino quer travar gastos extras no Judiciário",
-  "titulo": "Dino propõe travar pautas-bomba e gastos extras no Judiciário",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/dino-quer-estender-sumula-contra-pautas-bomba-ao-judiciario-entenda-o-impacto/"
-  ],
-  "tokens": [
-   "bomba",
-   "dino",
-   "entend",
-   "estend",
-   "impact",
-   "judici",
-   "pautas",
-   "quer",
-   "sumula"
-  ],
-  "video_id": "7xHJ6Y5iLhw",
-  "fotos": []
- },
- {
   "data": "2026-12-12T21:10:25.080753+00:00",
   "manchete": "Tagliaferro pede proteção à OEA contra Moraes",
   "titulo": "Tagliaferro pede proteção à OEA após voto de Moraes no STF",
@@ -12556,6 +12534,47 @@
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
    "File:Brasilia, Brazil.webm",
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T23:10:51.366618+00:00",
+  "manchete": "Lula anuncia dezoito ministros para o quarto mandato",
+  "titulo": "Lula anuncia novos ministros e chega a dezoito nomes para o quarto mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/saiba-quais-sao-todos-os-ministros-ja-confirmados-para-o-lula-4/",
+   "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+   "https://www.cartacapital.com.br/cartaexpressa/trabuco-anuncia-os-nomes-de-sua-equipe-economica-no-4o-mandato-de-lula/",
+   "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
+   "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/23/trabuco-se-reune-com-lula-nesta-quarta-para-definir-equipe-economica.ghtml"
+  ],
+  "tokens": [
+   "4",
+   "anunci",
+   "bater",
+   "confir",
+   "econom",
+   "equipe",
+   "leva",
+   "lula",
+   "mandat",
+   "martel",
+   "minist",
+   "nomes",
+   "nova",
+   "novo",
+   "petist",
+   "presid",
+   "proxim",
+   "quarta",
+   "reune",
+   "sao",
+   "todos",
+   "trabuc"
+  ],
+  "video_id": "qzX_mx4hrVU",
+  "fotos": [
+   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm"
   ]
  }
 ]
