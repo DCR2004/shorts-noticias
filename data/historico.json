@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-12T20:09:22.669486+00:00",
-  "manchete": "Senado agora é instituição científica",
-  "titulo": "Senado vira instituicao cientifica para gastar fora do arcabouço",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml"
-  ],
-  "tokens": [
-   "abre",
-   "alcolu",
-   "arcabo",
-   "caminh",
-   "cienti",
-   "despes",
-   "fora",
-   "instit",
-   "reconh",
-   "senado"
-  ],
-  "video_id": "qoN7I7nvjls",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 201.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 059.jpg"
-  ]
- },
- {
   "data": "2026-12-12T20:41:35.041872+00:00",
   "manchete": "Dino quer travar gastos extras no Judiciário",
   "titulo": "Dino propõe travar pautas-bomba e gastos extras no Judiciário",
@@ -12554,6 +12527,35 @@
    "File:Solenidade de entrega do Prêmio Dr. Pinotti - Hospital Amigo da Mulher. Dep. Maria Rosas (REPUBLICANOS-SP), Dep. Jack Rocha (PT-ES) e Dep. Adriana Ventura (NOVO - SP) 01.jpg",
    "File:Palácio do Planalto - 2 (8726935114).jpg",
    "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T22:39:36.441297+00:00",
+  "manchete": "Licença-paternidade estendida é regulamentada",
+  "titulo": "Governo regulamenta licenca-paternidade estendida e INSS libera beneficio em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/lula-regulamenta-licenca-paternidade-estendida-e-inss-libera-beneficio-em-2027-veja-como-pedir.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-regulamenta-licenca-paternidade-estendida-e-inss-libera-beneficio-em-2027-veja-como-pedir.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "benefi",
+   "estend",
+   "inss",
+   "libera",
+   "licenc",
+   "lula",
+   "patern",
+   "pedir",
+   "regula"
+  ],
+  "video_id": "VyjnKgRukvk",
+  "fotos": [
+   "File:PREVIDÊNCIA - Rádio Tupi, do Rio de Janeiro (RJ).webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
+   "File:Brasilia, Brazil.webm",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg"
   ]
  }
 ]
