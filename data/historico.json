@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-12-12T16:09:17.027865+00:00",
-  "manchete": "Lula diz ter pedido recuo em trecho da PEC",
-  "titulo": "Lula diz que pediu a Camilo Santana para retirar trecho da PEC do ajuste",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-diz-ter-pedido-a-camilo-que-retirasse-trecho-de-pec-do-fim-da-6-x-1/",
-   "https://www.metropoles.com/brasil/lula-diz-que-ligou-para-camilo-e-pediu-retirada-de-mudanca-na-5x2-de-pec",
-   "https://www.poder360.com.br/poder-governo/nao-ha-necessidade-de-atrasar-diz-lula-sobre-fim-da-6-x-1/",
-   "https://www.cnnbrasil.com.br/politica/nao-tem-necessidade-nenhuma-de-atrasar-inicio-da-5x2-diz-lula/",
-   "https://www.poder360.com.br/poder-economia/nao-aceitaremos-retrocesso-diz-luiz-marinho-sobre-fim-da-6-x-1/"
-  ],
-  "tokens": [
-   "1",
-   "2",
-   "5",
-   "5x2",
-   "6",
-   "aceita",
-   "atrasa",
-   "camilo",
-   "fim",
-   "inicio",
-   "ligou",
-   "luiz",
-   "lula",
-   "marinh",
-   "mudanc",
-   "nao",
-   "necess",
-   "nenhum",
-   "pec",
-   "pedido",
-   "pediu",
-   "retira",
-   "retroc",
-   "trecho"
-  ],
-  "video_id": "8z698FZnXbE",
-  "fotos": []
- },
- {
   "data": "2026-12-12T16:41:22.909813+00:00",
   "manchete": "Lula adia anúncio de ministros para pós-G20",
   "titulo": "Lula adia anúncio de ministros para depois de viagem aos Estados Unidos",
@@ -12559,6 +12518,52 @@
   "video_id": "Gtw5wzx3TQ8",
   "fotos": [
    "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T18:42:38.265762+00:00",
+  "manchete": "Rui Costa assume Minas e Energia",
+  "titulo": "Rui Costa e o novo comando do Ministério de Minas e Energia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/ba/bahia/noticia/2026/12/23/rui-costa-agradece-convite-apos-ser-anunciado-como-ministro-de-minas-e-energia.ghtml",
+   "https://www.metropoles.com/colunas/milena-teixeira/o-nome-cotado-para-ser-o-numero-2-de-rui-costa-em-minas-e-energia",
+   "https://www.cartacapital.com.br/politica/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
+   "https://www.poder360.com.br/poder-governo/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/",
+   "https://www.cnnbrasil.com.br/politica/lula-confirma-rui-costa-no-comando-do-ministerio-de-minas-e-energia/",
+   "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml"
+  ],
+  "tokens": [
+   "2",
+   "agrade",
+   "anunci",
+   "apos",
+   "comand",
+   "confir",
+   "convit",
+   "costa",
+   "cotado",
+   "energi",
+   "lula",
+   "mandat",
+   "minas",
+   "minist",
+   "missao",
+   "nome",
+   "nova",
+   "novo",
+   "numero",
+   "planal",
+   "proxim",
+   "rui"
+  ],
+  "video_id": "z6b_BwBpAqw",
+  "fotos": [
+   "File:Rui Costa 2017.jpg",
+   "File:Rui Costa 2017-2.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
   ]
  }
 ]
