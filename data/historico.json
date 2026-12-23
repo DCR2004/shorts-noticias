@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-12T02:10:13.874305+00:00",
-  "manchete": "Paulo Pimenta assumirá a Previdência Social",
-  "titulo": "Paulo Pimenta vai assumir Ministério da Previdência, dizem aliados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml"
-  ],
-  "tokens": [
-   "4",
-   "aliado",
-   "assumi",
-   "lula",
-   "minist",
-   "paulo",
-   "piment",
-   "previd",
-   "segund"
-  ],
-  "video_id": "PEcfCSCtALA",
-  "fotos": []
- },
- {
   "data": "2026-12-12T02:39:39.096100+00:00",
   "manchete": "Disputa pela presidência da Caixa",
   "titulo": "Disputa pela presidência da Caixa Econômica Federal movimenta bastidores",
@@ -12601,5 +12578,31 @@
    "File:Presidente Lula recebe primeiro-ministro de Cabo Verde.webm",
    "File:Palacio do Planalto.jpeg"
   ]
+ },
+ {
+  "data": "2026-12-23T10:40:04.982941+00:00",
+  "manchete": "Governo Lula tem 47% de aprovação, diz Quaest",
+  "titulo": "Pesquisa Quaest mostra aprovação do governo Lula em 47%",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-pesquisas/governo-lula-e-aprovado-por-47-e-desaprovado-por-45-diz-quaest/",
+   "https://www.metropoles.com/brasil/quaest-lula-termina-3o-mandato-com-47-de-aprovacao-45-desaprovam",
+   "https://g1.globo.com/politica/noticia/2026/12/23/quaest-47percent-aprovam-governo-lula-e-45percent-desaprovam-veja-resultados-por-estado.ghtml"
+  ],
+  "tokens": [
+   "45",
+   "47",
+   "aprova",
+   "desapr",
+   "estado",
+   "govern",
+   "lula",
+   "mandat",
+   "quaest",
+   "result",
+   "termin"
+  ],
+  "video_id": "iyJliqe-NP4",
+  "fotos": []
  }
 ]
