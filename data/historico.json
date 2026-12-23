@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-12T11:12:22.633903+00:00",
-  "manchete": "Oposição discute criação de bloco no Senado",
-  "titulo": "Oposição articula bloco para garantir comissões no Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/oposicao-discute-bloco-para-preservar-espaco-nas-comissoes-do-senado/"
-  ],
-  "tokens": [
-   "bloco",
-   "comiss",
-   "discut",
-   "espaco",
-   "oposic",
-   "preser",
-   "senado"
-  ],
-  "video_id": "S5uTpiCCSb0",
-  "fotos": [
-   "File:Histórias do Brasil - Dois impeachments em apenas dez dias.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15711982705).jpg",
-   "File:Auxílio Brasil 05.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15717805622).jpg",
-   "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
-   "File:Congresso Nacional do Brasil - Purple Day (1).jpg"
-  ]
- },
- {
   "data": "2026-12-12T11:40:03.031770+00:00",
   "manchete": "Valdemar se encontra com Flávio e Eduardo nos EUA",
   "titulo": "Valdemar viaja aos EUA e se encontra com Flavio e Eduardo Bolsonaro",
@@ -12590,5 +12563,27 @@
    "File:Anuncio Rio2016.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
   ]
+ },
+ {
+  "data": "2026-12-23T13:40:06.832433+00:00",
+  "manchete": "Rio de Janeiro institui taxa de turismo",
+  "titulo": "Prefeito do Rio sanciona taxa de turismo de até R$ 20 por dia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/prefeito-do-rio-sanciona-taxa-de-turismo-de-ate-r-20-por-dia/",
+   "https://www.metropoles.com/brasil/prefeito-do-rio-sanciona-taxa-de-ate-r-20-por-dia-a-turistas"
+  ],
+  "tokens": [
+   "20",
+   "ate",
+   "prefei",
+   "rio",
+   "sancio",
+   "taxa",
+   "turism",
+   "turist"
+  ],
+  "video_id": "-HEQbXFx4GI",
+  "fotos": []
  }
 ]
