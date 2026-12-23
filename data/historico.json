@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-12T15:09:38.322830+00:00",
-  "manchete": "Lula enviará projeto contra supersalários na segunda",
-  "titulo": "Lula anuncia envio de projeto ao Congresso contra supersalários",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
-   "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/",
-   "https://www.metropoles.com/brasil/lula-diz-que-enviara-projeto-ao-congresso-contra-supersalarios-na-segunda"
-  ],
-  "tokens": [
-   "14",
-   "congre",
-   "enviar",
-   "fala",
-   "feira",
-   "judici",
-   "lula",
-   "politi",
-   "projet",
-   "reform",
-   "segund",
-   "supers"
-  ],
-  "video_id": "Ul7JF0nKHJ4",
-  "fotos": []
- },
- {
   "data": "2026-12-12T15:40:02.295752+00:00",
   "manchete": "Secretaria recua após fatiar gastos em SP",
   "titulo": "Secretaria de Tarcisio recua apos fatiar gastos e abre apuracao",
@@ -12565,5 +12538,32 @@
    "File:Brasilia night.jpg",
    "File:Souvenir de Brasília- Barco.jpg"
   ]
+ },
+ {
+  "data": "2026-12-23T17:40:06.896923+00:00",
+  "manchete": "Operação investiga ameaças contra ministros do STF",
+  "titulo": "Operação investiga ameaças de morte contra ministros do STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/stf-se-manifesta-sobre-supostas-ameacas-de-morte-contra-ministros/",
+   "https://g1.globo.com/politica/noticia/2026/12/23/fachin-envia-mensagem-a-colegas-falando-sobre-ameacas-a-ministros-do-stf.ghtml"
+  ],
+  "tokens": [
+   "alvo",
+   "ameaca",
+   "colega",
+   "divulg",
+   "fachin",
+   "grupo",
+   "manife",
+   "minist",
+   "morte",
+   "operac",
+   "relata",
+   "stf",
+   "supost"
+  ],
+  "video_id": "Vb3piilkHHg",
+  "fotos": []
  }
 ]
