@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-12T21:10:25.080753+00:00",
-  "manchete": "Tagliaferro pede proteção à OEA contra Moraes",
-  "titulo": "Tagliaferro pede proteção à OEA após voto de Moraes no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/tagliaferro-pede-protecao-com-urgencia-a-oea-apos-voto-de-moraes-para-condena-lo/"
-  ],
-  "tokens": [
-   "apos",
-   "conden",
-   "moraes",
-   "oea",
-   "pede",
-   "protec",
-   "taglia",
-   "urgenc",
-   "voto"
-  ],
-  "video_id": "TJ5jh4XIszg",
-  "fotos": [
-   "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
-   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
-   "File:20250731 091348 pagenumber-2.png",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg"
-  ]
- },
- {
   "data": "2026-12-12T21:39:51.504376+00:00",
   "manchete": "Michelle rebate críticas de Flávio Bolsonaro",
   "titulo": "Michelle Bolsonaro rebate críticas do enteado Flávio Bolsonaro",
@@ -12575,6 +12547,34 @@
   "video_id": "qzX_mx4hrVU",
   "fotos": [
    "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T23:39:56.097153+00:00",
+  "manchete": "Defesa pede visitas de Malafaia e padre a Bolsonaro",
+  "titulo": "Defesa de Bolsonaro pede a Moraes autorização para visitas de Malafaia e padre",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/defesa-pede-a-moraes-visitas-de-malafaia-e-padre-a-bolsonaro.ghtm",
+   "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-autorizacao-a-moraes-para-receber-visitas-de-malafaia-e-padre/"
+  ],
+  "tokens": [
+   "autori",
+   "bolson",
+   "defesa",
+   "libere",
+   "malafa",
+   "moraes",
+   "padre",
+   "pede",
+   "recebe",
+   "visita"
+  ],
+  "video_id": "4BoG05z-gfg",
+  "fotos": [
+   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
+   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
+   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
   ]
  }
 ]
