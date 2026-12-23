@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-12T17:41:05.921483+00:00",
-  "manchete": "Lula rejeita adiamento da jornada 5x2",
-  "titulo": "Lula critica pedido de adiamento da jornada 5x2 e cobra dialogo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2"
-  ],
-  "tokens": [
-   "5x2",
-   "adiame",
-   "cobra",
-   "contes",
-   "dialog",
-   "empres",
-   "escala",
-   "jornad",
-   "lula",
-   "pedido",
-   "rejeit"
-  ],
-  "video_id": "WEbTes_IXMA",
-  "fotos": [
-   "File:Pronunciamento de derrota do presidente Jair Bolsonaro.webm",
-   "File:Benedito Gonçalves, Ricardo Lewandowski e Paulo Gonet na sessão do TSE 23.03.2023.jpg",
-   "File:Paulo Gonet.jpg",
-   "File:Homologação do tombamento de obras do Niemeyer (34321040524).jpg"
-  ]
- },
- {
   "data": "2026-12-12T18:09:47.831219+00:00",
   "manchete": "Lula defende PEC do Ajuste Fiscal",
   "titulo": "Lula defende PEC do Ajuste Fiscal e garante que não haverá cortes em benefícios",
@@ -12548,5 +12517,37 @@
   ],
   "video_id": "rHPb2l_Xb4E",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T20:08:37.338176+00:00",
+  "manchete": "Lula fará pronunciamento de Natal em rede nacional",
+  "titulo": "Lula fará pronunciamento em rede nacional nesta quinta-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-fara-balanco-de-3o-mandato-e-dara-acenos-sobre-4o-em-pronunciamento-de-natal/",
+   "https://www.poder360.com.br/poder-governo/lula-fara-pronunciamento-em-rede-nacional-na-vespera-de-natal/",
+   "https://www.metropoles.com/brasil/lula-fara-pronunciamento-de-natal-na-tv-nesta-quinta-feira-24-12"
+  ],
+  "tokens": [
+   "12",
+   "24",
+   "acenos",
+   "balanc",
+   "dara",
+   "fara",
+   "feira",
+   "lula",
+   "mandat",
+   "nacion",
+   "natal",
+   "pronun",
+   "quinta",
+   "rede",
+   "vesper"
+  ],
+  "video_id": "YCc8ryMlgYo",
+  "fotos": [
+   "File:-AoVivo- Declaração no Palácio do Planalto.webm"
+  ]
  }
 ]
