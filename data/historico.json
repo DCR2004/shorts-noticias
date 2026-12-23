@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-11T22:39:47.613714+00:00",
-  "manchete": "Senado acelera projeto sobre energia",
-  "titulo": "Senado acelera projeto que pode subir conta de luz em bilhões",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/senado-acelera-projeto-que-aumenta-gastos-com-o-setor-energetico/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-acelera-projeto-que-aumenta-ao-menos-r-10-bi-na-conta-de-luz.shtml"
-  ],
-  "tokens": [
-   "10",
-   "aceler",
-   "aument",
-   "conta",
-   "energe",
-   "gastos",
-   "luz",
-   "projet",
-   "senado",
-   "setor"
-  ],
-  "video_id": "HfTPK5yPUYw",
-  "fotos": [
-   "File:Marcos Rogério (2).jpg",
-   "File:Marcos Rogério (3).jpg"
-  ]
- },
- {
   "data": "2026-12-11T23:09:41.519740+00:00",
   "manchete": "PGR pede adiamento do fim da escala 6x1",
   "titulo": "PGR pede adiamento do fim da escala 6x1 e STF vota nesta semana",
@@ -12552,6 +12525,32 @@
   "video_id": "Al0guzsxb9A",
   "fotos": [
    "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T01:09:45.979083+00:00",
+  "manchete": "Instituto pede veto a projeto sobre políticos e bancos",
+  "titulo": "Instituto pede que Lula vete projeto que pune bancos por negar crédito",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/instituto-anticorrupcao-pede-que-lula-vete-projeto-que-pune-bancos-por-negar-servicos-a-politicos/"
+  ],
+  "tokens": [
+   "antico",
+   "bancos",
+   "instit",
+   "lula",
+   "negar",
+   "pede",
+   "politi",
+   "projet",
+   "pune",
+   "servic",
+   "vete"
+  ],
+  "video_id": "2l_o4yHwr8Q",
+  "fotos": [
+   "File:Congresso celebra os 200 anos da Independência do Brasil.webm"
   ]
  }
 ]
