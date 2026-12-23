@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-12T00:40:40.991674+00:00",
-  "manchete": "Aneel aprova Tarifa Hora Certa",
-  "titulo": "Conta de Luz Tera Cobranca por Horario de Consumo Decidida pela Aneel",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
-   "https://www.cnnbrasil.com.br/infra/aneel-aprova-tarifa-de-energia-com-precos-diferentes-por-horario/"
-  ],
-  "tokens": [
-   "alto",
-   "aneel",
-   "aprova",
-   "certa",
-   "cobran",
-   "consum",
-   "conta",
-   "decide",
-   "difere",
-   "eletri",
-   "energi",
-   "hora",
-   "horari",
-   "luz",
-   "precos",
-   "tarifa",
-   "tera",
-   "unidad"
-  ],
-  "video_id": "2i2KYzx64W8",
-  "fotos": [
-   "File:Aneel abre consulta pública sobre produção de energia em casa.webm",
-   "File:CCT - Plano Nacional de Banda Larga (15090429104).jpg",
-   "File:Conselho de política energética aprova contratação da Petrobras para exploração de óleo excedente.webm",
-   "File:CCT - Plano Nacional de Banda Larga (15524498139).jpg",
-   "File:06.11.2026 - Reunião Extraordinária do Conselho Nacional de Política Energética (CNPE) - 55635272342.jpg",
-   "File:06.11.2026 - Reunião Extraordinária do Conselho Nacional de Política Energética (CNPE) - 55636255841.jpg"
-  ]
- },
- {
   "data": "2026-12-12T01:11:02.236824+00:00",
   "manchete": "Mendonça critica pedido de investigação da PGR",
   "titulo": "Andre Mendonca classifica pedido de investigacao como intimidacao",
@@ -12603,6 +12563,40 @@
   "fotos": [
    "File:Panteón de la Policía Federal Argentina, frente.jpg",
    "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15689081819).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T09:15:09.594734+00:00",
+  "manchete": "Aval dado a novo embaixador dos EUA",
+  "titulo": "Novo embaixador dos EUA no Brasil recebe aval do governo brasileiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/internacional/novo-embaixador-dos-eua-comemora-aval-do-governo-mal-podemos-esperar-para-ir-ao-brasil/",
+   "https://www.poder360.com.br/poder-internacional/mal-podemos-esperar-para-ir-diz-novo-embaixador-dos-eua-no-brasil/",
+   "https://www.gazetadopovo.com.br/vozes/polzonoff/esperanca/"
+  ],
+  "tokens": [
+   "aval",
+   "brasil",
+   "comemo",
+   "embaix",
+   "espera",
+   "eua",
+   "mal",
+   "novo",
+   "planal",
+   "podemo",
+   "precis"
+  ],
+  "video_id": "OxRdM1xMy_4",
+  "fotos": [
+   "File:3rd MLG Machine Shop Innovation (996715).webm",
+   "File:Liga Nacional de Slalom Olímpico \"Manuel Fonseca\" - DANIEL PEREZ 16.jpg",
+   "File:Secretary Rubio Message to the Cuban People on Their Independence Day.webm",
+   "File:Liga Nacional de Slalom Olímpico \"Manuel Fonseca\" - DANIEL PEREZ 09.jpg",
+   "File:Marco Rubio by Gage Skidmore 10.jpg",
+   "File:Dennis Baxley and Marco Rubio.jpg",
+   "File:Brasil seguirá defendendo seus interesses comerciais, afirma embaixador Mauro Vieira.webm"
   ]
  }
 ]
