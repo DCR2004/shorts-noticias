@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-11T21:09:34.313929+00:00",
-  "manchete": "Lula recebe Kassab e cúpula do PSD no Alvorada",
-  "titulo": "Lula se reúne com Gilberto Kassab e lideranças do PSD no Palácio da Alvorada",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-recebe-kassab-cotado-para-ministerio-e-liderancas-do-psd-no-alvorada",
-   "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml"
-  ],
-  "tokens": [
-   "alvora",
-   "cotado",
-   "govern",
-   "kassab",
-   "lidera",
-   "lula",
-   "meio",
-   "minist",
-   "negoci",
-   "palaci",
-   "psd",
-   "recebe"
-  ],
-  "video_id": "LiGV7Klt3kM",
-  "fotos": [
-   "File:Por dentro do Palácio da Alvorada, residência oficial dos presidentes do Brasil.webm",
-   "File:Kassab fala à imprensa após encontro com a presidenta Dilma Rousseff (2012).jpg",
-   "File:PSD-Congresso- “Nunca nos associaremos a qualquer política xenófoba ou racista” - Montenegro.webm",
-   "File:MinGilberto Kassab (36763611254).jpg",
-   "File:Palacio da Alvorada Restoration.JPG",
-   "File:Palacio da Alvorada Exterior.jpg"
-  ]
- },
- {
   "data": "2026-12-11T22:09:49.923925+00:00",
   "manchete": "Marinho negocia acordo em PEC do ajuste fiscal",
   "titulo": "RogÃ©rio Marinho negocia acordo em PEC do ajuste fiscal de olho no Senado",
@@ -12557,5 +12524,32 @@
   ],
   "video_id": "1xmXXi5Jv_I",
   "fotos": []
+ },
+ {
+  "data": "2026-12-23T00:09:28.117671+00:00",
+  "manchete": "Marina Silva apresenta projeto sobre clima",
+  "titulo": "Marina Silva protocola projeto que abre caminho para Autoridade Climatica",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/marina-apresenta-pl-que-abre-caminho-para-lula-criar-autoridade-climatica",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/lula-deveria-implorar-por-marina.shtml"
+  ],
+  "tokens": [
+   "abre",
+   "aprese",
+   "autori",
+   "caminh",
+   "climat",
+   "criar",
+   "deveri",
+   "implor",
+   "lula",
+   "marina"
+  ],
+  "video_id": "tHPH8C97CcU",
+  "fotos": [
+   "File:Marina Silva 2024.jpg",
+   "File:Marina Silva em Xapuri 01.jpg"
+  ]
  }
 ]
