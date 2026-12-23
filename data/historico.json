@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-12T16:41:22.909813+00:00",
-  "manchete": "Lula adia anúncio de ministros para pós-G20",
-  "titulo": "Lula adia anúncio de ministros para depois de viagem aos Estados Unidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-adia-anuncio-de-ministros-para-depois-da-viagem-ao-g-20.htm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-adia-anuncio-de-novos-ministros-e-diz-que-auxiliar-acusado-de-corrupcao-sera-afastado-imediatamente.shtml",
-   "https://www.metropoles.com/brasil/lula-adia-anuncio-de-ministros-do-4o-mandato-para-depois-da-viagem-ao-g20"
-  ],
-  "tokens": [
-   "20",
-   "acusad",
-   "adia",
-   "afasta",
-   "anunci",
-   "auxili",
-   "corrup",
-   "depois",
-   "g20",
-   "imedia",
-   "lula",
-   "mandat",
-   "minist",
-   "novos",
-   "sera",
-   "viagem"
-  ],
-  "video_id": "jPTdYWsiPFw",
-  "fotos": [
-   "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
-   "File:Geraldo Alckmin (8532349687).jpg",
-   "File:Geraldo Alckmin in 2006.jpg"
-  ]
- },
- {
   "data": "2026-12-12T17:10:17.544941+00:00",
   "manchete": "Cleitinho corta verba estatal do Carnaval de BH",
   "titulo": "Cleitinho retira patrocínio de estatal para o Carnaval de Belo Horizonte",
@@ -12564,6 +12527,29 @@
    "File:Rui Costa 2017-2.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T19:09:31.981895+00:00",
+  "manchete": "Lula explica troca ministerial",
+  "titulo": "Lula explica troca de Alexandre Silveira por Rui Costa",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-diz-que-troca-de-silveira-por-rui-costa-foi-por-circunstancia-politica/"
+  ],
+  "tokens": [
+   "circun",
+   "costa",
+   "lula",
+   "politi",
+   "rui",
+   "silvei",
+   "troca"
+  ],
+  "video_id": "kGJFkI6GbYc",
+  "fotos": [
+   "File:Alexandre Silveira e José Alencar.jpg",
+   "File:Alexandre Silveira e Lula.jpg"
   ]
  }
 ]
