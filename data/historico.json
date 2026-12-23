@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-12T12:42:08.718039+00:00",
-  "manchete": "Ônibus mais caros em Juiz de Fora",
-  "titulo": "Prefeitura de Juiz de Fora aumenta passagem de ônibus em 60%",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/ramiro-brites/defensora-da-tarifa-zero-prefeita-do-pt-aumenta-60-da-passagem-de-onibus"
-  ],
-  "tokens": [
-   "60",
-   "aument",
-   "defens",
-   "onibus",
-   "passag",
-   "prefei",
-   "tarifa",
-   "zero"
-  ],
-  "video_id": "0Pd3fVqN28g",
-  "fotos": [
-   "File:Governo libera R$ 3,4 milhões para Juiz de Fora e Ubá.webm",
-   "File:MArgarida Salomão.jpg",
-   "File:Rodoviária de Juiz de Fora.jpg",
-   "File:Fórum de Juiz de Fora de 1891.jpeg"
-  ]
- },
- {
   "data": "2026-12-12T13:10:14.875369+00:00",
   "manchete": "Fachin envia relatórios da PF à PGR",
   "titulo": "Fachin envia relatórios da Polícia Federal sobre o caso Master à PGR",
@@ -12585,6 +12559,35 @@
    "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673108134.jpg",
    "File:State Department Flag.jpg",
    "File:United States Department of State headquarters.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T15:11:10.385581+00:00",
+  "manchete": "Polícia investiga plano de ataques em Brasília",
+  "titulo": "Polícia cumpre mandados contra suspeitos de planejar ataques em Brasília",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17434999",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml"
+  ],
+  "tokens": [
+   "ataque",
+   "dino",
+   "faz",
+   "flavio",
+   "grupo",
+   "lula",
+   "operac",
+   "planej",
+   "polici",
+   "posse",
+   "reage",
+   "suspei"
+  ],
+  "video_id": "-bOuXlqDAlI",
+  "fotos": [
+   "File:Polícia Rodoviária Federal faz operação no feriado de Páscoa.webm"
   ]
  }
 ]
