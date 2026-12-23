@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-12T09:12:41.353396+00:00",
-  "manchete": "MP Eleitoral apoia diplomação de Lahesio Bonfim",
-  "titulo": "MP Eleitoral defende diplomação de Lahesio Bonfim no Senado pelo Maranhão",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/mp-eleitoral-defende-diplomacao-de-lahesio-bonfim-no-maranhao/",
-   "https://www.cartacapital.com.br/politica/mp-eleitoral-e-contra-pedido-para-barrar-diplomacao-de-senador-eleito-pelo-novo-no-maranhao/"
-  ],
-  "tokens": [
-   "barrar",
-   "bonfim",
-   "defend",
-   "diplom",
-   "eleito",
-   "lahesi",
-   "maranh",
-   "novo",
-   "pedido",
-   "senado"
-  ],
-  "video_id": "vaAaCrgDPSs",
-  "fotos": [
-   "File:Ana de Hollanda e Roseana Sarney em agosto de 2012.jpg",
-   "File:JoseRoseanaSarney.jpg",
-   "File:Lahesio Bonfim Foto em Estúdio 2026 - São Luis MA.jpg",
-   "File:Lahesio2-1.jpg"
-  ]
- },
- {
   "data": "2026-12-12T09:45:23.920388+00:00",
   "manchete": "Lula recebe PP e Podemos",
   "titulo": "Lula recebe PP e Podemos para discutir ministérios do governo",
@@ -12599,6 +12570,42 @@
    "File:Davi Alcolumbre (3x4).jpg",
    "File:Senador Rogerio Marinho (PL-RN) (52795763830).jpg",
    "File:Senador Rogerio Marinho (PL-RN) (52795372591).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23T11:42:09.919163+00:00",
+  "manchete": "Operação mira plano de ataques antes da posse",
+  "titulo": "Polícia Civil mira plano de ataques em Brasília antes da posse",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/23/policia-civil-do-df-realiza-operacao-contra-suspeitos-de-planejar-ataques-em-brasilia-as-vesperas-de-posse-presidencial.htm",
+   "https://www.infomoney.com.br/politica/policia-civil-do-df-mira-suspeitos-de-planejar-ataques-antes-da-posse-presidencial/",
+   "https://www.gazetadopovo.com.br/republica/policia-desmonta-plano-ataques-terroristas-brasilia-vesperas-posse/",
+   "https://www.poder360.com.br/poder-seguranca-publica/policia-faz-operacao-contra-suspeitos-de-planejar-ataques-em-brasilia/"
+  ],
+  "tokens": [
+   "antes",
+   "ataque",
+   "brasil",
+   "civil",
+   "desmon",
+   "faz",
+   "mira",
+   "operac",
+   "planej",
+   "plano",
+   "polici",
+   "posse",
+   "presid",
+   "realiz",
+   "suspei",
+   "terror",
+   "vesper"
+  ],
+  "video_id": "ky3RyHGSspU",
+  "fotos": [
+   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
+   "File:Brasilia 58 Anos.webm"
   ]
  }
 ]
