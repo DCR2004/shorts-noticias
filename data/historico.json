@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-12T09:45:23.920388+00:00",
-  "manchete": "Lula recebe PP e Podemos",
-  "titulo": "Lula recebe PP e Podemos para discutir ministérios do governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/milena-teixeira/lula-recebeu-pp-e-podemos-para-tratar-ministerios"
-  ],
-  "tokens": [
-   "lula",
-   "minist",
-   "podemo",
-   "recebe",
-   "tratar"
-  ],
-  "video_id": "ku-nIXc8aU8",
-  "fotos": [
-   "File:Palácio da Alvorada (1).jpg",
-   "File:Palácio da Alvorada (7).jpg"
-  ]
- },
- {
   "data": "2026-12-12T10:16:02.775561+00:00",
   "manchete": "Atritos entre Nikolas Ferreira e clã Bolsonaro",
   "titulo": "Divergências entre Nikolas Ferreira e filhos de Bolsonaro expõem crise no PL",
@@ -12606,6 +12585,32 @@
   "fotos": [
    "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
    "File:Brasilia 58 Anos.webm"
+  ]
+ },
+ {
+  "data": "2026-12-23T12:20:37.699032+00:00",
+  "manchete": "Alckmin monta equipe da Segurança Pública",
+  "titulo": "Geraldo Alckmin articula equipe do Ministerio da Seguranca Publica",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/geraldo-alckmin-comeca-a-montar-a-equipe-do-novo-ministerio-da-seguranca-publica/"
+  ],
+  "tokens": [
+   "alckmi",
+   "comeca",
+   "equipe",
+   "gerald",
+   "minist",
+   "montar",
+   "novo",
+   "public",
+   "segura"
+  ],
+  "video_id": "G4gCCm5IYjE",
+  "fotos": [
+   "File:Parada Gay São Paulo 2018.webm",
+   "File:Metro de São Paulo, Saúde Station, Brazil.jpg",
+   "File:Palácio das Indústrias (São Paulo city).jpg"
   ]
  }
 ]
