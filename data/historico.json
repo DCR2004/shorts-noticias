@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-13T14:10:26.158001+00:00",
-  "manchete": "Energia para data centers divide setor no Brasil",
-  "titulo": "Regra de energia para data centers gera debate no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://c-level.folha.uol.com.br/ia/2026/12/defendida-por-lula-energia-nova-para-data-centers-ganha-forca-no-mundo-mas-divide-setor-no-brasil.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/defendida-por-lula-energia-nova-para-data-centers-ganha-forca-no-mundo-mas-divide-setor-no-brasil.shtml"
-  ],
-  "tokens": [
-   "brasil",
-   "center",
-   "data",
-   "defend",
-   "divide",
-   "energi",
-   "forca",
-   "ganha",
-   "lula",
-   "mas",
-   "mundo",
-   "nova",
-   "setor"
-  ],
-  "video_id": "CbkDc_uHEyA",
-  "fotos": [
-   "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm"
-  ]
- },
- {
   "data": "2026-12-13T14:41:23.604487+00:00",
   "manchete": "Segunda morte por fumaça em Santarém",
   "titulo": "Santarém registra segunda morte por intoxicação devido a queimadas",
@@ -12578,6 +12549,34 @@
    "File:Ministério de Desenvolvimento Agrário e Agricultura Familiar - Defeso Eleitoral.png",
    "File:Recebe em audiência o ministro do Desenvolvimento Agrário, Patrus Ananias. (16855364751).jpg",
    "File:23-01-2026 - Sessão de Encerramento do 14.º Encontro Nacional do Movimento dos Trabalhadores Rurais Sem Terra (MST).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T16:41:01.251770+00:00",
+  "manchete": "Mendonça solta investigados por fraude no INSS",
+  "titulo": "STF solta ex-diretor do INSS e dirigente investigados por fraude",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/mendonca-solta-ex-diretor-do-inss-e-dirigente-investigados-por-fraude-em-beneficios/",
+   "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-revoga-prisoes-de-ex-diretor-do-inss-e-de-dirigente-da-conafer"
+  ],
+  "tokens": [
+   "benefi",
+   "conafe",
+   "direto",
+   "dirige",
+   "fraude",
+   "inss",
+   "invest",
+   "mendon",
+   "prisoe",
+   "revoga",
+   "solta"
+  ],
+  "video_id": "YS6S_FFRg_o",
+  "fotos": [
+   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095608191).jpg",
+   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095607981).jpg"
   ]
  }
 ]
