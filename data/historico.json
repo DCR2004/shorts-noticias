@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-13T12:40:14.370856+00:00",
-  "manchete": "Pedido de impeachment contra prefeita de Juiz de Fora",
-  "titulo": "Pedido de impeachment protocolado contra prefeita de Juiz de Fora",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/vereador-do-pl-pede-impeachment-de-prefeita-do-pt-em-juiz-de-fora-mg/"
-  ],
-  "tokens": [
-   "fora",
-   "impeac",
-   "juiz",
-   "pede",
-   "prefei",
-   "veread"
-  ],
-  "video_id": "uWyrOGdXGts",
-  "fotos": [
-   "File:Washington Fora d’Horas- Juiz americano nega fiança de um milhão de dólares a Manuel Chang.webm",
-   "File:Bandeira de Juiz de Fora.png",
-   "File:(Vale do Rio Doce) Campanário, Frei Inocêncio e Mathias Lobato - Minas Gerais.webm",
-   "File:Vista do centro de Juiz de Fora-MG.JPG",
-   "File:Sede da prefeitura de Juiz de Fora (de longe).jpg",
-   "File:Sede da prefeitura de Juiz de Fora (de perto).jpg"
-  ]
- },
- {
   "data": "2026-12-13T13:11:58.518791+00:00",
   "manchete": "Maioridade penal deve ser debatida no STF",
   "titulo": "Redução da maioridade penal deve ser decidida pelo STF",
@@ -12586,5 +12560,30 @@
   "fotos": [
    "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm"
   ]
+ },
+ {
+  "data": "2026-12-24T15:12:43.674271+00:00",
+  "manchete": "Homens são dois terços dos ministros de Lula",
+  "titulo": "Lula anuncia ministros: homens são dois terços do primeiro escalão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml"
+  ],
+  "tokens": [
+   "anunci",
+   "dois",
+   "escala",
+   "homens",
+   "lula",
+   "mandat",
+   "nomes",
+   "novo",
+   "sao",
+   "tercos"
+  ],
+  "video_id": "SyaNjdVMiGY",
+  "fotos": []
  }
 ]
