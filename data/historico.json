@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-13T12:10:28.864851+00:00",
-  "manchete": "MP recomenda suspender posse na Câmara de Belém",
-  "titulo": "MP recomenda suspender posse na Câmara de Belém",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/mp-recomenda-suspensao-da-posse-de-novo-presidente-da-camara-de-belem/"
-  ],
-  "tokens": [
-   "belem",
-   "camara",
-   "novo",
-   "posse",
-   "presid",
-   "recome",
-   "suspen"
-  ],
-  "video_id": "lhKY0rnURqs",
-  "fotos": [
-   "File:Neonazis doing the Nazi salute in Belem Lisbon.webm",
-   "File:Brazil Belém Las Docas 02.jpg",
-   "File:Lincoln Gakiya explica consequências da classificação de Trump ao crime organizado no Alô Alô Brasil.webm",
-   "File:Torre Belém April 2009-4a.jpg",
-   "File:Câmara Municipal - Alto Paraíso de Goiás.jpg",
-   "File:Câmara Municipal de Curuçá.jpg"
-  ]
- },
- {
   "data": "2026-12-13T12:40:14.370856+00:00",
   "manchete": "Pedido de impeachment contra prefeita de Juiz de Fora",
   "titulo": "Pedido de impeachment protocolado contra prefeita de Juiz de Fora",
@@ -12589,6 +12562,29 @@
    "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
    "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg",
    "File:Geraldo Alckmin 2016 (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T14:41:23.337164+00:00",
+  "manchete": "PL diverge sobre apoio a Hugo Motta na Câmara",
+  "titulo": "Deputado do PL diverge de Flávio Bolsonaro sobre apoio a Hugo Motta",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/presidente-do-pl-rj-defende-adesao-a-bloco-de-motta-e-diverge-de-flavio-bolsonaro/"
+  ],
+  "tokens": [
+   "adesao",
+   "bloco",
+   "bolson",
+   "defend",
+   "diverg",
+   "flavio",
+   "motta",
+   "presid"
+  ],
+  "video_id": "xNACC9go3Gk",
+  "fotos": [
+   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm"
   ]
  }
 ]
