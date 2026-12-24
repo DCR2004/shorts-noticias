@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-12T23:09:41.398984+00:00",
-  "manchete": "Sonia Braga cobra veto ao PL do streaming",
-  "titulo": "Sonia Braga cobra vetos de Lula ao projeto de regulamentacao do streaming",
-  "categoria": "CULTURA",
-  "links": [
-   "https://www1.folha.uol.com.br/ilustrada/2026/12/sonia-braga-critica-pl-do-streaming-e-cobra-vetos-de-lula-em-carta-aberta.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/sonia-braga-critica-pl-do-streaming-e-cobra-vetos-de-lula-em-carta-aberta.shtml"
-  ],
-  "tokens": [
-   "aberta",
-   "braga",
-   "carta",
-   "cobra",
-   "critic",
-   "lula",
-   "sonia",
-   "stream",
-   "vetos"
-  ],
-  "video_id": "kE0sye1vqmw",
-  "fotos": [
-   "File:Lançamento de biografias de Ewerton de Castro, Jonas Bloch, Elisabeth Hartmann e Sonia Guedes.webm",
-   "File:Dia 3 - Acampamento Terra Livre - 26 04 2019 - Brasília (DF) © Christian Braga MNI (32853596017).jpg",
-   "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm",
-   "File:Sonia Bragga.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 082.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 160.jpg"
-  ]
- },
- {
   "data": "2026-12-12T23:39:43.609699+00:00",
   "manchete": "Lula quer governo de coalizão e união",
   "titulo": "Lula defende governo de coalizao e uniao apos eleicoes",
@@ -12579,5 +12549,37 @@
   ],
   "video_id": "xcrrnIbF0aY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-24T01:39:58.102979+00:00",
+  "manchete": "Governo publica indulto de Natal sem 8 de janeiro",
+  "titulo": "Lula assina indulto de Natal e exclui condenados do 8 de janeiro e Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lula-equipara-condenados-pelo-8-de-janeiro-a-lideres-de-faccoes-ao-negar-indulto-de-natal/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-publica-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml"
+  ],
+  "tokens": [
+   "1",
+   "8",
+   "bolson",
+   "conden",
+   "equipa",
+   "faccoe",
+   "govern",
+   "indult",
+   "integr",
+   "janeir",
+   "lidere",
+   "lula",
+   "natal",
+   "negar",
+   "public",
+   "restri"
+  ],
+  "video_id": "Y_AAs-4KCq4",
+  "fotos": [
+   "File:Presidente Jair Bolsonaro visita Muro das Lamentações em Jerusalém.webm"
+  ]
  }
 ]
