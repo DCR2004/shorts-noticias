@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-13T10:41:50.832800+00:00",
-  "manchete": "PL paga R$ 900 mil para entidade ligada a filiado",
-  "titulo": "PL repassa R$ 900 mil a associação de candidato derrotado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/ramiro-brites/pl-paga-r-900-mil-para-associacao-de-candidato-a-deputado-derrotado-no-rs-2"
-  ],
-  "tokens": [
-   "900",
-   "associ",
-   "candid",
-   "deputa",
-   "derrot",
-   "mil",
-   "paga"
-  ],
-  "video_id": "pNa1XpfLlBY",
-  "fotos": [
-   "File:Enchente em Porto Alegre - 4MAI2024.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 26.jpg",
-   "File:Porto Alegre - Brazil Landscape-Night.jpg",
-   "File:Porto Alegre por Cristine Huff 24.jpg"
-  ]
- },
- {
   "data": "2026-12-13T11:11:45.102862+00:00",
   "manchete": "STF julga escala 5x2 antes do recesso",
   "titulo": "STF julga escala 5x2 e Lei da Dosimetria antes do recesso",
@@ -12599,6 +12574,32 @@
    "File:Brasília foi inaugurada em 21 de abril de 1960.webm",
    "File:Damares Alves 2025.jpg",
    "File:Ministra Damares no MCTI (50567935507).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T13:11:37.715098+00:00",
+  "manchete": "Maioria crê que Lula cumprirá parte das promessas",
+  "titulo": "Pesquisa Datafolha aponta expectativa sobre promessas de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/maioria-cre-que-lula-cumprira-so-parte-das-promessas-diz-datafolha/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml"
+  ],
+  "tokens": [
+   "campan",
+   "cre",
+   "cumpri",
+   "datafo",
+   "lula",
+   "maiori",
+   "parte",
+   "promes"
+  ],
+  "video_id": "JQaq2TojKbE",
+  "fotos": [
+   "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
+   "File:Plenário do Senado (14619893492).jpg"
   ]
  }
 ]
