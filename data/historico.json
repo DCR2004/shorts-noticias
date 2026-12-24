@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-13T09:11:02.299319+00:00",
-  "manchete": "Lula viaja para a Cúpula do G20 nos EUA",
-  "titulo": "Lula viaja aos EUA para o G20 em meio a atritos com gestão Trump",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/",
-   "https://www.gazetadopovo.com.br/economia/governo-lula-critica-gestao-dos-estados-unidos-no-g20-antes-de-encontro-de-lideres-em-miami/"
-  ],
-  "tokens": [
-   "13",
-   "antes",
-   "critic",
-   "doming",
-   "embarc",
-   "encont",
-   "estado",
-   "g20",
-   "gestao",
-   "govern",
-   "lidere",
-   "lula",
-   "miami",
-   "unidos"
-  ],
-  "video_id": "rqwGhetkF2w",
-  "fotos": [
-   "File:Donald Trump signs executive orders on February 4, 2025.webm",
-   "File:Kim Jong-un and Donald Trump impersonators.jpg",
-   "File:1 deputy, 5 questions. Meet Deputy Tellez of our Kendall District! Learn more about our -MDSO deputies during question Friday. - Miami Dade Sheriff’s Office.webm",
-   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
-   "File:Downtown Miami skyline 20100305.jpg",
-   "File:Lifeguard stand, Miami Beach.jpg"
-  ]
- },
- {
   "data": "2026-12-13T09:41:10.643566+00:00",
   "manchete": "TRE julga diplomação de Lahesio Bonfim",
   "titulo": "Lahesio Bonfim aposta em posse presumida para garantir diplomação no Maranhão",
@@ -12617,6 +12582,33 @@
   "fotos": [
    "File:Deputada Celina Leão (2022).jpg",
    "File:Celina Leão recebe viaturas para reforçar o combate ao feminicídio (52749286536).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T11:40:40.646452+00:00",
+  "manchete": "Governo prorroga taxa sobre petróleo por 2 meses",
+  "titulo": "Governo prorroga imposto de exportação de petróleo por dois meses",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-imposto-de-exportacao-de-petroleo-por-dois-meses/",
+   "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo/"
+  ],
+  "tokens": [
+   "dois",
+   "export",
+   "govern",
+   "impost",
+   "meses",
+   "oficia",
+   "petrol",
+   "prorro"
+  ],
+  "video_id": "ju9ttUMoTA8",
+  "fotos": [
+   "File:Indicadores globais de Desenvolvimento Sustentável para monitoramento da Agenda 2030.webm",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181167929).jpg",
+   "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53180385102).jpg"
   ]
  }
 ]
