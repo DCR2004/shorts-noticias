@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-13T20:09:49.265066+00:00",
-  "manchete": "Ato na Paulista pede fim de privatizações",
-  "titulo": "Ato na avenida Paulista pede fim de privatizações em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-brasil/ato-na-paulista-contra-tarcisio-pede-fim-de-privatizacoes/"
-  ],
-  "tokens": [
-   "ato",
-   "fim",
-   "paulis",
-   "pede",
-   "privat",
-   "tarcis"
-  ],
-  "video_id": "sh6KwT4t0w4",
-  "fotos": [
-   "File:TecnoAvenidaPaulista.webm",
-   "File:Building in Paulista Avenue 09.jpg",
-   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 14.webm",
-   "File:Itaú Cultural, Avenida Paulista, Brazil.jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg"
-  ]
- },
- {
   "data": "2026-12-13T20:39:33.716348+00:00",
   "manchete": "Senador aponta articulação entre Poderes",
   "titulo": "Senador aponta articulação para evitar punição no caso Banco Master",
@@ -12558,6 +12532,38 @@
    "File:Senador Lindbergh por Lula 2018.jpg",
    "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
    "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T23:39:51.340595+00:00",
+  "manchete": "Lula faz pronunciamento e promete ações para 2027",
+  "titulo": "Lula promete enfrentar facções e custo de vida alto em pronunciamento",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml",
+   "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-pronunciamento-de-natal-em-rede-nacional-3/"
+  ],
+  "tokens": [
+   "ainda",
+   "alto",
+   "custo",
+   "enfren",
+   "espera",
+   "faccoe",
+   "fala",
+   "faz",
+   "fila",
+   "lula",
+   "nacion",
+   "natal",
+   "pronun",
+   "rede",
+   "sus",
+   "vida"
+  ],
+  "video_id": "XAbEYoYMh6M",
+  "fotos": [
+   "File:Reforma do ICMS só avança se governo criar fundos, defendem Pinheiro e Alckmin.webm"
   ]
  }
 ]
