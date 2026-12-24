@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-13T18:39:49.863841+00:00",
-  "manchete": "Valdemar se reúne com Flávio e Eduardo nos EUA",
-  "titulo": "Valdemar Costa Neto se reúne com Flávio e Eduardo Bolsonaro nos EUA",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/nos-eua-valdemar-se-reune-com-flavio-e-eduardo-para-discutir-reorganizacao-do-pl/"
-  ],
-  "tokens": [
-   "discut",
-   "eduard",
-   "eua",
-   "flavio",
-   "reorga",
-   "reune",
-   "valdem"
-  ],
-  "video_id": "mOFkmcXKVOk",
-  "fotos": [
-   "File:Valdemar131895.jpg",
-   "File:Dep. Valdemar Costa Neto.jpg",
-   "File:Eduardo Bolsonaro (54347180126).jpg",
-   "File:Fundadores del Partido Liberal Paraguayo.jpg"
-  ]
- },
- {
   "data": "2026-12-13T19:11:15.296043+00:00",
   "manchete": "Aguinaldo tenta votar marco da IA na Câmara",
   "titulo": "Aguinaldo Ribeiro tenta destravar marco da IA na Câmara",
@@ -12554,6 +12529,36 @@
    "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
    "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
    "File:Alexandre de Moraes, 2017 (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T21:09:14.212895+00:00",
+  "manchete": "Reforma tributária é adiada para março de 2027",
+  "titulo": "Reforma Tributaria e adiada para marco de 2027",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://revistaoeste.com/economia/eleicoes-e-fim-da-6x1-ajudaram-a-adiar-reforma-tributaria-diz-ex-secretario-de-lula/",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy/"
+  ],
+  "tokens": [
+   "1",
+   "6",
+   "adiar",
+   "ajudar",
+   "appy",
+   "avalia",
+   "eleico",
+   "escala",
+   "fim",
+   "lula",
+   "pesara",
+   "reform",
+   "secret",
+   "tribut"
+  ],
+  "video_id": "aqZpwWiTrl4",
+  "fotos": [
+   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm"
   ]
  }
 ]
