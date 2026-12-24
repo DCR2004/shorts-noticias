@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-13T01:39:27.029704+00:00",
-  "manchete": "Gilmar diz que 2ª Turma não deve julgar PF",
-  "titulo": "Gilmar diz que 2ª Turma não deve julgar afastamento da cúpula da PF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/12/gilmar-diz-que-2-turma-nao-vai-julgar-afastamento-de-cupula-da-pf.ghtm",
-   "https://revistaoeste.com/no-ponto/gilmar-confronta-mendonca-e-sustenta-que-2a-turma-nao-pode-afastar-andrei/"
-  ],
-  "tokens": [
-   "afasta",
-   "andrei",
-   "confro",
-   "cupula",
-   "deve",
-   "gilmar",
-   "julgar",
-   "mendon",
-   "nao",
-   "pode",
-   "susten",
-   "turma"
-  ],
-  "video_id": "BMk5vuBWW2s",
-  "fotos": [
-   "File:Comandante do Exército em Mensagem através de Vídeo Institucional responde a Gilmar Mendes.webm",
-   "File:STF - Julgamento das algemas, 7-8-2008 - Marco Aurélio e Gilmar Mendes.jpg",
-   "File:Polícia Federal prende chefe do narcotráfico colombiano em Roraima.webm",
-   "File:Presidência do Senado - Gilmar Mendes, Romero Jucá e Renan Calheiros, junho de 2016 (27386542773).jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 56.jpg",
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 12.jpg"
-  ]
- },
- {
   "data": "2026-12-13T02:09:21.658921+00:00",
   "manchete": "Lula pede apoio da bancada do PT para governo",
   "titulo": "Lula pede apoio do PT e promete anúncio de ministros após G20",
@@ -12612,5 +12579,35 @@
   ],
   "video_id": "paE0A8PHe_4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-24T10:10:09.176092+00:00",
+  "manchete": "Lula 4 terá 41 ministérios e recorde de pessimismo",
+  "titulo": "Lula 4 terá 41 ministérios e enfrenta expectativa negativa recorde no Datafolha",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-4-pode-chegar-a-41-ministerios-e-bater-recorde-do-governo-dilma",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml"
+  ],
+  "tokens": [
+   "4",
+   "41",
+   "bater",
+   "chegar",
+   "datafo",
+   "dilma",
+   "expect",
+   "govern",
+   "lula",
+   "minist",
+   "negati",
+   "pode",
+   "record"
+  ],
+  "video_id": "qx6VYCJTd9g",
+  "fotos": [
+   "File:Brasília Souvenir 01.jpg"
+  ]
  }
 ]
