@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-13T02:09:21.658921+00:00",
-  "manchete": "Lula pede apoio da bancada do PT para governo",
-  "titulo": "Lula pede apoio do PT e promete anúncio de ministros após G20",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-pede-empenho-e-mais-apoio-da-bancada-do-pt-em-novo-mandato.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-pede-empenho-e-mais-apoio-da-bancada-do-pt-em-novo-mandato.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-pede-empenho-e-mais-apoio-da-bancada-do-pt-em-novo-mandato.shtml"
-  ],
-  "tokens": [
-   "apoio",
-   "bancad",
-   "empenh",
-   "lula",
-   "mandat",
-   "novo",
-   "pede"
-  ],
-  "video_id": "p-wPCsAoO4M",
-  "fotos": [
-   "File:Arrival Honors for President Luiz Inácio Lula da Silva of Brazil in the Philippines - hosted by President Bongbong Marcos - 14 November 2026.webm",
-   "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg",
-   "File:Discurso de Nikolas Ferreira (PL-MG) sobre mulheres trans no Dia Internacional da Mulher - Plenário da Câmara dos Deputados - 2023-03-08.webm",
-   "File:Ipubi and Romualdo Formations - outcrop.jpg",
-   "File:Estatua Castelo Branco Barroso-MG.jpg"
-  ]
- },
- {
   "data": "2026-12-13T02:39:39.699348+00:00",
   "manchete": "Lula inaugura Natal Alvorada em Brasília",
   "titulo": "Lula inaugura projeto Natal Alvorada e defende união política",
@@ -12608,6 +12580,50 @@
   "video_id": "qx6VYCJTd9g",
   "fotos": [
    "File:Brasília Souvenir 01.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T10:43:27.568636+00:00",
+  "manchete": "Brasil repudia ameaças dos EUA a Cuba",
+  "titulo": "Brasil repudia ameacas dos EUA a Cuba e alerta para crise",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/internacional/brasil-repudia-ameacas-dos-eua-a-cuba-e-alerta-para-tragedia-humanitaria-em-caso-de-acao-militar/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/itamaraty-emite-nota-de-repudio-a-ameacas-dos-eua-contra-cuba.shtml",
+   "https://www.gazetadopovo.com.br/mundo/itamaraty-repudia-ameacas-dos-eua-de-uso-da-forca-contra-cuba/",
+   "https://g1.globo.com/politica/noticia/2026/12/23/brasil-diz-que-exercicios-militares-dos-eua-perto-de-cuba-e-ameaca-a-paz-e-que-acao-militar-agravaria-tragedia-humanitaria.ghtml"
+  ],
+  "tokens": [
+   "acao",
+   "agrava",
+   "alerta",
+   "ameaca",
+   "brasil",
+   "caso",
+   "cuba",
+   "emite",
+   "eua",
+   "exerci",
+   "forca",
+   "humani",
+   "itamar",
+   "milita",
+   "nota",
+   "paz",
+   "perto",
+   "repudi",
+   "sao",
+   "traged",
+   "uso"
+  ],
+  "video_id": "Ye2LWyrsFNI",
+  "fotos": [
+   "File:Campanha do Brasil para integrar, pela 11ª vez, o Conselho de Segurança das Nações Unidas (CSNU).webm",
+   "File:Visita do Secretário de Defesa dos EUA visita o Ministério das Relações Exteriores do Brasil. (43114806375).jpg",
+   "File:Donald Trump signs executive orders on January 30, 2025.webm",
+   "File:Visita do Secretário de Defesa dos EUA visita o Ministério das Relações Exteriores do Brasil. (30152388838).jpg",
+   "File:Donald Trump mugshot.jpg",
+   "File:Maithripala Sirisena, Donald Trump, Melania Trump, Jayanthi Sirisena.jpg"
   ]
  }
 ]
