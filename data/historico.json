@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-12T23:39:43.609699+00:00",
-  "manchete": "Lula quer governo de coalizão e união",
-  "titulo": "Lula defende governo de coalizao e uniao apos eleicoes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/lula-diz-que-quer-um-governo-de-coalizao-e-o-mais-democratico-possivel.htm",
-   "https://www.poder360.com.br/poder-governo/em-clima-de-natal-lula-diz-que-eleicao-acabou-e-agora-quer-coalizao/"
-  ],
-  "tokens": [
-   "acabou",
-   "agora",
-   "clima",
-   "coaliz",
-   "democr",
-   "eleica",
-   "govern",
-   "lula",
-   "natal",
-   "possiv",
-   "quer"
-  ],
-  "video_id": "dlNEGgdk8eA",
-  "fotos": [
-   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
-   "File:Memorial J Kubitschek Brasilia 2009.jpg",
-   "File:Brasilia, Brazil.webm",
-   "File:Memorial J Kubitschek Brasilia statue.jpg"
-  ]
- },
- {
   "data": "2026-12-13T00:09:38.773168+00:00",
   "manchete": "OAB aciona STF contra PEC do ajuste fiscal",
   "titulo": "OAB aciona STF contra PEC do ajuste fiscal aprovada pelo Congresso",
@@ -12580,6 +12550,33 @@
   "video_id": "Y_AAs-4KCq4",
   "fotos": [
    "File:Presidente Jair Bolsonaro visita Muro das Lamentações em Jerusalém.webm"
+  ]
+ },
+ {
+  "data": "2026-12-24T02:09:42.013844+00:00",
+  "manchete": "MST pede saída de ministra a Lula",
+  "titulo": "MST pede a Lula saída de ministra do Desenvolvimento Agrário",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml"
+  ],
+  "tokens": [
+   "agrari",
+   "desenv",
+   "lula",
+   "minist",
+   "mst",
+   "pede",
+   "reune",
+   "saida"
+  ],
+  "video_id": "5ZGC1DFq3Cc",
+  "fotos": [
+   "File:ENTREVISTA- João Pedro Stedile (MST) fala sobre a atual conjuntura política.webm",
+   "File:MST 004.jpg",
+   "File:MST 003.jpg"
   ]
  }
 ]
