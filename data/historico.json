@@ -1,25 +1,5 @@
 [
  {
-  "data": "2026-12-13T17:10:55.922350+00:00",
-  "manchete": "Comissão aprova projeto para jovens de 16 anos dirigirem",
-  "titulo": "Comissão aprova proposta para jovens de 16 anos dirigirem no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/automoveis/jovens-de-16-anos-poderao-dirigir-entenda-o-que-foi-aprovado-na-camara/"
-  ],
-  "tokens": [
-   "16",
-   "aprova",
-   "camara",
-   "dirigi",
-   "entend",
-   "jovens",
-   "podera"
-  ],
-  "video_id": "A-CfoRwsZWM",
-  "fotos": []
- },
- {
   "data": "2026-12-13T17:40:06.481229+00:00",
   "manchete": "OAB aciona STF contra emenda do ajuste fiscal",
   "titulo": "OAB aciona STF contra emenda do ajuste fiscal aprovada pelo governo",
@@ -12570,6 +12550,29 @@
   "fotos": [
    "File:Eduardo Bolsonaro (SP).jpg",
    "File:Eduardo Bolsonaro 2019.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T19:39:10.229182+00:00",
+  "manchete": "Ex-prefeito assume vaga na Câmara",
+  "titulo": "Ex-prefeito Ruy Muniz vai assumir vaga na Câmara em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/ex-prefeito-assume-vaga-na-camara-apos-indicacao-de-novo-ministro.ghtm"
+  ],
+  "tokens": [
+   "apos",
+   "assume",
+   "camara",
+   "indica",
+   "minist",
+   "novo",
+   "prefei",
+   "vaga"
+  ],
+  "video_id": "FBc61ftVtQA",
+  "fotos": [
+   "File:Presidente Michel Temer se reuniu com líderes da base aliada da Câmara dos Deputados.webm"
   ]
  }
 ]
