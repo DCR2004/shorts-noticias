@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-13T13:40:15.374538+00:00",
-  "manchete": "Tereza Cristina busca votos do PT para o Senado",
-  "titulo": "Tereza Cristina diz que aceitaria votos do PT na disputa pelo Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/tereza-cristina-diz-aceitar-votos-do-pt-para-a-presidencia-do-senado/"
-  ],
-  "tokens": [
-   "cristi",
-   "disput",
-   "nao",
-   "presid",
-   "rejeit",
-   "senado",
-   "tereza",
-   "votos"
-  ],
-  "video_id": "YfzdR141Tpw",
-  "fotos": [
-   "File:Chuvas em Minas Gerais.webm",
-   "File:Tereza Cristina Corrêa da Costa Dias.jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50955828058).jpg",
-   "File:Entrevistas Diversas (33317612900).jpg",
-   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 46.jpg"
-  ]
- },
- {
   "data": "2026-12-13T14:10:26.158001+00:00",
   "manchete": "Energia para data centers divide setor no Brasil",
   "titulo": "Regra de energia para data centers gera debate no Brasil",
@@ -12578,6 +12551,33 @@
   "video_id": "o2pxQfT2-Q4",
   "fotos": [
    "File:Altineu Côrtes.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T16:09:55.619070+00:00",
+  "manchete": "Contag defende permanência de ministra",
+  "titulo": "Contag defende ministra do Desenvolvimento Agrário e rejeita controle do MST",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml"
+  ],
+  "tokens": [
+   "agrari",
+   "contag",
+   "defend",
+   "desenv",
+   "minist",
+   "mst",
+   "pasta"
+  ],
+  "video_id": "GTPWnENRKcc",
+  "fotos": [
+   "File:MST chega à Cinelândia no Ato em Defesa da Democracia, Direitos Trabalhistas e Presidenta Dilma..webm",
+   "File:Ministério de Desenvolvimento Agrário e Agricultura Familiar - Defeso Eleitoral.png",
+   "File:Recebe em audiência o ministro do Desenvolvimento Agrário, Patrus Ananias. (16855364751).jpg",
+   "File:23-01-2026 - Sessão de Encerramento do 14.º Encontro Nacional do Movimento dos Trabalhadores Rurais Sem Terra (MST).jpg"
   ]
  }
 ]
