@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-13T11:42:10.971708+00:00",
-  "manchete": "Putin no G20 por vídeo e Zelensky de fora",
-  "titulo": "Putin participará do G20 por vídeo e Zelensky fica de fora",
-  "categoria": "MUNDO",
-  "links": [
-   "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml",
-   "https://www.gazetadopovo.com.br/mundo/putin-participara-da-cupula-do-g20-por-zoom-diz-trump-kremlin-confirma/",
-   "https://www.cnnbrasil.com.br/internacional/trump-diz-que-putin-participara-do-g20-por-video-zelensky-fica-de-fora/"
-  ],
-  "tokens": [
-   "confir",
-   "cupula",
-   "exclus",
-   "fica",
-   "fora",
-   "g20",
-   "kremli",
-   "lament",
-   "partic",
-   "putin",
-   "trump",
-   "ucrani",
-   "zelens",
-   "zoom"
-  ],
-  "video_id": "tB9eS_Mcux0",
-  "fotos": [
-   "File:Vladimir Putin address to citizens 2020-04-02.ogv",
-   "File:Meeting of Vladimir Putin and Alexander Lukashenko 02 (22-02-2021).jpg",
-   "File:Donald Trump signs executive orders on February 3, 2025.webm",
-   "File:Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
-   "File:Donald Trump swearing in ceremony.jpg",
-   "File:Donald Trump RNC July 2016.jpg"
-  ]
- },
- {
   "data": "2026-12-13T12:10:28.864851+00:00",
   "manchete": "MP recomenda suspender posse na Câmara de Belém",
   "titulo": "MP recomenda suspender posse na Câmara de Belém",
@@ -12599,6 +12563,32 @@
   "fotos": [
    "File:Grace Mendonça é a primeira mulher a comandar a Advocacia-Geral da União.webm",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T14:09:53.520979+00:00",
+  "manchete": "Lula deve indicar Marco Aurélio para a Justiça",
+  "titulo": "Lula deve indicar Marco Aurélio de Carvalho para o Ministério da Justiça",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/advogado-de-lulinha-deve-comandar-ministerio-da-justica/",
+   "https://www.gazetadopovo.com.br/republica/lula-escolhe-advogado-de-lulinha-para-comandar-ministerio-da-justica/"
+  ],
+  "tokens": [
+   "advoga",
+   "comand",
+   "deve",
+   "escolh",
+   "justic",
+   "lula",
+   "lulinh",
+   "minist"
+  ],
+  "video_id": "0h46HSsRnR0",
+  "fotos": [
+   "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
+   "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg",
+   "File:Geraldo Alckmin 2016 (cropped).jpg"
   ]
  }
 ]
