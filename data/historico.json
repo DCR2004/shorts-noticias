@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-13T19:11:15.296043+00:00",
-  "manchete": "Aguinaldo tenta votar marco da IA na Câmara",
-  "titulo": "Aguinaldo Ribeiro tenta destravar marco da IA na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/aguinaldo-quer-destravar-marco-da-ia-em-gesto-ao-governo-lula/"
-  ],
-  "tokens": [
-   "aguina",
-   "destra",
-   "gesto",
-   "govern",
-   "lula",
-   "marco",
-   "quer"
-  ],
-  "video_id": "HiJk5skSO7Y",
-  "fotos": [
-   "File:Deputado Aguinaldo Ribeiro.jpg",
-   "File:Entrevista com líderes da Câmara após reunião com Temer (34755858534).jpg",
-   "File:Senado Federal do Brasil Plenário do Senado (15023826368).jpg",
-   "File:Senado Federal do Brasil Plenário do Senado (15210353725).jpg"
-  ]
- },
- {
   "data": "2026-12-13T19:39:02.901192+00:00",
   "manchete": "Presidente do IBGE defende big tech pública",
   "titulo": "Presidente do IBGE defende criação de big tech pública com quatro estatais",
@@ -12559,6 +12534,39 @@
   "video_id": "aqZpwWiTrl4",
   "fotos": [
    "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm"
+  ]
+ },
+ {
+  "data": "2026-12-24T21:39:46.225668+00:00",
+  "manchete": "Projeto propõe fim de notas de R$ 50, R$ 100 e R$ 200",
+  "titulo": "Projeto na Câmara quer tirar de circulação notas de R$ 50, R$ 100 e R$ 200",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/notas-de-r-50-r-100-e-r-200-podem-sair-de-circulacao-entenda-a-proposta/",
+   "https://revistaoeste.com/politica/deputado-do-pt-quer-acabar-com-as-notas-de-r-50-r-100-e-r-200/"
+  ],
+  "tokens": [
+   "100",
+   "200",
+   "50",
+   "acabar",
+   "circul",
+   "deputa",
+   "entend",
+   "notas",
+   "podem",
+   "propos",
+   "quer",
+   "sair"
+  ],
+  "video_id": "rAcl8DurmzY",
+  "fotos": [
+   "File:Polêmicas Contemporâneas -10 - Paulo Teixeira - Democracia e Golpe.webm",
+   "File:Deputado Estadual (PT) Paulo Teixeira (17178781810).jpg",
+   "File:Deputados pedem ao STF para suspender tramitação da Reforma da Previdência.webm",
+   "File:01.01.2023 - Posse de Paulo Teixeira, Ministro de Estado de Estado do Desenvolvimento Agrário (52625893427).jpg",
+   "File:Banco Central do Brasil 1966.jpg",
+   "File:Edifício sede do Banco Central do Brasil (16607833736).jpg"
   ]
  }
 ]
