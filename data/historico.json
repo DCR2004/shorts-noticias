@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-13T15:10:31.745458+00:00",
-  "manchete": "PDT deve perder Ministério da Previdência",
-  "titulo": "PDT deve perder comando do Ministério da Previdência Social no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml"
-  ],
-  "tokens": [
-   "desgas",
-   "pasta",
-   "pdt",
-   "perder",
-   "preste",
-   "previd"
-  ],
-  "video_id": "VM6iTKsO1dk",
-  "fotos": [
-   "File:Comissão de Etica Pública recomenda exoneração do ministro do Trabalho, Carlos Lupi.webm",
-   "File:Carlos Lupi. CAS - Comissão de Assuntos Sociais.jpg",
-   "File:INSS realiza vistorias em agências para garantir segurança.webm",
-   "File:Dagoberto Nogueira Filho, Carlos Lupi e Michel Temer.jpg",
-   "File:CPIPREV - CPI da Previdência (36461015002).jpg",
-   "File:CPIPREV - CPI da Previdência (35793912644).jpg"
-  ]
- },
- {
   "data": "2026-12-13T15:39:16.476079+00:00",
   "manchete": "Congresso aprova volta de doações empresariais",
   "titulo": "Congresso aprova volta de doacoes de empresas para campanhas politicas",
@@ -12581,6 +12553,37 @@
   "video_id": "f4hpxT4-nLM",
   "fotos": [
    "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm"
+  ]
+ },
+ {
+  "data": "2026-12-24T17:39:25.979330+00:00",
+  "manchete": "Moraes reduz pena de condenados do 8 de Janeiro",
+  "titulo": "Alexandre de Moraes reduz pena de condenados pelos ataques de 8 de Janeiro",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml"
+  ],
+  "tokens": [
+   "8",
+   "ataque",
+   "cadeir",
+   "conden",
+   "fez",
+   "janeir",
+   "live",
+   "moraes",
+   "pena",
+   "reduz",
+   "stf"
+  ],
+  "video_id": "Xq0kvcqr32o",
+  "fotos": [
+   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm",
+   "File:Supremo Tribunal Federal em Brasília.JPG",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG",
+   "File:Lembranças de Brasília 2023.jpg",
+   "File:Lembranças de Brasília em forma de souvenir.jpg"
   ]
  }
 ]
