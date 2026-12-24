@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-13T11:11:45.102862+00:00",
-  "manchete": "STF julga escala 5x2 antes do recesso",
-  "titulo": "STF julga escala 5x2 e Lei da Dosimetria antes do recesso",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "antes",
-   "caso",
-   "dosime",
-   "master",
-   "pautas",
-   "penden",
-   "recess",
-   "stf"
-  ],
-  "video_id": "ve_GtLFe82I",
-  "fotos": [
-   "File:África Agora- \"O Tribunal Supremo parece uma casa de gangsters\", diz Rafael Marques.webm",
-   "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
-   "File:Supreme Federal Court - Statue.jpg",
-   "File:Flávio Dino no voto da Ação Penal (AP) 2668.jpg"
-  ]
- },
- {
   "data": "2026-12-13T11:42:10.971708+00:00",
   "manchete": "Putin no G20 por vídeo e Zelensky de fora",
   "titulo": "Putin participará do G20 por vídeo e Zelensky fica de fora",
@@ -12600,6 +12572,33 @@
   "fotos": [
    "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
    "File:Plenário do Senado (14619893492).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T13:39:21.609567+00:00",
+  "manchete": "Acordo de R$ 19 bi alivia dívida de Minas Gerais",
+  "titulo": "Governo autoriza acordo de R$ 19 bilhões para aliviar dívida de Minas Gerais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/cleitinho-e-agu-anunciam-acordo-de-r-19-bi-para-aliviar-divida-de-mg/",
+   "https://www.metropoles.com/minas-gerais/cleitinho-anuncia-avanco-para-abater-divida-de-mg-em-r-19-bilhoes"
+  ],
+  "tokens": [
+   "19",
+   "abater",
+   "acordo",
+   "agu",
+   "alivia",
+   "anunci",
+   "avanco",
+   "bilhoe",
+   "cleiti",
+   "divida"
+  ],
+  "video_id": "GO7VbQJWVBM",
+  "fotos": [
+   "File:Grace Mendonça é a primeira mulher a comandar a Advocacia-Geral da União.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg"
   ]
  }
 ]
