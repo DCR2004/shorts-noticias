@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-13T10:10:48.429943+00:00",
-  "manchete": "Natal em SP tem apuração do MP e troca de peças",
-  "titulo": "Decoração de Natal em SP vira alvo de apuração do Ministério Público",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/decoracao-de-natal-da-gestao-nunes-enfrenta-falha-eletrica-afastamento-de-fiscais-e-troca-de-pecas.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/decoracao-de-natal-da-gestao-nunes-enfrenta-falha-eletrica-afastamento-de-fiscais-e-troca-de-pecas.shtml"
-  ],
-  "tokens": [
-   "afasta",
-   "decora",
-   "eletri",
-   "enfren",
-   "falha",
-   "fiscai",
-   "gestao",
-   "natal",
-   "nunes",
-   "pecas",
-   "troca"
-  ],
-  "video_id": "KjLqDLfA42o",
-  "fotos": [
-   "File:Visit of Ricardo Lagos, President of Chile, to Romano Prodi and Christopher Patten (I-037271).webm",
-   "File:O Vice-governador Rodrigo Garcia e o prefeito de São Paulo Ricardo Nunes participam, neste sábado, 5, do Dia D para a aplicação da segunda dose da vacina contra Covid-19 que está atrasada - 51227655665.jpg",
-   "File:Domenica all' avenida Paulista - SP - BR.webm",
-   "File:Ricardo Nunes na Alesp.jpg",
-   "File:Reflection of Parque Cultural Paulista building in Avenida Paulista, Brazil.jpg",
-   "File:Protests opposing Venezuelan Bolivarian Revolution in Avenida Paulista, São Paulo, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-13T10:41:50.832800+00:00",
   "manchete": "PL paga R$ 900 mil para entidade ligada a filiado",
   "titulo": "PL repassa R$ 900 mil a associação de candidato derrotado",
@@ -12606,6 +12574,31 @@
    "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470662).jpg",
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095608621).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T12:42:52.027602+00:00",
+  "manchete": "Congresso suspende resolução sobre aborto legal",
+  "titulo": "Congresso suspende resolução do Conanda sobre aborto legal para vítimas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/congresso-suspende-resolucao-que-orienta-abortos-a-vitimas-de-estupro/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-suspende-resolucao-que-orienta-abortos-vitimas-de-estupro"
+  ],
+  "tokens": [
+   "aborto",
+   "congre",
+   "estupr",
+   "orient",
+   "resolu",
+   "suspen",
+   "vitima"
+  ],
+  "video_id": "wP2EIEYpu9Q",
+  "fotos": [
+   "File:Brasília foi inaugurada em 21 de abril de 1960.webm",
+   "File:Damares Alves 2025.jpg",
+   "File:Ministra Damares no MCTI (50567935507).jpg"
   ]
  }
 ]
