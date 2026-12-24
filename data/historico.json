@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-12T22:39:03.706907+00:00",
-  "manchete": "STF mantem afastamento de oficial trans",
-  "titulo": "STF mantem afastamento de oficial trans da Marinha",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-afastamento-compulsorio-de-ex-oficial-da-marinha-que-fez-transicao-de-genero.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-afastamento-compulsorio-de-ex-oficial-da-marinha-que-fez-transicao-de-genero.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-afastamento-compulsorio-de-ex-oficial-da-marinha-que-fez-transicao-de-genero.shtml"
-  ],
-  "tokens": [
-   "afasta",
-   "compul",
-   "fez",
-   "genero",
-   "mantem",
-   "marinh",
-   "moraes",
-   "oficia",
-   "transi"
-  ],
-  "video_id": "ryQD5biuZAU",
-  "fotos": [
-   "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm",
-   "File:20250731 091348 pagenumber-3.png",
-   "File:20250731 091348 pagenumber-1.png"
-  ]
- },
- {
   "data": "2026-12-12T23:09:41.398984+00:00",
   "manchete": "Sonia Braga cobra veto ao PL do streaming",
   "titulo": "Sonia Braga cobra vetos de Lula ao projeto de regulamentacao do streaming",
@@ -12576,5 +12548,36 @@
    "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
    "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm"
   ]
+ },
+ {
+  "data": "2026-12-24T01:09:47.738130+00:00",
+  "manchete": "Dallagnol rebate críticas de Gilmar Mendes",
+  "titulo": "Deltan Dallagnol rebate críticas de Gilmar Mendes sobre a Operação Lava Jato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/dallagnol-chama-gilmar-mendes-de-grinch-do-supremo/",
+   "https://www.gazetadopovo.com.br/republica/gilmar-mendes-ataca-operacao-lava-jato-e-revela-perseguicao-a-deltan-dallagnol/",
+   "https://www.gazetadopovo.com.br/republica/gilmar-mendes-acusa-dallagnol-discurso-farsesco-perseguicao/"
+  ],
+  "tokens": [
+   "acusa",
+   "ataca",
+   "chama",
+   "dallag",
+   "deltan",
+   "discur",
+   "farses",
+   "gilmar",
+   "grinch",
+   "jato",
+   "lava",
+   "mendes",
+   "operac",
+   "perseg",
+   "revela",
+   "suprem"
+  ],
+  "video_id": "xcrrnIbF0aY",
+  "fotos": []
  }
 ]
