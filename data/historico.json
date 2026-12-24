@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-13T00:09:38.773168+00:00",
-  "manchete": "OAB aciona STF contra PEC do ajuste fiscal",
-  "titulo": "OAB aciona STF contra PEC do ajuste fiscal aprovada pelo Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-questiona-pec-do-ajuste-no-stf-e-fala-em-calote-de-precatorios-e-de-direitos-previdenciarios.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "calote",
-   "direit",
-   "fala",
-   "oab",
-   "pec",
-   "precat",
-   "previd",
-   "questi",
-   "stf"
-  ],
-  "video_id": "ApNxKWrieTU",
-  "fotos": []
- },
- {
   "data": "2026-12-13T00:40:02.635997+00:00",
   "manchete": "Corte de beneficios fiscais pode render R$ 48 bi",
   "titulo": "Corte de beneficios fiscais na PEC do ajuste fiscal pode render 48 bilhoes",
@@ -12577,6 +12552,32 @@
    "File:ENTREVISTA- João Pedro Stedile (MST) fala sobre a atual conjuntura política.webm",
    "File:MST 004.jpg",
    "File:MST 003.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T02:39:46.843641+00:00",
+  "manchete": "PEC uniformiza regras do BPC e INSS",
+  "titulo": "Governo promulga PEC para uniformizar regras do BPC e INSS",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "bpc",
+   "fiscal",
+   "indevi",
+   "judici",
+   "pec",
+   "reduzi",
+   "regras",
+   "unifor"
+  ],
+  "video_id": "45j2zL8-kM4",
+  "fotos": [
+   "File:Palácio do Planalto reflexcao em Rosa.jpg",
+   "File:Palácio do Planalto (14277980235).jpg"
   ]
  }
 ]
