@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-12T22:09:27.567744+00:00",
-  "manchete": "Nunes Marques vota para barrar recurso",
-  "titulo": "TSE vota recurso de Bolsonaro contra inelegibilidade",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/nunes-marques-vota-para-barrar-recurso-de-bolsonaro-contra-inelegibilidade-no-tse/"
-  ],
-  "tokens": [
-   "barrar",
-   "bolson",
-   "ineleg",
-   "marque",
-   "nunes",
-   "recurs",
-   "tse",
-   "vota"
-  ],
-  "video_id": "EhZ7btrnYUA",
-  "fotos": [
-   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1).jpg",
-   "File:Presidente Jair Messias Bolsonaro.jpg"
-  ]
- },
- {
   "data": "2026-12-12T22:39:03.706907+00:00",
   "manchete": "STF mantem afastamento de oficial trans",
   "titulo": "STF mantem afastamento de oficial trans da Marinha",
@@ -12573,6 +12548,33 @@
   "fotos": [
    "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
    "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T00:39:38.011170+00:00",
+  "manchete": "TSE abre ação contra chapa de Lula e Alckmin",
+  "titulo": "TSE abre ação contra chapa de Lula e Alckmin por abuso de poder",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/23/tse-abre-acao-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico.htm"
+  ],
+  "tokens": [
+   "abre",
+   "abuso",
+   "acao",
+   "alckmi",
+   "chapa",
+   "econom",
+   "lula",
+   "poder",
+   "politi",
+   "supost",
+   "tse"
+  ],
+  "video_id": "nbtcVoTPBqI",
+  "fotos": [
+   "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
+   "File:Presidente do TSE diz que eleição ocorreu com segurança apesar de prorrogação inédita.webm"
   ]
  }
 ]
