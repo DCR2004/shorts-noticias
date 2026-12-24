@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-13T17:40:06.481229+00:00",
-  "manchete": "OAB aciona STF contra emenda do ajuste fiscal",
-  "titulo": "OAB aciona STF contra emenda do ajuste fiscal aprovada pelo governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/ajuste-fiscal-faz-constituicao-dobrar-de-tamanho-em-relacao-a-1988/",
-   "https://www.poder360.com.br/poder-justica/oab-aciona-stf-contra-emenda-constitucional-do-ajuste-fiscal/"
-  ],
-  "tokens": [
-   "1988",
-   "aciona",
-   "acresc",
-   "ajuste",
-   "apos",
-   "consti",
-   "dobra",
-   "emenda",
-   "fiscal",
-   "oab",
-   "relaca",
-   "stf",
-   "tamanh",
-   "texto"
-  ],
-  "video_id": "oMAv3Qm-93c",
-  "fotos": [
-   "File:Felipe Santa Cruz, Presidente da OAB, fala sobre Pinheirinho.webm",
-   "File:Ordem dos Advogados do Brasil - Rio Grande do Sul 0.jpg",
-   "File:Google Earth Timelapse- Brasilia, Brazil.webm",
-   "File:Número de advogados Brasil.png",
-   "File:Brasilia, Brazil.jpg",
-   "File:Brasilia night.jpg"
-  ]
- },
- {
   "data": "2026-12-13T18:09:21.624249+00:00",
   "manchete": "AGU pede ao STF manutenção de regras da escala 5x2",
   "titulo": "AGU defende regras da escala 5x2 no STF e rejeita adiamento",
@@ -12574,5 +12539,27 @@
   "fotos": [
    "File:Presidente Michel Temer se reuniu com líderes da base aliada da Câmara dos Deputados.webm"
   ]
+ },
+ {
+  "data": "2026-12-24T20:10:07.332077+00:00",
+  "manchete": "Segurança da posse de Lula é revista após ameaça",
+  "titulo": "Seguranca para a posse de Lula e revista apos ameaca de atentado em Brasilia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17435219",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-e-df-revisam-planos-de-seguranca-para-posse-de-lula-apos-ameaca-de-atentado.shtml"
+  ],
+  "tokens": [
+   "ameaca",
+   "apos",
+   "atenta",
+   "lula",
+   "planos",
+   "posse",
+   "revisa",
+   "segura"
+  ],
+  "video_id": "Dl1yhs4uefg",
+  "fotos": []
  }
 ]
