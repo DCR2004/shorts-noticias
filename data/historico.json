@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-12T21:39:51.504376+00:00",
-  "manchete": "Michelle rebate críticas de Flávio Bolsonaro",
-  "titulo": "Michelle Bolsonaro rebate críticas do enteado Flávio Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/michelle-rebate-cobranca-de-flavio-por-apoio-a-marinho-e-diz-estar-cuidando-do-marido/"
-  ],
-  "tokens": [
-   "apoio",
-   "cobran",
-   "cuidan",
-   "estar",
-   "flavio",
-   "marido",
-   "marinh",
-   "michel",
-   "rebate"
-  ],
-  "video_id": "CSvp68lBn8Y",
-  "fotos": [
-   "File:Conheça Jair Bolsonaro, candidato à reeleição no Brasil.webm",
-   "File:Michelle Bolsonaro e Jair Bolsonaro.jpg",
-   "File:Testemunho de empresário pode pôr em risco o governo de Jair Bolsonaro.webm",
-   "File:Michelle Bolsonaro acena.jpg",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS.jpg",
-   "File:Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-12T22:09:27.567744+00:00",
   "manchete": "Nunes Marques vota para barrar recurso",
   "titulo": "TSE vota recurso de Bolsonaro contra inelegibilidade",
@@ -12575,6 +12546,33 @@
    "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
    "File:Jair Bolsonaro 71st birthday of Israel.jpg",
    "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T00:09:42.711756+00:00",
+  "manchete": "Dino defende STF após operação contra atentados",
+  "titulo": "Flávio Dino defende STF após operação contra suspeitos de atentados",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/dino-usa-operacao-policial-para-defender-atuacao-do-stf/",
+   "https://www.gazetadopovo.com.br/republica/dino-operacao-contra-suspeitos-atentados-defender-atuacao-stf/"
+  ],
+  "tokens": [
+   "atenta",
+   "atuaca",
+   "defend",
+   "dino",
+   "flavio",
+   "operac",
+   "polici",
+   "stf",
+   "suspei",
+   "usa"
+  ],
+  "video_id": "Q2KB9hN-NRY",
+  "fotos": [
+   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803517).jpg",
+   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53539757383).jpg"
   ]
  }
 ]
