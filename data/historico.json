@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-13T14:41:23.604487+00:00",
-  "manchete": "Segunda morte por fumaça em Santarém",
-  "titulo": "Santarém registra segunda morte por intoxicação devido a queimadas",
-  "categoria": "CLIMA",
-  "links": [
-   "https://www.poder360.com.br/poder-sustentavel/para-santarem-tem-2a-morte-por-intoxicacao-causada-por-queimadas/",
-   "https://www.cartacapital.com.br/sociedade/santarem-tem-segunda-morte-por-intoxicacao-causada-por-queimadas/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/santarem-registra-2a-morte-por-inalacao-de-fumaca-causada-por-incendios.shtml"
-  ],
-  "tokens": [
-   "causad",
-   "fumaca",
-   "inalac",
-   "incend",
-   "intoxi",
-   "morte",
-   "queima",
-   "regist",
-   "santar",
-   "segund"
-  ],
-  "video_id": "FzmzKXKNQ7Y",
-  "fotos": [
-   "File:Mil professores reafirmam em Santarém palavras de ordem em defesa da carreira.webm",
-   "File:Santarém May 2015-9a.jpg",
-   "File:Defesa Civil - Apoio a Petrópolis (RJ).webm",
-   "File:Orla de Santarém - Pará (Brasil).JPG",
-   "File:Solenidade Medalha da Defesa Civil de São Paulo (47480922511).jpg",
-   "File:Solenidade Medalha da Defesa Civil de São Paulo (40514782623).jpg"
-  ]
- },
- {
   "data": "2026-12-13T15:10:31.745458+00:00",
   "manchete": "PDT deve perder Ministério da Previdência",
   "titulo": "PDT deve perder comando do Ministério da Previdência Social no governo Lula",
@@ -12577,6 +12545,42 @@
   "fotos": [
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095608191).jpg",
    "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47095607981).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T17:10:51.285648+00:00",
+  "manchete": "PGR pede que Fachin reassuma caso Master",
+  "titulo": "PGR pede que Fachin reassuma relatoria do caso Master no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/gonet-pede-volta-imediata-de-fachin-ao-comando-do-caso-master.ghtm",
+   "https://www.cnnbrasil.com.br/politica/pgr-pede-que-fachin-retome-relatoria-e-supervisao-do-caso-master/",
+   "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+   "https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-retirada-imediata-do-caso-master-das-maos-de-andre-mendonca"
+  ],
+  "tokens": [
+   "assuma",
+   "caso",
+   "comand",
+   "defini",
+   "fachin",
+   "gonet",
+   "lugar",
+   "master",
+   "mendon",
+   "pede",
+   "pgr",
+   "proces",
+   "reassu",
+   "relato",
+   "retome",
+   "stf",
+   "superv",
+   "todos"
+  ],
+  "video_id": "f4hpxT4-nLM",
+  "fotos": [
+   "File:Polícia Federal inicia Operação permanente de bloqueio do Rio Paraná.webm"
   ]
  }
 ]
