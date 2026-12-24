@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-13T13:11:58.518791+00:00",
-  "manchete": "Maioridade penal deve ser debatida no STF",
-  "titulo": "Redução da maioridade penal deve ser decidida pelo STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml"
-  ],
-  "tokens": [
-   "avalia",
-   "chegar",
-   "debate",
-   "deve",
-   "maiori",
-   "minist",
-   "penal",
-   "stf"
-  ],
-  "video_id": "HG1h1gMxrDU",
-  "fotos": [
-   "File:Auxílio Brasil 11.webm",
-   "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
-   "File:Legislação sobre livro e leitura (Câmara dos Deputados do Brasil).JPG",
-   "File:Congresso Nacional do Brasil - Purple Day (2).jpg",
-   "File:Congresso Nacional do Brasil - Purple Day (3).jpg"
-  ]
- },
- {
   "data": "2026-12-13T13:40:15.374538+00:00",
   "manchete": "Tereza Cristina busca votos do PT para o Senado",
   "titulo": "Tereza Cristina diz que aceitaria votos do PT na disputa pelo Senado",
@@ -12585,5 +12558,26 @@
   ],
   "video_id": "SyaNjdVMiGY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-24T15:39:03.492026+00:00",
+  "manchete": "Divergência no PL sobre presidência da Câmara",
+  "titulo": "Divergência no PL sobre apoio a Hugo Motta na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/altineu-critica-isolamento-do-pl-e-diverge-de-flavio-na-camara/"
+  ],
+  "tokens": [
+   "altine",
+   "camara",
+   "critic",
+   "diverg",
+   "flavio",
+   "isolam"
+  ],
+  "video_id": "o2pxQfT2-Q4",
+  "fotos": [
+   "File:Altineu Côrtes.jpg"
+  ]
  }
 ]
