@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-13T16:39:22.430946+00:00",
-  "manchete": "Água mineral pode ter imposto zero",
-  "titulo": "Nikolas Ferreira propoe incluir agua mineral na Cesta Basica",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/nikolas-ferreira-propoe-isentar-agua-mineral-de-imposto/"
-  ],
-  "tokens": [
-   "agua",
-   "impost",
-   "isenta",
-   "minera",
-   "nikola",
-   "propoe"
-  ],
-  "video_id": "MJDskD78hyk",
-  "fotos": [
-   "File:O Cristão e a Política Nikolas Ferreira.webm",
-   "File:Nikolas Ferreira, vereador.jpg",
-   "File:Nikole Ferreira.jpg",
-   "File:2023-06-19 Seminário Reforma Tributária - Reginaldo Lopes 01.jpg",
-   "File:2023-06-15 FRENTE PARLAMENTAR, Reginaldo Lopes 01.jpg"
-  ]
- },
- {
   "data": "2026-12-13T17:10:55.922350+00:00",
   "manchete": "Comissão aprova projeto para jovens de 16 anos dirigirem",
   "titulo": "Comissão aprova proposta para jovens de 16 anos dirigirem no Brasil",
@@ -12572,6 +12547,29 @@
   "fotos": [
    "File:Palácio do Planalto (14091328829).jpg",
    "File:Palácio do Planalto (14091329059).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T19:10:53.636463+00:00",
+  "manchete": "Eduardo Bolsonaro critica escolhas de Lula",
+  "titulo": "Eduardo Bolsonaro critica escolha de ministros para governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/eduardo-bolsonaro-associa-indicacao-de-ministros-de-lula-a-escandalos/"
+  ],
+  "tokens": [
+   "associ",
+   "bolson",
+   "eduard",
+   "escand",
+   "indica",
+   "lula",
+   "minist"
+  ],
+  "video_id": "i6fH5e_nBB0",
+  "fotos": [
+   "File:Eduardo Bolsonaro (SP).jpg",
+   "File:Eduardo Bolsonaro 2019.jpg"
   ]
  }
 ]
