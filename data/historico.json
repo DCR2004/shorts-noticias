@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-13T15:39:16.476079+00:00",
-  "manchete": "Congresso aprova volta de doações empresariais",
-  "titulo": "Congresso aprova volta de doacoes de empresas para campanhas politicas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml"
-  ],
-  "tokens": [
-   "amplia",
-   "congre",
-   "doacoe",
-   "eleito",
-   "empres",
-   "influe",
-   "instru",
-   "lobby",
-   "volta"
-  ],
-  "video_id": "GW5ZpmaYE24",
-  "fotos": [
-   "File:Cármen Lúcia em outubro de 2019.jpg",
-   "File:Cármen Lúcia, December 2024 (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-13T16:10:44.663987+00:00",
   "manchete": "MPE pede rejeição de contas de Jair Renan",
   "titulo": "Ministério Público Eleitoral pede rejeição de contas de Jair Renan Bolsonaro",
@@ -12584,6 +12557,32 @@
    "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG",
    "File:Lembranças de Brasília 2023.jpg",
    "File:Lembranças de Brasília em forma de souvenir.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T18:09:55.838594+00:00",
+  "manchete": "Boulos segue na Secretaria-Geral da Presidência",
+  "titulo": "Boulos destaca desafio democrático ao continuar na Secretaria-Geral",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/agenda-de-democratizacao-do-estado-sera-grande-desafio-diz-boulos-sobre-permanencia-na-secretaria-geral-da-presidencia/"
+  ],
+  "tokens": [
+   "agenda",
+   "boulos",
+   "democr",
+   "desafi",
+   "estado",
+   "geral",
+   "grande",
+   "perman",
+   "presid",
+   "secret",
+   "sera"
+  ],
+  "video_id": "ugYwXFDalxs",
+  "fotos": [
+   "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm"
   ]
  }
 ]
