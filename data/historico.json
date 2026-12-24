@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-13T02:39:39.699348+00:00",
-  "manchete": "Lula inaugura Natal Alvorada em Brasília",
-  "titulo": "Lula inaugura projeto Natal Alvorada e defende união política",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
-   "https://www.poder360.com.br/poder-governo/veja-fotos-do-natal-no-palacio-da-alvorada/",
-   "https://www.metropoles.com/brasil/lula-inaugura-evento-natalino-para-a-populacao-no-palacio-da-alvorada"
-  ],
-  "tokens": [
-   "acenar",
-   "alvora",
-   "amplia",
-   "base",
-   "centra",
-   "evento",
-   "fotos",
-   "inaugu",
-   "lula",
-   "natal",
-   "natali",
-   "palaci",
-   "palco",
-   "popula",
-   "vira"
-  ],
-  "video_id": "xhTixUhf49I",
-  "fotos": [
-   "File:-AoVivo- Presidente Lula fala sobre depredação de prédios dos Três Poderes.webm",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145454).jpg",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53858776266).jpg"
-  ]
- },
- {
   "data": "2026-12-13T09:11:02.299319+00:00",
   "manchete": "Lula viaja para a Cúpula do G20 nos EUA",
   "titulo": "Lula viaja aos EUA para o G20 em meio a atritos com gestão Trump",
@@ -12624,6 +12590,33 @@
    "File:Visita do Secretário de Defesa dos EUA visita o Ministério das Relações Exteriores do Brasil. (30152388838).jpg",
    "File:Donald Trump mugshot.jpg",
    "File:Maithripala Sirisena, Donald Trump, Melania Trump, Jayanthi Sirisena.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T11:12:45.709808+00:00",
+  "manchete": "DF aprova estatal temporária para socorrer o BRB",
+  "titulo": "Câmara do DF aprova criação de estatal temporária para socorrer o BRB",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/camara-do-df-aprova-criacao-de-estatal-temporaria-para-absorver-rombo-no-brb/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb"
+  ],
+  "tokens": [
+   "absorv",
+   "aprova",
+   "brb",
+   "camara",
+   "criaca",
+   "estata",
+   "rombo",
+   "socorr",
+   "tempor",
+   "turno"
+  ],
+  "video_id": "ocYeTfZSJPA",
+  "fotos": [
+   "File:Deputada Celina Leão (2022).jpg",
+   "File:Celina Leão recebe viaturas para reforçar o combate ao feminicídio (52749286536).jpg"
   ]
  }
 ]
