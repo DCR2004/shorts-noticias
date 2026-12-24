@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-13T19:39:02.901192+00:00",
-  "manchete": "Presidente do IBGE defende big tech pública",
-  "titulo": "Presidente do IBGE defende criação de big tech pública com quatro estatais",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
-   "https://www.poder360.com.br/poder-tech/pochmann-defende-criacao-de-big-tech-publica-brasileira-no-governo-lula/"
-  ],
-  "tokens": [
-   "big",
-   "brasil",
-   "correi",
-   "criaca",
-   "datapr",
-   "defend",
-   "englob",
-   "govern",
-   "ibge",
-   "lula",
-   "nacion",
-   "pochma",
-   "presid",
-   "public",
-   "serpro",
-   "tech",
-   "telebr"
-  ],
-  "video_id": "LSSJKAsLgJk",
-  "fotos": [
-   "File:Economia política do desenvolvimento capitalista no Brasil, com Marcio Pochmann- Aula 2.webm",
-   "File:Marcio Pochmann e Adriana Flosi.jpg",
-   "File:Balanço do IBGE.webm",
-   "File:Marcio Pochmann e Adriana Flosi - 8136409879.jpg",
-   "File:População residente do munícipio de Condeúba - BA de acordo com os censos do IBGE- Brasil.png",
-   "File:Empresa Brasileira de Correios e Telégrafos (Pelotas).jpg"
-  ]
- },
- {
   "data": "2026-12-13T20:09:49.265066+00:00",
   "manchete": "Ato na Paulista pede fim de privatizações",
   "titulo": "Ato na avenida Paulista pede fim de privatizações em São Paulo",
@@ -12567,6 +12529,35 @@
    "File:01.01.2023 - Posse de Paulo Teixeira, Ministro de Estado de Estado do Desenvolvimento Agrário (52625893427).jpg",
    "File:Banco Central do Brasil 1966.jpg",
    "File:Edifício sede do Banco Central do Brasil (16607833736).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-24T22:39:50.972051+00:00",
+  "manchete": "Vizinhos na Câmara em 2027",
+  "titulo": "Lindbergh Farias e Lucas Pavanato serão vizinhos na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lindbergh-farias-e-lucas-pavanato-serao-vizinhos-de-porta-na-camara-em-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "camara",
+   "farias",
+   "lindbe",
+   "lucas",
+   "pavana",
+   "porta",
+   "serao",
+   "vizinh"
+  ],
+  "video_id": "r32kW4nxYdA",
+  "fotos": [
+   "File:Sérgio Moro e Lindberg Farias debatem sobre Lava Jato.webm",
+   "File:Dep. Lindbergh Farias.jpg",
+   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
+   "File:Senador Lindbergh por Lula 2018.jpg",
+   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
+   "File:Yudi Tamashiro na Câmara dos Deputados 1.jpg"
   ]
  }
 ]
