@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-13T20:39:33.716348+00:00",
-  "manchete": "Senador aponta articulação entre Poderes",
-  "titulo": "Senador aponta articulação para evitar punição no caso Banco Master",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicao-no-stf-no-caso-master/"
-  ],
-  "tokens": [
-   "acorda",
-   "alessa",
-   "caso",
-   "evitar",
-   "master",
-   "podere",
-   "punica",
-   "stf",
-   "vieira"
-  ],
-  "video_id": "XTCSADhruGA",
-  "fotos": [
-   "File:Sistema da Polícia Federal vai agilizar registro e posse de armas.webm",
-   "File:Alessandro Vieira (49092345087).jpg",
-   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
-   "File:Alessandro Vieira (49091630813).jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 035.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 225.jpg"
-  ]
- },
- {
   "data": "2026-12-13T21:09:37.761597+00:00",
   "manchete": "Dino defende manter escala 5 por 2 em dezembro",
   "titulo": "Flavio Dino antecipa voto e defende manter inicio da escala 5 por 2",
@@ -12565,5 +12536,46 @@
   "fotos": [
    "File:Reforma do ICMS só avança se governo criar fundos, defendem Pinheiro e Alckmin.webm"
   ]
+ },
+ {
+  "data": "2026-12-25T00:10:14.037800+00:00",
+  "manchete": "Lula fala em pronunciamento de Natal",
+  "titulo": "Lula destaca fim da escala 6 por 1 e das bets em pronunciamento",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/no-natal-lula-celebra-fim-da-6-x-1-das-bets-e-promete-tarifa-zero-em-2027/",
+   "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+   "https://www.cnnbrasil.com.br/politica/lula-promete-tarifa-zero-no-transporte-publico-aos-fins-de-semana-em-2027/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/um-realismo-esperancoso-ou-esperanca-realista-para-o-natal-e-2027.shtml"
+  ],
+  "tokens": [
+   "1",
+   "2027",
+   "6",
+   "admite",
+   "alta",
+   "bets",
+   "celebr",
+   "custo",
+   "deixar",
+   "espera",
+   "fim",
+   "fins",
+   "lula",
+   "nao",
+   "natal",
+   "promet",
+   "public",
+   "realis",
+   "semana",
+   "tarifa",
+   "transp",
+   "vida",
+   "voltar",
+   "zero"
+  ],
+  "video_id": "9jFDz6aOadQ",
+  "fotos": []
  }
 ]
