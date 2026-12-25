@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-14T11:42:49.104454+00:00",
-  "manchete": "Fazenda adia análise sobre taxa das blusinhas",
-  "titulo": "Fazenda adia avaliação sobre taxa das blusinhas e frustra varejo",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://c-level.folha.uol.com.br/negocios/2026/12/fazenda-adia-prazo-para-avaliacao-do-impacto-do-fim-da-taxa-das-blusinhas-e-frustra-varejo.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/fazenda-adia-prazo-para-avaliacao-do-impacto-do-fim-da-taxa-das-blusinhas-e-frustra-varejo.shtml"
-  ],
-  "tokens": [
-   "adia",
-   "avalia",
-   "blusin",
-   "fazend",
-   "fim",
-   "frustr",
-   "impact",
-   "prazo",
-   "taxa",
-   "varejo"
-  ],
-  "video_id": "UnCh1Rluvck",
-  "fotos": [
-   "File:Ministério da Fazenda e deputados discutem novo regime fiscal.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg",
-   "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6028.jpg",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626785013).jpg",
-   "File:01.01.2023 - Posse de Fernando Haddad, Ministro de Estado da Fazenda (52626557319).jpg"
-  ]
- },
- {
   "data": "2026-12-14T12:11:36.372056+00:00",
   "manchete": "Congresso altera pacote fiscal",
   "titulo": "Congressistas alteram pacote fiscal para preservar emendas e fundos partidários",
@@ -12467,5 +12436,32 @@
   ],
   "video_id": "7Rwx9gNGk1I",
   "fotos": []
+ },
+ {
+  "data": "2026-12-25T17:10:38.931372+00:00",
+  "manchete": "Críticas à possível indicação para a Justiça",
+  "titulo": "Sóstenes critica possível indicação de advogado de Lulinha para a Justiça",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-ministerio",
+   "https://www.poder360.com.br/poder-governo/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-a-justica/"
+  ],
+  "tokens": [
+   "advoga",
+   "critic",
+   "ida",
+   "justic",
+   "lulinh",
+   "minist",
+   "possiv",
+   "sosten"
+  ],
+  "video_id": "2i9ZTl9K98M",
+  "fotos": [
+   "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
+   "File:Sóstenes Cavalcante (cropped).jpg",
+   "File:Sóstenes Cavalcante.jpg",
+   "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
+  ]
  }
 ]
