@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-14T01:09:31.403392+00:00",
-  "manchete": "Jordy defende Marinho no Senado",
-  "titulo": "Carlos Jordy defende eleição de Rogério Marinho para presidência do Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/jordy-diz-que-vitoria-de-marinho-pode-destravar-impeachment-de-ministros-do-stf/"
-  ],
-  "tokens": [
-   "destra",
-   "impeac",
-   "jordy",
-   "marinh",
-   "minist",
-   "pode",
-   "stf",
-   "vitori"
-  ],
-  "video_id": "ws2v7GxSYck",
-  "fotos": [
-   "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm",
-   "File:Audiência Política com o Deputado Carlos Jordy (PSL-RJ) (51147761584).jpg",
-   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
-   "File:Audiência Política com o Deputado Carlos Jordy (PSL-RJ) (51148086480).jpg",
-   "File:Senador Rogerio Marinho (PL-RN) (52794804177).jpg",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg"
-  ]
- },
- {
   "data": "2026-12-14T01:40:54.573721+00:00",
   "manchete": "Michelle Bolsonaro mantém suspense sobre voto no Senado",
   "titulo": "Michelle Bolsonaro mantém suspense sobre voto na eleição do Senado",
@@ -12546,6 +12518,31 @@
   "video_id": "FCCZffSlNLY",
   "fotos": [
    "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 13.webm"
+  ]
+ },
+ {
+  "data": "2026-12-25T12:09:57.487617+00:00",
+  "manchete": "Planos Safra somam R$ 1,8 trilhão",
+  "titulo": "Planos Safra somam R$ 1,8 trilhão no terceiro mandato de Lula",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.poder360.com.br/poder-agro/planos-safra-somam-r-18-trilhao-no-3o-mandato-de-lula/"
+  ],
+  "tokens": [
+   "1",
+   "8",
+   "lula",
+   "mandat",
+   "planos",
+   "safra",
+   "somam",
+   "trilha"
+  ],
+  "video_id": "ZtOYZDkgIAU",
+  "fotos": [
+   "File:Segurança no Agronegócio durante a pandemia do novo coronavírus.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00019.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00013V.jpg"
   ]
  }
 ]
