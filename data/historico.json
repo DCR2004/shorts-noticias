@@ -1,24 +1,5 @@
 [
  {
-  "data": "2026-12-14T14:39:10.311606+00:00",
-  "manchete": "Governo envia projeto contra supersalários",
-  "titulo": "Governo envia ao Congresso projeto para acabar com supersalários",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/durigan-diz-que-governo-envia-nesta-segunda-texto-contra-supersalarios"
-  ],
-  "tokens": [
-   "confir",
-   "duriga",
-   "envio",
-   "govern",
-   "incomo",
-   "supers"
-  ],
-  "video_id": "KndwyLiGx4M",
-  "fotos": []
- },
- {
   "data": "2026-12-14T15:09:46.662106+00:00",
   "manchete": "Lula antevê desgaste na escolha de ministros",
   "titulo": "Lula enfrenta dificuldades e antevê desgaste na escolha de ministros",
@@ -12462,5 +12443,26 @@
    "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG",
    "File:Esplanada dos Ministérios (52232232753).jpg"
   ]
+ },
+ {
+  "data": "2026-12-25T20:09:45.046933+00:00",
+  "manchete": "Gleisi assume Ministério do Desenvolvimento Social",
+  "titulo": "Gleisi Hoffmann assume Ministério do Desenvolvimento Social com orçamento bilionário",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://tnonline.uol.com.br/noticias/politica/paranaense-gleisi-hoffmann-assume-2-maior-orcamento-do-governo-lula-1185171"
+  ],
+  "tokens": [
+   "assume",
+   "gleisi",
+   "govern",
+   "hoffma",
+   "lula",
+   "maior",
+   "orcame",
+   "parana"
+  ],
+  "video_id": "-1Rt5U0xuAU",
+  "fotos": []
  }
 ]
