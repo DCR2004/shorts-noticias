@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-14T17:40:53.756411+00:00",
-  "manchete": "Pesquisa Ipsos-Ipec avalia governo Lula",
-  "titulo": "Pesquisa Ipsos-Ipec aponta avaliação negativa em oito de nove áreas do governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/governo-lula-tem-avaliacao-negativa-em-8-de-9-areas-diz-ipsos-ipec/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml"
-  ],
-  "tokens": [
-   "8",
-   "9",
-   "aponta",
-   "areas",
-   "avalia",
-   "govern",
-   "ipec",
-   "ipsos",
-   "lula",
-   "maior",
-   "negati",
-   "positi"
-  ],
-  "video_id": "yBpKe0t-Nts",
-  "fotos": [
-   "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
-  ]
- },
- {
   "data": "2026-12-14T18:09:45.324729+00:00",
   "manchete": "Ameaça contra governador eleito do ES",
   "titulo": "Polícia cumpre mandado após ameaça contra governador eleito do ES",
@@ -12474,6 +12446,35 @@
    "File:13.08.2022-Lula e Janones falam sobre Auxílio Emergencial.jpg",
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória.jpg",
    "File:Presidência - 1ª reunião ministerial.webm"
+  ]
+ },
+ {
+  "data": "2026-12-25T23:39:05.901390+00:00",
+  "manchete": "Ação no STF questiona Bancada Cristã",
+  "titulo": "STF sorteia relator de ação contra criação da Bancada Cristã na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vida-e-cidadania/dino-e-sorteado-relator-de-acao-para-anular-criacao-da-bancada-crista-na-camara/",
+   "https://www.gazetadopovo.com.br/opiniao/artigos/finalmente-a-maioria-crista-ganhou-uma-bancada-na-camara/"
+  ],
+  "tokens": [
+   "acao",
+   "anular",
+   "bancad",
+   "camara",
+   "criaca",
+   "crista",
+   "dino",
+   "finalm",
+   "ganhou",
+   "maiori",
+   "relato",
+   "sortea"
+  ],
+  "video_id": "P8aqKc5-3zk",
+  "fotos": [
+   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
+   "File:Marcha das Mulheres Negras em Brasília 2015.webm"
   ]
  }
 ]
