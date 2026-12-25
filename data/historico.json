@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-13T23:40:11.633227+00:00",
-  "manchete": "Lula chama jornalista de imbecil",
-  "titulo": "Lula chama jornalista de imbecil apos critica a canal de WhatsApp",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/lula-chama-de-imbecil-jornalista-que-criticou-canal-de-whatsapp-comandado-por-janones.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-chama-de-imbecil-jornalista-que-criticou-canal-de-whatsapp-comandado-por-janones.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-chama-de-imbecil-jornalista-que-criticou-canal-de-whatsapp-comandado-por-janones.shtml"
-  ],
-  "tokens": [
-   "canal",
-   "chama",
-   "comand",
-   "critic",
-   "imbeci",
-   "janone",
-   "jornal",
-   "lula",
-   "whatsa"
-  ],
-  "video_id": "LnH_dlHLEMU",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
-   "File:Luiz Inácio Lula da Silva 03102008.jpg",
-   "File:13.08.2022-Lula e Janones falam sobre Auxílio Emergencial.jpg",
-   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória.jpg",
-   "File:GloboNews no Congresso Nacional (54296939501).jpg"
-  ]
- },
- {
   "data": "2026-12-14T00:09:58.912489+00:00",
   "manchete": "Disputa por prefeitos em São Paulo",
   "titulo": "Kassab tenta conter fuga de prefeitos do PSD em São Paulo",
@@ -12535,6 +12505,34 @@
    "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
    "File:200 anos do Senado Federal (53454234104).jpg",
    "File:Senado2006.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T09:40:22.804920+00:00",
+  "manchete": "Criação de bancada cristã na Câmara gera debate",
+  "titulo": "Câmara aprova bancada cristã e especialistas apontam debate",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml"
+  ],
+  "tokens": [
+   "amplia",
+   "bancad",
+   "camara",
+   "criaca",
+   "criado",
+   "crista",
+   "instru",
+   "minori",
+   "mudar",
+   "pode",
+   "propos",
+   "repres"
+  ],
+  "video_id": "77GXIahPEHw",
+  "fotos": [
+   "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
+   "File:Deputado Federal Hugo Motta.jpg"
   ]
  }
 ]
