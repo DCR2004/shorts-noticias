@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-14T00:09:58.912489+00:00",
-  "manchete": "Disputa por prefeitos em São Paulo",
-  "titulo": "Kassab tenta conter fuga de prefeitos do PSD em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/brasil/kassab-entra-em-guerra-fria-com-tarcisio-por-controle-do-mapa-politico-paulista/"
-  ],
-  "tokens": [
-   "contro",
-   "entra",
-   "fria",
-   "guerra",
-   "kassab",
-   "mapa",
-   "paulis",
-   "politi",
-   "tarcis"
-  ],
-  "video_id": "kYM6z50IdAo",
-  "fotos": [
-   "File:Inércia de Kassab suja calçada em frente à UBS.webm",
-   "File:Gilberto Kassab (2007).jpg",
-   "File:\"É gravíssimo eu ser a única deputada trans negra do mundo\", diz Erica Malunguinho.webm",
-   "File:Gilberto Kassab (25000936617).jpg",
-   "File:Reunião de Secretariado em São Sebastião Local São Sebastião Data 23 02 23 Crédito Vinicius Freitas Governo do Estado de São Paulo (52706747788).jpg",
-   "File:Transmissão de cargo no Palácio dos Bandeirantes - Tarcísio e Garcia.jpg"
-  ]
- },
- {
   "data": "2026-12-14T00:39:58.248808+00:00",
   "manchete": "Ala do STF articula para afastar Mendonça",
   "titulo": "Ministros do STF articulam para tirar Mendonça do caso Master",
@@ -12533,6 +12504,36 @@
   "fotos": [
    "File:Hugo Motta, Abertura da Sessão do dia 6 de agosto de 2025.jpg",
    "File:Deputado Federal Hugo Motta.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T10:40:55.591132+00:00",
+  "manchete": "PGR pede que Fachin reassuma caso Master",
+  "titulo": "PGR pede que Fachin reassuma relatoria do caso Master no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/pgr-propoe-excluir-quatro-ministros-de-eventual-sorteio-para-novo-relator-do-caso-master/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master"
+  ],
+  "tokens": [
+   "caso",
+   "eventu",
+   "exclui",
+   "fachin",
+   "master",
+   "minist",
+   "novo",
+   "pede",
+   "pgr",
+   "propoe",
+   "quatro",
+   "reassu",
+   "relato",
+   "sortei"
+  ],
+  "video_id": "3QxlbMM4EPg",
+  "fotos": [
+   "File:Assinada a nomeação de André Mendonça para o STF.webm"
   ]
  }
 ]
