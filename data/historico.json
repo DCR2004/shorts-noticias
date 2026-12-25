@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-14T09:13:08.390863+00:00",
-  "manchete": "STF analisa restrição a policiais nos gabinetes",
-  "titulo": "STF inicia votação para proibir policiais e militares em gabinetes de ministros",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-veto-a-delegados-da-pf-em-gabinetes-de-ministros/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/stf-comeca-a-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros.ghtml"
-  ],
-  "tokens": [
-   "analis",
-   "comeca",
-   "delega",
-   "discut",
-   "funcio",
-   "gabine",
-   "milita",
-   "minist",
-   "polici",
-   "proibi",
-   "propos",
-   "stf",
-   "veto"
-  ],
-  "video_id": "5wimTjF8r7E",
-  "fotos": [
-   "File:Gilmar Mendes e Celso de Mello.jpg",
-   "File:Brasilia National Congress Buildings.jpg",
-   "File:Diretor-geral da PF fala com Datena sobre cooperação internacional no combate ao crime.webm"
-  ]
- },
- {
   "data": "2026-12-14T09:44:05.056322+00:00",
   "manchete": "Lula negocia cargos com partidos do Centrão",
   "titulo": "Lula sonda dirigentes do Centrao para ampliar base no governo",
@@ -12524,6 +12493,29 @@
   "video_id": "RscsoiUOgnE",
   "fotos": [
    "File:Senado Federal promove debate sobre a segurança pública no país.webm"
+  ]
+ },
+ {
+  "data": "2026-12-25T14:13:03.264118+00:00",
+  "manchete": "Trabuco anuncia novos nomes para a Fazenda",
+  "titulo": "Trabuco define equipe da Fazenda e escolhe Helena Chagas para comunicação",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.shtml"
+  ],
+  "tokens": [
+   "chefe",
+   "comuni",
+   "fazend",
+   "minist",
+   "sera",
+   "trabuc"
+  ],
+  "video_id": "f3heYML3iBM",
+  "fotos": [
+   "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg"
   ]
  }
 ]
