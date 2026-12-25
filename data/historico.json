@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-13T23:09:07.793405+00:00",
-  "manchete": "Terceiro filho de Eduardo Bolsonaro se chamará Olavo",
-  "titulo": "Eduardo Bolsonaro e Heloisa batizam terceiro filho de Olavo em homenagem",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/eduardo-vai-dar-ao-3o-filho-nome-de-olavo-de-carvalho-em-homenagem-a-autor-conservador/",
-   "https://www.cartacapital.com.br/politica/filho-de-eduardo-bolsonaro-recebera-nome-em-homenagem-a-olavo-de-carvalho/"
-  ],
-  "tokens": [
-   "bolson",
-   "carval",
-   "eduard",
-   "escolh",
-   "filho",
-   "homena",
-   "nome",
-   "olavo",
-   "recebe"
-  ],
-  "video_id": "1BO68K6Opzg",
-  "fotos": [
-   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
-   "File:Eduardo Bolsonaro (54347392224).jpg",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (cropped).jpg",
-   "File:Jair Bolsonaro S2.jpg"
-  ]
- },
- {
   "data": "2026-12-13T23:40:11.633227+00:00",
   "manchete": "Lula chama jornalista de imbecil",
   "titulo": "Lula chama jornalista de imbecil apos critica a canal de WhatsApp",
@@ -12536,6 +12508,33 @@
    "File:Gleisi Hoffmann - Posse do Diretório Estadual do PT-SP.webm",
    "File:Serra da Cantareira, Sao Paulo.jpg",
    "File:Telephone in the Botanical Garden of Sao Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T09:11:07.357185+00:00",
+  "manchete": "Congresso prioriza Simples Nacional e IA em 2027",
+  "titulo": "Congresso prioriza Simples Nacional, IA e bets em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/congresso-deve-priorizar-simples-nacional-marco-da-ia-e-bets-em-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "bets",
+   "congre",
+   "deve",
+   "marco",
+   "nacion",
+   "priori",
+   "simple"
+  ],
+  "video_id": "8EBfCATd4s4",
+  "fotos": [
+   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
+   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg",
+   "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
+   "File:200 anos do Senado Federal (53454234104).jpg",
+   "File:Senado2006.jpg"
   ]
  }
 ]
