@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-14T15:40:48.607840+00:00",
-  "manchete": "Senado vota regra contra banco que recusar político",
-  "titulo": "Senado vota projeto para punir bancos que recusarem serviços a políticos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/senado-vota-regra-para-contas-de-politicos-com-multa-diaria-de-r-10-mil.ghtm"
-  ],
-  "tokens": [
-   "amanha",
-   "bancos",
-   "deve",
-   "discri",
-   "politi",
-   "pune",
-   "regra",
-   "senado",
-   "votar"
-  ],
-  "video_id": "gonNdhfOOtI",
-  "fotos": [
-   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm"
-  ]
- },
- {
   "data": "2026-12-14T16:10:31.223058+00:00",
   "manchete": "Lula convida Marcos Pereira para ministerio",
   "titulo": "Lula convida Marcos Pereira para ministerios e busca governabilidade",
@@ -12470,6 +12446,37 @@
   "fotos": [
    "File:Binyamin Netanyahu in court.jpg",
    "File:President Clinton has lunch with King Hussein of Jordan, Prime Minister Binyamin Netanyahu of Israel and Chairman Yasser Arafat of the Palestinian Authority in the White House libra - DPLA - 7704acf9ea5fde994cd2d01f84d89394.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T21:11:09.462993+00:00",
+  "manchete": "Michelle apoia Marinho para a presidência do Senado",
+  "titulo": "Michelle Bolsonaro apoia Rogério Marinho na disputa pelo Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/aliados-veem-apoio-de-michelle-a-marinho-como-sinal-de-que-tereza-pode-abrir-mao-da-candidatura/"
+  ],
+  "tokens": [
+   "abrir",
+   "aliado",
+   "apoio",
+   "candid",
+   "mao",
+   "marinh",
+   "michel",
+   "pode",
+   "sinal",
+   "tereza",
+   "veem"
+  ],
+  "video_id": "H3YPGdpQn8I",
+  "fotos": [
+   "File:Libras Gov - Pátria Voluntária - Presidente Michelle Bolsonaro.webm",
+   "File:Tereza Cristina Corrêa da Costa Dias.jpg",
+   "File:Ministra Tereza Cristina apresenta agronegócio brasileiro ao Oriente Médio.webm",
+   "File:Reunião com a Ministra Tereza Cristina (50955828058).jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 395.jpg"
   ]
  }
 ]
