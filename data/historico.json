@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-14T13:10:22.494724+00:00",
-  "manchete": "Governo Lula é criticado por novo ajuste fiscal",
-  "titulo": "Governo Lula enfrenta críticas nas redes sociais após novo ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/thais-bilenky/2026/12/14/governo-lula-preve-novos-investimentos-de-r-2-bilhoes-apos-ajuste-fiscal.htm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/criticas-ao-governo-lula-dominam-debate-sobre-ajuste-fiscal-nas-redes.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/criticas-ao-governo-lula-dominam-debate-sobre-ajuste-fiscal-nas-redes.shtml"
-  ],
-  "tokens": [
-   "2",
-   "ajuste",
-   "apos",
-   "bilhoe",
-   "critic",
-   "debate",
-   "domina",
-   "fiscal",
-   "govern",
-   "invest",
-   "lula",
-   "novos",
-   "preve",
-   "redes"
-  ],
-  "video_id": "RmVGX2-CrbY",
-  "fotos": [
-   "File:Pronunciamento de Natal do Presidente Lula em 2023.webm"
-  ]
- },
- {
   "data": "2026-12-14T13:44:21.578129+00:00",
   "manchete": "Mendonça suspende votação sobre delegados no STF",
   "titulo": "STF suspende votação sobre proibição de delegados em gabinetes",
@@ -12468,5 +12437,24 @@
    "File:Construção de Brasília 1959-15.jpg",
    "File:Cachoeira de Brasília 1959-2.jpg"
   ]
+ },
+ {
+  "data": "2026-12-25T18:40:48.645097+00:00",
+  "manchete": "Câmara aumenta verba e emendas batem recorde",
+  "titulo": "Camara aumenta verba de gabinetes e emendas batem recorde para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/lula-enfrenta-jabutis-e-congresso-avanca-sobre-o-orcamento.shtml"
+  ],
+  "tokens": [
+   "avanca",
+   "congre",
+   "enfren",
+   "jabuti",
+   "lula",
+   "orcame"
+  ],
+  "video_id": "LvjoK2C-kHQ",
+  "fotos": []
  }
 ]
