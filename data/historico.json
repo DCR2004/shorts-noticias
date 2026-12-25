@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-14T01:40:54.573721+00:00",
-  "manchete": "Michelle Bolsonaro mantém suspense sobre voto no Senado",
-  "titulo": "Michelle Bolsonaro mantém suspense sobre voto na eleição do Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/michelle-nutre-suspense-sobre-voto-na-eleicao-do-senado-mesmo-apos-cobranca-de-flavio/"
-  ],
-  "tokens": [
-   "apos",
-   "cobran",
-   "eleica",
-   "flavio",
-   "mesmo",
-   "michel",
-   "nutre",
-   "senado",
-   "suspen",
-   "voto"
-  ],
-  "video_id": "--erBV39g-o",
-  "fotos": [
-   "File:Libras Gov - Pátria Voluntária - Presidente Michelle Bolsonaro.webm",
-   "File:Michelle Bolsonaro acena (cropped).jpg",
-   "File:Entrevista com o novo Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
-   "File:Michelle Bolsonaro (49615327948) (cropped).jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50956635232).jpg",
-   "File:Reunião com a Ministra Tereza Cristina (50955827428).jpg"
-  ]
- },
- {
   "data": "2026-12-14T02:09:34.353868+00:00",
   "manchete": "Escolha de Fonteles para o MEC gera resistência",
   "titulo": "Escolha de Rafael Fonteles para o MEC gera resistência no governo",
@@ -12544,5 +12514,28 @@
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00019.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00013V.jpg"
   ]
+ },
+ {
+  "data": "2026-12-25T12:40:13.112372+00:00",
+  "manchete": "Vacinação da Covid tem atraso em 95% dos idosos",
+  "titulo": "Mais de 95% dos idosos e gestantes estão com vacina da Covid atrasada",
+  "categoria": "SAÚDE",
+  "links": [
+   "https://www.cnnbrasil.com.br/saude/mais-de-95-dos-idosos-e-das-gestantes-estao-com-a-vacina-da-covid-19-atrasada-diz-ministerio-da-saude/"
+  ],
+  "tokens": [
+   "19",
+   "95",
+   "atrasa",
+   "covid",
+   "estao",
+   "gestan",
+   "idosos",
+   "minist",
+   "saude",
+   "vacina"
+  ],
+  "video_id": "o_sqpeqeQoY",
+  "fotos": []
  }
 ]
