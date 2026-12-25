@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-14T10:41:30.697936+00:00",
-  "manchete": "Moro anuncia secretários no Paraná",
-  "titulo": "Sergio Moro anuncia ultimos secretarios do governo do Parana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://tnonline.uol.com.br/noticias/parana/moro-anuncia-maria-victoria-para-a-secretaria-da-mulher-e-mauro-moraes-para-cultura-e-esporte-1181893"
-  ],
-  "tokens": [
-   "anunci",
-   "cultur",
-   "esport",
-   "maria",
-   "mauro",
-   "moraes",
-   "moro",
-   "mulher",
-   "secret",
-   "victor"
-  ],
-  "video_id": "9YlPmiRTMRI",
-  "fotos": [
-   "File:Ministro Sergio Moro comenta vazamento de mensagens relacionadas à Lava Jato.webm",
-   "File:Grande Expediente - Para o pronunciamento do Senador Eleito pelo Paraná, Senhor Sérgio Moro.jpg",
-   "File:Bicicletada Climática Global - Curitiba - 2015-.webm",
-   "File:Kirstjen Nielsen and Sergio Moro in March 2019.jpg",
-   "File:10.03.2026 Sessão Plenária Assembleia Legislativa do Paraná (ALEP) 154.jpg",
-   "File:10.03.2026 Sessão Plenária Assembleia Legislativa do Paraná (ALEP) 65.jpg"
-  ]
- },
- {
   "data": "2026-12-14T11:13:52.095164+00:00",
   "manchete": "Incêndio atinge lojas na 25 de Março em SP",
   "titulo": "Incêndio atinge prédios na região da 25 de Março em São Paulo",
@@ -12510,5 +12480,32 @@
   ],
   "video_id": "brTHPTfan7Q",
   "fotos": []
+ },
+ {
+  "data": "2026-12-25T16:09:51.355387+00:00",
+  "manchete": "AGU pede ao STF derrubada de lei do Pará",
+  "titulo": "AGU pede ao STF derrubada de lei do Para sobre banheiros em templos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vida-e-cidadania/agu-pede-que-supremo-derrube-lei-do-para-que-autoriza-templos-a-limitar-banheiros-por-sexo-biologico/"
+  ],
+  "tokens": [
+   "agu",
+   "autori",
+   "banhei",
+   "biolog",
+   "derrub",
+   "lei",
+   "limita",
+   "pede",
+   "sexo",
+   "stf",
+   "templo"
+  ],
+  "video_id": "urKLmwR04Os",
+  "fotos": [
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909391).jpg",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762231260).jpg"
+  ]
  }
 ]
