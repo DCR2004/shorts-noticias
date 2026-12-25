@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-14T02:09:34.353868+00:00",
-  "manchete": "Escolha de Fonteles para o MEC gera resistência",
-  "titulo": "Escolha de Rafael Fonteles para o MEC gera resistência no governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml"
-  ],
-  "tokens": [
-   "acusac",
-   "atrope",
-   "escolh",
-   "fontel",
-   "gera",
-   "govern",
-   "mec",
-   "resist"
-  ],
-  "video_id": "nWe3HimbeLk",
-  "fotos": [
-   "File:Manifestação de profissionais da educação em 28 de janeiro.webm",
-   "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54118156897).jpg",
-   "File:Rafael Tajra Fonteles, presidente do Comsefaz.jpg"
-  ]
- },
- {
   "data": "2026-12-14T02:39:36.119896+00:00",
   "manchete": "Grandes produtores levam 85% do Move Agrícola",
   "titulo": "Grandes produtores ficam com 85% de linha de crédito para máquinas agrícolas",
@@ -12537,5 +12511,29 @@
   ],
   "video_id": "o_sqpeqeQoY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-25T13:09:41.288314+00:00",
+  "manchete": "Governo Lula e Congresso à direita",
+  "titulo": "Lula enfrenta desafio com Congresso mais à direita no quarto mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "congre",
+   "direit",
+   "lula",
+   "riscos",
+   "tera"
+  ],
+  "video_id": "m6xfDJzhjpE",
+  "fotos": [
+   "File:Congresso em Brasília discute a utilização de substâncias químicas na natureza.webm",
+   "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg",
+   "File:Projeto Anticrime é aprovado na Câmara.webm",
+   "File:Dr. Gonçalo na Câmara dos Deputados em 2024.jpg"
+  ]
  }
 ]
