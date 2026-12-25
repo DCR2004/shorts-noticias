@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-14T10:13:59.910669+00:00",
-  "manchete": "Congresso vota Orçamento de 2027 nesta semana",
-  "titulo": "Congresso vota Orçamento de 2027 com ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-semana-orcamento-de-2027-com-medidas-de-ajuste-fiscal/",
-   "https://www.cnnbrasil.com.br/politica/congresso-tera-semana-de-esforco-para-aprovar-orcamento-de-2027/"
-  ],
-  "tokens": [
-   "2027",
-   "ajuste",
-   "aprova",
-   "congre",
-   "esforc",
-   "fiscal",
-   "medida",
-   "orcame",
-   "semana",
-   "tera",
-   "vota"
-  ],
-  "video_id": "AgnCqD4kYoE",
-  "fotos": [
-   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
-   "File:Brazilian National Congress.jpg",
-   "File:Congresso Nacional.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 064.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 012.jpg"
-  ]
- },
- {
   "data": "2026-12-14T10:41:30.697936+00:00",
   "manchete": "Moro anuncia secretários no Paraná",
   "titulo": "Sergio Moro anuncia ultimos secretarios do governo do Parana",
@@ -12520,5 +12489,26 @@
    "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
    "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
   ]
+ },
+ {
+  "data": "2026-12-25T15:39:32.394548+00:00",
+  "manchete": "Avaliação negativa do Congresso sobe para 32%",
+  "titulo": "Datafolha: Avaliacao negativa do Congresso sobe para 32 por cento",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml"
+  ],
+  "tokens": [
+   "26",
+   "32",
+   "avalia",
+   "congre",
+   "datafo",
+   "negati",
+   "sobe"
+  ],
+  "video_id": "brTHPTfan7Q",
+  "fotos": []
  }
 ]
