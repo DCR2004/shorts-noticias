@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-13T22:09:31.575373+00:00",
-  "manchete": "Pedido para diplomar Chico Mozart no TSE",
-  "titulo": "TSE recebe pedido para diplomar Chico Mozart no lugar de Aurelina Medeiros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/rr/roraima/noticia/2026/12/13/apos-barrar-candidatura-de-aurelina-medeiros-tse-recebe-pedido-para-diplomar-chico-mozart-deputado-em-rr.ghtml"
-  ],
-  "tokens": [
-   "apos",
-   "aureli",
-   "barrar",
-   "candid",
-   "chico",
-   "deputa",
-   "diplom",
-   "medeir",
-   "mozart",
-   "pedido",
-   "recebe",
-   "tse"
-  ],
-  "video_id": "iOla-dP9MWg",
-  "fotos": [
-   "File:PM de Roraima usa novamente a violência contra povos indígenas.webm",
-   "File:Parque Nacional do Viruá, Roraima (2).jpg",
-   "File:Roraima vistaBase.JPG"
-  ]
- },
- {
   "data": "2026-12-13T22:39:41.925646+00:00",
   "manchete": "Lula chega aos EUA para a cúpula do G20",
   "titulo": "Lula chega aos EUA para o G20 e tem encontro previsto com Xi Jinping",
@@ -12541,6 +12512,34 @@
    "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
    "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
    "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T02:09:50.476373+00:00",
+  "manchete": "Ministros do STF buscam aproximação para 2027",
+  "titulo": "Ministros do STF articulam aproximação para reduzir tensão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ministros-adversarios-no-stf-articulam-aproximacao-para-reduzir-tensao-em-2027.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ministros-adversarios-no-stf-articulam-aproximacao-para-reduzir-tensao-em-2027.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "advers",
+   "aproxi",
+   "articu",
+   "minist",
+   "reduzi",
+   "stf",
+   "tensao"
+  ],
+  "video_id": "iQ-EIbCmZQM",
+  "fotos": [
+   "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, Gilmar Mendes 2.jpg",
+   "File:Roberto Irineu Marinho Gilmar Mendes.jpg",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00288.JPG",
+   "File:Supremo Tribunal Federal (5596638711).jpg"
   ]
  }
 ]
