@@ -1,67 +1,5 @@
 [
  {
-  "data": "2026-12-14T11:13:52.095164+00:00",
-  "manchete": "Incêndio atinge lojas na 25 de Março em SP",
-  "titulo": "Incêndio atinge prédios na região da 25 de Março em São Paulo",
-  "categoria": "BRASIL",
-  "links": [
-   "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/risco-desabamento-predio-incendio-regiao-25.ghtm",
-   "https://www.infomoney.com.br/brasil/as-vesperas-do-natal-incendio-atinge-predios-comerciais-na-25-de-marco-em-sp/",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-25-de-marco-entenda-a-importancia-de-um-dos-maiores-polos-de-comercio-popular-do-brasil.ghtml",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-rua-25-de-marco-veja-momento-que-parte-de-predio-atingido-pelas-chamas-desaba-no-centro-de-sp.ghtml",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/perdemos-uma-vida-de-trabalho-diz-comerciante-que-teve-loja-destruida-por-incendio-na-regiao-da-rua-25-de-marco-centro-de-sp.ghtml",
-   "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "https://www.metropoles.com/sao-paulo/imagens-mostram-incendio-em-predios-comerciais-na-regiao-da-r-25-de-marco",
-   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-atinge-edificio-e-galerias-na-regiao-da-25-de-marco-em-sp/"
-  ],
-  "tokens": [
-   "25",
-   "7",
-   "acompa",
-   "andare",
-   "atinge",
-   "atingi",
-   "brasil",
-   "centro",
-   "chamas",
-   "comerc",
-   "desaba",
-   "destru",
-   "entend",
-   "galeri",
-   "grande",
-   "imagen",
-   "import",
-   "incend",
-   "loja",
-   "maiore",
-   "marco",
-   "moment",
-   "mostra",
-   "natal",
-   "parte",
-   "perdem",
-   "perto",
-   "polos",
-   "popula",
-   "predio",
-   "propor",
-   "regiao",
-   "risco",
-   "rua",
-   "teve",
-   "trabal",
-   "vesper",
-   "vida"
-  ],
-  "video_id": "WoQpT0oXZ00",
-  "fotos": [
-   "File:Parada Gay São Paulo 2018.webm",
-   "File:La Madone de São Paulo painting by Alexis Diaz and INTI in São Paulo downtown.jpg",
-   "File:Pinacoteca de São Paulo 6.jpg"
-  ]
- },
- {
   "data": "2026-12-14T11:42:49.104454+00:00",
   "manchete": "Fazenda adia análise sobre taxa das blusinhas",
   "titulo": "Fazenda adia avaliação sobre taxa das blusinhas e frustra varejo",
@@ -12507,5 +12445,27 @@
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909391).jpg",
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762231260).jpg"
   ]
+ },
+ {
+  "data": "2026-12-25T16:38:58.089344+00:00",
+  "manchete": "Lula defende industrialização de minerais",
+  "titulo": "Brasil nao vai vender minerais criticos a preco de banana, diz Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-economia/brasil-nao-pode-vender-minerais-criticos-a-preco-de-banana-diz-lula/"
+  ],
+  "tokens": [
+   "banana",
+   "brasil",
+   "critic",
+   "lula",
+   "minera",
+   "nao",
+   "pode",
+   "preco",
+   "vender"
+  ],
+  "video_id": "7Rwx9gNGk1I",
+  "fotos": []
  }
 ]
