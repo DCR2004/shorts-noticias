@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-14T09:44:05.056322+00:00",
-  "manchete": "Lula negocia cargos com partidos do Centrão",
-  "titulo": "Lula sonda dirigentes do Centrao para ampliar base no governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/milena-teixeira/lula-mira-mais-uma-cacique-do-centrao-e-sonda-chefe-do-podemos-para-lula-4"
-  ],
-  "tokens": [
-   "esplan",
-   "lula",
-   "podemo",
-   "presid",
-   "proxim",
-   "sonda"
-  ],
-  "video_id": "CYzKJNPnxq8",
-  "fotos": [
-   "File:Discurso do presidente Lula durante os ataques de 8 de janeiro.webm",
-   "File:Renata Abreu em outubro de 2015.jpg",
-   "File:Indígenas e quilombolas brasileiros contam sua história - Povo Gavião - parte 07.webm",
-   "File:04-03-2015 Deputada Renata Abreu e José de Abreu, são recebidos em audiência pelo vice-presidente Michel Temer. (16717360871).jpg",
-   "File:Palácio da Alvorada (5).jpg",
-   "File:Palácio da Alvorada (3).jpg"
-  ]
- },
- {
   "data": "2026-12-14T10:13:59.910669+00:00",
   "manchete": "Congresso vota Orçamento de 2027 nesta semana",
   "titulo": "Congresso vota Orçamento de 2027 com ajuste fiscal",
@@ -12516,6 +12490,35 @@
    "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-5995.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T14:41:50.416437+00:00",
+  "manchete": "Minas pede que Gilmar relate ação sobre dívida",
+  "titulo": "Minas Gerais pede que Gilmar Mendes relate ação sobre dívida no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/minas-pede-que-gilmar-relate-acao-sobre-divida-que-o-decano-usou-para-acusar-zema-de-ingratidao/"
+  ],
+  "tokens": [
+   "acao",
+   "acusar",
+   "divida",
+   "gilmar",
+   "ingrat",
+   "minas",
+   "minist",
+   "pede",
+   "relate",
+   "usou",
+   "zema"
+  ],
+  "video_id": "zI3-ShtPR6c",
+  "fotos": [
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00286.JPG",
+   "File:Supremo Tribunal Federal (DF) (6147695337).jpg",
+   "File:Estádio Governador Magalhães Pinto - Belo Horizonte - 20250409150611.jpg",
+   "File:Belo Horizonte Brazil Skyline Aerial, December 2024.jpg"
   ]
  }
 ]
