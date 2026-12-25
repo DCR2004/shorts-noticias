@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-14T17:09:32.626477+00:00",
-  "manchete": "Governo envia projeto contra supersalários",
-  "titulo": "Governo envia ao Congresso projeto contra supersalários",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/projeto-governo-contra-supersalarios-enviado-nesta-segunda-feira/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml"
-  ],
-  "tokens": [
-   "combat",
-   "congre",
-   "deve",
-   "encami",
-   "enviad",
-   "feira",
-   "govern",
-   "minist",
-   "projet",
-   "segund",
-   "supers"
-  ],
-  "video_id": "aU6AJli9EBE",
-  "fotos": []
- },
- {
   "data": "2026-12-14T17:40:53.756411+00:00",
   "manchete": "Pesquisa Ipsos-Ipec avalia governo Lula",
   "titulo": "Pesquisa Ipsos-Ipec aponta avaliação negativa em oito de nove áreas do governo Lula",
@@ -12474,6 +12449,31 @@
    "File:Presidente Juscelino Kubitschek de Oliveira (1956-1961) fora do Palácio da Alvorada - visita a sede do Banco do Brasil, Brasília, DF (2).jpg",
    "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
    "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T22:42:08.921200+00:00",
+  "manchete": "Lula prepara anúncio de novos ministérios",
+  "titulo": "Lula prepara novos ministérios em meio a recorde de pastas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-fara-live-neste-sabado-em-meio-a-expectativa-de-anuncio-de-ministros"
+  ],
+  "tokens": [
+   "anunci",
+   "expect",
+   "fara",
+   "live",
+   "lula",
+   "meio",
+   "minist",
+   "sabado"
+  ],
+  "video_id": "Xl1RcTXVzL0",
+  "fotos": [
+   "File:13.08.2022-Lula e Janones falam sobre Auxílio Emergencial.jpg",
+   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória.jpg",
+   "File:Presidência - 1ª reunião ministerial.webm"
   ]
  }
 ]
