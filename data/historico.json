@@ -1,57 +1,5 @@
 [
  {
-  "data": "2026-12-14T13:44:21.578129+00:00",
-  "manchete": "Mendonça suspende votação sobre delegados no STF",
-  "titulo": "STF suspende votação sobre proibição de delegados em gabinetes",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/colunas/mario-sabino/veto-a-delegados-no-stf-mendonca-pede-vista-fux-parte-para-cima-de-moraes",
-   "https://revistaoeste.com/politica/mendonca-suspende-votacao-sobre-delegados-nos-gabinetes-do-stf/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-pede-vista-e-interrompe-julgamento-de-veto-a-delegados-da-pf-no-stf.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-pede-vista-e-interrompe-julgamento-de-veto-a-delegados-da-pf-no-stf.shtml",
-   "https://www.cnnbrasil.com.br/politica/apos-divergencia-de-fux-mendonca-trava-sessao-sobre-delegados-em-gabinetes/",
-   "https://www.gazetadopovo.com.br/republica/mendonca-suspende-votacao-de-proposta-de-gilmar-para-barrar-policiais-em-gabinetes/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml"
-  ],
-  "tokens": [
-   "atuaca",
-   "barrar",
-   "cima",
-   "delega",
-   "dino",
-   "fachin",
-   "fux",
-   "gabine",
-   "gilmar",
-   "interr",
-   "julgam",
-   "mendon",
-   "moraes",
-   "parte",
-   "pede",
-   "polici",
-   "proibi",
-   "propos",
-   "stf",
-   "suspen",
-   "toffol",
-   "trava",
-   "veto",
-   "vista",
-   "votaca",
-   "votam",
-   "zanin"
-  ],
-  "video_id": "fvhr4ErnXVc",
-  "fotos": [
-   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
-   "File:Supremo Tribunal Federal (1).jpg",
-   "File:Supreme Federal Court - Side.jpg",
-   "File:Policia Rodoviaria Federal.jpg",
-   "File:Policia-federal-arg.JPG"
-  ]
- },
- {
   "data": "2026-12-14T14:12:44.766098+00:00",
   "manchete": "Lula deve definir novos ministros",
   "titulo": "Lula deve anunciar Gleisi Hoffmann e Paulo Pimenta para novos ministérios",
@@ -12456,5 +12404,60 @@
   ],
   "video_id": "LvjoK2C-kHQ",
   "fotos": []
+ },
+ {
+  "data": "2026-12-25T19:09:43.062739+00:00",
+  "manchete": "Fachin avalia pedido sobre relatoria do caso Master",
+  "titulo": "Fachin avalia pedido para retirar Mendonça da relatoria do caso Master",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/gonet-nao-cita-lei-ou-constituicao-para-justificar-saida-de-mendonca-do-caso-master/",
+   "https://revistaoeste.com/politica/fachin-nao-descarta-tirar-de-mendonca-a-relatoria-do-caso-master/",
+   "https://www.cartacapital.com.br/justica/fachin-promete-rigor-juridico-ao-analisar-pedido-da-pgr-para-tirar-mendonca-do-caso-master/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
+   "https://www.cnnbrasil.com.br/politica/fachin-diz-que-pedido-da-pgr-para-reassumir-relatoria-do-master-sera-analisado-com-rigor-juridico/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
+   "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/",
+   "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml"
+  ],
+  "tokens": [
+   "analis",
+   "caso",
+   "cita",
+   "consti",
+   "descar",
+   "exclua",
+   "fachin",
+   "gonet",
+   "juridi",
+   "justif",
+   "kassio",
+   "lei",
+   "master",
+   "mendon",
+   "moraes",
+   "nao",
+   "novo",
+   "pedido",
+   "pgr",
+   "promet",
+   "reassu",
+   "relato",
+   "respon",
+   "rigor",
+   "saida",
+   "sera",
+   "sereni",
+   "sortei",
+   "stf",
+   "sugere",
+   "tirar",
+   "toffol"
+  ],
+  "video_id": "aovSP0R_j4M",
+  "fotos": [
+   "File:Luiz Edson Fachin-12-05.2015.jpg",
+   "File:Edson Fachin.jpg"
+  ]
  }
 ]
