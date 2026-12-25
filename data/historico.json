@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-14T02:39:36.119896+00:00",
-  "manchete": "Grandes produtores levam 85% do Move Agrícola",
-  "titulo": "Grandes produtores ficam com 85% de linha de crédito para máquinas agrícolas",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://c-level.folha.uol.com.br/agro/2026/12/grandes-produtores-tomaram-85-dos-recursos-do-move-agricola-linha-do-governo-para-maquinas-agricolas.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/grandes-produtores-tomaram-85-dos-recursos-do-move-agricola-linha-do-governo-para-maquinas-agricolas.shtml"
-  ],
-  "tokens": [
-   "85",
-   "agrico",
-   "govern",
-   "grande",
-   "linha",
-   "maquin",
-   "move",
-   "produt",
-   "recurs",
-   "tomara"
-  ],
-  "video_id": "pBNRAo-zoGI",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm",
-   "File:Geraldo Alckmin (8533452842).jpg",
-   "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
-   "File:Geraldo Alckmin novos Trens.jpg",
-   "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793646639).jpg",
-   "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793850043).jpg"
-  ]
- },
- {
   "data": "2026-12-14T09:13:08.390863+00:00",
   "manchete": "STF analisa restrição a policiais nos gabinetes",
   "titulo": "STF inicia votação para proibir policiais e militares em gabinetes de ministros",
@@ -12534,6 +12503,27 @@
    "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg",
    "File:Projeto Anticrime é aprovado na Câmara.webm",
    "File:Dr. Gonçalo na Câmara dos Deputados em 2024.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T13:43:09.434454+00:00",
+  "manchete": "Cleitinho renuncia a plano do Senado",
+  "titulo": "Cleitinho renuncia a plano de saúde vitalício do Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/cleitinho-diz-que-renunciara-ao-plano-de-saude-vitalicio-do-senado/"
+  ],
+  "tokens": [
+   "cleiti",
+   "plano",
+   "renunc",
+   "saude",
+   "senado",
+   "vitali"
+  ],
+  "video_id": "RscsoiUOgnE",
+  "fotos": [
+   "File:Senado Federal promove debate sobre a segurança pública no país.webm"
   ]
  }
 ]
