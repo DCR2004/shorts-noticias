@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-13T22:39:41.925646+00:00",
-  "manchete": "Lula chega aos EUA para a cúpula do G20",
-  "titulo": "Lula chega aos EUA para o G20 e tem encontro previsto com Xi Jinping",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mundo/2026/12/lula-chega-nos-eua-para-g20-com-encontro-previsto-com-xi-mas-nao-com-trump.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-chega-nos-eua-para-g20-com-encontro-previsto-com-xi-mas-nao-com-trump.shtml"
-  ],
-  "tokens": [
-   "chega",
-   "encont",
-   "eua",
-   "g20",
-   "lula",
-   "mas",
-   "nao",
-   "previs",
-   "trump"
-  ],
-  "video_id": "_SwY797Ua60",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
-   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
-   "File:China President Xi Jinping welcomed Philippines President Ferdinand Marcos Jr. - 4 January 2023.webm",
-   "File:Xi Jinping 2019 (49060546152) 2.jpg",
-   "File:Xi Jinping in 2025.jpg",
-   "File:Donald Trump mugshot.jpg"
-  ]
- },
- {
   "data": "2026-12-13T23:09:07.793405+00:00",
   "manchete": "Terceiro filho de Eduardo Bolsonaro se chamará Olavo",
   "titulo": "Eduardo Bolsonaro e Heloisa batizam terceiro filho de Olavo em homenagem",
@@ -12540,6 +12510,32 @@
    "File:Roberto Irineu Marinho Gilmar Mendes.jpg",
    "File:Supremo Tribunal Federal building in Brasilia - DSC00288.JPG",
    "File:Supremo Tribunal Federal (5596638711).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T02:39:29.139049+00:00",
+  "manchete": "Tarcisio prioriza PPPs no Orcamento de 2027",
+  "titulo": "Tarcisio de Freitas prioriza PPPs no Orcamento de Sao Paulo para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml"
+  ],
+  "tokens": [
+   "1",
+   "2027",
+   "govern",
+   "obras",
+   "ppps",
+   "reserv",
+   "tarcis"
+  ],
+  "video_id": "fWPAHBrZ8aE",
+  "fotos": [
+   "File:Gleisi Hoffmann - Posse do Diretório Estadual do PT-SP.webm",
+   "File:Serra da Cantareira, Sao Paulo.jpg",
+   "File:Telephone in the Botanical Garden of Sao Paulo.jpg"
   ]
  }
 ]
