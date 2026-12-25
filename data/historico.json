@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-13T21:09:37.761597+00:00",
-  "manchete": "Dino defende manter escala 5 por 2 em dezembro",
-  "titulo": "Flavio Dino antecipa voto e defende manter inicio da escala 5 por 2",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/flavio-dino-antecipa-voto-e-defende-manter-inicio-da-escala-5x2-na-quarta-16.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
-   "https://www.cnnbrasil.com.br/politica/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/dino-antecipa-voto-e-defende-inicio-da-escala-5x2-em-16-de-dezembro"
-  ],
-  "tokens": [
-   "16",
-   "2",
-   "24",
-   "5",
-   "5x2",
-   "8",
-   "anteci",
-   "defend",
-   "dezemb",
-   "dino",
-   "escala",
-   "flavio",
-   "horas",
-   "inicio",
-   "jornad",
-   "manter",
-   "minuto",
-   "propoe",
-   "quarta",
-   "transi",
-   "voto"
-  ],
-  "video_id": "kjY6kK8e7V4",
-  "fotos": [
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626792053).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626564889).jpg",
-   "File:Brasilia Supreme Federal Court of Brazil 2009.jpg",
-   "File:Supremo Tribunal Federal2.jpg"
-  ]
- },
- {
   "data": "2026-12-13T21:39:40.127296+00:00",
   "manchete": "Lula chega a Miami para Cúpula do G20",
   "titulo": "Lula chega a Miami para Cúpula do G20 nos Estados Unidos",
@@ -12577,5 +12534,33 @@
   ],
   "video_id": "9jFDz6aOadQ",
   "fotos": []
+ },
+ {
+  "data": "2026-12-25T00:39:15.198807+00:00",
+  "manchete": "Laura Carvalho na Secretaria de Reformas Econômicas",
+  "titulo": "Laura Carvalho assume Secretaria de Reformas Econômicas com foco em ajuste fiscal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-economia/alinhada-ao-governo-laura-carvalho-defende-ajuste-com-aumento-de-arrecadacao/"
+  ],
+  "tokens": [
+   "ajuste",
+   "alinha",
+   "arreca",
+   "aument",
+   "carval",
+   "defend",
+   "govern",
+   "laura"
+  ],
+  "video_id": "rWID1nTJBWs",
+  "fotos": [
+   "File:Limites da democracia no Brasil - VLADIMIR SAFATLE, LAURA CARVALHO E RICARDO ANTUNES.webm",
+   "File:Laura Carvalho na Comissão de Direitos Humanos e Legislação Participativa (42498633734).jpg",
+   "File:Em nota, Ministério da Fazenda nega confisco da poupança.webm",
+   "File:Laura Rizzotto 1 31 2014 -6 (12282176074).jpg",
+   "File:Aeroporto de Brasília 1959-1.jpg",
+   "File:Construção de Brasília 1959-27.jpg"
+  ]
  }
 ]
