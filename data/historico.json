@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-14T12:40:33.524498+00:00",
-  "manchete": "STF analisa denúncias contra Van Hattem e Juscelino",
-  "titulo": "STF julga denúncias contra Marcel Van Hattem e Juscelino Filho",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/stf-julga-denuncias-contra-van-hattem-e-juscelino-nesta-terca-15/"
-  ],
-  "tokens": [
-   "15",
-   "denunc",
-   "hattem",
-   "julga",
-   "juscel",
-   "stf",
-   "terca",
-   "van"
-  ],
-  "video_id": "bq3BCj7c3jU",
-  "fotos": [
-   "File:STF é depredado por manifestantes.webm",
-   "File:Supreme Federal Court of Brazil.jpg",
-   "File:Supremo Tribunal Federal (1091707775).jpg",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 02.jpg",
-   "File:Deputado Marcel Van Hattem (NOVO-RS) 03.jpg"
-  ]
- },
- {
   "data": "2026-12-14T13:10:22.494724+00:00",
   "manchete": "Governo Lula é criticado por novo ajuste fiscal",
   "titulo": "Governo Lula enfrenta críticas nas redes sociais após novo ajuste fiscal",
@@ -12462,6 +12435,38 @@
    "File:Senador Rogerio Marinho (PL-RN) (52794804177).jpg",
    "File:Efraim Filho.jpg",
    "File:Efraim Filho (PB).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T18:10:05.327680+00:00",
+  "manchete": "Marinho quer mudar regras do STF",
+  "titulo": "Rogério Marinho prioriza mudanças no STF se liderar o Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/marinho-priorizara-mudanca-em-regras-para-indicacao-no-stf-caso-eleito-para-chefiar-o-senado.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marinho-priorizara-mudanca-em-regras-para-indicacao-no-stf-caso-eleito-para-chefiar-o-senado.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marinho-priorizara-mudanca-em-regras-para-indicacao-no-stf-caso-eleito-para-chefiar-o-senado.shtml"
+  ],
+  "tokens": [
+   "caso",
+   "chefia",
+   "eleito",
+   "indica",
+   "marinh",
+   "mudanc",
+   "priori",
+   "regras",
+   "senado",
+   "stf"
+  ],
+  "video_id": "5jEHXSOaMzM",
+  "fotos": [
+   "File:Entrevista com o novo Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 399.jpg",
+   "File:Pacheco destaca acordo entre Senado e Bandeirantes para troca de conteúdos sobre o Bicentenário.webm",
+   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
+   "File:Construção de Brasília 1959-15.jpg",
+   "File:Cachoeira de Brasília 1959-2.jpg"
   ]
  }
 ]
