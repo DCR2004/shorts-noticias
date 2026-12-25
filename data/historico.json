@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-13T21:39:40.127296+00:00",
-  "manchete": "Lula chega a Miami para Cúpula do G20",
-  "titulo": "Lula chega a Miami para Cúpula do G20 nos Estados Unidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/internacional/lula-chega-a-miami-para-cupula-do-g20-e-preve-reunioes-com-rivais-de-trump/",
-   "https://www.gazetadopovo.com.br/mundo/xi-jinping-chega-a-miami-para-o-g20-e-jantara-com-trump-na-terca-feira/",
-   "https://www.gazetadopovo.com.br/republica/lula-viaja-a-miami-para-o-g20-e-levara-discurso-contrario-ao-de-trump/",
-   "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada"
-  ],
-  "tokens": [
-   "canada",
-   "chega",
-   "china",
-   "contra",
-   "cupula",
-   "discur",
-   "feira",
-   "g20",
-   "jantar",
-   "jinpin",
-   "levara",
-   "lula",
-   "mexico",
-   "miami",
-   "preve",
-   "reunio",
-   "rivais",
-   "terca",
-   "trump",
-   "viaja"
-  ],
-  "video_id": "CEAjlsDjcK8",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
-   "File:Luiz Inácio Lula da Silva transparent.png",
-   "File:China President Xi Jinping met with Philippines President Ferdinand Marcos Jr. - 17 November 2023.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg",
-   "File:Bongbong Marcos and Xi Jinping 3.jpg",
-   "File:Bongbong Marcos and Xi Jinping 2.jpg"
-  ]
- },
- {
   "data": "2026-12-13T22:09:31.575373+00:00",
   "manchete": "Pedido para diplomar Chico Mozart no TSE",
   "titulo": "TSE recebe pedido para diplomar Chico Mozart no lugar de Aurelina Medeiros",
@@ -12561,6 +12518,29 @@
    "File:Laura Rizzotto 1 31 2014 -6 (12282176074).jpg",
    "File:Aeroporto de Brasília 1959-1.jpg",
    "File:Construção de Brasília 1959-27.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T01:08:55.278251+00:00",
+  "manchete": "Flávio Bolsonaro divulga mensagem de Natal",
+  "titulo": "Flávio Bolsonaro divulga mensagem de Natal e classifica 2026 como ano intenso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/em-mensagem-de-natal-flavio-diz-continuar-de-pe-e-acreditando-no-brasil/"
+  ],
+  "tokens": [
+   "acredi",
+   "brasil",
+   "contin",
+   "flavio",
+   "mensag",
+   "natal"
+  ],
+  "video_id": "wbO-gwmMXK0",
+  "fotos": [
+   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
+   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
+   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg"
   ]
  }
 ]
