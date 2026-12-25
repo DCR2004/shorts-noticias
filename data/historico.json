@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-14T14:12:44.766098+00:00",
-  "manchete": "Lula deve definir novos ministros",
-  "titulo": "Lula deve anunciar Gleisi Hoffmann e Paulo Pimenta para novos ministérios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-acomodara-gleisi-no-desenvolvimento-social-e-pimenta-na-previdencia"
-  ],
-  "tokens": [
-   "acomod",
-   "desenv",
-   "gleisi",
-   "lula",
-   "piment",
-   "previd",
-   "social"
-  ],
-  "video_id": "2ero2PZolI8",
-  "fotos": [
-   "File:Governo - Discurso no Parlatório.webm"
-  ]
- },
- {
   "data": "2026-12-14T14:39:10.311606+00:00",
   "manchete": "Governo envia projeto contra supersalários",
   "titulo": "Governo envia ao Congresso projeto para acabar com supersalários",
@@ -12458,6 +12436,31 @@
   "fotos": [
    "File:Luiz Edson Fachin-12-05.2015.jpg",
    "File:Edson Fachin.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T19:41:13.933492+00:00",
+  "manchete": "Vagas para ambulantes ampliadas no DF",
+  "titulo": "DF amplia vagas para ambulantes na posse de Lula e no réveillon de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/vagas-de-ambulantes-sao-ampliadas-para-a-posse-de-lula-e-o-reveillon-na-esplanada/"
+  ],
+  "tokens": [
+   "ambula",
+   "amplia",
+   "esplan",
+   "lula",
+   "posse",
+   "reveil",
+   "sao",
+   "vagas"
+  ],
+  "video_id": "6w9wNk-wqt8",
+  "fotos": [
+   "File:Brasília ganha a maior trilha de mountain bike do país.webm",
+   "File:BSB 02 2006 Esplanada dos Ministerios 02 2006 39.JPG",
+   "File:Esplanada dos Ministérios (52232232753).jpg"
   ]
  }
 ]
