@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-14T16:41:52.424930+00:00",
-  "manchete": "Gilmar vê risco de milícias no STF",
-  "titulo": "Gilmar Mendes acusa Fux de obstrução e vê risco de milícias no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/gilmar-acusa-fux-de-obstrucao-e-ve-risco-de-milicias-em-gabinetes-do-stf.htm",
-   "https://www.cartacapital.com.br/justica/gilmar-pede-acao-imediata-de-fachin-contra-delegados-em-gabinetes-e-alerta-para-criacao-de-milicias-no-stf/",
-   "https://revistaoeste.com/politica/delegados-da-pf-gilmar-ataca-fux-e-mendonca-e-ve-risco-de-criacao-de-milicias-no-stf/"
-  ],
-  "tokens": [
-   "acao",
-   "acusa",
-   "alerta",
-   "ataca",
-   "criaca",
-   "delega",
-   "fachin",
-   "fux",
-   "gabine",
-   "gilmar",
-   "imedia",
-   "mendon",
-   "milici",
-   "obstru",
-   "pede",
-   "risco",
-   "stf"
-  ],
-  "video_id": "agstSVhgqEo",
-  "fotos": [
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 41.jpg"
-  ]
- },
- {
   "data": "2026-12-14T17:09:32.626477+00:00",
   "manchete": "Governo envia projeto contra supersalários",
   "titulo": "Governo envia ao Congresso projeto contra supersalários",
@@ -12481,6 +12447,33 @@
    "File:Bandeira do Tribunal Regional Federal da 1ª Região.png",
    "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
    "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T22:09:00.551149+00:00",
+  "manchete": "DF cria estatal para reestruturar o BRB",
+  "titulo": "Governo do DF cria estatal para reestruturar o Banco de Brasília",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/economia/governo-do-df-cria-estatal-para-administrar-reestruturacao-do-brb/",
+   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb"
+  ],
+  "tokens": [
+   "admini",
+   "brb",
+   "cria",
+   "estata",
+   "gdf",
+   "govern",
+   "reestr"
+  ],
+  "video_id": "3alHcumjegw",
+  "fotos": [
+   "File:Documentação apresenta dois curtas-metragens clássicos de Brasília.webm",
+   "File:Biblioteca Nacional de Brasília, Banco do Brasil , Brasilia DF, Brasil (32447405835).jpg",
+   "File:Presidente Juscelino Kubitschek de Oliveira (1956-1961) fora do Palácio da Alvorada - visita a sede do Banco do Brasil, Brasília, DF (2).jpg",
+   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
   ]
  }
 ]
