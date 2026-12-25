@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-14T12:11:36.372056+00:00",
-  "manchete": "Congresso altera pacote fiscal",
-  "titulo": "Congressistas alteram pacote fiscal para preservar emendas e fundos partidários",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-desvirtua-pec-para-ficar-com-a-melhor-parte.shtml"
-  ],
-  "tokens": [
-   "congre",
-   "desvir",
-   "ficar",
-   "melhor",
-   "parte",
-   "pec"
-  ],
-  "video_id": "oIk1nsQr1Kg",
-  "fotos": [
-   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
-   "File:Congresso Nacional Brasil.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 148.jpg",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
-  ]
- },
- {
   "data": "2026-12-14T12:40:33.524498+00:00",
   "manchete": "STF analisa denúncias contra Van Hattem e Juscelino",
   "titulo": "STF julga denúncias contra Marcel Van Hattem e Juscelino Filho",
@@ -12462,6 +12436,32 @@
    "File:Sóstenes Cavalcante (cropped).jpg",
    "File:Sóstenes Cavalcante.jpg",
    "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
+  ]
+ },
+ {
+  "data": "2026-12-25T17:41:39.833912+00:00",
+  "manchete": "Marinho fará giro pelo país para ampliar apoio",
+  "titulo": "Eleição no Senado: Rogério Marinho fará giro pelo país",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/eleicoes-no-senado-marinho-fara-giro-pelo-pais-para-ampliar-apoio/"
+  ],
+  "tokens": [
+   "amplia",
+   "apoio",
+   "eleico",
+   "fara",
+   "giro",
+   "marinh",
+   "pais",
+   "senado"
+  ],
+  "video_id": "f520ty8JmFQ",
+  "fotos": [
+   "File:Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
+   "File:Senador Rogerio Marinho (PL-RN) (52794804177).jpg",
+   "File:Efraim Filho.jpg",
+   "File:Efraim Filho (PB).jpg"
   ]
  }
 ]
