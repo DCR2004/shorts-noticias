@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-14T16:10:31.223058+00:00",
-  "manchete": "Lula convida Marcos Pereira para ministerio",
-  "titulo": "Lula convida Marcos Pereira para ministerios e busca governabilidade",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/lula-convida-marcos-pereira-para-ministerio-de-portos-e-aeroportos-dizem-aliados/"
-  ],
-  "tokens": [
-   "aeropo",
-   "aliado",
-   "convid",
-   "lula",
-   "marcos",
-   "minist",
-   "pereir",
-   "portos"
-  ],
-  "video_id": "4a8v21K5wOY",
-  "fotos": [
-   "File:-AoVivo- Reunião no Palácio da Alvorada com chefes dos 3 Poderes.webm",
-   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
-   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg",
-   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017 (cropped).jpg",
-   "File:Satoru Satoh and Marcos Pereira - Mar 9, 2017.jpg"
-  ]
- },
- {
   "data": "2026-12-14T16:41:52.424930+00:00",
   "manchete": "Gilmar vê risco de milícias no STF",
   "titulo": "Gilmar Mendes acusa Fux de obstrução e vê risco de milícias no STF",
@@ -12477,6 +12450,37 @@
    "File:Reunião com a Ministra Tereza Cristina (50955828058).jpg",
    "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
    "File:2024-11-12, Senado Federal do Brasil - 395.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25T21:41:54.128095+00:00",
+  "manchete": "Justiça mantém corte de Lula na Mega da Virada",
+  "titulo": "Justiça mantém MP que reduz prêmio da Mega da Virada",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/colunas/dinheiro-e-negocios/mega-da-virada-justica-decide-analisar-mp-que-reduz-premio-apos-o-sorteio",
+   "https://revistaoeste.com/economia/justica-mantem-corte-de-lula-no-premio-da-mega-da-virada/"
+  ],
+  "tokens": [
+   "analis",
+   "apos",
+   "corte",
+   "decide",
+   "justic",
+   "lula",
+   "mantem",
+   "mega",
+   "premio",
+   "reduz",
+   "sortei",
+   "virada"
+  ],
+  "video_id": "gmm4dHHn1NA",
+  "fotos": [
+   "File:Vista da Câmara Municipal de Porto Alegre pelo Tribunal Regional Federal da 4.ª Região.jpg",
+   "File:Bandeira do Tribunal Regional Federal da 1ª Região.png",
+   "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
+   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
   ]
  }
 ]
