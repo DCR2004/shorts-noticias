@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-14T15:09:46.662106+00:00",
-  "manchete": "Lula antevê desgaste na escolha de ministros",
-  "titulo": "Lula enfrenta dificuldades e antevê desgaste na escolha de ministros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-tem-dificuldade-para-abrigar-aliados-no-governo-e-anteve-desgaste-com-anuncio-de-ministros.shtml"
-  ],
-  "tokens": [
-   "abriga",
-   "aliado",
-   "anteve",
-   "anunci",
-   "desgas",
-   "dificu",
-   "govern",
-   "lula",
-   "minist"
-  ],
-  "video_id": "Uq6-JPVa5z0",
-  "fotos": []
- },
- {
   "data": "2026-12-14T15:40:48.607840+00:00",
   "manchete": "Senado vota regra contra banco que recusar político",
   "titulo": "Senado vota projeto para punir bancos que recusarem serviços a políticos",
@@ -12464,5 +12440,36 @@
   ],
   "video_id": "-1Rt5U0xuAU",
   "fotos": []
+ },
+ {
+  "data": "2026-12-25T20:43:04.747460+00:00",
+  "manchete": "Governo brasileiro fecha compra de armas de Israel",
+  "titulo": "Governo brasileiro fecha compra de obuseiros de empresa israelense",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mundo/2026/12/governo-brasileiro-encerra-impasse-e-fecha-compra-de-armas-de-israel-apos-derrota-eleitoral-de-netanyahu.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-brasileiro-encerra-impasse-e-fecha-compra-de-armas-de-israel-apos-derrota-eleitoral-de-netanyahu.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/a-pedagogia-do-derrotado.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "armas",
+   "brasil",
+   "compra",
+   "derrot",
+   "eleito",
+   "encerr",
+   "fecha",
+   "govern",
+   "impass",
+   "israel",
+   "netany",
+   "pedago"
+  ],
+  "video_id": "syIEln1kXgw",
+  "fotos": [
+   "File:Binyamin Netanyahu in court.jpg",
+   "File:President Clinton has lunch with King Hussein of Jordan, Prime Minister Binyamin Netanyahu of Israel and Chairman Yasser Arafat of the Palestinian Authority in the White House libra - DPLA - 7704acf9ea5fde994cd2d01f84d89394.jpg"
+  ]
  }
 ]
