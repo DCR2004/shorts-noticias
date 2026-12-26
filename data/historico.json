@@ -1,49 +1,5 @@
 [
  {
-  "data": "2026-12-14T21:23:40.620498+00:00",
-  "manchete": "Lula critica protecionismo no G20",
-  "titulo": "Lula critica protecionismo e tarifaços em discurso no G20 em Miami",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/mundo/leia-na-integra-o-1o-discurso-de-lula-no-g20-em-miami/",
-   "https://www.cartacapital.com.br/cartaexpressa/leia-na-integra-pesquisa-que-mostra-lula-como-o-4o-presidente-mais-popular-da-america-do-sul/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/g20-veja-discurso-do-presidente-lula-na-integra.ghtml",
-   "https://www.cartacapital.com.br/politica/lula-cresce-e-e-o-4o-presidente-mais-popular-da-america-latina-aponta-pesquisa/",
-   "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
-   "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss"
-  ],
-  "tokens": [
-   "americ",
-   "aponta",
-   "aresta",
-   "cresce",
-   "discur",
-   "encont",
-   "g20",
-   "integr",
-   "irao",
-   "latina",
-   "leia",
-   "lula",
-   "miami",
-   "mostra",
-   "pesqui",
-   "popula",
-   "presid",
-   "sul",
-   "trump"
-  ],
-  "video_id": "UikSQD-mfOM",
-  "fotos": [
-   "File:Donald Trump signs executive orders on January 30, 2025.webm",
-   "File:Donald Trump by Gage Skidmore 12.jpg",
-   "File:President Trump Participates in a G20 Welcome Ceremony and Family Photo, Dec. 14, 2026.webm",
-   "File:Maithripala Sirisena, Donald Trump, Melania Trump, Jayanthi Sirisena.jpg",
-   "File:BMW G20 (2022) IMG 7316.jpg",
-   "File:Madina Abaeva, Delegate of the Russian Federation, at G20 Startup20 Summit 2023.jpg"
-  ]
- },
- {
   "data": "2026-12-14T21:40:25.388983+00:00",
   "manchete": "Orçamento de 2027 ganha R$ 15 bi em receitas",
   "titulo": "Comissão de Orçamento aprova receita extra de R$ 15 bilhões para 2027",
@@ -12490,6 +12446,30 @@
   "video_id": "jL0iOT1u1Rw",
   "fotos": [
    "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T09:09:06.055834+00:00",
+  "manchete": "Agenda oficial aponta afastamento de Lula",
+  "titulo": "Agenda oficial mostra afastamento de Lula de congressistas ao longo dos anos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/tiago-mali/2026/12/26/lula-se-afastou-de-congressistas-ano-a-ano-mostra-agenda-oficial.htm"
+  ],
+  "tokens": [
+   "afasto",
+   "agenda",
+   "congre",
+   "lula",
+   "mostra",
+   "oficia"
+  ],
+  "video_id": "UBtmi3Ibgl8",
+  "fotos": [
+   "File:Pazuello vai ao Congresso para falar sobre o combate à pandemia.webm",
+   "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg",
+   "File:Bancada Feminina do Congresso Nacional.jpg",
+   "File:Reflexos do Planalto.jpg"
   ]
  }
 ]
