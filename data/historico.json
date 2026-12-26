@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-15T16:40:20.285154+00:00",
-  "manchete": "Projeto contra supersalários deve ficar para 2027",
-  "titulo": "Votação de projeto contra supersalários no funcionalismo deve ficar para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/motta-diz-que-vai-ficar-dificil-votar-projeto-contra-supersalarios-neste-ano/",
-   "https://www.cartacapital.com.br/cartaexpressa/projeto-contra-supersalarios-deve-ficar-para-2027-diz-motta/",
-   "https://www.cnnbrasil.com.br/politica/dificil-ter-tempo-habil-para-votar-neste-ano-diz-hugo-sobre-supersalarios/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/proposta-do-governo-lula-para-limitar-supersalarios-deve-ficar-para-ano-que-vem-indica-motta.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/proposta-do-governo-lula-para-limitar-supersalarios-deve-ficar-para-ano-que-vem-indica-motta.shtml"
-  ],
-  "tokens": [
-   "2027",
-   "deve",
-   "difici",
-   "ficar",
-   "govern",
-   "habil",
-   "hugo",
-   "indica",
-   "limita",
-   "lula",
-   "motta",
-   "projet",
-   "propos",
-   "supers",
-   "tempo",
-   "vem",
-   "votar"
-  ],
-  "video_id": "FPhBHYWAqpY",
-  "fotos": [
-   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
-   "File:Congresso Nacional (29532228922).jpg",
-   "File:Um passeio em 'hyperlapse' no prédio do Congresso Nacional.webm",
-   "File:Construção do Congresso Nacional 1959-1.jpg",
-   "File:Exposição do plano piloto de Brasília - Mapa Plano Piloto.jpg"
-  ]
- },
- {
   "data": "2026-12-15T17:15:10.164947+00:00",
   "manchete": "Tarcísio contra Republicanos no governo Lula",
   "titulo": "Tarcísio de Freitas se posiciona contra Republicanos no governo Lula",
@@ -12390,6 +12350,34 @@
    "File:Correios Building, São Paulo, Brazil.jpg",
    "File:Correios museum museu, AC Central de Fortaleza, Ceará, Brazil 15.jpg",
    "File:Entregue ao Planalto projeto de lei dos Correios.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T22:41:40.293890+00:00",
+  "manchete": "Lula exige fidelidade de ministros do Centrão",
+  "titulo": "Lula condiciona cargos de ministros do Centrão a votos no Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/lula-diz-que-ministros-sairao-se-partidos-nao-votarem-com-governo.ghtm",
+   "https://www.gazetadopovo.com.br/republica/lula-condiciona-ministros-governo-fidelidade-partidos-centro-congresso/"
+  ],
+  "tokens": [
+   "cargo",
+   "centra",
+   "condic",
+   "fideli",
+   "govern",
+   "lula",
+   "minist",
+   "nao",
+   "partid",
+   "sairao",
+   "votaco",
+   "votar"
+  ],
+  "video_id": "QddcSA_4L7A",
+  "fotos": [
+   "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
   ]
  }
 ]
