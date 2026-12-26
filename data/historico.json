@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-15T11:09:23.196018+00:00",
-  "manchete": "Tarcísio pode sair do Republicanos",
-  "titulo": "Tarcisio de Freitas pode deixar o Republicanos por causa de convite de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/tarcisio-deve-deixar-o-republicanos-se-chefe-da-sigla-virar-ministro-de-lula/"
-  ],
-  "tokens": [
-   "chefe",
-   "deixar",
-   "deve",
-   "lula",
-   "minist",
-   "republ",
-   "sigla",
-   "tarcis",
-   "virar"
-  ],
-  "video_id": "TKvsWAKGjxk",
-  "fotos": [
-   "File:Ser republicano no Brasil República - Heloisa Starling.webm",
-   "File:Partido Republicano Brasileiro logo (2005–2012).png",
-   "File:Partido Republicano Brasileiro logo (2012–2019).png"
-  ]
- },
- {
   "data": "2026-12-15T11:39:36.661309+00:00",
   "manchete": "PF mira Ibaneis Rocha em operação sobre Banco Master",
   "titulo": "Polícia Federal faz buscas contra Ibaneis Rocha em operação sobre Banco Master",
@@ -12421,6 +12395,48 @@
    "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489969.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T17:09:42.540579+00:00",
+  "manchete": "Fachin dá prazo a Mendonça no caso Master",
+  "titulo": "STF: Fachin da prazo a Mendonca sobre pedido de troca no caso Banco Master",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/fachin-da-prazo-para-mendonca-se-manifestar-sobre-troca-de-relator-do-caso-master.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-da-prazo-para-mendonca-se-manifestar-sobre-troca-de-relator-do-caso-master.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-da-prazo-para-mendonca-se-manifestar-sobre-troca-de-relator-do-caso-master.shtml",
+   "https://www.poder360.com.br/poder-justica/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master/",
+   "https://www.cartacapital.com.br/justica/fachin-da-5-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/",
+   "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+   "https://www.cnnbrasil.com.br/politica/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-master/",
+   "https://www.gazetadopovo.com.br/vozes/flavio-gordon/belem-antes-de-belem/"
+  ],
+  "tokens": [
+   "5",
+   "antes",
+   "belem",
+   "caso",
+   "cinco",
+   "decidi",
+   "fachin",
+   "manife",
+   "master",
+   "mendon",
+   "mudanc",
+   "pedido",
+   "pgr",
+   "prazo",
+   "relato",
+   "tira",
+   "troca"
+  ],
+  "video_id": "SQNWqSF_kg8",
+  "fotos": [
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51997705782.jpg",
+   "File:Ministro André Mendonça em outubro de 2025.jpg",
+   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019.jpg"
   ]
  }
 ]
