@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-15T02:39:23.201687+00:00",
-  "manchete": "PEC do ajuste fiscal e precatórios",
-  "titulo": "PEC do ajuste fiscal permite adiar precatórios e cria debate na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-permite-a-governo-adiar-pagamentos-de-precatorios-e-criticos-falam-em-fura-fila-para-concessionarias.shtml"
-  ],
-  "tokens": [
-   "adiar",
-   "conces",
-   "critic",
-   "falam",
-   "fila",
-   "fura",
-   "govern",
-   "pagame",
-   "pec",
-   "permit",
-   "precat"
-  ],
-  "video_id": "176kZKfENN0",
-  "fotos": [
-   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
-   "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg",
-   "File:Temer se reúne com representantes da Frente Nacional de Prefeitos.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6000.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
-   "File:Palácio do Planalto em 2020.jpg"
-  ]
- },
- {
   "data": "2026-12-15T09:09:12.860072+00:00",
   "manchete": "Moro é interrogado no STF",
   "titulo": "Sérgio Moro é interrogado no STF nesta sexta-feira",
@@ -12404,5 +12372,28 @@
    "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54119348579).jpg",
    "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54118156897).jpg"
   ]
+ },
+ {
+  "data": "2026-12-26T14:39:49.841342+00:00",
+  "manchete": "Gastos com exposição em SP sob suspeita",
+  "titulo": "Prefeitura de SP é questionada por gastos em exposição com manequins",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/exposicao-da-prefeitura-de-sp-com-manequins-que-custou-r-588-mil-usou-orcamentos-de-empresas-ligadas-entre-si.shtml"
+  ],
+  "tokens": [
+   "588",
+   "custou",
+   "empres",
+   "exposi",
+   "ligada",
+   "manequ",
+   "mil",
+   "orcame",
+   "prefei",
+   "usou"
+  ],
+  "video_id": "ETntiqDceG0",
+  "fotos": []
  }
 ]
