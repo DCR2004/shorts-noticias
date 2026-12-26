@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-15T14:40:28.041663+00:00",
-  "manchete": "Governo projeta base sólida no Congresso",
-  "titulo": "Vice-líder do governo projeta base sólida para eventual quarto mandato de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/cartaexpressa/lula-4-tera-uma-base-muito-mais-solida-no-congresso-diz-vice-lider-do-governo/"
-  ],
-  "tokens": [
-   "4",
-   "base",
-   "congre",
-   "govern",
-   "lider",
-   "lula",
-   "solida",
-   "tera",
-   "vice"
-  ],
-  "video_id": "TNbGW4sKeIs",
-  "fotos": [
-   "File:Brasilia 58 Anos.webm",
-   "File:National Congress of Brazil, Brasilia.jpg",
-   "File:National Congress of Brazil.jpg",
-   "File:Exposição do plano piloto de Brasília (1).jpg"
-  ]
- },
- {
   "data": "2026-12-15T15:11:10.156394+00:00",
   "manchete": "Brasil, Canadá e México articulam aliança",
   "titulo": "Brasil, Canadá e México articulam nova aliança comercial contra tarifas",
@@ -12423,5 +12396,33 @@
   ],
   "video_id": "tW6zx1qzgWY",
   "fotos": []
+ },
+ {
+  "data": "2026-12-26T20:41:12.488216+00:00",
+  "manchete": "Nunes exonera secretário da Educação",
+  "titulo": "Prefeito Ricardo Nunes exonera Fernando Padula da Secretaria da Educacao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/saida-de-amigo-de-bruno-covas-da-educacao-encolhe-nucleo-do-ex-prefeito-na-gestao-nunes.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/saida-de-amigo-de-bruno-covas-da-educacao-encolhe-nucleo-do-ex-prefeito-na-gestao-nunes.shtml"
+  ],
+  "tokens": [
+   "amigo",
+   "bruno",
+   "covas",
+   "educac",
+   "encolh",
+   "gestao",
+   "nucleo",
+   "nunes",
+   "prefei",
+   "saida"
+  ],
+  "video_id": "9iobSYXDfrM",
+  "fotos": [
+   "File:Visit of Ricardo Lagos, President of Chile, to Romano Prodi and Christopher Patten (I-037271).webm",
+   "File:Coletiva de Imprensa com Prefeito Bruno Covas Local São Paulo SP Data 04 05 2020 Foto Governo do Estado de São Paulo (49855766026).jpg",
+   "File:Lila Covas - Bruno Covas e Mario Covas (1994).jpg"
+  ]
  }
 ]
