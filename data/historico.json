@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-14T22:40:26.565197+00:00",
-  "manchete": "STF tem 3 a 1 para extinguir ação sobre 2º turno no RJ",
-  "titulo": "STF tem 3 a 1 para extinguir ação sobre segundo turno no Rio de Janeiro",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/toffoli-vota-para-extinguir-acao-que-pede-segundo-turno-no-rio/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/stf-tem-3-a-1-para-extinguir-acao-do-psd-sobre-2o-turno-no-rio-de-janeiro",
-   "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/14/voto-stf-acao-do-psd-2o-turno-rj.ghtml"
-  ],
-  "tokens": [
-   "1",
-   "3",
-   "acao",
-   "amplia",
-   "exting",
-   "janeir",
-   "pede",
-   "placar",
-   "psd",
-   "rio",
-   "stf",
-   "toffol",
-   "turno",
-   "vota"
-  ],
-  "video_id": "ktCA7xNsmWc",
-  "fotos": [
-   "File:Dias Toffoli, Nelson Jobim e Rafael Favetti comentam o cenário atual.webm",
-   "File:Toffoli aniversario da constituição.jpg",
-   "File:Cristiano Zanin fala sobre a expectativa do depoimento de Lula.webm",
-   "File:Dias Toffoli em setembro de 2018.jpg",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35847658326).jpg",
-   "File:Coletiva-de-imprensa-com-valeska-teixeira-cristiano-zanin (35757212731).jpg"
-  ]
- },
- {
   "data": "2026-12-14T23:10:11.903229+00:00",
   "manchete": "Solucao para crise do BRB em poucos dias",
   "titulo": "Solucao para crise do Banco de Brasilia deve sair em poucos dias",
@@ -12458,6 +12422,30 @@
   "fotos": [
    "File:Congresso do Brasil.jpg",
    "File:Congresso Nacional (29532228922).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T10:41:30.902305+00:00",
+  "manchete": "Lula e Janja são citados em ação sobre gabinete",
+  "titulo": "Justiça manda citar Lula e Janja em ação sobre estrutura no Planalto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/manoela-alcantara/juiza-manda-citar-lula-por-decreto-que-amplia-atuacao-de-janja-no-planalto"
+  ],
+  "tokens": [
+   "amplia",
+   "atuaca",
+   "citar",
+   "decret",
+   "janja",
+   "juiza",
+   "lula",
+   "manda",
+   "planal"
+  ],
+  "video_id": "yEbVVYdnBgM",
+  "fotos": [
+   "File:Julgamentos STF (10-04-13).webm"
   ]
  }
 ]
