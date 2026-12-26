@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-15T13:11:06.468202+00:00",
-  "manchete": "Lula mira presidentes de partido para a Esplanada",
-  "titulo": "Lula sonDA presidentes de partido para a Esplanada dos Ministerios",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-mira-presidentes-de-partido-para-esplanada-por-fidelidade-no-congresso/"
-  ],
-  "tokens": [
-   "congre",
-   "esplan",
-   "fideli",
-   "lula",
-   "mira",
-   "partid",
-   "presid"
-  ],
-  "video_id": "jWmBdz6a4jo",
-  "fotos": [
-   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm",
-   "File:Gilberto Kassab (38973112205).jpg",
-   "File:Marta Suplicy x Gilberto Kassab.jpg",
-   "File:Planalto panorama.jpg",
-   "File:Palacio do Planalto.jpeg"
-  ]
- },
- {
   "data": "2026-12-15T13:39:41.971782+00:00",
   "manchete": "Paulo Pimenta assume Ministério da Previdência",
   "titulo": "Lula escolhe Paulo Pimenta para o comando do Ministério da Previdência Social",
@@ -12429,5 +12403,25 @@
    "File:RhB ABe 4-16 Capricorn Davos Wolfgang - Davos Laret.jpg",
    "File:Davos2.jpg"
   ]
+ },
+ {
+  "data": "2026-12-26T19:11:15.850003+00:00",
+  "manchete": "Lula exige apoio de partidos no Congresso",
+  "titulo": "Lula condiciona cargos de ministros a apoio no Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-condiciona-permanencia-de-ministros-a-apoio-de-partidos-no-congresso"
+  ],
+  "tokens": [
+   "apoio",
+   "condic",
+   "congre",
+   "lula",
+   "minist",
+   "partid",
+   "perman"
+  ],
+  "video_id": "hncOyLoHSN0",
+  "fotos": []
  }
 ]
