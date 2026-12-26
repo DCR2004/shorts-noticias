@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-15T10:41:53.661127+00:00",
-  "manchete": "Direita articula Tarcísio para 2030 após derrota",
-  "titulo": "Analistas apontam articulação para candidatura de Tarcísio em 2030",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/pre-campanha-de-tarcisio-a-presidencia-em-2030-ja-esta-nas-ruas-diz-analista/"
-  ],
-  "tokens": [
-   "2030",
-   "campan",
-   "cienti",
-   "fgv",
-   "politi",
-   "pre",
-   "rua",
-   "tarcis"
-  ],
-  "video_id": "CQt6xOmKU5Q",
-  "fotos": [
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 09.jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 05.jpg"
-  ]
- },
- {
   "data": "2026-12-15T11:09:23.196018+00:00",
   "manchete": "Tarcísio pode sair do Republicanos",
   "titulo": "Tarcisio de Freitas pode deixar o Republicanos por causa de convite de Lula",
@@ -12415,6 +12391,36 @@
   "video_id": "Uec25mSlPjo",
   "fotos": [
    "File:Conheça o Palácio do Planalto, a sede do executivo federal.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T16:40:10.107384+00:00",
+  "manchete": "Psol terá candidatura própria na Câmara",
+  "titulo": "Psol lanca candidatura propria e descarta apoio a Hugo Motta na Camara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/psol-lanca-candidatura-propria-e-descarta-apoio-a-hugo-motta-na-camara/",
+   "https://www.poder360.com.br/poder-congresso/psol-tera-candidatura-contra-reeleicao-de-hugo-motta-diz-deputado/"
+  ],
+  "tokens": [
+   "apoio",
+   "camara",
+   "candid",
+   "deputa",
+   "descar",
+   "hugo",
+   "lanca",
+   "motta",
+   "propri",
+   "psol",
+   "reelei",
+   "tera"
+  ],
+  "video_id": "Egk9eGbD8W8",
+  "fotos": [
+   "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489969.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg"
   ]
  }
 ]
