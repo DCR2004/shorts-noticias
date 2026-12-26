@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-14T20:40:57.864847+00:00",
-  "manchete": "Morre o cacique Raoni aos 94 anos",
-  "titulo": "Morre aos 94 anos o cacique Raoni Metuktire, líder indígena e defensor da Amazônia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/lula-lamenta-morte-de-raoni-e-decreta-luto-oficial-de-3-dias/",
-   "https://www.bbc.com/portuguese/articles/cmglr7j4xx4ko?at_medium=RSS&at_campaign=rss",
-   "https://www.metropoles.com/brasil/gigante-lula-lamenta-morte-do-cacique-raoni-e-decreta-luto-oficial",
-   "https://www.cnnbrasil.com.br/politica/lula-lamenta-morte-de-cacique-raoni-e-decreta-luto-oficial-de-tres-dias/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/ministerio-dos-povos-indigenas-manifesta-pesar-pela-morte-de-raoni-dedicou-sua-vida-a-protecao-da-floresta-amazonica.ghtml"
-  ],
-  "tokens": [
-   "3",
-   "amazon",
-   "amigo",
-   "atuaca",
-   "brasil",
-   "caciqu",
-   "decret",
-   "defesa",
-   "destac",
-   "gigant",
-   "lament",
-   "lula",
-   "luto",
-   "minist",
-   "morte",
-   "mundo",
-   "oficia",
-   "raoni",
-   "reacoe",
-   "tres"
-  ],
-  "video_id": "UbUyxgvgqrw",
-  "fotos": []
- },
- {
   "data": "2026-12-14T21:23:40.620498+00:00",
   "manchete": "Lula critica protecionismo no G20",
   "titulo": "Lula critica protecionismo e tarifaços em discurso no G20 em Miami",
@@ -12504,6 +12467,29 @@
   "video_id": "CwOaxZX0_yA",
   "fotos": [
    "File:Imposto de Renda.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T02:39:12.651439+00:00",
+  "manchete": "Regra prioriza concessionarias em precatorios",
+  "titulo": "Governo defende regra que prioriza concessionarias em precatorios",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/ceron-defende-regra-que-prioriza-concessionarias-em-pagamento-de-precatorios.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ceron-defende-regra-que-prioriza-concessionarias-em-pagamento-de-precatorios.shtml"
+  ],
+  "tokens": [
+   "ceron",
+   "conces",
+   "defend",
+   "pagame",
+   "precat",
+   "priori",
+   "regra"
+  ],
+  "video_id": "jL0iOT1u1Rw",
+  "fotos": [
+   "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm"
   ]
  }
 ]
