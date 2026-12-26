@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-14T23:39:55.850722+00:00",
-  "manchete": "AGU quer que STF decida sobre chefia da PF",
-  "titulo": "AGU pede que STF decida sobre afastamento da chefia da Polícia Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/14/agu-pede-a-fachin-que-chefe-da-pf-fique-no-cargo-mesmo-se-2-turma-afastar.ghtm",
-   "https://www.metropoles.com/colunas/manoela-alcantara/agu-pede-a-fachin-que-afastamento-de-andrei-da-pf-seja-julgado-em-plenario"
-  ],
-  "tokens": [
-   "afasta",
-   "agu",
-   "andrei",
-   "cargo",
-   "chefe",
-   "fachin",
-   "fique",
-   "julgad",
-   "mesmo",
-   "pede",
-   "plenar",
-   "seja",
-   "turma"
-  ],
-  "video_id": "UUiLWqrHDSs",
-  "fotos": [
-   "File:Polícia Federal vai investigar possível participação de empresas no bloqueio de rodovias pelo país.webm",
-   "File:Supreme Federal Court.jpg",
-   "File:Supreme Federal Court Azul.jpg",
-   "File:André Luiz de Almeida Mendonça (cropped).jpg",
-   "File:André Luiz de Almeida Mendonça em 9 de maio de 2019 (recorte).jpg"
-  ]
- },
- {
   "data": "2026-12-15T00:10:03.002231+00:00",
   "manchete": "Alckmin discute supersalários com líderes",
   "titulo": "Alckmin se reúne com líderes do Congresso para discutir supersalários",
@@ -12433,6 +12400,34 @@
    "File:Prefeitura de São Paulo. - panoramio.jpg",
    "File:Padre Lancellotti comenta no Alô Alô Brasil decisão da prefeitura de SP para centro de convivência.webm",
    "File:Seminário de Integração Estado x Prefeitura de São Paulo - Alckmin e Doria.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T11:44:14.940555+00:00",
+  "manchete": "Congresso cria comissão para fiscalizar IA",
+  "titulo": "Congresso cria comissão permanente para fiscalizar inteligência artificial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/congresso-cria-comissao-permanente-para-fiscalizar-politicas-de-ia-e-protecao-de-dados/"
+  ],
+  "tokens": [
+   "comiss",
+   "congre",
+   "cria",
+   "dados",
+   "fiscal",
+   "perman",
+   "politi",
+   "protec"
+  ],
+  "video_id": "xMFQ1Yd-9Ms",
+  "fotos": [
+   "File:Washington Fora d’Horas- Restos mortais do general Bakalof, vítima do 27 de Maio entregues à familia.webm",
+   "File:Davi Alcolumbre e Paulo Guedes.jpg",
+   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
+   "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg",
+   "File:Stamp of Brazil - 1982 - Colnect 261398 - Tribute to Brigadeiros Eduardo Gomes.jpeg",
+   "File:Tenente de Artilharia Eduardo Gomes com o distintivo de Observador Aéreo da E Av M.jpg"
   ]
  }
 ]
