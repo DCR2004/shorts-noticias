@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-15T12:09:35.278795+00:00",
-  "manchete": "Aprovação de Victor Marques no Recife",
-  "titulo": "Pesquisa aponta aprovação de Victor Marques no Recife",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/a-avaliacao-do-prefeito-do-recife-victor-marques-segundo-o-parana-pesquisas/",
-   "https://www.poder360.com.br/poder-pesquisas/prefeito-do-recife-victor-marques-e-aprovado-por-555/"
-  ],
-  "tokens": [
-   "5",
-   "55",
-   "aprova",
-   "avalia",
-   "marque",
-   "parana",
-   "pesqui",
-   "prefei",
-   "recife",
-   "segund",
-   "victor"
-  ],
-  "video_id": "Nkz3Oc6VTPc",
-  "fotos": [
-   "File:Wiki Encontro 2024 - Museu da Abolição - Recife (1).mpg",
-   "File:Víctor Valero Action Painting Castielfabib Marqués Sant Joan.jpg",
-   "File:Autographe du chanteur Victor Lejal - marque de propriété sur un répertoire de chanteur (MédiHAL 510479).jpg",
-   "File:Recife Favela Detran street.jpg",
-   "File:Man biking on Recife city.jpg"
-  ]
- },
- {
   "data": "2026-12-15T12:39:12.531849+00:00",
   "manchete": "Ex-assessor de Hugo Motta é alvo da PF",
   "titulo": "Ex-assessor de Hugo Motta é alvo da Polícia Federal no caso Banco Master",
@@ -12425,6 +12394,34 @@
    "File:Inércia de Kassab suja calçada em frente à UBS.webm",
    "File:Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
    "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T18:11:52.369089+00:00",
+  "manchete": "Futuro do Coaf em debate",
+  "titulo": "Alckmin diz que Coaf deve ficar na Fazenda ou no Banco Central",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/alckmin-sinaliza-que-coaf-deve-ficar-na-fazenda-ou-no-bc-e-nao-na-seguranca-publica/"
+  ],
+  "tokens": [
+   "alckmi",
+   "coaf",
+   "deve",
+   "fazend",
+   "ficar",
+   "nao",
+   "public",
+   "segura",
+   "sinali"
+  ],
+  "video_id": "2dY2JbRmSA0",
+  "fotos": [
+   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
+   "File:Geraldo Alckmin TV A Crítica.jpg",
+   "File:Geraldo Alckmin (8533456890).jpg",
+   "File:Edifício sede do Banco Central do Brasil (16011634694).jpg",
+   "File:Banco Central do Brasil de Fortaleza..jpg"
   ]
  }
 ]
