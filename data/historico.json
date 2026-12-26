@@ -1,51 +1,5 @@
 [
  {
-  "data": "2026-12-15T16:36:11.482401+00:00",
-  "manchete": "Tarcísio decreta intervenção na ViaMobilidade",
-  "titulo": "Tarcísio decreta intervenção nas linhas 8 e 9 da ViaMobilidade em São Paulo",
-  "categoria": "BRASIL",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/tarcisio-determina-intervencao-nas-linhas-8-e-9-de-trem-e-afasta-direcao-da-viamobilidade-apos-falhas.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/tarcisio-determina-intervencao-nas-linhas-8-e-9-de-trem-e-afasta-direcao-da-viamobilidade-apos-falhas.shtml",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-intervencao-na-viamobilidade-apos-falhas-recorrentes-nas-linhas-8-diamante-e-9-esmeralda.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/artesp-quadruplica-multas-e-processos-contra-a-viamobilidade-por-falhas-nas-linhas-8-e-9-de-trens.shtml",
-   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/tarcisio-anuncia-intervencao-na-viamobilidade-apos-novas-falhas/",
-   "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-novas-falhas-mp-pedira-vistoria-urgente-em-linhas-da-viamobilidade/"
-  ],
-  "tokens": [
-   "8",
-   "9",
-   "afasta",
-   "anunci",
-   "apos",
-   "artesp",
-   "cogita",
-   "determ",
-   "diaman",
-   "direca",
-   "esmera",
-   "falhas",
-   "interv",
-   "linhas",
-   "multas",
-   "novas",
-   "pedira",
-   "proces",
-   "quadru",
-   "recorr",
-   "reesta",
-   "servic",
-   "tarcis",
-   "trem",
-   "trens",
-   "urgent",
-   "viamob",
-   "vistor"
-  ],
-  "video_id": "TVWYD48CmMI",
-  "fotos": []
- },
- {
   "data": "2026-12-15T16:40:20.285154+00:00",
   "manchete": "Projeto contra supersalários deve ficar para 2027",
   "titulo": "Votação de projeto contra supersalários no funcionalismo deve ficar para 2027",
@@ -12406,6 +12360,36 @@
   "fotos": [
    "File:Emenda de Fátima Bezerra garante início das obras de novas unidades de IFRN (6813305731).jpg",
    "File:Emenda de Fátima Bezerra garante início das obras de novas unidades de IFRN (6813297253).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T22:11:07.519078+00:00",
+  "manchete": "Governo leva CEP a 16 milhões em favelas",
+  "titulo": "Governo leva CEP para mais de 16 milhões de moradores de favelas",
+  "categoria": "BRASIL",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-leva-cep-a-163-milhoes-de-moradores-de-favelas.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-leva-cep-a-163-milhoes-de-moradores-de-favelas.shtml"
+  ],
+  "tokens": [
+   "16",
+   "3",
+   "cep",
+   "favela",
+   "govern",
+   "leva",
+   "milhoe",
+   "morado"
+  ],
+  "video_id": "GYh8EmmaB00",
+  "fotos": [
+   "File:Ministério da Justiça e Cidadania vistoria segurança em aeroportos.webm",
+   "File:IBPA 137251 - Secretária Simone em reunião com o Ministério das Cidades - 2024-06-12 - Cindy Vitali-SMHARF-PMPA.jpg",
+   "File:Bicentenário da Independência - Museus dos Correios.webm",
+   "File:IBPA 137250 - Secretária Simone em reunião com o Ministério das Cidades - 2024-06-12 - Cindy Vitali-SMHARF-PMPA.jpg",
+   "File:Correios Building, São Paulo, Brazil.jpg",
+   "File:Correios museum museu, AC Central de Fortaleza, Ceará, Brazil 15.jpg",
+   "File:Entregue ao Planalto projeto de lei dos Correios.webm"
   ]
  }
 ]
