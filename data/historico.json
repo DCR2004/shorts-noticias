@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-15T00:10:03.002231+00:00",
-  "manchete": "Alckmin discute supersalários com líderes",
-  "titulo": "Alckmin se reúne com líderes do Congresso para discutir supersalários",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/alckmin-reune-hugo-e-alcolumbre-para-discutir-projeto-sobre-supersalarios/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "alcolu",
-   "discut",
-   "hugo",
-   "motta",
-   "projet",
-   "reune",
-   "supers"
-  ],
-  "video_id": "tDRp7sK0hrc",
-  "fotos": [
-   "File:Lançamento do livro 100 vozes pela Democracia (Geraldo Alckmin).jpg",
-   "File:Geraldo Alckmin 2016 (cropped).jpg",
-   "File:Souvenir de Brasília- Barco.jpg",
-   "File:Obras de construção de Brasília - Plano Piloto (1).jpg"
-  ]
- },
- {
   "data": "2026-12-15T00:39:12.839365+00:00",
   "manchete": "Alcolumbre articula manobra no Senado",
   "titulo": "Alcolumbre articula manobra para vencer eleição no Senado em 2027",
@@ -12428,6 +12401,32 @@
    "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg",
    "File:Stamp of Brazil - 1982 - Colnect 261398 - Tribute to Brigadeiros Eduardo Gomes.jpeg",
    "File:Tenente de Artilharia Eduardo Gomes com o distintivo de Observador Aéreo da E Av M.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T12:11:36.055069+00:00",
+  "manchete": "Datafolha aponta avaliação do STF",
+  "titulo": "Nova pesquisa Datafolha mostra avaliação dos ministros do STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml"
+  ],
+  "tokens": [
+   "40",
+   "consid",
+   "datafo",
+   "minist",
+   "pessim",
+   "ruim",
+   "stf",
+   "trabal"
+  ],
+  "video_id": "YshOirCcy-U",
+  "fotos": [
+   "File:Michel Temer prestigia cerimônia de posse de Alexandre de Moraes no STF.webm",
+   "File:Hamilton Mourão e Dias Toffoli.jpg",
+   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Antonio Dias Toffoli.jpg"
   ]
  }
 ]
