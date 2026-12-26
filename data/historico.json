@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-15T17:15:10.164947+00:00",
-  "manchete": "Tarcísio contra Republicanos no governo Lula",
-  "titulo": "Tarcísio de Freitas se posiciona contra Republicanos no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-ser-absolutamente-contra-seu-partido-assumir-cargo-no-governo-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-diz-ser-absolutamente-contra-seu-partido-assumir-cargo-no-governo-lula.shtml",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-diz-ser-absolutamente-contra-presidente-do-republicanos-assumir-ministerio-no-governo-lula.ghtml",
-   "https://revistaoeste.com/politica/tarcisio-e-absolutamente-contra-republicanos-participar-do-governo-lula/",
-   "https://www.metropoles.com/sao-paulo/tarcisio-diz-que-nao-gostaria-de-ver-lider-do-republicanos-no-governo-lula",
-   "https://www.infomoney.com.br/politica/absolutamente-contra-o-republicanos-assumir-ministerio-no-governo-diz-tarcisio/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/republica-das-gambiarras.shtml"
-  ],
-  "tokens": [
-   "absolu",
-   "assumi",
-   "cargo",
-   "gambia",
-   "gostar",
-   "govern",
-   "lider",
-   "lula",
-   "minist",
-   "nao",
-   "partic",
-   "partid",
-   "presid",
-   "republ",
-   "tarcis",
-   "ver"
-  ],
-  "video_id": "xmEyqQ3zk-I",
-  "fotos": [
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 07.jpg",
-   "File:Governador do Estado de São Paulo, Tarcísio de Freitas - Foto Oficial.jpg",
-   "File:Marcos Pereira.jpg",
-   "File:Ministro Marcos Pereira recebe o Embaixador da República Dominicana, Alejandro Arias Zarzuela – 30-06-2016 (27406762353).jpg"
-  ]
- },
- {
   "data": "2026-12-15T17:42:02.127947+00:00",
   "manchete": "Joao Jorge assume Camara de Sao Paulo em 2027",
   "titulo": "Joao Jorge e eleito presidente da Camara Municipal de Sao Paulo para 2027",
@@ -12379,5 +12339,23 @@
   "fotos": [
    "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
   ]
+ },
+ {
+  "data": "2026-12-26T23:10:26.211945+00:00",
+  "manchete": "Lula cria nova assessoria econômica no Planalto",
+  "titulo": "Lula cria nova assessoria econômica no Palácio do Planalto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/lula-cria-assessoria-economica-no-planalto/"
+  ],
+  "tokens": [
+   "assess",
+   "cria",
+   "econom",
+   "lula",
+   "planal"
+  ],
+  "video_id": "Q16CVzYpY2o",
+  "fotos": []
  }
 ]
