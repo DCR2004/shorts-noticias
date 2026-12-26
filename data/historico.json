@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-14T22:09:10.900015+00:00",
-  "manchete": "Silveira conversa com Lula sobre Ministério",
-  "titulo": "Alexandre Silveira conversa com Lula sobre futuro no Ministério de Minas e Energia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/alexandre-silveira-tera-conversa-com-lula-antes-de-saida-de-minas-e-energia.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alexandre-silveira-tera-conversa-com-lula-antes-de-saida-de-minas-e-energia.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alexandre-silveira-tera-conversa-com-lula-antes-de-saida-de-minas-e-energia.shtml"
-  ],
-  "tokens": [
-   "alexan",
-   "antes",
-   "conver",
-   "energi",
-   "lula",
-   "minas",
-   "saida",
-   "silvei",
-   "tera"
-  ],
-  "video_id": "KHql0x0Aj-k",
-  "fotos": [
-   "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm"
-  ]
- },
- {
   "data": "2026-12-14T22:40:26.565197+00:00",
   "manchete": "STF tem 3 a 1 para extinguir ação sobre 2º turno no RJ",
   "titulo": "STF tem 3 a 1 para extinguir ação sobre segundo turno no Rio de Janeiro",
@@ -12461,6 +12435,29 @@
    "File:Luiz Fux destaca que devemos aprender com a história para superar nossos problemas.webm",
    "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg",
    "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026 (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T10:08:55.871653+00:00",
+  "manchete": "Lula reserva ministérios para congressistas",
+  "titulo": "Lula planeja entregar um terço dos ministérios a congressistas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/em-busca-de-apoio-lula-deve-ter-um-terco-dos-ministerios-com-congressistas"
+  ],
+  "tokens": [
+   "apoio",
+   "busca",
+   "congre",
+   "deve",
+   "lula",
+   "minist",
+   "terco"
+  ],
+  "video_id": "niQ2PWQdQMA",
+  "fotos": [
+   "File:Congresso do Brasil.jpg",
+   "File:Congresso Nacional (29532228922).jpg"
   ]
  }
 ]
