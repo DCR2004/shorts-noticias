@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-15T02:10:23.514807+00:00",
-  "manchete": "Alckmin busca destravar Orçamento no Congresso",
-  "titulo": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/alckmin-reune-motta-e-alcolumbre-para-destravar-orcamento-ate-5a-feira/"
-  ],
-  "tokens": [
-   "alckmi",
-   "alcolu",
-   "ate",
-   "destra",
-   "feira",
-   "motta",
-   "orcame",
-   "reune"
-  ],
-  "video_id": "r6eJhdaq5OE",
-  "fotos": [
-   "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
-   "File:Geraldo Alckmin 2016.jpg",
-   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
-   "File:Geraldo Alckmin 2016 foto 2.jpg",
-   "File:26.08.2026 - Quebra-Queixo com Davi Alcolumbre e Hugo Motta - 55490146224.jpg",
-   "File:PalaciodoplanaltoFR.jpg"
-  ]
- },
- {
   "data": "2026-12-15T02:39:23.201687+00:00",
   "manchete": "PEC do ajuste fiscal e precatórios",
   "titulo": "PEC do ajuste fiscal permite adiar precatórios e cria debate na Câmara",
@@ -12406,6 +12378,31 @@
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069386.jpg",
    "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635489875.jpg",
    "File:Governo - Discurso no Parlatório.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T14:11:49.927843+00:00",
+  "manchete": "Governo pesquisa ida de Rafael Fonteles para o MEC",
+  "titulo": "Governo Lula encomenda pesquisa sobre ida de Rafael Fonteles para o MEC",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lula-pesquisa-saida-governador-piaui-para-assumir-mec/"
+  ],
+  "tokens": [
+   "assumi",
+   "encome",
+   "govern",
+   "lula",
+   "mec",
+   "pesqui",
+   "piaui",
+   "saida"
+  ],
+  "video_id": "zR2egnqFkBU",
+  "fotos": [
+   "File:Fenprof vai apresentar parecer ao Ministério da Educação.webm",
+   "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54119348579).jpg",
+   "File:Ipea Recebe o Governador do Piauí Rafael Fonteles (54118156897).jpg"
   ]
  }
 ]
