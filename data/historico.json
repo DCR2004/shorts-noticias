@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-15T09:09:12.860072+00:00",
-  "manchete": "Moro é interrogado no STF",
-  "titulo": "Sérgio Moro é interrogado no STF nesta sexta-feira",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/stf-interroga-moro-hoje-em-acao-de-calunia-contra-gilmar-mendes.ghtm"
-  ],
-  "tokens": [
-   "acao",
-   "caluni",
-   "gilmar",
-   "interr",
-   "mendes",
-   "moro",
-   "sera",
-   "stf"
-  ],
-  "video_id": "kdvswfb5lME",
-  "fotos": []
- },
- {
   "data": "2026-12-15T09:43:52.302253+00:00",
   "manchete": "Projeto mira impacto de candidatos influenciadores",
   "titulo": "Câmara analisa projeto para limitar alcance de candidatos nas redes sociais",
@@ -12394,6 +12373,36 @@
    "usou"
   ],
   "video_id": "ETntiqDceG0",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-26T15:09:30.901216+00:00",
+  "manchete": "Lula guarda nomes de ministros para o Ano Novo",
+  "titulo": "Lula diz ter ministros escolhidos e guarda anúncios para o Ano Novo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/",
+   "https://www.poder360.com.br/poder-governo/lula-guarda-nomes-de-ministros-para-anunciar-no-ano-novo/",
+   "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo"
+  ],
+  "tokens": [
+   "2027",
+   "anunci",
+   "deixa",
+   "escolh",
+   "guarda",
+   "lula",
+   "mas",
+   "minist",
+   "nomes",
+   "notici",
+   "novo",
+   "novos",
+   "parte",
+   "quase",
+   "todos"
+  ],
+  "video_id": "ZT7GTPWtpa0",
   "fotos": []
  }
 ]
