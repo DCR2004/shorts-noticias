@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-15T01:09:34.058900+00:00",
-  "manchete": "Governo cria grupo para paz nos estádios",
-  "titulo": "Governo federal cria grupo com torcidas organizadas para combater violência",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/14/governo-federal-debate-torcidas-organizadas-futebol.ghtml",
-   "https://www.cnnbrasil.com.br/politica/governo-cria-grupo-com-organizadas-para-combater-violencia-nos-estadios/"
-  ],
-  "tokens": [
-   "combat",
-   "cria",
-   "cultur",
-   "estadi",
-   "futebo",
-   "govern",
-   "grupo",
-   "lula",
-   "organi",
-   "paz",
-   "propor",
-   "torcid",
-   "violen"
-  ],
-  "video_id": "PADdos-Gsyg",
-  "fotos": [
-   "File:-AoVivo- Declaração no Palácio do Planalto.webm"
-  ]
- },
- {
   "data": "2026-12-15T01:39:59.403043+00:00",
   "manchete": "Moraes nega pedido de Flavio Bolsonaro",
   "titulo": "Moraes nega pedido de Flavio Bolsonaro e mantem processo por calunia contra Lula",
@@ -12420,6 +12391,29 @@
   "fotos": [
    "File:Congresso Nacional (29018779463).jpg",
    "File:Congresso Nacional (29532229682).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T13:10:09.042378+00:00",
+  "manchete": "Nova composicao do Senado pode mudar relacao com STF",
+  "titulo": "Nova composicao do Senado pode alterar relacao com o STF a partir de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/o-que-a-nova-composicao-do-senado-pode-significar-para-o-stf/"
+  ],
+  "tokens": [
+   "compos",
+   "nova",
+   "pode",
+   "senado",
+   "signif",
+   "stf"
+  ],
+  "video_id": "9y19w8497zI",
+  "fotos": [
+   "File:Google Earth Timelapse- Brasilia, Brazil.webm",
+   "File:Sovenirs of Brasilia.jpg",
+   "File:Marcha da Maconha (Brasilia 2013).jpg"
   ]
  }
 ]
