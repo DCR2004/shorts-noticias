@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-14T19:12:23.732137+00:00",
-  "manchete": "Salário de juízes sobe em 23 tribunais após STF",
-  "titulo": "Salarios de juizes sobem em tribunais apos decisao do STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/salarios-de-juizes-subiram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-aponta-estudo.shtml"
-  ],
-  "tokens": [
-   "23",
-   "aponta",
-   "apos",
-   "aument",
-   "decisa",
-   "estudo",
-   "juizes",
-   "pendur",
-   "salari",
-   "stf",
-   "subira",
-   "tribun"
-  ],
-  "video_id": "8_oNa08ecoU",
-  "fotos": [
-   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm"
-  ]
- },
- {
   "data": "2026-12-14T19:40:36.592438+00:00",
   "manchete": "STF mantém prazos da escala 5 por 2",
   "titulo": "STF forma maioria parcial e mantém regras da escala 5 por 2",
@@ -12530,6 +12500,28 @@
    "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
    "File:Deputado Vermelho.jpg",
    "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T01:09:28.815487+00:00",
+  "manchete": "Indicada por Lula divide espaço com escolha de Trabuco",
+  "titulo": "Laura Carvalho e Samuel Pessôa formam equipe plural na Fazenda",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/quem-e-laura-carvalho-a-economista-indicada-por-lula-que-rivaliza-com-indicado-de-trabuco/"
+  ],
+  "tokens": [
+   "carval",
+   "econom",
+   "indica",
+   "laura",
+   "lula",
+   "rivali",
+   "trabuc"
+  ],
+  "video_id": "JvXJ19WGo68",
+  "fotos": [
+   "File:Universidade Federal de São Paulo lança site sobre consumo de álcool.webm"
   ]
  }
 ]
