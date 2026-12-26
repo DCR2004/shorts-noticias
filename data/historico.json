@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-14T19:40:36.592438+00:00",
-  "manchete": "STF mantém prazos da escala 5 por 2",
-  "titulo": "STF forma maioria parcial e mantém regras da escala 5 por 2",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/carmen-lucia-vota-para-que-escala-5x2-entre-em-vigor-nesta-quarta-feira/",
-   "https://www.gazetadopovo.com.br/republica/escala-5x2-moraes-acompanha-dino-contra-adiamento-acompanhe-o-placar/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml"
-  ],
-  "tokens": [
-   "2",
-   "3x0",
-   "5",
-   "5x2",
-   "acompa",
-   "adiame",
-   "carmen",
-   "dino",
-   "escala",
-   "feira",
-   "implem",
-   "lucia",
-   "manter",
-   "moraes",
-   "placar",
-   "prazo",
-   "quarta",
-   "vigor",
-   "vota",
-   "votam"
-  ],
-  "video_id": "5DPqgMd-o4E",
-  "fotos": [
-   "File:Entrevistas - Senador Flávio Dino (PSB-MA) (53538699332).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803952).jpg",
-   "File:Cármen Lúcia na Presidência.jpg",
-   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg"
-  ]
- },
- {
   "data": "2026-12-14T20:09:59.277827+00:00",
   "manchete": "Ex-dono da Reag cita empréstimo à filha de Wagner",
   "titulo": "Ex-dono da Reag diz à PF ter emprestado dinheiro para filha de Jaques Wagner",
@@ -12522,6 +12482,31 @@
   "video_id": "JvXJ19WGo68",
   "fotos": [
    "File:Universidade Federal de São Paulo lança site sobre consumo de álcool.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T01:39:12.940853+00:00",
+  "manchete": "Bolsonaro apresenta melhora discreta, diz médico",
+  "titulo": "Relatorio medico aponta melhora discreta de Jair Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/manoela-alcantara/bolsonaro-tem-discreta-melhora-mas-ainda-sofre-com-fadiga-diz-medico"
+  ],
+  "tokens": [
+   "ainda",
+   "bolson",
+   "discre",
+   "fadiga",
+   "mas",
+   "medico",
+   "melhor",
+   "sofre"
+  ],
+  "video_id": "W2uRj3o-doU",
+  "fotos": [
+   "File:Alexandre de Moraes toma posse no STF.webm",
+   "File:President of Brazil Jair Bolsonaro - Duma.jpg",
+   "File:Jair Bolsonaro paz e amor.jpg"
   ]
  }
 ]
