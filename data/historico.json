@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-15T12:39:12.531849+00:00",
-  "manchete": "Ex-assessor de Hugo Motta é alvo da PF",
-  "titulo": "Ex-assessor de Hugo Motta é alvo da Polícia Federal no caso Banco Master",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/15/ex-assessor-de-motta-que-mediou-contato-de-ibaneis-e-vorcaro-e-alvo-da-pf.htm"
-  ],
-  "tokens": [
-   "alvo",
-   "assess",
-   "contat",
-   "ibanei",
-   "mediou",
-   "motta",
-   "vorcar"
-  ],
-  "video_id": "sc14tI9gJKE",
-  "fotos": [
-   "File:Governo do Brasil fornece apoio para que o Rio de Janeiro supere crise na segurança pública.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg",
-   "File:Presidente Michel Temer se reuniu com líderes da base aliada da Câmara dos Deputados.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg",
-   "File:08 10 2020 Solenidade de Encerramento dos Cursos de Formação Profissional para os cargos de Agente de Polícia Federal, Escrivão de Polícia Federal e Papiloscopista Policial Federal (50436198503).jpg",
-   "File:08 10 2020 Solenidade de Encerramento dos Cursos de Formação Profissional para os cargos de Agente de Polícia Federal, Escrivão de Polícia Federal e Papiloscopista Policial Federal (50437060887).jpg"
-  ]
- },
- {
   "data": "2026-12-15T13:11:06.468202+00:00",
   "manchete": "Lula mira presidentes de partido para a Esplanada",
   "titulo": "Lula sonDA presidentes de partido para a Esplanada dos Ministerios",
@@ -12422,6 +12395,39 @@
    "File:Geraldo Alckmin (8533456890).jpg",
    "File:Edifício sede do Banco Central do Brasil (16011634694).jpg",
    "File:Banco Central do Brasil de Fortaleza..jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T18:41:50.138323+00:00",
+  "manchete": "Lula voltara a Davos apos 20 anos",
+  "titulo": "Lula anuncia retorno ao Forum de Davos na Suica apos 20 anos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/26/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo.htm",
+   "https://www.gazetadopovo.com.br/economia/lula-ironiza-davos-forum-anuncia-volta-apos-20-anos/",
+   "https://www.metropoles.com/brasil/lula-anuncia-retorno-ao-forum-economico-de-davos-apos-20-anos"
+  ],
+  "tokens": [
+   "20",
+   "anunci",
+   "apos",
+   "davos",
+   "defend",
+   "econom",
+   "finos",
+   "forum",
+   "gra",
+   "ironiz",
+   "lula",
+   "multil",
+   "retorn",
+   "volta"
+  ],
+  "video_id": "HdtYvmn7zWs",
+  "fotos": [
+   "File:Economia - Davos.webm",
+   "File:RhB ABe 4-16 Capricorn Davos Wolfgang - Davos Laret.jpg",
+   "File:Davos2.jpg"
   ]
  }
 ]
