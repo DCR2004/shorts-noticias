@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-15T15:11:10.156394+00:00",
-  "manchete": "Brasil, Canadá e México articulam aliança",
-  "titulo": "Brasil, Canadá e México articulam nova aliança comercial contra tarifas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/15/canada-encontro-com-brasil-e-mexico-ponto-alto-g20-eua.htm",
-   "https://g1.globo.com/politica/noticia/2026/12/15/sem-citar-trump-lula-defende-que-brasil-mexico-e-canada-reduzam-dependencia-de-parceiros-comerciais.ghtml"
-  ],
-  "tokens": [
-   "alianc",
-   "articu",
-   "brasil",
-   "canada",
-   "citar",
-   "comerc",
-   "defend",
-   "depend",
-   "frear",
-   "influe",
-   "lula",
-   "mexico",
-   "parcei",
-   "reduza",
-   "trump"
-  ],
-  "video_id": "FXNpkvb-JZ4",
-  "fotos": []
- },
- {
   "data": "2026-12-15T15:39:56.828200+00:00",
   "manchete": "Fachin defende diálogo sobre supersalários",
   "titulo": "Fachin defende diálogo entre Poderes sobre supersalários de magistrados",
@@ -12423,6 +12394,28 @@
    "File:Visit of Ricardo Lagos, President of Chile, to Romano Prodi and Christopher Patten (I-037271).webm",
    "File:Coletiva de Imprensa com Prefeito Bruno Covas Local São Paulo SP Data 04 05 2020 Foto Governo do Estado de São Paulo (49855766026).jpg",
    "File:Lila Covas - Bruno Covas e Mario Covas (1994).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T21:09:08.169540+00:00",
+  "manchete": "Fátima Bezerra no Ministério das Mulheres",
+  "titulo": "Fátima Bezerra agradece Lula por indicação para Ministério das Mulheres",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/aliada-agradece-a-lula-por-indicacao-e-diz-que-vai-honrar-confianca.ghtm"
+  ],
+  "tokens": [
+   "agrade",
+   "aliada",
+   "confia",
+   "honrar",
+   "lula",
+   "minist"
+  ],
+  "video_id": "Kvq-rSlYT_M",
+  "fotos": [
+   "File:Discursos do impeachment- Fátima Bezerra (PT-RN).webm",
+   "File:Brasília sedia a 17ª Semana Nacional de Ciência e Tecnologia.webm"
   ]
  }
 ]
