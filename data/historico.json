@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-15T01:39:59.403043+00:00",
-  "manchete": "Moraes nega pedido de Flavio Bolsonaro",
-  "titulo": "Moraes nega pedido de Flavio Bolsonaro e mantem processo por calunia contra Lula",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/moraes-nega-pedido-de-flavio-para-suspender-acao-por-calunia-a-lula/",
-   "https://g1.globo.com/politica/noticia/2026/12/14/moraes-nega-suspender-denuncia-contra-flavio-por-calunia-a-lula-senador-negocia-acordo-com-pgr.ghtml"
-  ],
-  "tokens": [
-   "acao",
-   "acordo",
-   "caluni",
-   "denunc",
-   "flavio",
-   "lula",
-   "moraes",
-   "nega",
-   "negoci",
-   "pedido",
-   "pgr",
-   "senado",
-   "suspen"
-  ],
-  "video_id": "CrtG_xHYAKI",
-  "fotos": [
-   "File:Ministério da Justiça e Cidadania vistoria segurança em aeroportos.webm",
-   "File:Alexandre de Moraes, 2017 (cropped).jpg",
-   "File:Julgamentos STF (10-04-13).webm",
-   "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
-   "File:Supremo Tribunal Federal (5944394217).jpg"
-  ]
- },
- {
   "data": "2026-12-15T02:10:23.514807+00:00",
   "manchete": "Alckmin busca destravar Orçamento no Congresso",
   "titulo": "Alckmin reúne Motta e Alcolumbre para destravar Orçamento",
@@ -12414,6 +12381,31 @@
    "File:Google Earth Timelapse- Brasilia, Brazil.webm",
    "File:Sovenirs of Brasilia.jpg",
    "File:Marcha da Maconha (Brasilia 2013).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T13:43:22.114075+00:00",
+  "manchete": "Lula anuncia ministros em live com Janones",
+  "titulo": "Lula anuncia novos ministros em live com Janones neste sábado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/ao-vivo-lula-faz-live-com-janones-neste-sabado-3/",
+   "https://revistaoeste.com/politica/lula-convoca-soldados-para-emlive-em-com-janones-neste-sabado/"
+  ],
+  "tokens": [
+   "convoc",
+   "faz",
+   "janone",
+   "live",
+   "lula",
+   "sabado",
+   "soldad"
+  ],
+  "video_id": "rthYX9NDgzY",
+  "fotos": [
+   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635069386.jpg",
+   "File:05.11.2026 - Presidente Lula e Janones participam da Live da Vitória - 55635489875.jpg",
+   "File:Governo - Discurso no Parlatório.webm"
   ]
  }
 ]
