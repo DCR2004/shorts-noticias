@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-15T00:39:12.839365+00:00",
-  "manchete": "Alcolumbre articula manobra no Senado",
-  "titulo": "Alcolumbre articula manobra para vencer eleição no Senado em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-articulam-manobra-regimental-para-vencer-eleicao-no-senado/",
-   "https://www.gazetadopovo.com.br/republica/alcolumbre-mira-brecha-no-regimento-para-barrar-vitoria-de-marinho-na-eleicao-do-senado/"
-  ],
-  "tokens": [
-   "alcolu",
-   "aliado",
-   "articu",
-   "barrar",
-   "brecha",
-   "eleica",
-   "manobr",
-   "marinh",
-   "mira",
-   "regime",
-   "senado",
-   "vencer",
-   "vitori"
-  ],
-  "video_id": "-VL86omMTgg",
-  "fotos": [
-   "File:Andre Esteves Painel com André Jakurski e Rogério Xavier.webm",
-   "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg",
-   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm"
-  ]
- },
- {
   "data": "2026-12-15T01:09:34.058900+00:00",
   "manchete": "Governo cria grupo para paz nos estádios",
   "titulo": "Governo federal cria grupo com torcidas organizadas para combater violência",
@@ -12427,6 +12396,30 @@
    "File:Hamilton Mourão e Dias Toffoli.jpg",
    "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
    "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Antonio Dias Toffoli.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T12:40:23.009694+00:00",
+  "manchete": "Eleições no Congresso testam coalizão de Lula",
+  "titulo": "Eleições no Congresso testam coalizão de Lula para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/eleicoes-no-congresso-serao-primeiro-teste-para-coalizao-idealizada-por-lula/"
+  ],
+  "tokens": [
+   "coaliz",
+   "congre",
+   "eleico",
+   "ideali",
+   "lula",
+   "primei",
+   "serao",
+   "teste"
+  ],
+  "video_id": "B6v84XM4Oxc",
+  "fotos": [
+   "File:Congresso Nacional (29018779463).jpg",
+   "File:Congresso Nacional (29532229682).jpg"
   ]
  }
 ]
