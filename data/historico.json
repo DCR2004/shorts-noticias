@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-15T09:43:52.302253+00:00",
-  "manchete": "Projeto mira impacto de candidatos influenciadores",
-  "titulo": "Câmara analisa projeto para limitar alcance de candidatos nas redes sociais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/bruno-luiz/o-dilema-do-centrao-em-projeto-para-barrar-o-efeito-nikolas-ferreira"
-  ],
-  "tokens": [
-   "barrar",
-   "centra",
-   "dilema",
-   "efeito",
-   "ferrei",
-   "nikola",
-   "projet"
-  ],
-  "video_id": "WCtEst9WR1Q",
-  "fotos": [
-   "File:Congresso celebra os 200 anos da Independência do Brasil.webm",
-   "File:20250404 crowd waiting for Nikolas Ferreira in Fórum da Liberdade in 2025.jpg",
-   "File:21.05.2025 - Nikolas Ferreira.jpg",
-   "File:Palácio do Congresso Nacional - Câmara dos Deputados.jpg",
-   "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg"
-  ]
- },
- {
   "data": "2026-12-15T10:11:02.026368+00:00",
   "manchete": "STF retira de pauta julgamento de Marcel van Hattem",
   "titulo": "STF retira de pauta julgamento que pode tornar Marcel van Hattem réu",
@@ -12404,5 +12378,39 @@
   ],
   "video_id": "ZT7GTPWtpa0",
   "fotos": []
+ },
+ {
+  "data": "2026-12-26T15:39:44.513046+00:00",
+  "manchete": "Incendio em SC mata 14 pessoas",
+  "titulo": "Lula promete fiscalizar casas de repouso apos incendio em SC",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/tragedia-em-sc-lula-diz-que-ministerio-do-idoso-ira-fiscalizar-casas-de-repouso.htm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-promete-fiscalizacao-de-casas-de-repouso-apos-incendio-que-matou-14-em-sc.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml"
+  ],
+  "tokens": [
+   "14",
+   "apos",
+   "casas",
+   "fiscal",
+   "idoso",
+   "idosos",
+   "incend",
+   "ira",
+   "lares",
+   "lula",
+   "matou",
+   "minist",
+   "promet",
+   "reforc",
+   "repous",
+   "traged"
+  ],
+  "video_id": "JCjjzB4Jgkk",
+  "fotos": [
+   "File:Plaça de Santa Catarina in Port de Sóller 01.jpg",
+   "File:Bombinhas Santa Catarina Brazil (92400511).jpeg"
+  ]
  }
 ]
