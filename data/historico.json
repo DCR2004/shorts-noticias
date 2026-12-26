@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-15T15:39:56.828200+00:00",
-  "manchete": "Fachin defende diálogo sobre supersalários",
-  "titulo": "Fachin defende diálogo entre Poderes sobre supersalários de magistrados",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/fachin-defende-dialogo-entre-poderes-sobre-salarios-do-judiciario/",
-   "https://www.cnnbrasil.com.br/politica/fachin-defende-dialogo-previo-entre-os-poderes-sobre-supersalarios/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/em-meio-debate-sobre-salario-fachin-defende-responsabilidade-fiscal"
-  ],
-  "tokens": [
-   "debate",
-   "defend",
-   "dialog",
-   "fachin",
-   "fiscal",
-   "judici",
-   "meio",
-   "podere",
-   "previo",
-   "respon",
-   "salari",
-   "supers"
-  ],
-  "video_id": "ZS7BXPjP4w4",
-  "fotos": [
-   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm",
-   "File:Supreme Federal Court - Justice Statue.jpg",
-   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm",
-   "File:Congresso do Brasil.jpg",
-   "File:National Congress of Brazil in Brasília.jpg"
-  ]
- },
- {
   "data": "2026-12-15T16:36:11.482401+00:00",
   "manchete": "Tarcísio decreta intervenção na ViaMobilidade",
   "titulo": "Tarcísio decreta intervenção nas linhas 8 e 9 da ViaMobilidade em São Paulo",
@@ -12416,6 +12383,29 @@
   "fotos": [
    "File:Discursos do impeachment- Fátima Bezerra (PT-RN).webm",
    "File:Brasília sedia a 17ª Semana Nacional de Ciência e Tecnologia.webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T21:39:14.928116+00:00",
+  "manchete": "Lula já confirma 20 nomes para ministérios",
+  "titulo": "Lula confirma 20 nomes para ministérios do próximo mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-ja-confirmou-20-nomes-para-os-41-ministerios-de-2027/"
+  ],
+  "tokens": [
+   "20",
+   "2027",
+   "41",
+   "confir",
+   "lula",
+   "minist",
+   "nomes"
+  ],
+  "video_id": "wDo-1VTqeN0",
+  "fotos": [
+   "File:Emenda de Fátima Bezerra garante início das obras de novas unidades de IFRN (6813305731).jpg",
+   "File:Emenda de Fátima Bezerra garante início das obras de novas unidades de IFRN (6813297253).jpg"
   ]
  }
 ]
