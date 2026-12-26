@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-14T20:09:59.277827+00:00",
-  "manchete": "Ex-dono da Reag cita empréstimo à filha de Wagner",
-  "titulo": "Ex-dono da Reag diz à PF ter emprestado dinheiro para filha de Jaques Wagner",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml"
-  ],
-  "tokens": [
-   "100",
-   "dono",
-   "empres",
-   "filha",
-   "jaques",
-   "mil",
-   "reag",
-   "wagner"
-  ],
-  "video_id": "4oL1fuHL0I4",
-  "fotos": [
-   "File:Ministro Jaques Wagner comenta ações do governo sobre processo de impedimento.webm",
-   "File:Procuradoria Geral da República (East Timor) (building), 2018 (01).jpg",
-   "File:Abraham Weintraub solicita investigação da Polícia Federal sobre supostos ataques em páginas do MEC.webm",
-   "File:Procuradoria Geral da República.jpg",
-   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg",
-   "File:Brasília Memorial dos Povos Indígenas 2009.jpg"
-  ]
- },
- {
   "data": "2026-12-14T20:40:57.864847+00:00",
   "manchete": "Morre o cacique Raoni aos 94 anos",
   "titulo": "Morre aos 94 anos o cacique Raoni Metuktire, líder indígena e defensor da Amazônia",
@@ -12507,6 +12478,32 @@
    "File:Alexandre de Moraes toma posse no STF.webm",
    "File:President of Brazil Jair Bolsonaro - Duma.jpg",
    "File:Jair Bolsonaro paz e amor.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T02:08:58.593417+00:00",
+  "manchete": "Governo adia reforma tributária por sessenta dias",
+  "titulo": "Governo adia reforma tributaria por sessenta dias para evitar falhas",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
+  ],
+  "tokens": [
+   "adiame",
+   "ceron",
+   "estava",
+   "federa",
+   "gesto",
+   "pronta",
+   "receit",
+   "reform",
+   "setore",
+   "tribut"
+  ],
+  "video_id": "CwOaxZX0_yA",
+  "fotos": [
+   "File:Imposto de Renda.webm"
   ]
  }
 ]
