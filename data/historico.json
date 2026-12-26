@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-14T18:09:45.324729+00:00",
-  "manchete": "Ameaça contra governador eleito do ES",
-  "titulo": "Polícia cumpre mandado após ameaça contra governador eleito do ES",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-seguranca-publica/policia-faz-busca-apos-ameaca-de-morte-contra-governador-eleito-do-es/",
-   "https://www.cartacapital.com.br/cartaexpressa/governador-eleito-do-es-recebe-ameaca-no-x-e-policia-abre-investigacao/",
-   "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml"
-  ],
-  "tokens": [
-   "abre",
-   "ameaca",
-   "apos",
-   "busca",
-   "cumpre",
-   "eleito",
-   "faz",
-   "govern",
-   "invest",
-   "lorenz",
-   "mandad",
-   "morte",
-   "pazoli",
-   "polici",
-   "recebe",
-   "velha",
-   "vila"
-  ],
-  "video_id": "omBn_iPD2N0",
-  "fotos": [
-   "File:Barco e rebocador passando por baixo da terceira ponte de Vitória - Vila Velha (curto).webm",
-   "File:Lorenzo Pazolini (sessão).jpg",
-   "File:Lorenzo Pazolini.jpg",
-   "File:Polícia Civil - Espírito Santo.jpg",
-   "File:Pc-es-2019 05.jpg"
-  ]
- },
- {
   "data": "2026-12-14T18:39:37.078019+00:00",
   "manchete": "Lula defende mulher na chefia da ONU",
   "titulo": "Lula defende mulher latino-americana na ONU durante cúpula do G20",
@@ -12476,5 +12438,26 @@
    "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
    "File:Marcha das Mulheres Negras em Brasília 2015.webm"
   ]
+ },
+ {
+  "data": "2026-12-26T00:11:49.186410+00:00",
+  "manchete": "Ajuda humanitária do Brasil para o Paraguai",
+  "titulo": "Lula determina envio de ajuda humanitária ao Paraguai após enchentes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-determina-envio-de-ajuda-humanitaria-ao-paraguai-apos-enchentes"
+  ],
+  "tokens": [
+   "ajuda",
+   "apos",
+   "determ",
+   "enchen",
+   "envio",
+   "humani",
+   "lula",
+   "paragu"
+  ],
+  "video_id": "124fwj7hA6Y",
+  "fotos": []
  }
 ]
