@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-15T14:09:42.635503+00:00",
-  "manchete": "Lula participa da Cúpula do G20 em Miami",
-  "titulo": "Lula participa do G20 em Miami e se reúne com líderes do México e do Canadá",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/ao-vivo-lula-participa-da-cupula-de-lideres-do-g20/",
-   "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/lideres-do-g20-cobram-regulacao-da-ia-e-pressionam-trump.shtml"
-  ],
-  "tokens": [
-   "canada",
-   "cobram",
-   "contra",
-   "cupula",
-   "g20",
-   "lidere",
-   "lula",
-   "mexico",
-   "partic",
-   "pressi",
-   "regula",
-   "reune",
-   "terca",
-   "trump"
-  ],
-  "video_id": "a-u1795kthU",
-  "fotos": [
-   "File:Donald Trump Greets Vladimir Putin 2025 in Alaska.webm",
-   "File:Miami DJI Mini 4 Pro Cinematic 4K (60FPS).webm"
-  ]
- },
- {
   "data": "2026-12-15T14:40:28.041663+00:00",
   "manchete": "Governo projeta base sólida no Congresso",
   "titulo": "Vice-líder do governo projeta base sólida para eventual quarto mandato de Lula",
@@ -12431,5 +12399,29 @@
    "File:Construção de Brasília 1959-24.jpg",
    "File:Cachoeira de Brasília 1959-4.jpg"
   ]
+ },
+ {
+  "data": "2026-12-26T20:09:00.391353+00:00",
+  "manchete": "Lula ataca jornalista em live com Janones",
+  "titulo": "Lula chama jornalista de miliciano da comunicacao apos critica a canal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/lula-chama-de-miliciano-da-comunicacao-jornalista-que-criticou-canal-de-janones/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml"
+  ],
+  "tokens": [
+   "canal",
+   "chama",
+   "comuni",
+   "critic",
+   "deve",
+   "janone",
+   "jornal",
+   "lula",
+   "milici"
+  ],
+  "video_id": "tW6zx1qzgWY",
+  "fotos": []
  }
 ]
