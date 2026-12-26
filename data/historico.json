@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-14T21:40:25.388983+00:00",
-  "manchete": "Orçamento de 2027 ganha R$ 15 bi em receitas",
-  "titulo": "Comissão de Orçamento aprova receita extra de R$ 15 bilhões para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/economia/apos-ajuste-fiscal-cmo-aprova-receita-extra-de-r-15-bilhoes-no-orcamento-2027/",
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ajuste-fiscal-eleva-previsao-de-receitas-no-orcamento-em-r-151-bi",
-   "https://www.cnnbrasil.com.br/politica/comissao-eleva-em-r-15-bi-previsao-de-arrecadacao-do-orcamento-para-2027/"
-  ],
-  "tokens": [
-   "1",
-   "15",
-   "2027",
-   "ajuste",
-   "apos",
-   "aprova",
-   "arreca",
-   "bilhoe",
-   "cmo",
-   "comiss",
-   "eleva",
-   "extra",
-   "fiscal",
-   "orcame",
-   "previs",
-   "receit"
-  ],
-  "video_id": "HCJihNRs6x4",
-  "fotos": [
-   "File:Alerj Notícias - Com. Segurança Câmara Federal.webm",
-   "File:Congresso Nacional Brasília.jpg",
-   "File:Bancada Feminina do Congresso Nacional.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 244.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 162.jpg"
-  ]
- },
- {
   "data": "2026-12-14T22:09:10.900015+00:00",
   "manchete": "Silveira conversa com Lula sobre Ministério",
   "titulo": "Alexandre Silveira conversa com Lula sobre futuro no Ministério de Minas e Energia",
@@ -12470,6 +12433,34 @@
    "File:Congresso Nacional BSB 06 2014 8856 cropped.jpg",
    "File:Bancada Feminina do Congresso Nacional.jpg",
    "File:Reflexos do Planalto.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-26T09:41:12.729801+00:00",
+  "manchete": "Fux decide sobre inquérito de André Janones",
+  "titulo": "STF decide sobre arquivamento de inquérito contra deputado André Janones",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml"
+  ],
+  "tokens": [
+   "acordo",
+   "apos",
+   "arquiv",
+   "caso",
+   "decidi",
+   "fux",
+   "janone",
+   "pede",
+   "rachad"
+  ],
+  "video_id": "O1Zpos9GYXE",
+  "fotos": [
+   "File:Luiz Fux destaca que devemos aprender com a história para superar nossos problemas.webm",
+   "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg",
+   "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026 (2).jpg"
   ]
  }
 ]
