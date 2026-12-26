@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-15T13:39:41.971782+00:00",
-  "manchete": "Paulo Pimenta assume Ministério da Previdência",
-  "titulo": "Lula escolhe Paulo Pimenta para o comando do Ministério da Previdência Social",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-escolhe-paulo-pimenta-para-ministerio-da-previdencia-dizem-aliados/"
-  ],
-  "tokens": [
-   "aliado",
-   "escolh",
-   "lula",
-   "minist",
-   "paulo",
-   "piment",
-   "previd"
-  ],
-  "video_id": "wcIBiVNi4TY",
-  "fotos": [
-   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm"
-  ]
- },
- {
   "data": "2026-12-15T14:09:42.635503+00:00",
   "manchete": "Lula participa da Cúpula do G20 em Miami",
   "titulo": "Lula participa do G20 em Miami e se reúne com líderes do México e do Canadá",
@@ -12423,5 +12401,35 @@
   ],
   "video_id": "hncOyLoHSN0",
   "fotos": []
+ },
+ {
+  "data": "2026-12-26T19:42:02.319000+00:00",
+  "manchete": "Justiça cobra EBC sobre show de Roger Waters",
+  "titulo": "Justiça cobra explicações da EBC sobre show de Roger Waters",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-cobra-explicacoes-da-ebc-sobre-show-de-roger-waters-na-posse-de-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-cobra-explicacoes-da-ebc-sobre-show-de-roger-waters-na-posse-de-lula.shtml"
+  ],
+  "tokens": [
+   "cobra",
+   "ebc",
+   "explic",
+   "justic",
+   "lula",
+   "posse",
+   "roger",
+   "show",
+   "waters"
+  ],
+  "video_id": "s3NnppbQ89M",
+  "fotos": [
+   "File:Brasil sedia a única Escola do Ballet Bolshoi fora da Rússia.webm",
+   "File:Centro Cultural Justiça Federal 01.jpg",
+   "File:Vozes ancestrais- justiça e povos originários.webm",
+   "File:Prédio do Supremo Tribunal Federal, atual Centro Cultural da Justiça Federal (0074050cx005-01).jpg",
+   "File:Construção de Brasília 1959-24.jpg",
+   "File:Cachoeira de Brasília 1959-4.jpg"
+  ]
  }
 ]
