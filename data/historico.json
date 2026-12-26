@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-14T23:10:11.903229+00:00",
-  "manchete": "Solucao para crise do BRB em poucos dias",
-  "titulo": "Solucao para crise do Banco de Brasilia deve sair em poucos dias",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-reuniao-na-fazenda-celina-indica-solucao-sobre-brb-em-poucos-dias/",
-   "https://www.infomoney.com.br/politica/apos-reuniao-com-durigan-e-trabuco-celina-leao-vai-encaminhar-solucao-para-brb/",
-   "https://www.cartacapital.com.br/politica/apos-durigan-descartar-compra-do-brb-celina-leao-promete-solucao-definitiva-em-poucos-dias/",
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/solucao-definitiva-para-brb-sai-em-poucos-dias-diz-governadora-do-df",
-   "https://www.poder360.com.br/poder-economia/apos-reuniao-com-a-fazenda-celina-promete-solucao-para-o-brb-em-dias/"
-  ],
-  "tokens": [
-   "apos",
-   "brb",
-   "celina",
-   "compra",
-   "defini",
-   "descar",
-   "duriga",
-   "encami",
-   "fazend",
-   "govern",
-   "indica",
-   "leao",
-   "poucos",
-   "promet",
-   "reunia",
-   "sai",
-   "soluca",
-   "trabuc"
-  ],
-  "video_id": "j3nq6H3mtVA",
-  "fotos": [
-   "File:Ministerio da Fazenda.jpg",
-   "File:Ministerio da fazenda-7519.jpg"
-  ]
- },
- {
   "data": "2026-12-14T23:39:55.850722+00:00",
   "manchete": "AGU quer que STF decida sobre chefia da PF",
   "titulo": "AGU pede que STF decida sobre afastamento da chefia da Polícia Federal",
@@ -12446,6 +12408,31 @@
   "video_id": "yEbVVYdnBgM",
   "fotos": [
    "File:Julgamentos STF (10-04-13).webm"
+  ]
+ },
+ {
+  "data": "2026-12-26T11:11:21.269538+00:00",
+  "manchete": "Nomeação de José Vicente na Cultura revolta aliados",
+  "titulo": "Revolta bolsonarista com escolha de José Vicente para Cultura em SP",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/vinicius-passarelli/escolha-de-reitor-para-secretaria-da-cultura-de-nunes-revolta-bolsonaristas"
+  ],
+  "tokens": [
+   "bolson",
+   "cultur",
+   "escolh",
+   "nunes",
+   "reitor",
+   "revolt",
+   "secret"
+  ],
+  "video_id": "WA4BSxS1jDs",
+  "fotos": [
+   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
+   "File:Prefeitura de São Paulo. - panoramio.jpg",
+   "File:Padre Lancellotti comenta no Alô Alô Brasil decisão da prefeitura de SP para centro de convivência.webm",
+   "File:Seminário de Integração Estado x Prefeitura de São Paulo - Alckmin e Doria.jpg"
   ]
  }
 ]
