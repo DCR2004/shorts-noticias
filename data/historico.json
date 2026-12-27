@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-15T22:39:37.268720+00:00",
-  "manchete": "Rombo no BRB chega a quase trinta bilhões",
-  "titulo": "Rombo no Banco de Brasília chega a quase trinta bilhões de reais",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
-   "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml"
-  ],
-  "tokens": [
-   "30",
-   "bilhoe",
-   "brb",
-   "chega",
-   "estima",
-   "federa",
-   "govern",
-   "inviab",
-   "quase",
-   "rombo"
-  ],
-  "video_id": "_hONd8OYIGU",
-  "fotos": [
-   "File:-AoVivo- Lançamento do Crédito CAIXA Tem.webm",
-   "File:Biblioteca Nacional de Brasília, Banco do Brasil , Brasilia DF, Brasil (32447405835).jpg",
-   "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
-   "File:Presidente Juscelino Kubitschek de Oliveira (1956-1961) fora do Palácio da Alvorada - visita a sede do Banco do Brasil, Brasília, DF (2).jpg",
-   "File:Agência da Caixa Econômica Federal em Paratinga, janeiro de 2023.jpg",
-   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (2).jpg"
-  ]
- },
- {
   "data": "2026-12-15T23:10:02.181889+00:00",
   "manchete": "Senado aprova ampliação de retaliação comercial",
   "titulo": "Senado aprova ampliação da Lei da Reciprocidade Econômica",
@@ -12240,5 +12209,28 @@
   ],
   "video_id": "jjbRAKsVP9c",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T10:40:08.443004+00:00",
+  "manchete": "Deputados gastam R$ 232 milhões da cota em 2026",
+  "titulo": "Deputados federais gastam mais de 232 milhões de reais da cota parlamentar",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/deputados-gastam-r-232-milhoes-da-cota-parlamentar-em-2026/"
+  ],
+  "tokens": [
+   "2026",
+   "232",
+   "cota",
+   "deputa",
+   "gastam",
+   "milhoe",
+   "parlam"
+  ],
+  "video_id": "ajW1oaSXDws",
+  "fotos": [
+   "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
+   "File:Adriano e BRENO.jpg"
+  ]
  }
 ]
