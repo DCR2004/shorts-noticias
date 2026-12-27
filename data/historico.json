@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-16T02:39:44.138783+00:00",
-  "manchete": "PGR vê provas suficientes em ação contra Moro",
-  "titulo": "PGR diz haver provas suficientes em ação contra Moro por suposta calúnia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/pgr-ve-provas-suficientes-de-suposta-calunia-de-moro-contra-gilmar/"
-  ],
-  "tokens": [
-   "caluni",
-   "gilmar",
-   "moro",
-   "pgr",
-   "provas",
-   "sufici",
-   "supost"
-  ],
-  "video_id": "l3GTDSEoB6U",
-  "fotos": [
-   "File:Ministro Sergio Moro vai ao Congresso falar sobre vazamento de mensagens.webm",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, Gilmar Mendes 2.jpg",
-   "File:Roberto Irineu Marinho Gilmar Mendes.jpg"
-  ]
- },
- {
   "data": "2026-12-16T09:10:47.046278+00:00",
   "manchete": "Governo libera R$ 1,5 bi na saúde",
   "titulo": "Governo libera R$ 1,5 bilhão em verbas na saúde para o Congresso",
@@ -12185,6 +12161,33 @@
    "File:Unger plane.jpg",
    "File:A \"Caravana\" de Mangabeira e Gil em Pernambuco (2296455727).jpg",
    "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T14:39:26.096252+00:00",
+  "manchete": "STF decidirá sobre caso Master até março",
+  "titulo": "STF deve decidir até março sobre investigação de ministros no caso Master",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/fachin-diz-que-stf-decidira-ate-marco-sobre-investigacao-de-ministros-no-caso-master/",
+   "https://www.gazetadopovo.com.br/republica/fachin-envtrevista-stf-investigacao-ministros-marco/"
+  ],
+  "tokens": [
+   "ate",
+   "caso",
+   "decida",
+   "decidi",
+   "espera",
+   "fachin",
+   "invest",
+   "marco",
+   "master",
+   "minist",
+   "stf"
+  ],
+  "video_id": "3CNKWoYVZJQ",
+  "fotos": [
+   "File:Ministro da Justiça, André Mendonça.webm"
   ]
  }
 ]
