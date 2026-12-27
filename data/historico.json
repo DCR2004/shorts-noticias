@@ -1,47 +1,5 @@
 [
  {
-  "data": "2026-12-16T01:09:34.510909+00:00",
-  "manchete": "STF adia julgamento sobre afastamento na PF",
-  "titulo": "STF adia julgamento sobre cúpula da Polícia Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/fux-adia-julgamento-sobre-cupula-da-pf-a-pedido-de-fachin-e-alfineta-gilmar/",
-   "https://g1.globo.com/politica/noticia/2026/12/15/apos-pedido-de-fachin-e-sem-gilmar-mendes-segunda-turma-do-stf-adia-analise-de-afastamento-de-diretor-geral-da-pf.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-adia-analise-de-afastamento-de-andrei-critica-ausencia-de-gilmar-e-cita-deferencia-a-fachin.shtml",
-   "https://www.cartacapital.com.br/justica/fux-alfineta-gilmar-mendes-por-ausencia-em-julgamentos-no-stf-sentimos-falta/"
-  ],
-  "tokens": [
-   "adia",
-   "afasta",
-   "alfine",
-   "analis",
-   "andrei",
-   "apos",
-   "ausenc",
-   "cita",
-   "critic",
-   "cupula",
-   "defere",
-   "direto",
-   "fachin",
-   "falta",
-   "fux",
-   "geral",
-   "gilmar",
-   "julgam",
-   "mendes",
-   "pedido",
-   "segund",
-   "sentim",
-   "stf",
-   "turma"
-  ],
-  "video_id": "4LZ9lvKRslM",
-  "fotos": [
-   "File:Pleno - STF mantém desmembramento em ação penal contra deputado federal baiano.webm"
-  ]
- },
- {
   "data": "2026-12-16T01:39:17.847599+00:00",
   "manchete": "PT pede afastamento de Mendonça no caso Master",
   "titulo": "PT pede ao STF afastamento de André Mendonça no caso Banco Master",
@@ -12208,5 +12166,35 @@
   ],
   "video_id": "I4E6Wz5DDMk",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T13:09:35.506522+00:00",
+  "manchete": "Fachin nega acordão com Congresso no STF",
+  "titulo": "Fachin nega acordão com Congresso sobre ministros do STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml"
+  ],
+  "tokens": [
+   "acorda",
+   "apreci",
+   "ate",
+   "congre",
+   "fachin",
+   "invest",
+   "marco",
+   "minist",
+   "nega",
+   "sera"
+  ],
+  "video_id": "722HtwhofWA",
+  "fotos": [
+   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
+   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51998715601.jpg",
+   "File:Ministro Edson Fachin (3x4).jpg",
+   "File:Churrascaria e pizzaria Brasília 1958.jpg"
+  ]
  }
 ]
