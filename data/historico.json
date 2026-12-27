@@ -1,54 +1,5 @@
 [
  {
-  "data": "2026-12-16T00:39:49.496483+00:00",
-  "manchete": "Senado aprova regra para contas de políticos",
-  "titulo": "Senado aprova projeto que proíbe bancos de recusar contas de políticos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-discriminar-pessoas-politicamente-expostas.htm",
-   "https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-projeto-para-punir-discriminacao-de-bancos-contra-politicos-e-parentes.shtml",
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/15/senado-inicia-votacao-de-pl-que-proibe-bancos-de-discriminar-pessoas-politicamente-expostas.htm",
-   "https://www.metropoles.com/brasil/senado-aprova-punicao-a-bancos-que-negarem-conta-ou-credito-a-politicos",
-   "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-recusar-abertura-de-conta-e-credito-a-politicos.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-projeto-para-punir-discriminacao-de-bancos-contra-politicos-e-parentes.shtml",
-   "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-pune-bancos-por-negar-conta-a-politicos/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-aprova-projeto-para-punir-discriminacao-de-bancos-contra-politicos-e-parentes.shtml"
-  ],
-  "tokens": [
-   "abertu",
-   "aprova",
-   "bancos",
-   "conta",
-   "credit",
-   "discri",
-   "expost",
-   "inicia",
-   "negar",
-   "negare",
-   "parent",
-   "pessoa",
-   "politi",
-   "proibe",
-   "projet",
-   "pune",
-   "punica",
-   "punir",
-   "recusa",
-   "restri",
-   "senado",
-   "servic",
-   "votaca"
-  ],
-  "video_id": "VzTo59ODNr0",
-  "fotos": [
-   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512461486).jpg",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512893965).jpg",
-   "File:Banco Central do Brasil 1966.jpg",
-   "File:Medalha da Inauguração do Museu de Valores do Banco Central.png"
-  ]
- },
- {
   "data": "2026-12-16T01:09:34.510909+00:00",
   "manchete": "STF adia julgamento sobre afastamento na PF",
   "titulo": "STF adia julgamento sobre cúpula da Polícia Federal",
@@ -12234,5 +12185,28 @@
   "fotos": [
    "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm"
   ]
+ },
+ {
+  "data": "2026-12-27T12:40:05.801980+00:00",
+  "manchete": "Mudanças em contratos PJ são discutidas",
+  "titulo": "STF, Governo e Congresso discutem mudanças em contratos PJ",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.gazetadopovo.com.br/economia/contratacao-pj-stf-governo-e-congresso-discutem-mudancas/"
+  ],
+  "tokens": [
+   "2027",
+   "congre",
+   "contra",
+   "custos",
+   "discut",
+   "elevar",
+   "govern",
+   "mudanc",
+   "podem",
+   "stf"
+  ],
+  "video_id": "I4E6Wz5DDMk",
+  "fotos": []
  }
 ]
