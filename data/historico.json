@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-16T02:09:16.924574+00:00",
-  "manchete": "Edson Fachin é internado em Brasília",
-  "titulo": "Edson Fachin internado em Brasília após sentir dores abdominais",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/fachin-apresenta-quadro-estavel-apos-sentir-dor-abdominal-diz-boletim/",
-   "https://revistaoeste.com/no-ponto/internado-com-dores-abdominais-fachin-apresenta-quadro-clinico-estavel-informa-hospital/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/fachin-passara-a-noite-no-hospital-apos-sentir-dores-abdominais"
-  ],
-  "tokens": [
-   "abdomi",
-   "apos",
-   "aprese",
-   "boleti",
-   "clinic",
-   "dor",
-   "dores",
-   "estave",
-   "fachin",
-   "hospit",
-   "inform",
-   "intern",
-   "noite",
-   "passar",
-   "quadro",
-   "sentir"
-  ],
-  "video_id": "7VGFxeqRFVQ",
-  "fotos": [
-   "File:Arquivo S - O Congresso Nacional na construção de Brasília.webm",
-   "File:Sovenirs of Brasilia.jpg",
-   "File:Marcha da Maconha (Brasilia 2013).jpg"
-  ]
- },
- {
   "data": "2026-12-16T02:39:44.138783+00:00",
   "manchete": "PGR vê provas suficientes em ação contra Moro",
   "titulo": "PGR diz haver provas suficientes em ação contra Moro por suposta calúnia",
@@ -12195,6 +12160,31 @@
    "File:Congresso Nacional (29532231602).jpg",
    "File:2024-11-12, Senado Federal do Brasil - 407.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 198.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T14:09:59.667663+00:00",
+  "manchete": "Mangabeira Unger explica apoio a Flávio Bolsonaro",
+  "titulo": "Mangabeira Unger explica apoio a Flavio Bolsonaro para 2026",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/mangabeira-unger-explica-apoio-a-flavio-veiculo-politico-transitorio/"
+  ],
+  "tokens": [
+   "apoio",
+   "explic",
+   "flavio",
+   "mangab",
+   "politi",
+   "transi",
+   "unger",
+   "veicul"
+  ],
+  "video_id": "Kf3p4-H_Kaw",
+  "fotos": [
+   "File:Unger plane.jpg",
+   "File:A \"Caravana\" de Mangabeira e Gil em Pernambuco (2296455727).jpg",
+   "File:Sérgio Cabral Filho e Lula no Cristo - 14jun2007.jpg"
   ]
  }
 ]
