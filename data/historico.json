@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-16T12:41:13.121388+00:00",
-  "manchete": "Governo sanciona lei que taxa big techs",
-  "titulo": "Governo sanciona lei que taxa big techs e aumenta impostos de bancos",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml"
-  ],
-  "tokens": [
-   "acaba",
-   "aument",
-   "bancos",
-   "big",
-   "govern",
-   "impost",
-   "invest",
-   "isenca",
-   "lei",
-   "sancio",
-   "taxa",
-   "techs"
-  ],
-  "video_id": "SXjmIvHJN7Y",
-  "fotos": [
-   "File:BOLETIM REPÓRTER NBR 11h - 3 de janeiro de 2018.webm",
-   "File:Diário Oficial da União (Brazil).jpg",
-   "File:Diário Oficial da União, 15 de setembro de 2005 - recondução ao CNDM.jpg",
-   "File:Palácio do Planalto (8721928846).jpg",
-   "File:Palácio do Planalto - 2 (8726935114).jpg"
-  ]
- },
- {
   "data": "2026-12-16T13:09:29.081647+00:00",
   "manchete": "Governo veta projeto que proibia mudanças na Bíblia",
   "titulo": "Governo veta projeto de lei que proibia alteracoes na Biblia",
@@ -12183,6 +12152,34 @@
    "File:Gilberto Kassab (25000936617).jpg",
    "File:Eduardo Leite e Bruno Covas em 2009.jpg",
    "File:Willian Chimura e Eduardo Leite - Lançamento Política Autismo RS 2021.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T18:42:11.078309+00:00",
+  "manchete": "Câmara aprova mudança em redação final de projetos",
+  "titulo": "Câmara dos Deputados aprova mudança que dá mais poder à Mesa Diretora",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+   "https://www.cnnbrasil.com.br/internacional/servia-realiza-eleicao-presidencial-em-meio-a-vacuo-de-poder/"
+  ],
+  "tokens": [
+   "camara",
+   "eleica",
+   "meio",
+   "poder",
+   "presid",
+   "realiz",
+   "servia",
+   "vacuo"
+  ],
+  "video_id": "aBITc_Fvkcg",
+  "fotos": [
+   "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg"
   ]
  }
 ]
