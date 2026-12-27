@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-15T23:10:02.181889+00:00",
-  "manchete": "Senado aprova ampliação de retaliação comercial",
-  "titulo": "Senado aprova ampliação da Lei da Reciprocidade Econômica",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml"
-  ],
-  "tokens": [
-   "adotar",
-   "amplia",
-   "aprova",
-   "brasil",
-   "formas",
-   "medida",
-   "paises",
-   "projet",
-   "retali",
-   "senado"
-  ],
-  "video_id": "IDVP494B0ek",
-  "fotos": [
-   "File:Presidente do parlamento português visita Senado para tratar do bicentenário da Independência.webm",
-   "File:Senado2006.jpg",
-   "File:Arquivo S - há 40 anos, ditadura fechava o Congresso.webm",
-   "File:Hamilton Mourão e Dias Toffoli.jpg",
-   "File:Hamilton Mourão (julho de 2020) (3).jpg"
-  ]
- },
- {
   "data": "2026-12-15T23:39:40.117174+00:00",
   "manchete": "Executiva do PT abre processo contra Washington Quaquá",
   "titulo": "Reuniao do PT decide abrir processo contra Quaquá e critica nomeações",
@@ -12231,6 +12202,46 @@
   "fotos": [
    "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
    "File:Adriano e BRENO.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T11:10:34.587837+00:00",
+  "manchete": "PF prende advogado por ameaças a Lula",
+  "titulo": "Polícia Federal prende advogado que ameaçou Lula e apoiadores em vídeo",
+  "categoria": "SEGURANÇA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/27/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse.htm",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula.shtml",
+   "https://www.cnnbrasil.com.br/politica/pf-prende-advogado-que-ameacou-matar-lula-e-apoiadores/",
+   "https://www.poder360.com.br/poder-seguranca-publica/pf-prende-advogado-em-mg-por-incitar-violencia-contra-lula/",
+   "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml"
+  ],
+  "tokens": [
+   "advoga",
+   "ameaca",
+   "ameaco",
+   "apoiad",
+   "ataque",
+   "atenta",
+   "divulg",
+   "gerais",
+   "incita",
+   "invest",
+   "lula",
+   "matar",
+   "minas",
+   "posse",
+   "prende",
+   "preso",
+   "violen"
+  ],
+  "video_id": "1U1xxvnDsGk",
+  "fotos": [
+   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
+   "File:Uberlândia, Brazil.jpg",
+   "File:Wiki Loves Minas Gerais.webm",
+   "File:Centraludi.jpg"
   ]
  }
 ]
