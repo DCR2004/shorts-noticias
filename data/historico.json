@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-16T13:43:51.593966+00:00",
-  "manchete": "Desaprovação de Lula atinge 50,5%",
-  "titulo": "Pesquisa AtlasIntel aponta desaprovação de Lula em 50,5%",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/desaprovacao-de-lula-chega-a-505-revela-atlasintel-bloomberg/",
-   "https://www.cnnbrasil.com.br/politica/atlas-bloomberg-lula-tem-desaprovacao-de-505-468-aprovam/"
-  ],
-  "tokens": [
-   "46",
-   "5",
-   "50",
-   "8",
-   "aprova",
-   "atlas",
-   "atlasi",
-   "bloomb",
-   "chega",
-   "desapr",
-   "lula",
-   "revela"
-  ],
-  "video_id": "eJbHgEH-REk",
-  "fotos": [
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
-  ]
- },
- {
   "data": "2026-12-16T14:12:03.416308+00:00",
   "manchete": "Partidos isolam PL e apoiam Hugo Motta",
   "titulo": "Partidos apoiam reeleição de Hugo Motta e isolam o PL",
@@ -12172,6 +12143,36 @@
   "fotos": [
    "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
    "File:Geraldo Alckmin 2016.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T19:39:44.576866+00:00",
+  "manchete": "Governo entrega espião russo em troca de presos",
+  "titulo": "Governo entrega espião russo e traz brasileiros de volta ao país",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-lula-entrega-espiao-russo-em-troca-de-brasileira-presa-por-porte-de-drogas/"
+  ],
+  "tokens": [
+   "brasil",
+   "drogas",
+   "entreg",
+   "espiao",
+   "govern",
+   "lula",
+   "porte",
+   "presa",
+   "russo",
+   "troca"
+  ],
+  "video_id": "JR3W0xLN-Dk",
+  "fotos": [
+   "File:Arrival Honors for President Luiz Inácio Lula da Silva of Brazil in the Philippines - hosted by President Bongbong Marcos - 14 November 2026.webm",
+   "File:Visita do Secretário de Defesa dos EUA visita o Ministério das Relações Exteriores do Brasil. (44020974811).jpg",
+   "File:África Agora- \"O Tribunal Supremo parece uma casa de gangsters\", diz Rafael Marques.webm",
+   "File:Visita do Secretário de Defesa dos EUA visita o Ministério das Relações Exteriores do Brasil (43315609664).jpg",
+   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg",
+   "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg"
   ]
  }
 ]
