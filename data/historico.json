@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-16T17:41:56.813699+00:00",
-  "manchete": "Câmara aprova urgência de projeto sobre IA",
-  "titulo": "Câmara aprova urgência de projeto que regula inteligência artificial no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "artifi",
-   "brasil",
-   "camara",
-   "cria",
-   "cripto",
-   "empres",
-   "endure",
-   "inteli",
-   "projet",
-   "regras",
-   "senado",
-   "urgenc",
-   "uso"
-  ],
-  "video_id": "0JeUgY0Cdzo",
-  "fotos": [
-   "File:Após modificações no Senado, PEC da Relevância é aprovada em comissão da Câmara 05.07.22.webm",
-   "File:Salão Branco do Congresso recebe painel 'Alumbramento' de Marianne Peretti.webm"
-  ]
- },
- {
   "data": "2026-12-16T18:09:29.613987+00:00",
   "manchete": "PF investiga Ibaneis Rocha por suspeitas no BRB",
   "titulo": "PF aponta repasses em espécie e interferência de Ibaneis Rocha no BRB",
@@ -12098,6 +12067,30 @@
    "File:Catedral da Sé, São Paulo, Brasil.jpg",
    "File:\"Quero acreditar numa justiça justa\", diz Isabel dos Santos.webm",
    "File:Teatro Municipal de São Paulo 8.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T23:41:13.873458+00:00",
+  "manchete": "Lula confirma ida ao Fórum de Davos em 2027",
+  "titulo": "Lula confirma presença no Fórum Econômico de Davos em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca"
+  ],
+  "tokens": [
+   "confir",
+   "conhec",
+   "davos",
+   "econom",
+   "forum",
+   "lula",
+   "presen"
+  ],
+  "video_id": "EfXcwJTbu8E",
+  "fotos": [
+   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
+   "File:Welcome Suica.jpg",
+   "File:Ainokaze Toyama Railway uozu station Suica.JPG"
   ]
  }
 ]
