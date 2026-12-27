@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-16T10:41:43.740830+00:00",
-  "manchete": "Lula celebra início da jornada 5x2",
-  "titulo": "Lula celebra início da jornada 5x2 após retorno do G20",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml"
-  ],
-  "tokens": [
-   "5x2",
-   "celebr",
-   "compre",
-   "empres",
-   "escala",
-   "espero",
-   "inicio",
-   "lula",
-   "quarta",
-   "todos"
-  ],
-  "video_id": "rpWI4oVNFLU",
-  "fotos": [
-   "File:Anuncio Rio2016.jpg",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
-  ]
- },
- {
   "data": "2026-12-16T11:11:26.242072+00:00",
   "manchete": "Nunes exonera Fernando Padula da Educação",
   "titulo": "Nunes exonera secretário de Educação de SP, Fernando Padula",
@@ -12196,6 +12170,29 @@
    "File:Senadores da 57ª Legislatura (52689302344).jpg",
    "File:Michelle Bolsonaro e Jair Bolsonaro.jpg",
    "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T16:41:26.705950+00:00",
+  "manchete": "Caixa e AGU divergem sobre Mega da Virada",
+  "titulo": "Divergência entre Caixa e AGU sobre regras da Mega da Virada",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/mpf-ve-divergencia-entre-caixa-e-agu-sobre-corte-na-mega-da-virada/"
+  ],
+  "tokens": [
+   "agu",
+   "caixa",
+   "corte",
+   "diverg",
+   "mega",
+   "mpf",
+   "virada"
+  ],
+  "video_id": "s66XLSh1HXI",
+  "fotos": [
+   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, julho de 2021.jpg",
+   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (1).jpg"
   ]
  }
 ]
