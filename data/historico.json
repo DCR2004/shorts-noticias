@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-16T09:41:37.352969+00:00",
-  "manchete": "Senado aprova vídeos de furtos em lojas",
-  "titulo": "Senado aprova projeto que permite a lojas divulgarem vídeos de furtos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/senado-aprova-projeto-inspirado-na-havan-que-permite-divulgar-videos-de-furtos-em-lojas/",
-   "https://www.cartacapital.com.br/politica/senado-aprova-divulgacao-de-imagens-de-crimes-no-comercio/",
-   "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-permite-que-lojas-divulguem-videos-de-furtos.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "comerc",
-   "crimes",
-   "divulg",
-   "furtos",
-   "havan",
-   "imagen",
-   "inspir",
-   "lojas",
-   "permit",
-   "projet",
-   "senado",
-   "videos"
-  ],
-  "video_id": "evVOdibpqd8",
-  "fotos": [
-   "File:Senado Federal promove debate sobre a segurança pública no país.webm",
-   "File:200 anos do Senado Federal (53454234104).jpg",
-   "File:Congresso em Brasília discute a utilização de substâncias químicas na natureza.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 399.jpg",
-   "File:Deputado Esperidião Amin (PP-SC) 03.jpg",
-   "File:Esperidião Amin, Gustavo Leite e Marconi Perillo.jpg"
-  ]
- },
- {
   "data": "2026-12-16T10:09:53.116310+00:00",
   "manchete": "Governo propõe cortes no Orçamento de 2027",
   "titulo": "Governo propõe corte no Farmácia Popular e no Pé-de-Meia para 2027",
@@ -12194,6 +12159,37 @@
   "video_id": "ZaVDnGwQ-n8",
   "fotos": [
    "File:Gilmar Mendes diz que PEC da Bengala traz estabilidade ao STF.webm"
+  ]
+ },
+ {
+  "data": "2026-12-27T15:43:50.219349+00:00",
+  "manchete": "Fazenda deixa agenda de reformas para nova equipe",
+  "titulo": "Ministério da Fazenda deixa agenda de reformas financeiras para próxima equipe",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/fazenda-de-lula-3-avanca-em-reformas-financeiras-e-deixa-fundos-de-investimento-na-mira.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fazenda-de-lula-3-avanca-em-reformas-financeiras-e-deixa-fundos-de-investimento-na-mira.shtml"
+  ],
+  "tokens": [
+   "3",
+   "avanca",
+   "deixa",
+   "fazend",
+   "financ",
+   "fundos",
+   "invest",
+   "lula",
+   "mira",
+   "reform"
+  ],
+  "video_id": "-dL0e9gwLDU",
+  "fotos": [
+   "File:Maputo cria banco de leite materno para assegurar alimentação de prematuros.webm",
+   "File:Ministério da Fazenda 2017 03 15 1.jpg",
+   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
+   "File:Delegacia do Ministério da Fazenda de Aracaju.jpg",
+   "File:Edificio Sede del Banco Central de Brasil en São Paulo.jpg",
+   "File:BSB-BancoCentralDoBrasil.jpg"
   ]
  }
 ]
