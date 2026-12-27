@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-16T16:39:53.926821+00:00",
-  "manchete": "Podemos negocia ministério no governo Lula",
-  "titulo": "Podemos negocia espaço no governo Lula e define nomes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/podemos-quer-ministerio-de-peso-para-entrar-no-lula-4-e-presidente-e-cotada/",
-   "https://www.poder360.com.br/poder-congresso/podemos-escolhe-gambale-para-ocupar-ministerio-no-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "cotada",
-   "entrar",
-   "escolh",
-   "gambal",
-   "lula",
-   "minist",
-   "ocupar",
-   "peso",
-   "podemo",
-   "presid",
-   "quer",
-   "rodrig"
-  ],
-  "video_id": "2Q5jr3_k16Y",
-  "fotos": [
-   "File:Irene Montero- “Unidas Podemos gobernando es una garantía para Catalunya”.webm",
-   "File:Unidos Podemos, 2016.jpg",
-   "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm",
-   "File:Podemos logo DDC1888.jpg",
-   "File:Palácio do Planalto reflexcao em Rosa.jpg",
-   "File:Palácio do Planalto (14277980235).jpg"
-  ]
- },
- {
   "data": "2026-12-16T17:11:29.584659+00:00",
   "manchete": "STF mantém cronograma da reforma tributária",
   "titulo": "Toffoli nega pedido empresarial e mantém reforma tributária para 2027",
@@ -12117,5 +12083,26 @@
    "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 112.jpg"
   ]
+ },
+ {
+  "data": "2026-12-27T22:41:39.249424+00:00",
+  "manchete": "Governo Lula tem 11 ministros originais",
+  "titulo": "Lula termina mandato com apenas 11 ministros originais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-termina-3o-mandato-com-apenas-11-ministros-da-equipe-original"
+  ],
+  "tokens": [
+   "11",
+   "apenas",
+   "equipe",
+   "lula",
+   "mandat",
+   "minist",
+   "origin",
+   "termin"
+  ],
+  "video_id": "V7lv5nw6bGc",
+  "fotos": []
  }
 ]
