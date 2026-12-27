@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-15T20:40:09.054039+00:00",
-  "manchete": "STF forma maioria em Lei da Dosimetria",
-  "titulo": "STF forma maioria para validar Lei da Dosimetria que pode reduzir penas",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
-   "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/",
-   "https://www.cartacapital.com.br/politica/carmen-lucia-vota-por-validar-a-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro/"
-  ],
-  "tokens": [
-   "0",
-   "7",
-   "acaba",
-   "bolson",
-   "carmen",
-   "dosime",
-   "julgam",
-   "lei",
-   "lucia",
-   "pena",
-   "pode",
-   "reduz",
-   "reduzi",
-   "stf",
-   "valida",
-   "vota"
-  ],
-  "video_id": "EXh7ZETTtPU",
-  "fotos": [
-   "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
-   "File:Cármen Lúcia em junho de 2017.jpg",
-   "File:Cármen Lúcia no Encontro de Presidentes e Juízes de Tribunais Constitucionais da América Latina (3x4).jpg",
-   "File:Jair Bolsonaro 71st birthday of Israel.jpg",
-   "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS (2).jpg"
-  ]
- },
- {
   "data": "2026-12-15T21:09:14.859954+00:00",
   "manchete": "Novo presidente do STM é eleito",
   "titulo": "Leonardo Puntel e Verônica Sterman são eleitos para a cúpula do STM",
@@ -12318,6 +12279,36 @@
    "File:Homologação do tombamento de obras do Niemeyer (34321040524).jpg",
    "File:Pronunciamento de derrota do presidente Jair Bolsonaro.webm",
    "File:Palacio da Alvorada Music Room.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-27T02:39:35.373672+00:00",
+  "manchete": "Plano de Lula tem 281 promessas",
+  "titulo": "Plano de governo de Lula tem 281 promessas, mas poucas metas mensuráveis",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-4-tem-281-promessas-em-plano-de-governo-mas-so-11-trazem-meta-mensuravel.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-tem-281-promessas-em-plano-de-governo-mas-so-11-trazem-meta-mensuravel.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-tem-281-promessas-em-plano-de-governo-mas-so-11-trazem-meta-mensuravel.shtml"
+  ],
+  "tokens": [
+   "11",
+   "281",
+   "4",
+   "govern",
+   "lula",
+   "mas",
+   "mensur",
+   "meta",
+   "plano",
+   "promes",
+   "trazem"
+  ],
+  "video_id": "mPoRB_p2iDU",
+  "fotos": [
+   "File:Espaço Cultural do STJ promove, lançamento do livro “Recurso Especial\".webm",
+   "File:Tribunal Superior Eleitoral.png",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 15.jpg"
   ]
  }
 ]
