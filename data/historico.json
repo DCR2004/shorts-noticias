@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-16T13:09:29.081647+00:00",
-  "manchete": "Governo veta projeto que proibia mudanças na Bíblia",
-  "titulo": "Governo veta projeto de lei que proibia alteracoes na Biblia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/alckmin-veta-projeto-que-proibia-alteracoes-na-biblia.ghtm",
-   "https://www.cnnbrasil.com.br/politica/governo-veta-projeto-de-lei-que-proibe-alteracoes-nos-textos-da-biblia/",
-   "https://g1.globo.com/politica/noticia/2026/12/16/governo-veta-integralmente-projeto-que-proibia-alteracoes-na-biblia.ghtml"
-  ],
-  "tokens": [
-   "alckmi",
-   "altera",
-   "biblia",
-   "govern",
-   "integr",
-   "lei",
-   "proibe",
-   "proibi",
-   "projet",
-   "textos",
-   "veta"
-  ],
-  "video_id": "JNGnNU9quoI",
-  "fotos": [
-   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
-   "File:Geraldo Alckmin 2011-1.jpg",
-   "File:Lista dos “Cem cabeças do Congresso” inclui alvos da Lava Jato.webm",
-   "File:Pastor Sargento Isidório.jpg",
-   "File:Palacio do Planalto - Brasilia.jpg",
-   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg"
-  ]
- },
- {
   "data": "2026-12-16T13:43:51.593966+00:00",
   "manchete": "Desaprovação de Lula atinge 50,5%",
   "titulo": "Pesquisa AtlasIntel aponta desaprovação de Lula em 50,5%",
@@ -12180,6 +12147,31 @@
    "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T19:09:54.774487+00:00",
+  "manchete": "Lula terá 41 ministérios no novo governo",
+  "titulo": "Lula deve chegar a 41 ministérios em seu quarto mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lula-tera-41-ministerios-no-quarto-mandato-e-vai-bater-recorde-de-dilma/"
+  ],
+  "tokens": [
+   "41",
+   "bater",
+   "dilma",
+   "lula",
+   "mandat",
+   "minist",
+   "quarto",
+   "record",
+   "tera"
+  ],
+  "video_id": "UqWnMydhkfU",
+  "fotos": [
+   "File:2024-07-15 Reunião de Geraldo Alckmin com Julio Glinternick Bitelli, 23.jpg",
+   "File:Geraldo Alckmin 2016.jpg"
   ]
  }
 ]
