@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-15T18:11:12.668503+00:00",
-  "manchete": "General Augusto Heleno sofre censura ética",
-  "titulo": "Comissão de Ética pune general Augusto Heleno por fala golpista de 2022",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/heleno-e-punido-por-fala-sobre-virar-a-mesa-antes-da-eleicao.ghtm",
-   "https://www.cartacapital.com.br/cartaexpressa/comissao-de-etica-da-presidencia-pune-heleno-por-fala-golpista-em-reuniao-com-bolsonaro/"
-  ],
-  "tokens": [
-   "2022",
-   "aprova",
-   "bolson",
-   "censur",
-   "comiss",
-   "etica",
-   "fala",
-   "golpis",
-   "heleno",
-   "presid",
-   "pune",
-   "reunia"
-  ],
-  "video_id": "5BaBP_X0GwA",
-  "fotos": [
-   "File:Ministro-chefe do Gabinete de Segurança Institucional, General Augusto Heleno.webm",
-   "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm"
-  ]
- },
- {
   "data": "2026-12-15T18:42:09.185007+00:00",
   "manchete": "Lula falta a jantar de Trump no G20",
   "titulo": "Lula e a ausência no jantar de Trump na cúpula do G20 nos Estados Unidos",
@@ -12347,5 +12318,32 @@
   ],
   "video_id": "ouA4cZ9b5Qc",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T00:09:38.631827+00:00",
+  "manchete": "Advogado preso por ameaçar Lula é servidor",
+  "titulo": "Advogado preso por ameaçar Lula é servidor do GDF",
+  "categoria": "SEGURANÇA",
+  "links": [
+   "https://www.metropoles.com/colunas/manoela-alcantara/advogado-preso-incitar-atentado-lula",
+   "https://www.metropoles.com/brasil/pf-prende-advogado-que-gravou-video-incitando-assassinato-de-lula"
+  ],
+  "tokens": [
+   "advoga",
+   "assass",
+   "atenta",
+   "gdf",
+   "gravou",
+   "incita",
+   "lula",
+   "prende",
+   "preso",
+   "servid"
+  ],
+  "video_id": "0VR4B3qyi9Y",
+  "fotos": [
+   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
+   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm"
+  ]
  }
 ]
