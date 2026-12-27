@@ -1,50 +1,5 @@
 [
  {
-  "data": "2026-12-15T22:09:46.498898+00:00",
-  "manchete": "Alcolumbre quer votar fim da reeleição no Senado",
-  "titulo": "Senado pode votar fim da reeleição para Executivo nesta semana",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
-   "https://www.poder360.com.br/poder-congresso/alcolumbre-quer-votar-fim-da-reeleicao-ainda-nesta-semana/",
-   "https://www.cartacapital.com.br/politica/alcolumbre-indica-que-pode-pautar-pec-do-fim-da-reeleicao-ainda-esta-semana/",
-   "https://www.infomoney.com.br/politica/alcolumbre-sinaliza-votar-fim-da-reeleicao-nesta-semana-e-cogita-sessao-na-sexta/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml"
-  ],
-  "tokens": [
-   "2028",
-   "ainda",
-   "alcolu",
-   "cogita",
-   "execut",
-   "fim",
-   "indica",
-   "partir",
-   "pautar",
-   "pec",
-   "pode",
-   "quer",
-   "reelei",
-   "semana",
-   "senado",
-   "sessao",
-   "sexta",
-   "sinali",
-   "votaca",
-   "votar",
-   "votara"
-  ],
-  "video_id": "aHIIaRNelhI",
-  "fotos": [
-   "File:João Vicente acredita que é possível mudar o Rio!.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15716252315).jpg",
-   "File:Senado Federal do Brasil Plenário do Senado (15526148418).jpg",
-   "File:Dagoberto Nogueira Filho, Cacá Leão e Marcelo Castro.jpg",
-   "File:Entrevistas Diversas (25259024975).jpg"
-  ]
- },
- {
   "data": "2026-12-15T22:39:37.268720+00:00",
   "manchete": "Rombo no BRB chega a quase trinta bilhões",
   "titulo": "Rombo no Banco de Brasília chega a quase trinta bilhões de reais",
@@ -12263,5 +12218,27 @@
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
    "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg"
   ]
+ },
+ {
+  "data": "2026-12-27T10:13:15.524805+00:00",
+  "manchete": "Datafolha: STF divide eleitores",
+  "titulo": "Pesquisa Datafolha mostra divisão sobre o STF entre eleitores",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/datafolha-aprovacao-stf-lula-flavio-bolsonaro/"
+  ],
+  "tokens": [
+   "5",
+   "7",
+   "aprova",
+   "eleito",
+   "flavio",
+   "lula",
+   "maior",
+   "stf",
+   "vezes"
+  ],
+  "video_id": "jjbRAKsVP9c",
+  "fotos": []
  }
 ]
