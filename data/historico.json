@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-16T09:10:47.046278+00:00",
-  "manchete": "Governo libera R$ 1,5 bi na saúde",
-  "titulo": "Governo libera R$ 1,5 bilhão em verbas na saúde para o Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/16/governo-libera-r-15-bi-em-verbas-na-saude-para-atender-congresso.htm"
-  ],
-  "tokens": [
-   "1",
-   "5",
-   "atende",
-   "congre",
-   "govern",
-   "libera",
-   "saude",
-   "verbas"
-  ],
-  "video_id": "4q3MGBynPHY",
-  "fotos": []
- },
- {
   "data": "2026-12-16T09:41:37.352969+00:00",
   "manchete": "Senado aprova vídeos de furtos em lojas",
   "titulo": "Senado aprova projeto que permite a lojas divulgarem vídeos de furtos",
@@ -12188,6 +12167,33 @@
   "video_id": "3CNKWoYVZJQ",
   "fotos": [
    "File:Ministro da Justiça, André Mendonça.webm"
+  ]
+ },
+ {
+  "data": "2026-12-27T15:11:28.845364+00:00",
+  "manchete": "80% das decisões do STF em 2026 foram individuais",
+  "titulo": "STF registra que 80% das decisões em 2026 foram individuais",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/4-em-cada-5-decisoes-do-stf-em-2026-foram-individuais/",
+   "https://www.cnnbrasil.com.br/politica/guerra-de-liminares-80-das-decisoes-do-stf-foram-individuais-em-2026/"
+  ],
+  "tokens": [
+   "2026",
+   "4",
+   "5",
+   "80",
+   "cada",
+   "deciso",
+   "foram",
+   "guerra",
+   "indivi",
+   "limina",
+   "stf"
+  ],
+  "video_id": "ZaVDnGwQ-n8",
+  "fotos": [
+   "File:Gilmar Mendes diz que PEC da Bengala traz estabilidade ao STF.webm"
   ]
  }
 ]
