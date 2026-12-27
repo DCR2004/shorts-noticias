@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-16T17:11:29.584659+00:00",
-  "manchete": "STF mantém cronograma da reforma tributária",
-  "titulo": "Toffoli nega pedido empresarial e mantém reforma tributária para 2027",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/toffoli-nega-apelo-de-setor-empresarial-e-mantem-cronograma-da-reforma-tributaria/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
-   "https://www.gazetadopovo.com.br/republica/toffoli-nega-adiamento-reforma-tributaria-mantem-inicio-2027/"
-  ],
-  "tokens": [
-   "2027",
-   "adiame",
-   "adiar",
-   "apelo",
-   "cronog",
-   "empres",
-   "implem",
-   "inicio",
-   "limina",
-   "mantem",
-   "nega",
-   "reform",
-   "setor",
-   "toffol",
-   "tribut"
-  ],
-  "video_id": "IQhtqhD8cnU",
-  "fotos": [
-   "File:Congresso nacional do Brasil colorido em vermelho.jpg",
-   "File:Congresso nacional do Brasil (Termo de Posse presidencial e vice-presiencial de 2019).jpg"
-  ]
- },
- {
   "data": "2026-12-16T17:41:56.813699+00:00",
   "manchete": "Câmara aprova urgência de projeto sobre IA",
   "titulo": "Câmara aprova urgência de projeto que regula inteligência artificial no Brasil",
@@ -12104,5 +12071,33 @@
   ],
   "video_id": "V7lv5nw6bGc",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T23:12:13.128974+00:00",
+  "manchete": "EBC esclarece transmissão de posse",
+  "titulo": "EBC esclarece atuação na transmissão da posse e shows",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/justica/ebc-se-manifesta-apos-questionamento-sobre-cobertura-da-posse-de-lula/",
+   "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ebc-esclarece-atuacao-na-cobertura-da-posse"
+  ],
+  "tokens": [
+   "apos",
+   "atuaca",
+   "cobert",
+   "ebc",
+   "esclar",
+   "lula",
+   "manife",
+   "posse",
+   "questi"
+  ],
+  "video_id": "u86CKji8PPM",
+  "fotos": [
+   "File:Plantão do Repórter Brasil sobre os protestos de 20.jun.2013 em São Paulo e Brasília.webm",
+   "File:Catedral da Sé, São Paulo, Brasil.jpg",
+   "File:\"Quero acreditar numa justiça justa\", diz Isabel dos Santos.webm",
+   "File:Teatro Municipal de São Paulo 8.jpg"
+  ]
  }
 ]
