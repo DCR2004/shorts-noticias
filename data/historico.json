@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-15T20:11:40.823906+00:00",
-  "manchete": "Câmara pauta ampliação do Simples Nacional",
-  "titulo": "Câmara pauta ampliação do Simples Nacional e gera tensão com a Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml"
-  ],
-  "tokens": [
-   "50",
-   "amplia",
-   "barrar",
-   "bilhoe",
-   "fazend",
-   "hugo",
-   "motta",
-   "pauta",
-   "perda",
-   "simple",
-   "tenta"
-  ],
-  "video_id": "1uvTA6kVi0I",
-  "fotos": [
-   "File:Em nota, Ministério da Fazenda nega confisco da poupança.webm",
-   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg",
-   "File:Yudi Tamashiro na Câmara dos Deputados 3.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6106.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6098.jpg"
-  ]
- },
- {
   "data": "2026-12-15T20:40:09.054039+00:00",
   "manchete": "STF forma maioria em Lei da Dosimetria",
   "titulo": "STF forma maioria para validar Lei da Dosimetria que pode reduzir penas",
@@ -12319,6 +12288,36 @@
    "File:03 02 2020 Pastor Silas Malafaia, Presidente do Conselho Interdenominacional de Ministros Evangélicos do Brasil – CIMEB (49494211426).jpg",
    "File:Jair Bolsonaro, Carlos Bolsonaro, Hamilton Mourão e Michelle Bolsonaro.jpg",
    "File:Carlos Bolsonaro durante Encontro Brasil-Rússia em 2022.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T02:09:41.299306+00:00",
+  "manchete": "Montagem de ministerios gera debates em Brasilia",
+  "titulo": "Marco Aurelio Carvalho monta equipe da Justica e Lula avalia Portos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.shtml"
+  ],
+  "tokens": [
+   "comeca",
+   "cotado",
+   "enfren",
+   "escolh",
+   "escrut",
+   "justic",
+   "lula",
+   "minist",
+   "montar",
+   "portos"
+  ],
+  "video_id": "elI_JvXMeUY",
+  "fotos": [
+   "File:Vem Comigo - Visita Alckmin.webm",
+   "File:Homologação do tombamento de obras do Niemeyer (34321040524).jpg",
+   "File:Pronunciamento de derrota do presidente Jair Bolsonaro.webm",
+   "File:Palacio da Alvorada Music Room.JPG"
   ]
  }
 ]
