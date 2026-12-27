@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-16T01:39:17.847599+00:00",
-  "manchete": "PT pede afastamento de Mendonça no caso Master",
-  "titulo": "PT pede ao STF afastamento de André Mendonça no caso Banco Master",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/15/lider-do-pt-pede-afastamento-de-mendonca-do-caso-banco-master.ghtm",
-   "https://revistaoeste.com/politica/andre-mendonca-pt-caso-master/"
-  ],
-  "tokens": [
-   "aciona",
-   "afasta",
-   "andre",
-   "camara",
-   "caso",
-   "lider",
-   "master",
-   "mendon",
-   "pede",
-   "relato",
-   "stf"
-  ],
-  "video_id": "GoUvohwufyE",
-  "fotos": [
-   "File:16-12-2021 Sessão Solene de Posse do Senhor Doutor André Luiz de Almeida Mendonça, no cargo de Ministro do Supremo Tribunal Federal 58.jpg"
-  ]
- },
- {
   "data": "2026-12-16T02:09:16.924574+00:00",
   "manchete": "Edson Fachin é internado em Brasília",
   "titulo": "Edson Fachin internado em Brasília após sentir dores abdominais",
@@ -12195,6 +12168,33 @@
    "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51998715601.jpg",
    "File:Ministro Edson Fachin (3x4).jpg",
    "File:Churrascaria e pizzaria Brasília 1958.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T13:39:44.292331+00:00",
+  "manchete": "Congresso altera 31 artigos da Constituição em 2026",
+  "titulo": "Congresso muda 31 artigos da Constituição em 2026, recorde desde 1998",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/congresso-muda-31-artigos-da-constituicao-em-2026-maior-no-desde-1998/"
+  ],
+  "tokens": [
+   "1998",
+   "2026",
+   "31",
+   "artigo",
+   "congre",
+   "consti",
+   "desde",
+   "maior",
+   "muda"
+  ],
+  "video_id": "N7dOgtG5Pe0",
+  "fotos": [
+   "File:Ostensório do IV Congresso Eucarístico Nacional (1942), Museu de Arte Sacra de São Paulo.jpg",
+   "File:Congresso Nacional (29532231602).jpg",
+   "File:2024-11-12, Senado Federal do Brasil - 407.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 198.jpg"
   ]
  }
 ]
