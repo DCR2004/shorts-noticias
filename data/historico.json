@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-16T11:41:12.718557+00:00",
-  "manchete": "Prefeito de Canoas é afastado por 180 dias",
-  "titulo": "Prefeito de Canoas é afastado pela Justiça em operação contra corrupção",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/justica-afasta-prefeito-de-canoas-rs-por-180-dias-por-suspeita-de-desvio-e-lavagem-de-dinheiro.ghtm",
-   "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/prefeito-canoas-afastado-cargo-suspeita-corrupcao.ghtml",
-   "https://www.metropoles.com/colunas/mirelle-pinheiro/saiba-quem-e-o-prefeito-de-canoas-afastado-em-operacao-contra-corrupcao"
-  ],
-  "tokens": [
-   "180",
-   "afasta",
-   "airton",
-   "canoas",
-   "corrup",
-   "desvio",
-   "dinhei",
-   "esquem",
-   "justic",
-   "lavage",
-   "operac",
-   "prefei",
-   "souza",
-   "supost",
-   "suspei"
-  ],
-  "video_id": "6Dllsu4HnMA",
-  "fotos": [
-   "File:Festival Nacional de Danzas Ucranianas - Grupo Solovey- Teatro Guaira.webm"
-  ]
- },
- {
   "data": "2026-12-16T12:09:52.803472+00:00",
   "manchete": "Senado analisa regulação de big techs",
   "titulo": "Senado analisa projeto de regulação econômica de big techs no Brasil",
@@ -12186,6 +12154,33 @@
   "video_id": "FvwKL07pChQ",
   "fotos": [
    "File:Monorail switch moving (São Paulo Metro).webm"
+  ]
+ },
+ {
+  "data": "2026-12-27T17:39:51.338724+00:00",
+  "manchete": "Nikolas Ferreira rebate Jair Renan nas redes",
+  "titulo": "Nikolas Ferreira rebate recado de Jair Renan e fala sobre divergências",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/apos-recado-de-jair-renan-nikolas-ferreira-rebate-sai-fora"
+  ],
+  "tokens": [
+   "apos",
+   "ferrei",
+   "fora",
+   "jair",
+   "nikola",
+   "rebate",
+   "recado",
+   "renan",
+   "sai"
+  ],
+  "video_id": "-miJxZheuPo",
+  "fotos": [
+   "File:Fundadores del Partido Liberal Paraguayo.jpg",
+   "File:Logo cian Partido Liberal de Chile.png",
+   "File:Lobbe Neto - Camara dos Deputados 03.jpg",
+   "File:Lobbe Neto - Camara dos Deputados 02.jpg"
   ]
  }
 ]
