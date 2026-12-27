@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-16T15:42:12.222147+00:00",
-  "manchete": "Motta forma bloco na Câmara sem o PL",
-  "titulo": "Hugo Motta formaliza bloco para reeleicao na Camara sem o PL",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/motta-fecha-alianca-para-reeleicao-e-divide-cargos-da-camara-sem-o-pl.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/motta-fecha-alianca-para-reeleicao-e-divide-cargos-da-camara-sem-o-pl.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/motta-fecha-alianca-para-reeleicao-e-divide-cargos-da-camara-sem-o-pl.shtml"
-  ],
-  "tokens": [
-   "alianc",
-   "camara",
-   "cargos",
-   "divide",
-   "fecha",
-   "motta",
-   "reelei"
-  ],
-  "video_id": "GVhB80Zz1fU",
-  "fotos": [
-   "File:Liberal Party (LP) Senatorial Slate Presentation with Philippines President Benigno Aquino III - 1 October 2012.webm",
-   "File:Logo del Partido Liberal Colombiano.jpg",
-   "File:Logo cian Partido Liberal de Chile.png"
-  ]
- },
- {
   "data": "2026-12-16T16:09:22.216888+00:00",
   "manchete": "Senado debate quarentena em agências reguladoras",
   "titulo": "Senado vota mudanças em regras de quarentena para agências reguladoras",
@@ -12121,5 +12095,32 @@
   ],
   "video_id": "Hu2goCLoOLI",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T21:40:14.960750+00:00",
+  "manchete": "PT critica editorial da Folha sobre economia",
+  "titulo": "Presidente do PT critica editorial da Folha sobre economia do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml"
+  ],
+  "tokens": [
+   "critic",
+   "econom",
+   "editor",
+   "folha",
+   "govern",
+   "lula",
+   "politi",
+   "presid"
+  ],
+  "video_id": "rqypOEsOaeU",
+  "fotos": [
+   "File:Edinho Silva prefeito de Araraquara é Jorge Roque.webm",
+   "File:Folha de S.Paulo 05.jpg",
+   "File:Coletiva de Lula sobre a violência sofrida em 4 de março.webm",
+   "File:Folha de S.Paulo 10.jpg"
+  ]
  }
 ]
