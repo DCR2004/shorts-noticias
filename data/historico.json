@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-16T16:09:22.216888+00:00",
-  "manchete": "Senado debate quarentena em agências reguladoras",
-  "titulo": "Senado vota mudanças em regras de quarentena para agências reguladoras",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/ao-vivo-senado-retoma-votacao-sobre-quarentena-em-agencias-reguladoras/",
-   "https://revistaoeste.com/politica/senado-vota-indicacoes-politicas-as-agencias-reguladoras-e-pl-das-ibig-techs-i/"
-  ],
-  "tokens": [
-   "agenci",
-   "big",
-   "indica",
-   "politi",
-   "quaren",
-   "regula",
-   "retoma",
-   "senado",
-   "techs",
-   "vota",
-   "votaca"
-  ],
-  "video_id": "wy_Fc3uC-h4",
-  "fotos": [
-   "File:Entenda como funciona o sistema de votação eletrônica do Senado.webm"
-  ]
- },
- {
   "data": "2026-12-16T16:39:53.926821+00:00",
   "manchete": "Podemos negocia ministério no governo Lula",
   "titulo": "Podemos negocia espaço no governo Lula e define nomes",
@@ -12121,6 +12094,28 @@
    "File:Folha de S.Paulo 05.jpg",
    "File:Coletiva de Lula sobre a violência sofrida em 4 de março.webm",
    "File:Folha de S.Paulo 10.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T22:10:07.651446+00:00",
+  "manchete": "Senado faz ensaio geral para posse de Lula",
+  "titulo": "Senado faz ensaio geral para a posse de Lula marcada para 5 de janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/senado-faz-ensaio-geral-para-a-posse-de-lula/"
+  ],
+  "tokens": [
+   "ensaio",
+   "faz",
+   "geral",
+   "lula",
+   "posse",
+   "senado"
+  ],
+  "video_id": "_FWvW6fmubM",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 112.jpg"
   ]
  }
 ]
