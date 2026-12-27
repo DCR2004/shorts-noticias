@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-16T12:09:52.803472+00:00",
-  "manchete": "Senado analisa regulação de big techs",
-  "titulo": "Senado analisa projeto de regulação econômica de big techs no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/senado-analisa-nesta-quarta-feira-projeto-sobre-atuacao-economica-das-big-techs/",
-   "https://www.cnnbrasil.com.br/politica/senado-analisa-hoje-projetos-sobre-big-techs-e-quarentena-para-agencias/"
-  ],
-  "tokens": [
-   "agenci",
-   "analis",
-   "atuaca",
-   "big",
-   "econom",
-   "feira",
-   "projet",
-   "quaren",
-   "quarta",
-   "senado",
-   "techs"
-  ],
-  "video_id": "tEdJFQN7ufw",
-  "fotos": [
-   "File:Congresso Nacional do Brasil - Purple Day (4).jpg",
-   "File:Congresso Nacional do Brasil em noite de lua cheia.jpg"
-  ]
- },
- {
   "data": "2026-12-16T12:41:13.121388+00:00",
   "manchete": "Governo sanciona lei que taxa big techs",
   "titulo": "Governo sanciona lei que taxa big techs e aumenta impostos de bancos",
@@ -12181,6 +12153,36 @@
    "File:Logo cian Partido Liberal de Chile.png",
    "File:Lobbe Neto - Camara dos Deputados 03.jpg",
    "File:Lobbe Neto - Camara dos Deputados 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T18:10:15.784759+00:00",
+  "manchete": "Ala oposicionista do PSD apoia ida de Kassab",
+  "titulo": "Ala oposicionista do PSD apoia ida de Gilberto Kassab para o governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/ala-anti-lula-no-psd-diz-apoiar-ida-de-kassab-para-o-governo.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ala-anti-lula-no-psd-diz-apoiar-ida-de-kassab-para-o-governo.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ala-anti-lula-no-psd-diz-apoiar-ida-de-kassab-para-o-governo.shtml"
+  ],
+  "tokens": [
+   "ala",
+   "anti",
+   "apoiar",
+   "govern",
+   "ida",
+   "kassab",
+   "lula",
+   "psd"
+  ],
+  "video_id": "tauLO73_T-8",
+  "fotos": [
+   "File:IL- Carla Castro não quer “PSD 2”.webm",
+   "File:Gilberto Kassab (2007).jpg",
+   "File:Salão Branco do Congresso recebe painel 'Alumbramento' de Marianne Peretti.webm",
+   "File:Gilberto Kassab (25000936617).jpg",
+   "File:Eduardo Leite e Bruno Covas em 2009.jpg",
+   "File:Willian Chimura e Eduardo Leite - Lançamento Política Autismo RS 2021.jpg"
   ]
  }
 ]
