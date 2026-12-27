@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-16T10:09:53.116310+00:00",
-  "manchete": "Governo propõe cortes no Orçamento de 2027",
-  "titulo": "Governo propõe corte no Farmácia Popular e no Pé-de-Meia para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/governo-propoe-retirar-r-1-bi-do-farmacia-popular-e-r-2-bi-do-pe-de-meia/"
-  ],
-  "tokens": [
-   "1",
-   "2",
-   "farmac",
-   "govern",
-   "meia",
-   "popula",
-   "propoe",
-   "retira"
-  ],
-  "video_id": "Jgra7mvFQLk",
-  "fotos": []
- },
- {
   "data": "2026-12-16T10:41:43.740830+00:00",
   "manchete": "Lula celebra início da jornada 5x2",
   "titulo": "Lula celebra início da jornada 5x2 após retorno do G20",
@@ -12190,6 +12169,33 @@
    "File:Delegacia do Ministério da Fazenda de Aracaju.jpg",
    "File:Edificio Sede del Banco Central de Brasil en São Paulo.jpg",
    "File:BSB-BancoCentralDoBrasil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T16:11:48.625360+00:00",
+  "manchete": "Recesso afeta disputa no Senado",
+  "titulo": "Recesso reduz pressão de Alcolumbre na eleição do Senado, diz Marinho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml"
+  ],
+  "tokens": [
+   "alcolu",
+   "campan",
+   "marinh",
+   "poder",
+   "pressa",
+   "recess",
+   "reduz"
+  ],
+  "video_id": "Mr7gqkUjOao",
+  "fotos": [
+   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
+   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
+   "File:Senadores da 57ª Legislatura (52689302344).jpg",
+   "File:Michelle Bolsonaro e Jair Bolsonaro.jpg",
+   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg"
   ]
  }
 ]
