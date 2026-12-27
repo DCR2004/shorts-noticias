@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-15T19:10:16.043259+00:00",
-  "manchete": "Aprovado relatório do Desenrola 3.0",
-  "titulo": "Comissão aprova Desenrola 3.0: veja o que muda no programa de renegociação",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/comissao-aprova-relatorio-do-desenrola-30-com-jabuti-para-prorrogar-gas-do-povo-ate-2031.shtml",
-   "https://www.metropoles.com/brasil/comissao-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis",
-   "https://www.cnnbrasil.com.br/politica/comissao-aprova-medida-provisoria-do-desenrola-3-0-com-ampliacao-para-meis/"
-  ],
-  "tokens": [
-   "0",
-   "2031",
-   "3",
-   "amplia",
-   "aprova",
-   "ate",
-   "brasil",
-   "comiss",
-   "desenr",
-   "gas",
-   "inclus",
-   "jabuti",
-   "medida",
-   "meis",
-   "povo",
-   "prorro",
-   "provis",
-   "relato"
-  ],
-  "video_id": "y6KHG0ZQfZE",
-  "fotos": [
-   "File:Governador Cid Gomes destaca parceria entre governos federal e estaduais com o Melhor em Casa.webm",
-   "File:Congresso Nacional (29018778513).jpg"
-  ]
- },
- {
   "data": "2026-12-15T19:39:21.429994+00:00",
   "manchete": "TRE-SP aprova contas de Kiko Celeguim",
   "titulo": "TRE-SP aprova contas de Kiko Celeguim com ressalvas e manda devolver R$ 10 mil",
@@ -12326,5 +12290,33 @@
   ],
   "video_id": "xfVhqbYtmvg",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T01:09:29.315333+00:00",
+  "manchete": "Douglas Ruas assume o governo do RJ",
+  "titulo": "Douglas Ruas assume o governo do Rio de Janeiro em janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/douglas-ruas-assume-rj-unico-nome-chapa-original/"
+  ],
+  "tokens": [
+   "assume",
+   "castro",
+   "chapa",
+   "dougla",
+   "flavio",
+   "origin",
+   "ruas",
+   "sobrev",
+   "unico"
+  ],
+  "video_id": "Va6ospmsyUs",
+  "fotos": [
+   "File:Lula celebra a vitória e agradece o apoio do povo brasileiro e das mulheres.webm",
+   "File:Douglas Ruas 2023.png",
+   "File:Secretário Estadual RJ Douglas Ruas (2).jpg",
+   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
+   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg"
+  ]
  }
 ]
