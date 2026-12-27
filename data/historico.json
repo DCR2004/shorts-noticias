@@ -1,65 +1,5 @@
 [
  {
-  "data": "2026-12-15T21:40:11.703950+00:00",
-  "manchete": "Brasil não assina Declaração de Doral do G20",
-  "titulo": "Brasil fica de fora de declaracao do G20 divulgada pela Casa Branca",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/mundo/brasil-nao-assina-declaracao-do-g20-que-defende-menos-burocracia-e-combate-ao-narcotrafico/",
-   "https://www.infomoney.com.br/mundo/brasil-nao-assina-declaracao-do-g20-divulgada-pela-casa-branca-apos-cupula-de-trump/",
-   "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/sem-assinatura-do-brasil-casa-branca-divulga-texto-final-sobre-g20.shtml",
-   "https://www.poder360.com.br/poder-internacional/casa-branca-divulga-declaracao-do-g20-sem-assinatura-do-brasil/",
-   "https://www.gazetadopovo.com.br/mundo/ucrania-ira-e-clima-ficam-de-fora-da-declaracao-do-g20-que-o-brasil-nao-assinou/",
-   "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml",
-   "https://www.cnnbrasil.com.br/internacional/casa-branca-divulga-comunicado-do-g20-brasil-nao-assina/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/andrea-bocelli-e-criticado-apos-cantar-para-trump-durante-cupula-do-g20.shtml"
-  ],
-  "tokens": [
-   "andrea",
-   "apos",
-   "assina",
-   "assino",
-   "bocell",
-   "branca",
-   "brasil",
-   "burocr",
-   "cantar",
-   "casa",
-   "clima",
-   "combat",
-   "comuni",
-   "critic",
-   "cupula",
-   "declar",
-   "defend",
-   "divulg",
-   "docume",
-   "eua",
-   "ficam",
-   "final",
-   "fora",
-   "g20",
-   "guerra",
-   "ira",
-   "mencio",
-   "nao",
-   "narcot",
-   "texto",
-   "trump",
-   "ucrani"
-  ],
-  "video_id": "qsAC2JWdNek",
-  "fotos": [
-   "File:Lula dá posse ao general Amaro no GSI.webm",
-   "File:Luiz Inácio Lula da Silva speaking.jpg",
-   "File:President Donald J. Trump Departure Ceremony.webm",
-   "File:Brasília - Posse de Luiz Inácio Lula da Silva 2023 (87).jpg",
-   "File:Donald Trump with Fred Trump.jpg",
-   "File:Donald Trump official portrait.jpg"
-  ]
- },
- {
   "data": "2026-12-15T22:09:46.498898+00:00",
   "manchete": "Alcolumbre quer votar fim da reeleição no Senado",
   "titulo": "Senado pode votar fim da reeleição para Executivo nesta semana",
@@ -12300,5 +12240,28 @@
   ],
   "video_id": "ygB93vc6UxA",
   "fotos": []
+ },
+ {
+  "data": "2026-12-27T09:41:38.544748+00:00",
+  "manchete": "Secretariado de Tarcísio terá bolsonaristas",
+  "titulo": "Tarcísio define secretariado com aliados de Jair Bolsonaro em São Paulo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/27/tarcisio-2-vende-gestao-tecnica-mas-mantem-bolsonarismo-em-alta-para-2030.htm"
+  ],
+  "tokens": [
+   "2030",
+   "bolson",
+   "costur",
+   "politi",
+   "reune",
+   "secret",
+   "tarcis"
+  ],
+  "video_id": "2NQYGlQTix4",
+  "fotos": [
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
+   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg"
+  ]
  }
 ]
