@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-15T21:09:14.859954+00:00",
-  "manchete": "Novo presidente do STM é eleito",
-  "titulo": "Leonardo Puntel e Verônica Sterman são eleitos para a cúpula do STM",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/almirante-leonardo-puntel-e-eleito-novo-presidente-do-stm/",
-   "https://www.metropoles.com/colunas/manoela-alcantara/leonardo-puntel-e-eleito-novo-presidente-do-stm-veronica-sterman-e-a-vice",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/militar-da-marinha-leonardo-puntel-e-eleito-o-novo-presidente-do-stm.shtml"
-  ],
-  "tokens": [
-   "almira",
-   "eleito",
-   "leonar",
-   "marinh",
-   "milita",
-   "novo",
-   "presid",
-   "puntel",
-   "sterma",
-   "stm",
-   "veroni",
-   "vice"
-  ],
-  "video_id": "rZWg4ZlKzxw",
-  "fotos": [
-   "File:Marinha lança ao mar Submarino “Almirante Karam” e realiza entrega do Submarino “Tonelero”. (54951824111).webm",
-   "File:19 03 2019 Sessão Solene de Posse de Cargos do Superior Tribunal Militar (STM) (47369920002).jpg",
-   "File:19 03 2019 Sessão Solene de Posse de Cargos do Superior Tribunal Militar (STM) (46699622914).jpg",
-   "File:Parque Marinha do Brasil 14.JPG",
-   "File:Parque Marinha do Brasil, 2022.02.27 9.jpg"
-  ]
- },
- {
   "data": "2026-12-15T21:40:11.703950+00:00",
   "manchete": "Brasil não assina Declaração de Doral do G20",
   "titulo": "Brasil fica de fora de declaracao do G20 divulgada pela Casa Branca",
@@ -12310,5 +12277,28 @@
    "File:Tribunal Superior Eleitoral.png",
    "File:Tribunal Superior Eleitoral in 04-09-2025 15.jpg"
   ]
+ },
+ {
+  "data": "2026-12-27T09:12:03.883000+00:00",
+  "manchete": "Assessores de Domingos Neto acumulam empregos",
+  "titulo": "Assessor de Domingos Neto acumula cargos em horario comercial",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-de-lula-para-agricultura-tem-3-assessores-que-acumulam-empregos-e-jornadas-incompativeis.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-de-lula-para-agricultura-tem-3-assessores-que-acumulam-empregos-e-jornadas-incompativeis.shtml"
+  ],
+  "tokens": [
+   "3",
+   "acumul",
+   "agricu",
+   "assess",
+   "empreg",
+   "escolh",
+   "incomp",
+   "jornad",
+   "lula"
+  ],
+  "video_id": "ygB93vc6UxA",
+  "fotos": []
  }
 ]
