@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-15T23:39:40.117174+00:00",
-  "manchete": "Executiva do PT abre processo contra Washington Quaquá",
-  "titulo": "Reuniao do PT decide abrir processo contra Quaquá e critica nomeações",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml"
-  ],
-  "tokens": [
-   "critic",
-   "lula",
-   "nomeac",
-   "possiv",
-   "quaqua",
-   "reunia",
-   "reves"
-  ],
-  "video_id": "sorX6MmXZWs",
-  "fotos": [
-   "File:Autobiografija Vojislava Marića.webm",
-   "File:WashingtonQuaqua.jpg",
-   "File:Deputado Washington Quaquá (52815116430).jpg",
-   "File:Partido dos Trabalhadores - Diretório Estadual de Mato Grosso 2024-9426.jpg",
-   "File:Dilma discursando em congresso do Partido dos Trabalhadores, em junho de 2017.jpg"
-  ]
- },
- {
   "data": "2026-12-16T00:09:08.490718+00:00",
   "manchete": "Câmara aprova projeto com R$ 1,5 bi em jabutis",
   "titulo": "Câmara aprova projeto da reciclagem com trilhão em jabutis",
@@ -12242,6 +12214,37 @@
    "File:Uberlândia, Brazil.jpg",
    "File:Wiki Loves Minas Gerais.webm",
    "File:Centraludi.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-27T11:41:45.517943+00:00",
+  "manchete": "Decisão de Gilmar Mendes abre brecha no STF",
+  "titulo": "Decisao de Gilmar Mendes abre brecha para politicos na Justica Eleitoral",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/como-uma-decisao-de-gilmar-mendes-a-favor-de-zeca-dirceu-abriu-brecha-para-contestar-atos-da-justica-eleitoral/",
+   "https://www.poder360.com.br/poder-justica/gilmar-estende-decisao-de-zeca-dirceu-a-outros-politicos/"
+  ],
+  "tokens": [
+   "abriu",
+   "atos",
+   "brecha",
+   "contes",
+   "decisa",
+   "dirceu",
+   "eleito",
+   "estend",
+   "favor",
+   "gilmar",
+   "justic",
+   "outros",
+   "politi",
+   "zeca"
+  ],
+  "video_id": "EqNMNUFDy5o",
+  "fotos": [
+   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
+   "File:-blogdasaude - Deputado Federal Zeca Dirceu apoia o Mais Médicos.webm"
   ]
  }
 ]
