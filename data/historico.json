@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-17T09:11:14.360895+00:00",
-  "manchete": "Dino libera processo sobre Moraes",
-  "titulo": "Dino devolve processo sobre investigacao contra Moraes no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/dino-devolve-para-julgamento-processo-sobre-abertura-de-investigacao-contra-moraes/",
-   "https://revistaoeste.com/politica/dino-libera-julgamento-sobre-investigacao-contra-moraes/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-devolve-para-julgamento-processo-sobre-moraes-no-master.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-devolve-para-julgamento-processo-sobre-moraes-no-master.shtml",
-   "https://www.cnnbrasil.com.br/politica/dino-devolve-vista-sobre-caso-master-e-processo-pode-avancar-no-stf/"
-  ],
-  "tokens": [
-   "abertu",
-   "avanca",
-   "caso",
-   "devolv",
-   "dino",
-   "invest",
-   "julgam",
-   "libera",
-   "master",
-   "moraes",
-   "pode",
-   "proces",
-   "stf",
-   "vista"
-  ],
-  "video_id": "8DSBpn2TscQ",
-  "fotos": [
-   "File:-AoVivo- Coletiva de Imprensa do ministro da Justiça, Flávio Dino.webm",
-   "File:Policia-federal-arg-2.JPG",
-   "File:Rose diz que 'vasculhou' biografia de Moraes e não tem 'restrição' à indicação ao STF.webm",
-   "File:Policia Federal Indec.jpg"
-  ]
- },
- {
   "data": "2026-12-17T09:42:12.712777+00:00",
   "manchete": "Defesa pede redução da pena de Bolsonaro ao STF",
   "titulo": "Defesa de Bolsonaro pede redução de pena para 22 anos ao STF",
@@ -12105,6 +12069,30 @@
    "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
    "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
    "File:20250731 091348 pagenumber-3.png"
+  ]
+ },
+ {
+  "data": "2026-12-28T16:10:05.378253+00:00",
+  "manchete": "Rafael Silveira assume Turismo no Pará",
+  "titulo": "Rafael Silveira é anunciado como novo secretário de Turismo do Pará",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/pa/para/noticia/2026/12/28/rafael-silveira-vai-comandar-a-secretaria-de-turismo-no-novo-governo-de-dr-daniel-santos-no-para.ghtml"
+  ],
+  "tokens": [
+   "comand",
+   "daniel",
+   "govern",
+   "novo",
+   "rafael",
+   "santos",
+   "secret",
+   "silvei",
+   "turism"
+  ],
+  "video_id": "ZM4ybyx7AlI",
+  "fotos": [
+   "File:Neonazis doing the Nazi salute in Belem Lisbon.webm"
   ]
  }
 ]
