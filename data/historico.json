@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-17T00:39:28.038184+00:00",
-  "manchete": "Rafael Fonteles é diplomado governador do Piauí",
-  "titulo": "Rafael Fonteles é diplomado no Piauí e é cotado para o Ministério da Educação",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/16/nome-de-lula-para-o-mec-rafael-fonteles-e-diplomado-governador-do-piaui.ghtm",
-   "https://www.cartacapital.com.br/politica/cotado-para-o-mec-rafael-fonteles-e-diplomado-como-governador-do-piaui/"
-  ],
-  "tokens": [
-   "cotado",
-   "diplom",
-   "fontel",
-   "govern",
-   "lula",
-   "mec",
-   "nome",
-   "piaui",
-   "rafael"
-  ],
-  "video_id": "mWeDuXdKP9w",
-  "fotos": [
-   "File:Presidente Jair Bolsonaro cumpre agenda na Bahia e no Piauí.webm"
-  ]
- },
- {
   "data": "2026-12-17T01:10:28.746116+00:00",
   "manchete": "Imposto sobre exportação de petróleo prorrogado",
   "titulo": "Governo prorroga imposto de 12 por cento sobre exportação de petróleo por dois meses",
@@ -12147,6 +12122,30 @@
    "File:Reportagem do Repórter Brasil sobre o protesto em 20.jun.2013 em Brasília.webm",
    "File:Ministro Aloizio Mercadante durante Face to Face (26636585474).jpg",
    "File:Ministro-Aloizio-Mercadante-coletiva-Foto-Lula-Marques-agencia PT-14 (25790623566).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T13:11:27.872146+00:00",
+  "manchete": "Lula tem metade dos ministros para anunciar",
+  "titulo": "Lula chega à última semana do ano com metade dos ministros sem anunciar",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-chega-a-ultima-semana-do-ano-com-metade-dos-ministros-ainda-nao-anunciados/"
+  ],
+  "tokens": [
+   "ainda",
+   "anunci",
+   "chega",
+   "lula",
+   "metade",
+   "minist",
+   "nao",
+   "semana",
+   "ultima"
+  ],
+  "video_id": "GQpdCTusjws",
+  "fotos": [
+   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente do Brasil.webm"
   ]
  }
 ]
