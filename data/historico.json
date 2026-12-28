@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-17T13:10:02.195715+00:00",
-  "manchete": "Márcio Elias Rosa vai para o Ministério da Defesa",
-  "titulo": "Governo anuncia Márcio Elias Rosa como novo ministro da Defesa para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/lula-oficializa-elias-rosa-como-novo-ministro-da-defesa-no-quarto-mandato.ghtm",
-   "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml",
-   "https://www.cnnbrasil.com.br/politica/lula-confirma-marcio-elias-rosa-para-o-comando-do-ministerio-da-defesa/",
-   "https://www.poder360.com.br/poder-governo/lula-confirma-marcio-elias-rosa-como-ministro-da-defesa/",
-   "https://www.metropoles.com/brasil/governo-confirma-marcio-elias-rosa-no-ministerio-da-defesa",
-   "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-8/"
-  ],
-  "tokens": [
-   "anunci",
-   "comand",
-   "confir",
-   "defesa",
-   "defini",
-   "elias",
-   "escolh",
-   "foram",
-   "govern",
-   "lula",
-   "mandat",
-   "marcio",
-   "minist",
-   "novo",
-   "quarto",
-   "rosa"
-  ],
-  "video_id": "NkIJ0x5cR84",
-  "fotos": [
-   "File:Reforma do ICMS só avança se governo criar fundos, defendem Pinheiro e Alckmin.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
-   "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (maior).jpg"
-  ]
- },
- {
   "data": "2026-12-17T13:39:28.413734+00:00",
   "manchete": "Lula chama Wellington Dias ao Alvorada",
   "titulo": "Lula convoca Wellington Dias para reunião no Palácio da Alvorada",
@@ -12159,5 +12120,25 @@
    "File:Senado Federal do Brasil Plenário do Senado (15711982705).jpg",
    "File:Senado Federal do Brasil Plenário do Senado (15526148418).jpg"
   ]
+ },
+ {
+  "data": "2026-12-28T20:09:56.783713+00:00",
+  "manchete": "Governo Lula tem 49% de aprovação, diz Nexus",
+  "titulo": "Pesquisa Nexus aponta aprovação de 49% para o governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/governo-lula-tem-49-de-aprovacao-e-47-de-desaprovacao-diz-nexus/"
+  ],
+  "tokens": [
+   "47",
+   "49",
+   "aprova",
+   "desapr",
+   "govern",
+   "lula",
+   "nexus"
+  ],
+  "video_id": "KWFaoTUtIgc",
+  "fotos": []
  }
 ]
