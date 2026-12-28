@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-16T20:09:44.988066+00:00",
-  "manchete": "Alerj aprova reajuste para o governo do RJ",
-  "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do Rio de Janeiro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-aprova-reajuste-no-salario-do-governador-do-rj.ghtml",
-   "https://revistaoeste.com/politica/alerj-vota-reajuste-de-646-no-salario-do-governador-do-rj/"
-  ],
-  "tokens": [
-   "36",
-   "6",
-   "64",
-   "alerj",
-   "aprova",
-   "govern",
-   "mil",
-   "passar",
-   "reajus",
-   "salari",
-   "vota"
-  ],
-  "video_id": "0QC97js_HU0",
-  "fotos": [
-   "File:Chuvas no Rio de Janeiro 2021 - Dilúvio em Quintino e Cascadura.webm",
-   "File:Rio de Janeiro RJ Brasil - Palácio Tiradentes, Assembleia Legislativa do Estado do Rio - panoramio.jpg",
-   "File:EliseuVisconti-P701-Assinatura da Constituição de 1891 – Decoração principal da mesa diretora da Assembleia Legislativa do Rio de Janeiro – Palácio Tiradentes.jpg",
-   "File:Deputados Estaduais RJ Douglas Ruas e Marcio Canella.png",
-   "File:Entrevista do Secretario de Cidades do RJ, Douglas Ruas 3.png"
-  ]
- },
- {
   "data": "2026-12-16T20:39:21.148476+00:00",
   "manchete": "Câmara aprova o Estatuto do Aprendiz",
   "titulo": "Câmara aprova Estatuto do Aprendiz e texto segue para sanção de Lula",
@@ -12076,6 +12045,32 @@
   "fotos": [
    "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793404946).jpg",
    "File:04.04.2023 - Reunião com ministro da Agricultura, Secretário-Executivo do Ministério do Desenvolvimento, Indústria, Comércio e Serviços e o Presidente da ApexBrasil (52793405166).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T02:09:34.513455+00:00",
+  "manchete": "STF retoma revisão de Bolsonaro em março",
+  "titulo": "STF deve retomar pedido de revisão criminal de Bolsonaro em março",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/stf-deve-retomar-em-marco-pedido-de-revisao-criminal-de-bolsonaro.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/stf-deve-retomar-em-marco-pedido-de-revisao-criminal-de-bolsonaro.shtml"
+  ],
+  "tokens": [
+   "bolson",
+   "crimin",
+   "deve",
+   "marco",
+   "pedido",
+   "retoma",
+   "revisa",
+   "stf"
+  ],
+  "video_id": "igWDSPboA0w",
+  "fotos": [
+   "File:Cuestionan peritaje electoral del Tribunal Supremo venezolano.webm",
+   "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
+   "File:Alexandre de Moraes 02.jpg"
   ]
  }
 ]
