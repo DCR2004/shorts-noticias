@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-17T14:12:19.476162+00:00",
-  "manchete": "Três pessoas são denunciadas por fuga de Ramagem",
-  "titulo": "PGR denuncia três pessoas por ajudar na fuga de Alexandre Ramagem para os EUA",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/brasil/pgr-denuncia-tres-pessoas-por-participacao-na-fuga-de-ramagem-para-os-eua",
-   "https://g1.globo.com/politica/noticia/2026/12/17/pgr-denuncia-ex-assessor-e-empresario-do-garimpo-por-participacao-na-fuga-de-ramagem-para-os-eua.ghtml"
-  ],
-  "tokens": [
-   "assess",
-   "denunc",
-   "empres",
-   "eua",
-   "fuga",
-   "garimp",
-   "partic",
-   "pessoa",
-   "pgr",
-   "ramage",
-   "tres"
-  ],
-  "video_id": "HrZMIyuRf5I",
-  "fotos": [
-   "File:ABIN tem novo diretor-geral, Alexandre Ramagem.webm",
-   "File:Brasilia ProcuradoriaGeral.jpg",
-   "File:Sede da Procuradoria Geral da República Brasileira (Attorney General's Office), 2002.jpg"
-  ]
- },
- {
   "data": "2026-12-17T14:39:51.331418+00:00",
   "manchete": "Câmara aprova criação da bancada cristã",
   "titulo": "Camara dos Deputados aprova criacao da bancada crista com direito a voto",
@@ -12149,6 +12120,43 @@
   "video_id": "cu-KbLmszT8",
   "fotos": [
    "File:Brasilia National Congress Buildings.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T21:10:02.109976+00:00",
+  "manchete": "Fachin propoe regras contra liminares no STF",
+  "titulo": "Fachin propoe regras no STF para conter conflito de liminares",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/fachin-propoe-regras-para-conter-conflito-de-liminares-no-stf/",
+   "https://www.cnnbrasil.com.br/politica/fachin-propoe-alteracao-no-regimento-do-stf-para-impedir-guerra-de-liminares/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-propoe-regra-para-tentar-restringir-guerra-de-liminares-entre-ministros-do-stf.shtml"
+  ],
+  "tokens": [
+   "altera",
+   "confli",
+   "conter",
+   "fachin",
+   "guerra",
+   "impedi",
+   "limina",
+   "minist",
+   "propoe",
+   "regime",
+   "regra",
+   "regras",
+   "restri",
+   "stf",
+   "tentar"
+  ],
+  "video_id": "0KbBMZH116I",
+  "fotos": [
+   "File:Tribunal Supremo de Venezuela inicia revisión de resultados electorales.webm",
+   "File:Gilmar Mendes.jpg",
+   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm",
+   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg",
+   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 1.jpg",
+   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg"
   ]
  }
 ]
