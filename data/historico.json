@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-16T19:09:54.918035+00:00",
-  "manchete": "STF valida Lei da Dosimetria",
-  "titulo": "STF valida Lei da Dosimetria e abre caminho para reduções de pena",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena",
-   "https://g1.globo.com/politica/noticia/2026/12/16/defesa-de-anderson-torres-pede-reducao-de-pena-de-24-para-13-anos-apos-decisao-do-stf-sobre-lei-da-dosimetria.ghtml"
-  ],
-  "tokens": [
-   "13",
-   "24",
-   "abre",
-   "anders",
-   "apos",
-   "caminh",
-   "decisa",
-   "defesa",
-   "dosime",
-   "lei",
-   "pede",
-   "pena",
-   "reduca",
-   "reduco",
-   "stf",
-   "torres",
-   "valida"
-  ],
-  "video_id": "DBoeD-w_lWU",
-  "fotos": [
-   "File:Diário Oficial publica indicação de Alexandre de Moraes para ministro do STF.webm",
-   "File:Exposição do plano piloto de Brasília (5).jpg",
-   "File:Exposição do plano piloto de Brasília (3) - Projeto alternativo.jpg"
-  ]
- },
- {
   "data": "2026-12-16T19:39:56.404568+00:00",
   "manchete": "STF rejeita queixa de Ratinho contra Erika Hilton",
   "titulo": "STF rejeita queixa-crime de Ratinho contra Erika Hilton",
@@ -12088,6 +12053,31 @@
   "video_id": "CYkrEv6tQHI",
   "fotos": [
    "File:Doppaz sai da prisão.webm"
+  ]
+ },
+ {
+  "data": "2026-12-28T01:10:00.720253+00:00",
+  "manchete": "Projeto quer tirar notas de R$ 50 a R$ 200",
+  "titulo": "Flávio Bolsonaro critica projeto para retirar notas de R$ 50 a R$ 200",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-congresso/flavio-critica-projeto-de-petista-para-tirar-notas-de-r-50-a-r-200/"
+  ],
+  "tokens": [
+   "200",
+   "50",
+   "critic",
+   "flavio",
+   "notas",
+   "petist",
+   "projet",
+   "tirar"
+  ],
+  "video_id": "MAQQmbxjl6w",
+  "fotos": [
+   "File:São Paulo vai receber apoio do governo federal para garantir o abastecimento de água à população.webm",
+   "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
+   "File:Banco Central prevê PIB menor em 2021.webm"
   ]
  }
 ]
