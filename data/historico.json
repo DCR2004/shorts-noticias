@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-17T11:11:44.657824+00:00",
-  "manchete": "TSE multa Flávio Bolsonaro e Nikolas em R$ 25 mil",
-  "titulo": "TSE multa Flávio Bolsonaro e Nikolas Ferreira por vídeo de campanha",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/tse-multa-nikolas-e-flavio-em-25-mil-por-video-contra-lula-no-dia-das-criancas/",
-   "https://www.infomoney.com.br/politica/tse-multa-flavio-bolsonaro-e-nikolas-ferreira-em-r-25-mil-por-video-contra-lula/"
-  ],
-  "tokens": [
-   "25",
-   "bolson",
-   "crianc",
-   "ferrei",
-   "flavio",
-   "lula",
-   "mil",
-   "multa",
-   "nikola",
-   "tse"
-  ],
-  "video_id": "JufHeKMlIzw",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral.png",
-   "File:Tribunal Superior Eleitoral, instância máxima da justiça eleitoral brasileira.jpg",
-   "File:10.07.2024 - Nikolas Ferreira.jpg",
-   "File:14.07.2026 - Nikolas Ferreira.jpg"
-  ]
- },
- {
   "data": "2026-12-17T11:40:31.888345+00:00",
   "manchete": "Senado aprova adiamento de impostos no agro",
   "titulo": "Senado aprova projeto que adia cobrança de impostos no setor agropecuário",
@@ -12074,6 +12045,39 @@
   "fotos": [
    "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
    "File:Banco Central mantém Selic em 2% ao ano.webm"
+  ]
+ },
+ {
+  "data": "2026-12-28T18:10:13.845393+00:00",
+  "manchete": "Hugo Motta e Itamaraty condenam ataques a Cuba",
+  "titulo": "Hugo Motta e governo Lula condenam ataques militares dos Estados Unidos a Cuba",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/motta-defende-soberania-da-ditadura-cubana-apos-ofensiva-dos-eua/",
+   "https://www.gazetadopovo.com.br/mundo/ditadura-cubana-prende-lider-da-oposicao-apos-ofensiva-dos-eua-em-havana/"
+  ],
+  "tokens": [
+   "apos",
+   "cubana",
+   "defend",
+   "ditadu",
+   "eua",
+   "havana",
+   "lider",
+   "motta",
+   "ofensi",
+   "oposic",
+   "prende",
+   "sobera"
+  ],
+  "video_id": "f_aFkp5iw3k",
+  "fotos": [
+   "File:Donald Trump signs executive orders on February 3, 2025.webm",
+   "File:Deputado Federal Hugo Motta (cropped).jpg",
+   "File:Abertura da exposição \"Centenário Mandela\" no palácio Itamaraty.webm",
+   "File:Kim Jong-un and Donald Trump impersonators.jpg",
+   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
+   "File:Palácio do Itamaraty 6.jpg"
   ]
  }
 ]
