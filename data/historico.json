@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-16T23:09:18.145548+00:00",
-  "manchete": "Motta barra maioridade penal e misoginia em 2026",
-  "titulo": "Motta diz que maioridade penal e misoginia não serão votados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://mais.uol.com.br/v/17433500",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/motta-diz-que-reducao-da-maioridade-penal-e-criminalizacao-da-misoginia-nao-serao-votados-em-2026.shtml"
-  ],
-  "tokens": [
-   "2026",
-   "crimin",
-   "dani",
-   "decide",
-   "faz",
-   "gesto",
-   "lima",
-   "maiori",
-   "misogi",
-   "motta",
-   "nao",
-   "pautar",
-   "penal",
-   "reduca",
-   "serao",
-   "votado"
-  ],
-  "video_id": "8Do7cRB9XLo",
-  "fotos": [
-   "File:Homenagem ao aniversário da Batalha Naval do Riachuelo - intervenção do ministro Ernesto Araújo.webm"
-  ]
- },
- {
   "data": "2026-12-16T23:39:36.409409+00:00",
   "manchete": "GCM vira Polícia Municipal em São Paulo",
   "titulo": "Câmara de SP aprova mudança da GCM para Polícia Municipal",
@@ -12166,6 +12134,32 @@
   "video_id": "Hs6_Xk08Sys",
   "fotos": [
    "File:Donald Trump signs executive orders on February 4, 2025.webm"
+  ]
+ },
+ {
+  "data": "2026-12-28T11:40:39.710997+00:00",
+  "manchete": "Ministro condena ataque dos EUA a Cuba",
+  "titulo": "Ministro José Guimarães condena ataque dos Estados Unidos a instalações em Cuba",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/28/atacar-cuba-e-atacar-a-soberania-de-toda-a-america-latina-afirma-ministro-das-relacoes-institucionais-do-brasil.htm",
+   "https://www.infomoney.com.br/politica/atacar-cuba-e-atacar-a-soberania-de-toda-a-america-latina-diz-ministro-de-lula/"
+  ],
+  "tokens": [
+   "americ",
+   "atacar",
+   "cuba",
+   "instit",
+   "latina",
+   "lula",
+   "minist",
+   "relaco",
+   "sobera",
+   "toda"
+  ],
+  "video_id": "fPoIJflEBSU",
+  "fotos": [
+   "File:Itamaraty quer garantir que prazo de liberação das crianças brasileiras seja cumprido.webm"
   ]
  }
 ]
