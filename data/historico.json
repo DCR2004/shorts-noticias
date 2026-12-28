@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-17T11:40:31.888345+00:00",
-  "manchete": "Senado aprova adiamento de impostos no agro",
-  "titulo": "Senado aprova projeto que adia cobrança de impostos no setor agropecuário",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/",
-   "https://www.poder360.com.br/poder-congresso/senado-aprova-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-do-agro/"
-  ],
-  "tokens": [
-   "adia",
-   "adiar",
-   "agro",
-   "agrope",
-   "aprova",
-   "cbs",
-   "cobran",
-   "ibs",
-   "produt",
-   "projet",
-   "senado"
-  ],
-  "video_id": "BLhkopeDIdQ",
-  "fotos": [
-   "File:Médica detalha causas do alto número de cesarianas no Brasil.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15713212072).jpg",
-   "File:CPMF será um tributo momentâneo para retomar o crescimento no Brasil, afirma Edinho Silva.webm",
-   "File:Senado Federal do Brasil Plenário do Senado (15210354465).jpg",
-   "File:Jayme Campos, Paulo Paim & Mão Santa.jpg",
-   "File:Jayme Campos, Paulo Paim & Mão Santa (I).jpg"
-  ]
- },
- {
   "data": "2026-12-17T12:09:45.256182+00:00",
   "manchete": "TSE tem votos para invalidar eleição de Deltan",
   "titulo": "TSE avalia invalidar eleição de Deltan Dallagnol ao Senado nesta quinta",
@@ -12078,6 +12046,57 @@
    "File:Kim Jong-un and Donald Trump impersonators.jpg",
    "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg",
    "File:Palácio do Itamaraty 6.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T18:39:40.417364+00:00",
+  "manchete": "Brasil condena ataque dos EUA a Cuba",
+  "titulo": "Governo brasileiro condena ataque militar dos Estados Unidos contra Cuba",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-teme-que-escalada-do-conflito-entre-cuba-e-eua-contamine-a-america-latina/",
+   "https://www.poder360.com.br/poder-governo/ministro-de-lula-diz-que-ataque-a-cuba-ameaca-a-paz-da-america-latina/",
+   "https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml",
+   "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss"
+  ],
+  "tokens": [
+   "aliado",
+   "ameaca",
+   "americ",
+   "argent",
+   "ataque",
+   "bolson",
+   "celebr",
+   "colomb",
+   "confli",
+   "contam",
+   "critic",
+   "cuba",
+   "defend",
+   "divisa",
+   "escala",
+   "esquer",
+   "eua",
+   "ficam",
+   "govern",
+   "lado",
+   "latina",
+   "lidera",
+   "lula",
+   "mexico",
+   "minist",
+   "paz",
+   "reacoe",
+   "teme"
+  ],
+  "video_id": "k1qtfgia020",
+  "fotos": [
+   "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
+   "File:Palácio do Itamaraty - iluminado - LGBTQIA+.jpg",
+   "File:Itamaraty- 50 anos de história.webm",
+   "File:Itamaraty.jpg",
+   "File:Havana - Havana Riviera Hotell 02.jpg",
+   "File:Havana FL downtown03.JPG"
   ]
  }
 ]
