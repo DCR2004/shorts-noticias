@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-17T10:44:38.526324+00:00",
-  "manchete": "Custo de baterias pode ir para conta de luz",
-  "titulo": "Câmara aprova rateio de custo de baterias na conta de luz",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/camara-aprova-divisao-de-custo-de-baterias-na-conta-de-luz-mas-exclui-compensacao-maior-por-cortes-na-geracao.shtml",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-muda-divisao-de-custos-de-baterias-eletricas/"
-  ],
-  "tokens": [
-   "aprova",
-   "bateri",
-   "camara",
-   "compen",
-   "conta",
-   "cortes",
-   "custo",
-   "custos",
-   "divisa",
-   "eletri",
-   "exclui",
-   "geraca",
-   "luz",
-   "maior",
-   "mas",
-   "muda",
-   "projet"
-  ],
-  "video_id": "y5gYxQzNBJY",
-  "fotos": [
-   "File:Eduardo Paes na Câmara dos Deputados (2).jpg"
-  ]
- },
- {
   "data": "2026-12-17T11:11:44.657824+00:00",
   "manchete": "TSE multa Flávio Bolsonaro e Nikolas em R$ 25 mil",
   "titulo": "TSE multa Flávio Bolsonaro e Nikolas Ferreira por vídeo de campanha",
@@ -12083,6 +12050,30 @@
    "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
    "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (2).jpg",
    "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (1).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T17:40:11.015183+00:00",
+  "manchete": "Flávio critica plano de Lula para o Coaf",
+  "titulo": "Flávio Bolsonaro critica possível mudança do Coaf para o Ministério da Justiça",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/grande-angular/flavio-ataca-plano-de-lula-para-o-coaf-orgao-pivo-das-rachadinhas"
+  ],
+  "tokens": [
+   "ataca",
+   "coaf",
+   "flavio",
+   "lula",
+   "orgao",
+   "pivo",
+   "plano",
+   "rachad"
+  ],
+  "video_id": "dLTGY8kOw10",
+  "fotos": [
+   "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
+   "File:Banco Central mantém Selic em 2% ao ano.webm"
   ]
  }
 ]
