@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-17T14:39:51.331418+00:00",
-  "manchete": "Câmara aprova criação da bancada cristã",
-  "titulo": "Camara dos Deputados aprova criacao da bancada crista com direito a voto",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/cartaexpressa/camara-aprova-criacao-da-bancada-crista-que-tera-direito-a-voto-nas-reunioes-de-lideres/",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-criacao-da-bancada-crista-com-presenca-no-colegio-de-lideres/"
-  ],
-  "tokens": [
-   "aprova",
-   "bancad",
-   "camara",
-   "colegi",
-   "criaca",
-   "crista",
-   "direit",
-   "lidere",
-   "presen",
-   "reunio",
-   "tera",
-   "voto"
-  ],
-  "video_id": "wu8vdP1nyno",
-  "fotos": [
-   "File:Aprovado na Câmara, marco civil da internet será votado no Senado.webm",
-   "File:Diego Garcia E-5 Exam 2025 (957837).webm"
-  ]
- },
- {
   "data": "2026-12-17T15:10:31.587825+00:00",
   "manchete": "TSE aprova federação entre PSB e PDT",
   "titulo": "TSE aprova federação entre PSB e PDT após as eleições de 2026",
@@ -12158,5 +12129,28 @@
    "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 1.jpg",
    "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg"
   ]
+ },
+ {
+  "data": "2026-12-28T21:41:31.102708+00:00",
+  "manchete": "Governo Lula será mais amplo, diz Kassab",
+  "titulo": "Gilberto Kassab afirma que governo Lula será mais amplo e terá tranquilidade",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/kassab-diz-que-convite-a-trabuco-e-psd-mostra-que-novo-governo-lula-sera-mais-amplo/"
+  ],
+  "tokens": [
+   "amplo",
+   "convit",
+   "govern",
+   "kassab",
+   "lula",
+   "mostra",
+   "novo",
+   "psd",
+   "sera",
+   "trabuc"
+  ],
+  "video_id": "5PrG6fwJX9c",
+  "fotos": []
  }
 ]
