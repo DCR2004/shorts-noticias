@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-16T20:39:21.148476+00:00",
-  "manchete": "Câmara aprova o Estatuto do Aprendiz",
-  "titulo": "Câmara aprova Estatuto do Aprendiz e texto segue para sanção de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
-   "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml"
-  ],
-  "tokens": [
-   "1",
-   "5",
-   "aprend",
-   "aprova",
-   "camara",
-   "cota",
-   "cumpri",
-   "empres",
-   "estatu",
-   "mil",
-   "multa",
-   "nao",
-   "presid",
-   "sancao",
-   "texto"
-  ],
-  "video_id": "dHJc9Slb_Ew",
-  "fotos": [
-   "File:Bastidores do Repórter Brasil- confira os traços de Niemeyer dentro do Congresso Nacional.webm"
-  ]
- },
- {
   "data": "2026-12-16T21:09:08.889044+00:00",
   "manchete": "Boulos e Erika Hilton filiam-se ao PT",
   "titulo": "Boulos e Erika Hilton se filiam ao PT nesta sexta-feira em São Paulo",
@@ -12071,6 +12040,37 @@
    "File:Cuestionan peritaje electoral del Tribunal Supremo venezolano.webm",
    "File:Alexandre de Moraes em Sessão do TSE (14.02.2023).jpg",
    "File:Alexandre de Moraes 02.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T02:39:31.394961+00:00",
+  "manchete": "Crise do Banco Master divide o STF",
+  "titulo": "Crise do Banco Master isola Fachin e aprofunda divisao no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-chega-ao-fim-de-2026-mais-isolado-e-crise-do-master-consolida-divisao-do-stf.shtml"
+  ],
+  "tokens": [
+   "2026",
+   "chega",
+   "consol",
+   "crise",
+   "divisa",
+   "fachin",
+   "fim",
+   "isolad",
+   "master",
+   "stf"
+  ],
+  "video_id": "PiQ6shIbBz4",
+  "fotos": [
+   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm",
+   "File:Edson Fachin (3x4).jpg",
+   "File:Luiz Edson Fachin sabatina.jpg",
+   "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
+   "File:Supreme Federal Court - Statue.jpg"
   ]
  }
 ]
