@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-17T02:10:28.891243+00:00",
-  "manchete": "Senado aprova Desenrola 3.0",
-  "titulo": "Senado aprova o Desenrola 3.0 e texto retorna para a Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-desenrola-30-com-versao-para-meis-texto-volta-a-camara.shtml",
-   "https://www.cnnbrasil.com.br/politica/senado-muda-texto-do-desenrola-3-0-e-medida-provisoria-retorna-a-camara/",
-   "https://www.gazetadopovo.com.br/economia/camara-aprova-desenrola-3-0-compra-ate-15-bilhoes-dividas/"
-  ],
-  "tokens": [
-   "0",
-   "15",
-   "3",
-   "aprova",
-   "ate",
-   "bilhoe",
-   "camara",
-   "compra",
-   "desenr",
-   "divida",
-   "govern",
-   "medida",
-   "meis",
-   "muda",
-   "provis",
-   "retorn",
-   "senado",
-   "texto",
-   "versao",
-   "volta"
-  ],
-  "video_id": "huJsUN-uFlY",
-  "fotos": [
-   "File:2024-11-12, Senado Federal do Brasil - 395.jpg",
-   "File:2024-11-12, Senado Federal do Brasil - 407.jpg",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53511568787).jpg",
-   "File:4 2 2024 - Filiação de Cid Gomes, Izolda Cela e prefeitos no PSB-CE (53512894985).jpg"
-  ]
- },
- {
   "data": "2026-12-17T02:39:57.963421+00:00",
   "manchete": "Tarcisio anuncia secretariado para 2027",
   "titulo": "Tarcisio de Freitas anuncia secretariado para o segundo mandato em Sao Paulo",
@@ -12125,5 +12085,32 @@
    "File:Jair Bolsonaro pela EC 77 - Médico Militar no SUS.jpg",
    "File:Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg"
   ]
+ },
+ {
+  "data": "2026-12-28T15:09:51.269371+00:00",
+  "manchete": "Moraes reduz penas de condenados pelo 8/1",
+  "titulo": "STF: Alexandre de Moraes reduz penas de condenados pelo 8 de janeiro",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-outros-47-condenados-pelo-81-mais-de-380-foram-beneficiados-por-dosimetria.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-outros-47-condenados-pelo-81-mais-de-380-foram-beneficiados-por-dosimetria.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-outros-47-condenados-pelo-81-mais-de-380-foram-beneficiados-por-dosimetria.shtml"
+  ],
+  "tokens": [
+   "1",
+   "380",
+   "47",
+   "8",
+   "benefi",
+   "conden",
+   "dosime",
+   "foram",
+   "moraes",
+   "outros",
+   "pena",
+   "reduz"
+  ],
+  "video_id": "Brfy4pFUOBs",
+  "fotos": []
  }
 ]
