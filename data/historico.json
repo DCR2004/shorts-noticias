@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-16T22:10:03.605888+00:00",
-  "manchete": "MDB apoia reeleição de Alcolumbre",
-  "titulo": "MDB apoia reeleição de Davi Alcolumbre para o Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/mdb-do-senado-formaliza-apoio-a-reeleicao-de-alcolumbre",
-   "https://www.cnnbrasil.com.br/politica/mdb-declara-apoio-a-reeleicao-de-alcolumbre-na-presidencia-do-senado/"
-  ],
-  "tokens": [
-   "alcolu",
-   "apoio",
-   "declar",
-   "formal",
-   "mdb",
-   "presid",
-   "reelei",
-   "senado"
-  ],
-  "video_id": "4cAqcO4gdyM",
-  "fotos": [
-   "File:Anunciadas medidas para fortalecer sistema de geração de energia no país.webm",
-   "File:Davi Alcolumbre e Paulo Guedes.jpg",
-   "File:Saiba como funciona a Comissão de Educação do Senado.webm",
-   "File:Rodrigo Maia, Davi Alcolumbre e Paulo Guedes.jpg",
-   "File:Eduardo Braga (8185771012).jpg",
-   "File:Eduardo Braga (2) (8185771426).jpg"
-  ]
- },
- {
   "data": "2026-12-16T22:41:13.536670+00:00",
   "manchete": "Câmara rejeita urgência para Fundo Partidário",
   "titulo": "Câmara rejeita urgência de projeto que altera regras do Fundo Partidário",
@@ -12150,6 +12121,45 @@
   "fotos": [
    "File:Havana - Cuba - Man giving a V sign - 1326.jpg",
    "File:Havana - Havana Street.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T10:10:15.900706+00:00",
+  "manchete": "Mochila de emergência e tensão com os EUA em Cuba",
+  "titulo": "Defesa Civil de Cuba orienta população a preparar mochila de emergência",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/gustavo-zucchi/pt-do-amapa-entra-em-guerra-apos-decisao-de-apoiar-furlan",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/bianca-santana/2026/12/mochila-para-a-guerra.shtml",
+   "https://www.cnnbrasil.com.br/internacional/nao-queremos-guerra-mas-nao-temos-medo-dela-diz-presidente-cubano-em-meio-a-pressao-dos-eua/"
+  ],
+  "tokens": [
+   "amapa",
+   "apoiar",
+   "apos",
+   "cubano",
+   "decisa",
+   "dela",
+   "entra",
+   "eua",
+   "furlan",
+   "guerra",
+   "mas",
+   "medo",
+   "meio",
+   "mochil",
+   "nao",
+   "presid",
+   "pressa",
+   "querem",
+   "temos"
+  ],
+  "video_id": "Gyxh9rS6EAQ",
+  "fotos": [
+   "File:Miguel Diaz-Canel pardoning people serving sentences is a sovereign decision.webm",
+   "File:Satellite image of Cuba in November 2001.jpg",
+   "File:Santa Clara (Cuba).jpg",
+   "File:Cuba, Business Administration Groups helped the island with stand U.S. aggression.webm"
   ]
  }
 ]
