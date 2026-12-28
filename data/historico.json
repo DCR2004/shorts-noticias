@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-16T18:39:45.072706+00:00",
-  "manchete": "Lula avalia mudanças ministeriais",
-  "titulo": "Lula avalia mudanças na Esplanada e PC do B cotado para o Meio Ambiente",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/lula-avalia-mover-pc-do-b-para-meio-ambiente-e-manter-ministra-alvo-do-mst-no-desenvolvimento-agrario.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avalia-mover-pc-do-b-para-meio-ambiente-e-manter-ministra-alvo-do-mst-no-desenvolvimento-agrario.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avalia-mover-pc-do-b-para-meio-ambiente-e-manter-ministra-alvo-do-mst-no-desenvolvimento-agrario.shtml"
-  ],
-  "tokens": [
-   "agrari",
-   "alvo",
-   "ambien",
-   "avalia",
-   "desenv",
-   "lula",
-   "manter",
-   "meio",
-   "minist",
-   "mover",
-   "mst"
-  ],
-  "video_id": "freGBWRWhyc",
-  "fotos": [
-   "File:ROBSON JASSA - CABELEIREIRO DAS ESTRELAS, COMPARAÇÃO COM O PAI E RELAÇÃO COM SILVIO SANTOS.webm",
-   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
-   "File:Alunos do ensino fundamental visitam Palácio do Planalto.webm",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg"
-  ]
- },
- {
   "data": "2026-12-16T19:09:54.918035+00:00",
   "manchete": "STF valida Lei da Dosimetria",
   "titulo": "STF valida Lei da Dosimetria e abre caminho para reduções de pena",
@@ -12093,6 +12062,32 @@
    "File:Tribunal de Contas da União.png",
    "File:Veneziano Vital do Rêgo.jpg",
    "File:Dep. Veneziano Vital do Rego (16864173325).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T00:39:11.083462+00:00",
+  "manchete": "Inquérito das fake news é encerrado no STF",
+  "titulo": "STF encerra inquérito das fake news mas deixa legado de investigações",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/inquerito-das-fake-news-acaba-mas-deixa-legado-de-moraes-em-mais-de-100-procedimentos-para-2027/"
+  ],
+  "tokens": [
+   "100",
+   "2027",
+   "acaba",
+   "deixa",
+   "fake",
+   "inquer",
+   "legado",
+   "mas",
+   "moraes",
+   "news",
+   "proced"
+  ],
+  "video_id": "CYkrEv6tQHI",
+  "fotos": [
+   "File:Doppaz sai da prisão.webm"
   ]
  }
 ]
