@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-16T21:09:08.889044+00:00",
-  "manchete": "Boulos e Erika Hilton filiam-se ao PT",
-  "titulo": "Boulos e Erika Hilton se filiam ao PT nesta sexta-feira em São Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/boulos-e-erika-hilton-vao-se-filiar-ao-pt-nesta-sexta-feira-em-ato-com-lula-e-dilma/",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/lula-e-dilma-participarao-de-filiacao-de-boulos-ao-pt-em-sp.ghtml"
-  ],
-  "tokens": [
-   "ato",
-   "boulos",
-   "dilma",
-   "erika",
-   "feira",
-   "filiac",
-   "filiar",
-   "hilton",
-   "lula",
-   "partic",
-   "sexta",
-   "vao"
-  ],
-  "video_id": "2ASNx467Lf8",
-  "fotos": [
-   "File:Fim da escala 6x1 e direitos a trabalhadores por aplicativo são prioridades do governo, diz Boulos.webm",
-   "File:Conversatorio con Erika Hilton 02.jpg",
-   "File:Conversatorio con Erika Hilton 03.jpg"
-  ]
- },
- {
   "data": "2026-12-16T21:39:11.988784+00:00",
   "manchete": "Câmara adia misoginia e maioridade para 2027",
   "titulo": "Câmara adia votação sobre misoginia e maioridade penal para 2027",
@@ -12071,6 +12041,30 @@
    "File:Luiz Edson Fachin sabatina.jpg",
    "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
    "File:Supreme Federal Court - Statue.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T09:11:51.466976+00:00",
+  "manchete": "Fundo de ciência pode financiar Pé-de-Meia",
+  "titulo": "Governo pode usar fundo de ciência para financiar Pé-de-Meia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-pode-tirar-recursos-de-fundo-de-inovacao-para-bancar-pe-de-meia/"
+  ],
+  "tokens": [
+   "bancar",
+   "fundo",
+   "inovac",
+   "lula",
+   "meia",
+   "pode",
+   "recurs",
+   "tirar"
+  ],
+  "video_id": "9Ni5WoXVAUA",
+  "fotos": [
+   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg",
+   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg"
   ]
  }
 ]
