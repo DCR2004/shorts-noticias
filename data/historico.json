@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-16T22:41:13.536670+00:00",
-  "manchete": "Câmara rejeita urgência para Fundo Partidário",
-  "titulo": "Câmara rejeita urgência de projeto que altera regras do Fundo Partidário",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/camara-rejeita-acelerar-projeto-que-abre-margem-para-turbinar-o-fundo-partidario/",
-   "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml"
-  ],
-  "tokens": [
-   "abre",
-   "aceler",
-   "camara",
-   "caminh",
-   "fundo",
-   "margem",
-   "partid",
-   "projet",
-   "rejeit",
-   "turbin",
-   "urgenc"
-  ],
-  "video_id": "gIALik0r_uo",
-  "fotos": [
-   "File:Dr. Gonçalo na Câmara dos Deputados em 2020.jpg",
-   "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026.jpg"
-  ]
- },
- {
   "data": "2026-12-16T23:09:18.145548+00:00",
   "manchete": "Motta barra maioridade penal e misoginia em 2026",
   "titulo": "Motta diz que maioridade penal e misoginia não serão votados",
@@ -12160,6 +12132,40 @@
    "File:Satellite image of Cuba in November 2001.jpg",
    "File:Santa Clara (Cuba).jpg",
    "File:Cuba, Business Administration Groups helped the island with stand U.S. aggression.webm"
+  ]
+ },
+ {
+  "data": "2026-12-28T11:09:17.501501+00:00",
+  "manchete": "Governo brasileiro condena ataque dos EUA a Cuba",
+  "titulo": "Governo brasileiro condena ataque dos Estados Unidos a Cuba",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/mundo/assessor-de-lula-condena-ataque-dos-eua-a-cuba-agressao/",
+   "https://revistaoeste.com/mundo/russia-brasil-e-outros-paises-condenam-ataque-dos-eua-contra-cuba/",
+   "https://www.gazetadopovo.com.br/republica/ministro-de-lula-condena-ataque-dos-eua-a-instalacoes-militares-em-cuba/",
+   "https://www.metropoles.com/mundo/assessor-de-putin-condena-ataque-dos-eua-a-cuba-agressao-flagrante"
+  ],
+  "tokens": [
+   "agress",
+   "assess",
+   "ataque",
+   "brasil",
+   "conden",
+   "cuba",
+   "eua",
+   "flagra",
+   "instal",
+   "lula",
+   "milita",
+   "minist",
+   "outros",
+   "paises",
+   "putin",
+   "russia"
+  ],
+  "video_id": "Hs6_Xk08Sys",
+  "fotos": [
+   "File:Donald Trump signs executive orders on February 4, 2025.webm"
   ]
  }
 ]
