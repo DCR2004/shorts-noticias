@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-17T13:39:28.413734+00:00",
-  "manchete": "Lula chama Wellington Dias ao Alvorada",
-  "titulo": "Lula convoca Wellington Dias para reunião no Palácio da Alvorada",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/milena-teixeira/com-gleisi-na-mira-no-mds-lula-chama-wellington-dias-ao-alvorada"
-  ],
-  "tokens": [
-   "alvora",
-   "chama",
-   "gleisi",
-   "lula",
-   "mds",
-   "mira",
-   "wellin"
-  ],
-  "video_id": "TDnvj721bvM",
-  "fotos": [
-   "File:Ministro Wellington Dias (52757842858).jpg",
-   "File:Francia Marquez and Wellington Dias.jpg"
-  ]
- },
- {
   "data": "2026-12-17T14:12:19.476162+00:00",
   "manchete": "Três pessoas são denunciadas por fuga de Ramagem",
   "titulo": "PGR denuncia três pessoas por ajudar na fuga de Alexandre Ramagem para os EUA",
@@ -12140,5 +12117,38 @@
   ],
   "video_id": "KWFaoTUtIgc",
   "fotos": []
+ },
+ {
+  "data": "2026-12-28T20:41:53.840685+00:00",
+  "manchete": "Dívida bruta deve atingir 92,1% do PIB em 2031",
+  "titulo": "Dívida bruta do Brasil deve atingir 92,1% do PIB em 2031, aponta Tesouro Nacional",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-subira-em-todo-lula-4-e-atingira-921-do-pib-em-2031-mesmo-com-medidas-preve-tesouro.shtml",
+   "https://www.poder360.com.br/poder-economia/divida-bruta-chegara-a-921-do-pib-em-2031-diz-tesouro/"
+  ],
+  "tokens": [
+   "1",
+   "2031",
+   "4",
+   "92",
+   "atingi",
+   "brasil",
+   "bruta",
+   "chegar",
+   "divida",
+   "lula",
+   "medida",
+   "mesmo",
+   "pib",
+   "preve",
+   "subira",
+   "tesour",
+   "todo"
+  ],
+  "video_id": "cu-KbLmszT8",
+  "fotos": [
+   "File:Brasilia National Congress Buildings.jpg"
+  ]
  }
 ]
