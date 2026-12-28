@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-16T23:39:36.409409+00:00",
-  "manchete": "GCM vira Polícia Municipal em São Paulo",
-  "titulo": "Câmara de SP aprova mudança da GCM para Polícia Municipal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://tnonline.uol.com.br/noticias/cotidiano/gcm-passa-a-ser-policia-municipal-em-sp-apos-vereadores-aprovarem-pl-por-unanimidade-1182858",
-   "https://www.cnnbrasil.com.br/politica/camara-de-sp-aprova-mudanca-de-nome-da-gcm-para-policia-municipal-2/",
-   "https://www.metropoles.com/sao-paulo/camara-de-sp-aprova-mudanca-de-nome-da-gcm-para-policia-municipal"
-  ],
-  "tokens": [
-   "apos",
-   "aprova",
-   "camara",
-   "gcm",
-   "mudanc",
-   "munici",
-   "nome",
-   "passa",
-   "polici",
-   "unanim",
-   "veread"
-  ],
-  "video_id": "HmPW3ra2lYQ",
-  "fotos": [
-   "File:Presidência da Câmara de Lisboa também implica \"fazer frente\" ao Governo.webm",
-   "File:Guarda Civil Metropolitana de São Paulo.png",
-   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
-   "File:Guarda Civil Metropolitana de São Paulo - Comando Operacional Oeste-Centro 01.jpg",
-   "File:Catedral da Sé, São Paulo, Brasil.jpg",
-   "File:Teatro Municipal de São Paulo 8.jpg"
-  ]
- },
- {
   "data": "2026-12-17T00:09:44.670719+00:00",
   "manchete": "Senado aprova créditos para Santas Casas e Apaes",
   "titulo": "Senado aprova creditos tributarios para Santas Casas e Apaes",
@@ -12160,6 +12127,31 @@
   "video_id": "fPoIJflEBSU",
   "fotos": [
    "File:Itamaraty quer garantir que prazo de liberação das crianças brasileiras seja cumprido.webm"
+  ]
+ },
+ {
+  "data": "2026-12-28T12:10:23.293788+00:00",
+  "manchete": "Governo adia transferência de conselho de minerais",
+  "titulo": "Governo adia transferência de conselho de minerais críticos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/infra/governo-adia-transferencia-de-areas-do-conselho-de-minerais-criticos-ao-mme/"
+  ],
+  "tokens": [
+   "adia",
+   "areas",
+   "consel",
+   "critic",
+   "govern",
+   "minera",
+   "mme",
+   "transf"
+  ],
+  "video_id": "rehbpb69Itw",
+  "fotos": [
+   "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
+   "File:Rui Costa-IMG 1757.jpg",
+   "File:Rui Costa-IMG 1754.jpg"
   ]
  }
 ]
