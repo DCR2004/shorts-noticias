@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-17T09:42:12.712777+00:00",
-  "manchete": "Defesa pede redução da pena de Bolsonaro ao STF",
-  "titulo": "Defesa de Bolsonaro pede redução de pena para 22 anos ao STF",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/bolsonaro-pede-reducao-da-pena-para-22-anos-apos-stf-confirmar-dosimetria/",
-   "https://revistaoeste.com/politica/dosimetria-defesa-de-bolsonaro-pede-reducao-da-pena-ao-stf/",
-   "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml",
-   "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml"
-  ],
-  "tokens": [
-   "14",
-   "22",
-   "apos",
-   "bolson",
-   "braga",
-   "confir",
-   "defesa",
-   "dosime",
-   "genera",
-   "jair",
-   "netto",
-   "pede",
-   "pena",
-   "presid",
-   "reduca",
-   "stf"
-  ],
-  "video_id": "L7k1t0126rg",
-  "fotos": [
-   "File:Pronunciamento do presidente Jair Bolsonaro após a derrota nas eleições de 2022.webm",
-   "File:President of Brazil Jair Bolsonaro - Duma.jpg",
-   "File:Jair Bolsonaro paz e amor.jpg",
-   "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg"
-  ]
- },
- {
   "data": "2026-12-17T10:12:34.143893+00:00",
   "manchete": "Câmara aprova reajuste de 21,5% para servidores",
   "titulo": "Câmara aprova reajuste de 21,5% para servidores até 2030",
@@ -12093,6 +12056,37 @@
   "video_id": "ZM4ybyx7AlI",
   "fotos": [
    "File:Neonazis doing the Nazi salute in Belem Lisbon.webm"
+  ]
+ },
+ {
+  "data": "2026-12-28T16:42:09.744887+00:00",
+  "manchete": "Reformas no Alvorada somam 3,6 milhões de reais",
+  "titulo": "Gastos com reformas e reparos no Palácio da Alvorada somam 3,6 milhões de reais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/reformas-do-palacio-da-alvorada-no-lula-3-somam-r-36-mi-com-comite-para-jornalistas-e-usina-solar.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reformas-do-palacio-da-alvorada-no-lula-3-somam-r-36-mi-com-comite-para-jornalistas-e-usina-solar.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reformas-do-palacio-da-alvorada-no-lula-3-somam-r-36-mi-com-comite-para-jornalistas-e-usina-solar.shtml"
+  ],
+  "tokens": [
+   "3",
+   "6",
+   "alvora",
+   "comite",
+   "jornal",
+   "lula",
+   "palaci",
+   "reform",
+   "solar",
+   "somam",
+   "usina"
+  ],
+  "video_id": "iJ47mCf6zMs",
+  "fotos": [
+   "File:Palácio da Alvorada (5).jpg",
+   "File:Palácio da Alvorada (3).jpg",
+   "File:Museu da Presidência da República, Belém, 02.jpg",
+   "File:Museu da Presidência da República (14216614549).jpg"
   ]
  }
 ]
