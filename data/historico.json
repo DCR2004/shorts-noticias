@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-17T16:10:34.983933+00:00",
-  "manchete": "Força Nacional do SUS vira lei permanente",
-  "titulo": "Lula sanciona lei que torna a Força Nacional do SUS permanente",
-  "categoria": "SAÚDE",
-  "links": [
-   "https://www.poder360.com.br/poder-saude/lula-sanciona-lei-que-torna-forca-nacional-do-sus-permanente/",
-   "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml"
-  ],
-  "tokens": [
-   "forca",
-   "govern",
-   "lei",
-   "lula",
-   "nacion",
-   "perman",
-   "sancio",
-   "sus",
-   "torna"
-  ],
-  "video_id": "S8WFrHgOyWE",
-  "fotos": [
-   "File:Orientação do Ministério da Saúde reduz quarentena por covid-19 para 7 dias.webm"
-  ]
- },
- {
   "data": "2026-12-17T16:43:49.093360+00:00",
   "manchete": "Lula confirma Padilha na Saúde",
   "titulo": "Lula confirma Alexandre Padilha na Saúde para o próximo mandato",
@@ -12135,6 +12110,32 @@
    "File:IBPA 137249 - Secretária Simone em reunião com o Ministério das Cidades - 2024-06-12 - Cindy Vitali-SMHARF-PMPA.jpg",
    "File:Em Bangladesh, ONU realiza uma das maiores operações de sua história contra o cólera.webm",
    "File:PAC Cidades Históricas - Cidade de Goiás (31857869756).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T23:10:06.521593+00:00",
+  "manchete": "Prazo para granjas de suínos estendido até 2029",
+  "titulo": "Ministério da Agricultura estende prazo para adequação de granjas de suínos",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.cnnbrasil.com.br/agro/ministerio-da-agricultura-estende-ate-2029-prazo-para-adequacao-de-granjas-de-reproducao-suina/"
+  ],
+  "tokens": [
+   "2029",
+   "adequa",
+   "agricu",
+   "ate",
+   "estend",
+   "granja",
+   "minist",
+   "prazo",
+   "reprod",
+   "suina"
+  ],
+  "video_id": "cCDFKVO8NEw",
+  "fotos": [
+   "File:Kátia Abreu é a nova ministra da Agricultura, Pecuária e Abastecimento (2015).webm",
+   "File:Polícia Federal terá novo Diretor-Geral.webm"
   ]
  }
 ]
