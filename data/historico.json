@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-16T18:09:29.613987+00:00",
-  "manchete": "PF investiga Ibaneis Rocha por suspeitas no BRB",
-  "titulo": "PF aponta repasses em espécie e interferência de Ibaneis Rocha no BRB",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/pf-aponta-repasses-em-especie-a-ibaneis-e-interferencia-do-ex-governador-no-brb/",
-   "https://www.cnnbrasil.com.br/politica/ibaneis-interferia-sistematicamente-na-governanca-do-brb-diz-pf/"
-  ],
-  "tokens": [
-   "aponta",
-   "brb",
-   "especi",
-   "govern",
-   "ibanei",
-   "interf",
-   "repass",
-   "sistem"
-  ],
-  "video_id": "zGYK_EJdg60",
-  "fotos": [
-   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm"
-  ]
- },
- {
   "data": "2026-12-16T18:39:45.072706+00:00",
   "manchete": "Lula avalia mudanças ministeriais",
   "titulo": "Lula avalia mudanças na Esplanada e PC do B cotado para o Meio Ambiente",
@@ -12091,6 +12067,32 @@
    "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
    "File:Welcome Suica.jpg",
    "File:Ainokaze Toyama Railway uozu station Suica.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-28T00:10:20.237144+00:00",
+  "manchete": "Gastos do TCU com viagens somam 6,6 milhões",
+  "titulo": "Ministros e assessores do TCU gastam milhões com viagens internacionais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vozes/lucio-vaz/ministros-e-assessores-do-tcu-gastam-r-66-milhoes-com-viagens-internacionais/"
+  ],
+  "tokens": [
+   "6",
+   "assess",
+   "gastam",
+   "intern",
+   "milhoe",
+   "minist",
+   "tcu",
+   "viagen"
+  ],
+  "video_id": "EA-VutpLwBY",
+  "fotos": [
+   "File:Fachada Tribunal de Contas da União - TCU (40014115302).jpg",
+   "File:Tribunal de Contas da União.png",
+   "File:Veneziano Vital do Rêgo.jpg",
+   "File:Dep. Veneziano Vital do Rego (16864173325).jpg"
   ]
  }
 ]
