@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-17T00:09:44.670719+00:00",
-  "manchete": "Senado aprova créditos para Santas Casas e Apaes",
-  "titulo": "Senado aprova creditos tributarios para Santas Casas e Apaes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-manutencao-de-creditos-tributarios-para-santas-casas-e-apaes-em-derrota-para-governo.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-manutencao-de-creditos-tributarios-para-santas-casas-e-apaes-em-derrota-para-governo.shtml"
-  ],
-  "tokens": [
-   "apaes",
-   "aprova",
-   "casas",
-   "credit",
-   "derrot",
-   "govern",
-   "manute",
-   "santas",
-   "senado",
-   "tribut"
-  ],
-  "video_id": "AUqH9yJD5WU",
-  "fotos": [
-   "File:Esquecida pela história, Guerra do Contestado terminou há 100 anos - Senado Federal.webm",
-   "File:2024-11-12, Senado Federal do Brasil - 401.jpg",
-   "File:2024-11-12, Senado Federal do Brasil - 405.jpg",
-   "File:Sessão Especial - 200 anos da Confederação do Equador - Senadora Teresa Leitão.jpg",
-   "File:Entrega da medalha Roberto Lyra para a Senadora Tereza Leitão.jpg"
-  ]
- },
- {
   "data": "2026-12-17T00:39:28.038184+00:00",
   "manchete": "Rafael Fonteles é diplomado governador do Piauí",
   "titulo": "Rafael Fonteles é diplomado no Piauí e é cotado para o Ministério da Educação",
@@ -12152,6 +12122,31 @@
    "File:Conheça o Palácio do Jaburu, residência oficial do vice-presidente da República Federativa do Brasil.webm",
    "File:Rui Costa-IMG 1757.jpg",
    "File:Rui Costa-IMG 1754.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T12:40:00.804261+00:00",
+  "manchete": "Futuro secretário da Fazenda gerou atritos com o PT",
+  "titulo": "Economista liberal Samuel Pessôa assume Secretaria de Política Econômica",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-chamou-lula-de-populista-e-foi-acusado-por-petistas-de-ser-bolsonarista-envergonhado.shtml"
+  ],
+  "tokens": [
+   "acusad",
+   "bolson",
+   "chamou",
+   "enverg",
+   "lula",
+   "pessoa",
+   "petist",
+   "populi"
+  ],
+  "video_id": "SXTbT5yeGIA",
+  "fotos": [
+   "File:Reportagem do Repórter Brasil sobre o protesto em 20.jun.2013 em Brasília.webm",
+   "File:Ministro Aloizio Mercadante durante Face to Face (26636585474).jpg",
+   "File:Ministro-Aloizio-Mercadante-coletiva-Foto-Lula-Marques-agencia PT-14 (25790623566).jpg"
   ]
  }
 ]
