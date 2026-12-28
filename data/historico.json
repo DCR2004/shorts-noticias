@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-17T10:12:34.143893+00:00",
-  "manchete": "Câmara aprova reajuste de 21,5% para servidores",
-  "titulo": "Câmara aprova reajuste de 21,5% para servidores até 2030",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/camara-aprova-reajuste-de-215-para-os-proprios-servidores/",
-   "https://www.cartacapital.com.br/politica/camara-aprova-reajuste-de-2155-para-servidores-da-casa-ate-2030/"
-  ],
-  "tokens": [
-   "2030",
-   "21",
-   "5",
-   "55",
-   "aprova",
-   "ate",
-   "camara",
-   "casa",
-   "propri",
-   "reajus",
-   "servid"
-  ],
-  "video_id": "iSO7l16fTkA",
-  "fotos": [
-   "File:Comissão da Câmara aprova cirurgia plástica no SUS para mulheres vítimas de violência.webm",
-   "File:Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
-   "File:Regimento Interno da Câmara dos Deputados do Brasil(exposição).JPG"
-  ]
- },
- {
   "data": "2026-12-17T10:44:38.526324+00:00",
   "manchete": "Custo de baterias pode ir para conta de luz",
   "titulo": "Câmara aprova rateio de custo de baterias na conta de luz",
@@ -12087,6 +12058,31 @@
    "File:Palácio da Alvorada (3).jpg",
    "File:Museu da Presidência da República, Belém, 02.jpg",
    "File:Museu da Presidência da República (14216614549).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T17:11:50.699625+00:00",
+  "manchete": "Lula se reúne com presidente do Banco do Brasil",
+  "titulo": "Lula se reúne com presidente do Banco do Brasil na Granja do Torto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-se-reune-com-presidente-do-bb-em-meio-a-expectativa-por-anuncio-sobre-comando/"
+  ],
+  "tokens": [
+   "anunci",
+   "comand",
+   "expect",
+   "lula",
+   "meio",
+   "presid",
+   "reune"
+  ],
+  "video_id": "kd_I3vgqLRg",
+  "fotos": [
+   "File:Luiz Inácio Lula da Silva transparent.png",
+   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
+   "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (2).jpg",
+   "File:Agência do Banco do Brasil, Paratinga, janeiro de 2023 (1).jpg"
   ]
  }
 ]
