@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-17T12:43:31.717329+00:00",
-  "manchete": "Negociações e indicações para o governo Lula",
-  "titulo": "Janja deve indicar duas ministras e Podemos negocia espaco no governo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/janja-deve-indicar-duas-ministras-e-pt-busca-mais-espaco-no-governo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/janja-deve-indicar-duas-ministras-e-pt-busca-mais-espaco-no-governo.shtml",
-   "https://www.gazetadopovo.com.br/republica/podemos-negocia-espaco-no-governo-lula-e-busca-indicacao-para-ministerio/"
-  ],
-  "tokens": [
-   "busca",
-   "deve",
-   "duas",
-   "espaco",
-   "govern",
-   "indica",
-   "janja",
-   "lula",
-   "minist",
-   "negoci",
-   "podemo"
-  ],
-  "video_id": "mWKMmZqaDJQ",
-  "fotos": []
- },
- {
   "data": "2026-12-17T13:10:02.195715+00:00",
   "manchete": "Márcio Elias Rosa vai para o Ministério da Defesa",
   "titulo": "Governo anuncia Márcio Elias Rosa como novo ministro da Defesa para 2027",
@@ -12157,6 +12131,33 @@
    "File:Celso Amorim e Maria Levens.jpg",
    "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
    "File:Celso Amorim - 03-2008.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28T19:43:14.838275+00:00",
+  "manchete": "Carlos Bolsonaro ocupará gabinete de Marinho",
+  "titulo": "Carlos Bolsonaro ocupará gabinete de Rogério Marinho no Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml"
+  ],
+  "tokens": [
+   "bolson",
+   "carlos",
+   "flavio",
+   "gabine",
+   "herda",
+   "marinh",
+   "perde",
+   "senado"
+  ],
+  "video_id": "JbrkeH5kdsI",
+  "fotos": [
+   "File:Presidente Jair Bolsonaro faz visita oficial ao Suriname.webm",
+   "File:Senado Federal do Brasil Plenário do Senado (15711982705).jpg",
+   "File:Senado Federal do Brasil Plenário do Senado (15526148418).jpg"
   ]
  }
 ]
