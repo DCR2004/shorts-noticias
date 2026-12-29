@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-18T01:40:35.671783+00:00",
-  "manchete": "Governadores eleitos sao diplomados em MG e AC",
-  "titulo": "Cleitinho Azevedo e Mailza Assis sao diplomados em Minas Gerais e no Acre",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/17/diplomacao-cleitinho-azevedo-governo-mg.ghtm",
-   "https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/12/17/deputados-estaduais-e-federais-senadores-e-governadora-eleitos-em-2026-sao-diplomados-no-acre.ghtml",
-   "https://www.cnnbrasil.com.br/politica/cleitinho-e-diplomado-governador-de-minas-gerais-pelo-tre/"
-  ],
-  "tokens": [
-   "2026",
-   "acre",
-   "azeved",
-   "cleiti",
-   "deputa",
-   "diplom",
-   "eleito",
-   "estadu",
-   "federa",
-   "gerais",
-   "govern",
-   "minas",
-   "sao",
-   "senado",
-   "tre"
-  ],
-  "video_id": "L5OMJNYt678",
-  "fotos": [
-   "File:Lula é reeleito. Presidente do TSE proclama o resultado final das Eleições 2026.webm",
-   "File:Belo Horizonte, Brasil horizon view.jpg",
-   "File:ALÔ, ALÔ, CARNAVAL, filme nacional de 1935, restaurado em 2001, rodado na cidade do Rio de Janeiro.webm",
-   "File:Panorama de Belo Horizonte 2.0.jpg",
-   "File:Praça Rio Branco (Recife).jpg",
-   "File:Free Shop do Rio Branco compras e Turismo Moeda Dólar Americano, Uruguay - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-18T02:10:39.280141+00:00",
   "manchete": "Novo ministro da Defesa anunciado por Lula",
   "titulo": "Lula anuncia Márcio Elias Rosa para o Ministério da Defesa",
@@ -11895,5 +11858,33 @@
   ],
   "video_id": "fDbnXZrpJeI",
   "fotos": []
+ },
+ {
+  "data": "2026-12-29T15:10:23.277018+00:00",
+  "manchete": "Senado autoriza IA na cota e reajusta auxílio",
+  "titulo": "Senado autoriza uso de cota parlamentar para IA e reajusta auxílio-moradia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/29/senado-autoriza-uso-de-cota-parlamentar-para-contratacao-de-servicos-de-inteligencia-artificial.ghtml"
+  ],
+  "tokens": [
+   "artifi",
+   "autori",
+   "contra",
+   "cota",
+   "inteli",
+   "parlam",
+   "senado",
+   "servic",
+   "uso"
+  ],
+  "video_id": "LFn5o91rcqU",
+  "fotos": [
+   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
+   "File:Senador Davi Alcolumbre (52757382146).jpg",
+   "File:Senador Davi Alcolumbre (52756845272).jpg",
+   "File:Construção do Congresso Nacional 1959-1.jpg",
+   "File:Congresso Nacional (29018778513).jpg"
+  ]
  }
 ]
