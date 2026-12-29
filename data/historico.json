@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-17T20:09:53.418887+00:00",
-  "manchete": "STF avança em súmula contra pautas-bomba",
-  "titulo": "STF forma maioria para aprovar regra contra pautas-bomba",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/mercados/stf-tem-maioria-para-aprovar-sumula-contra-pautas-bomba-do-congresso/",
-   "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml"
-  ],
-  "tokens": [
-   "6",
-   "aprova",
-   "barra",
-   "bomba",
-   "congre",
-   "maiori",
-   "pautas",
-   "propos",
-   "stf",
-   "sumula",
-   "votaca",
-   "votos"
-  ],
-  "video_id": "ZKSo2-Er3Rg",
-  "fotos": [
-   "File:Viana e Ana Amélia cobram transparência do Supremo e divulgação da lista.webm",
-   "File:Gilmar-Mender.jpg",
-   "File:Gilmar Mendes 2016.jpg"
-  ]
- },
- {
   "data": "2026-12-17T20:43:49.717568+00:00",
   "manchete": "Moraes autoriza domiciliar para Rodrigo Bacellar",
   "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar por motivo de saúde",
@@ -12047,6 +12017,29 @@
   "fotos": [
    "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
    "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T09:40:18.987971+00:00",
+  "manchete": "Zero CPIs na gestão de Hugo Motta",
+  "titulo": "Nenhuma CPI foi instalada na Câmara dos Deputados desde fevereiro de 2025",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/nenhuma-cpi-foi-instalada-na-camara-durante-a-gestao-de-hugo-motta/"
+  ],
+  "tokens": [
+   "camara",
+   "cpi",
+   "gestao",
+   "hugo",
+   "instal",
+   "motta",
+   "nenhum"
+  ],
+  "video_id": "GeDNL1H698E",
+  "fotos": [
+   "File:Congresso Nacional.jpg",
+   "File:Congresso Nacional Brasil.jpg"
   ]
  }
 ]
