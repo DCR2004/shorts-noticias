@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-12-17T21:10:29.917134+00:00",
-  "manchete": "Gilmar pede regras no STF contra liminares",
-  "titulo": "Gilmar Mendes pede regras no STF após conflito de decisões entre ministros",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.metropoles.com/brasil/pior-que-11-ilhas-gilmar-mendes-critica-guerra-de-decisoes-no-stf",
-   "https://www.cnnbrasil.com.br/politica/gilmar-quer-impedir-que-ministros-do-stf-derrubem-decisoes-de-colegas/",
-   "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml"
-  ],
-  "tokens": [
-   "11",
-   "confli",
-   "corte",
-   "critic",
-   "debata",
-   "deciso",
-   "discut",
-   "evitem",
-   "extrao",
-   "gilmar",
-   "guerra",
-   "ilhas",
-   "impedi",
-   "indivi",
-   "limina",
-   "mendes",
-   "pede",
-   "pior",
-   "regras",
-   "sessao",
-   "stf"
-  ],
-  "video_id": "xNuJxZOqYtY",
-  "fotos": [
-   "File:ADPF 153 - Presidente do STF Cezar Peluso e ministro Gilmar Mendes.jpg",
-   "File:Luiz Fux-2012.jpg",
-   "File:Posse Fux 1.jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565364).jpg"
-  ]
- },
- {
   "data": "2026-12-17T21:40:04.063527+00:00",
   "manchete": "Michelle apoia Marinho no Senado",
   "titulo": "Michelle Bolsonaro apoia Rogério Marinho para a presidência do Senado",
@@ -12031,5 +11990,35 @@
   ],
   "video_id": "Z9VU92dRYd4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-29T10:45:35.107136+00:00",
+  "manchete": "Prefeitura de Macapá paga cachê maior a Arlindinho",
+  "titulo": "Prefeitura de Macapá paga cachê maior para show de Arlindinho",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeitura-de-macapa-paga-cache-62-maior-para-show-de-arlindinho-que-fara-reveillon-no-rj.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeitura-de-macapa-paga-cache-62-maior-para-show-de-arlindinho-que-fara-reveillon-no-rj.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeitura-de-macapa-paga-cache-62-maior-para-show-de-arlindinho-que-fara-reveillon-no-rj.shtml"
+  ],
+  "tokens": [
+   "62",
+   "arlind",
+   "cache",
+   "fara",
+   "macapa",
+   "maior",
+   "paga",
+   "prefei",
+   "reveil",
+   "show"
+  ],
+  "video_id": "51AkqAD45co",
+  "fotos": [
+   "File:2019-10-13 Círio de Nazaré - Macapá 03.jpg",
+   "File:2023-10-08 Círio de Nazaré - Macapá 01.jpg",
+   "File:Cavern in Arraial do Cabo.jpg",
+   "File:VistaPraiadoFarol-Arraial do Cabo-feb2016.jpg"
+  ]
  }
 ]
