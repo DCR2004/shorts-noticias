@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-17T17:40:10.846783+00:00",
-  "manchete": "Dino suspende diplomação de suplente no MA",
-  "titulo": "Dino suspende diplomação de suplente no Maranhão e questiona nova lei",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/dino-barra-diplomacao-de-suplente-de-senador-no-maranhao/",
-   "https://www.cartacapital.com.br/justica/dino-poe-em-xeque-lei-alvinho-e-suspende-diplomacao-de-suplente-de-senador-no-maranhao/",
-   "https://www.gazetadopovo.com.br/republica/apos-deltan-dino-suspende-diplomacao-de-outro-eleito-pelo-novo-no-maranhao/"
-  ],
-  "tokens": [
-   "alvinh",
-   "apos",
-   "barra",
-   "deltan",
-   "dino",
-   "diplom",
-   "eleito",
-   "lei",
-   "maranh",
-   "novo",
-   "outro",
-   "poe",
-   "senado",
-   "suplen",
-   "suspen",
-   "xeque"
-  ],
-  "video_id": "cEnvETrR2nQ",
-  "fotos": [
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52625803877).jpg",
-   "File:01.01.2023 - Posse de Flávio Dino, Ministro de Estado da Justiça (52626565309).jpg",
-   "File:Supremo Tribunal Federal em Brasília.JPG",
-   "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG"
-  ]
- },
- {
   "data": "2026-12-17T18:11:51.176151+00:00",
   "manchete": "Câmara de SP aprova volta da gravata obrigatória",
   "titulo": "Câmara de SP aprova volta da gravata obrigatória em meio a chuvas",
@@ -12106,6 +12070,34 @@
    "File:BSB 02 2006 Esplanada dos Ministerios 41.JPG",
    "File:Grades de proteção do Palácio do Buriti são retiradas (37501891671).jpg",
    "File:Palácio do Buriti (2).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T00:41:45.253296+00:00",
+  "manchete": "OAB apoia proposta para limitar decisões no STF",
+  "titulo": "OAB apoia proposta de Fachin para limitar decisoes individuais no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml"
+  ],
+  "tokens": [
+   "apoiar",
+   "deciso",
+   "fachin",
+   "indivi",
+   "medida",
+   "oab",
+   "propos",
+   "respos",
+   "toda"
+  ],
+  "video_id": "aOBPM2A4pY4",
+  "fotos": [
+   "File:Dra Patrícia Vanzolini - Capoeira e as Relações Étnico-Raciais\"..webm",
+   "File:Supremo Tribunal Federal (1091707775).jpg",
+   "File:Supremo Tribunal Federal (1).jpg"
   ]
  }
 ]
