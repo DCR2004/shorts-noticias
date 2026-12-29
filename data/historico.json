@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-18T15:11:55.002593+00:00",
-  "manchete": "Alcolumbre adia fim da reeleicao",
-  "titulo": "Senado adia votacao sobre fim da reeleicao e agencias reguladoras para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/alcolumbre-adia-2027-fim-reeleicao-indicacoes-agencias-reguladoras/",
-   "https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml"
-  ],
-  "tokens": [
-   "2027",
-   "adia",
-   "agenci",
-   "alcolu",
-   "descar",
-   "fim",
-   "indica",
-   "mudanc",
-   "reelei",
-   "regula",
-   "votaca"
-  ],
-  "video_id": "MV3LEdOkCJs",
-  "fotos": [
-   "File:Pacheco destaca acordo entre Senado e Bandeirantes para troca de conteúdos sobre o Bicentenário.webm"
-  ]
- },
- {
   "data": "2026-12-18T15:39:59.852984+00:00",
   "manchete": "Tarcísio e eleitos por SP são diplomados",
   "titulo": "Tarcísio de Freitas e senadores eleitos por São Paulo são diplomados pelo TRE-SP",
@@ -11822,6 +11795,28 @@
    "segura"
   ],
   "video_id": "PL1qJlw5ehc",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-29T23:09:59.317397+00:00",
+  "manchete": "Lula anuncia novos ministros em live nesta quarta",
+  "titulo": "Lula deve anunciar novos ministros em live nesta quarta-feira",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/matheus-leitao/lula-deve-anunciar-novos-ministros-em-live-com-janones-nesta-quarta-30"
+  ],
+  "tokens": [
+   "30",
+   "anunci",
+   "deve",
+   "janone",
+   "live",
+   "lula",
+   "minist",
+   "novos",
+   "quarta"
+  ],
+  "video_id": "jxLz0rczORM",
   "fotos": []
  }
 ]
