@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-18T15:39:59.852984+00:00",
-  "manchete": "Tarcísio e eleitos por SP são diplomados",
-  "titulo": "Tarcísio de Freitas e senadores eleitos por São Paulo são diplomados pelo TRE-SP",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/tarcisio-derrite-andre-do-prado-e-deputados-eleitos-por-sp-sao-diplomados-nesta-sexta-feira-pelo-tre.ghtml",
-   "https://www.infomoney.com.br/politica/tarcisio-senadores-e-deputados-eleitos-por-sao-paulo-sao-diplomados-nesta-sexta/"
-  ],
-  "tokens": [
-   "andre",
-   "deputa",
-   "derrit",
-   "diplom",
-   "eleito",
-   "paulo",
-   "prado",
-   "sao",
-   "senado",
-   "sexta",
-   "tarcis",
-   "tre"
-  ],
-  "video_id": "ZOfIRaGODm8",
-  "fotos": [
-   "File:Entenda a logística de abastecimento durante a pandemia da Covid-19.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas na Assembleia Legislativa de São Paulo 08.jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 12.jpg",
-   "File:Capitão Derrite.jpg",
-   "File:Retratos Oficiais - Secretários de Estado de São Paulo em 2023 02.jpg"
-  ]
- },
- {
   "data": "2026-12-18T16:10:36.237041+00:00",
   "manchete": "Fachin propõe código de ética para o STF",
   "titulo": "Fachin dá 90 dias para ministros do STF analisarem proposta de código de ética",
@@ -11818,5 +11786,30 @@
   ],
   "video_id": "jxLz0rczORM",
   "fotos": []
+ },
+ {
+  "data": "2026-12-29T23:40:03.302024+00:00",
+  "manchete": "PT deve controlar maioria das pastas em 2027",
+  "titulo": "Lula define novos ministros e PT deve controlar maioria das pastas em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-define-novos-ministros-e-pt-deve-controlar-maioria-das-pastas-em-2027"
+  ],
+  "tokens": [
+   "2027",
+   "contro",
+   "define",
+   "deve",
+   "lula",
+   "maiori",
+   "minist",
+   "novos",
+   "pastas"
+  ],
+  "video_id": "O7mItxwkZsE",
+  "fotos": [
+   "File:Viana e Ana Amélia cobram transparência do Supremo e divulgação da lista.webm",
+   "File:Mulheres Indígenas vão à Brasília lutar por seus territórios.webm"
+  ]
  }
 ]
