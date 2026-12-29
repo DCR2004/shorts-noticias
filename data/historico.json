@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-18T09:40:58.699808+00:00",
-  "manchete": "Câmara aumenta verba e libera Airbnb",
-  "titulo": "Câmara aumenta verba de gabinetes e libera Airbnb na cota parlamentar",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/camara-dos-deputados-aumenta-verba-e-libera-novos-gastos/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camara-aumenta-verba-de-gabinete-e-permite-gastos-de-cota-com-airbnb-e-hospedagem-no-df.shtml"
-  ],
-  "tokens": [
-   "airbnb",
-   "aument",
-   "camara",
-   "cota",
-   "deputa",
-   "gabine",
-   "gastos",
-   "hosped",
-   "libera",
-   "novos",
-   "permit",
-   "verba"
-  ],
-  "video_id": "3nT4VYJsZHk",
-  "fotos": [
-   "File:Yudi Tamashiro na Câmara dos Deputados 1 (3x4).jpg",
-   "File:Mônica Benício no Plenário da Câmara dos Deputados em 2026 (2).jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489969.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262112.jpg"
-  ]
- },
- {
   "data": "2026-12-18T10:09:39.592707+00:00",
   "manchete": "Dino cobra explicações do TRE-PR",
   "titulo": "Dino cobra explicações do TRE do Paraná sobre diplomação de Deltan Dallagnol",
@@ -11845,5 +11814,31 @@
   ],
   "video_id": "owPdLppAQ_M",
   "fotos": []
+ },
+ {
+  "data": "2026-12-29T17:09:52.161494+00:00",
+  "manchete": "Governo Lula oferece Sebrae ao Podemos",
+  "titulo": "Governo Lula oferece Sebrae ao Podemos para fechar alianca no Congresso",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml"
+  ],
+  "tokens": [
+   "alianc",
+   "avalia",
+   "espaco",
+   "fechar",
+   "govern",
+   "lula",
+   "oferec",
+   "podemo",
+   "sebrae"
+  ],
+  "video_id": "Skrks85RVK0",
+  "fotos": [
+   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm"
+  ]
  }
 ]
