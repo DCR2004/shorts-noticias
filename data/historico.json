@@ -1,52 +1,5 @@
 [
  {
-  "data": "2026-12-18T12:40:21.361979+00:00",
-  "manchete": "Governo confirma salário mínimo de R$ 1.743",
-  "titulo": "Salário mínimo de 2027 é confirmado em mil setecentos e quarenta e três reais",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.metropoles.com/brasil/salario-minimo-sera-de-r-r-1-743-em-2027-com-reajuste-de-752",
-   "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027/",
-   "https://g1.globo.com/economia/noticia/2026/12/18/salario-minimo-de-r-1743-em-2027-veja-o-que-muda-no-inss-pispasep-e-outros-beneficios.ghtml",
-   "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml"
-  ],
-  "tokens": [
-   "1",
-   "2027",
-   "52",
-   "7",
-   "743",
-   "antes",
-   "benefi",
-   "confir",
-   "decret",
-   "deve",
-   "govern",
-   "inss",
-   "janeir",
-   "minimo",
-   "minist",
-   "muda",
-   "natal",
-   "orcame",
-   "outros",
-   "partir",
-   "pasep",
-   "pis",
-   "reajus",
-   "sair",
-   "salari",
-   "sera"
-  ],
-  "video_id": "5hwniVEm_S0",
-  "fotos": [
-   "File:Conheça o Palácio do Planalto, a sede do executivo federal.webm",
-   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470802).jpg",
-   "File:Fachada do Instituto Nacional do Seguro Social (INSS) (47043470902).jpg",
-   "File:16-11-2014 - Palácio do Planalto (15210645243).jpg"
-  ]
- },
- {
   "data": "2026-12-18T13:09:46.672873+00:00",
   "manchete": "Votação do Marco Legal da IA é adiada",
   "titulo": "Câmara adia votação do Marco Legal da Inteligência Artificial para segunda-feira",
@@ -11833,6 +11786,40 @@
   "fotos": [
    "File:GloboNews no Congresso Nacional (54296939501).jpg",
    "File:GloboNews no Congresso Nacional (54297193681).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T20:11:50.105204+00:00",
+  "manchete": "Brasil aciona lei contra União Europeia",
+  "titulo": "Brasil pede Lei de Reciprocidade contra Uniao Europeia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-inicia-procedimentos-para-usar-lei-de-reciprocidade-contra-uniao-europeia.htm",
+   "https://revistaoeste.com/politica/governo-inicia-processo-para-aplicar-lei-de-reciprocidade-contra-a-uniao-europeia/",
+   "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-inicia-processo-para-acionar-lei-de-reciprocidade-contra-ue/"
+  ],
+  "tokens": [
+   "aciona",
+   "agro",
+   "aplica",
+   "barrei",
+   "brasil",
+   "europe",
+   "govern",
+   "inicia",
+   "lei",
+   "pede",
+   "proced",
+   "proces",
+   "recipr",
+   "uniao",
+   "usar"
+  ],
+  "video_id": "NtPvEhpsYBU",
+  "fotos": [
+   "File:2018-12-05 Luíza Brunet, Seminário Brasil-União Europeia 15.jpg",
+   "File:2018-12-05 Luíza Brunet, Seminário Brasil-União Europeia 14.jpg"
   ]
  }
 ]
