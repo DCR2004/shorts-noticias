@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-18T10:43:35.656310+00:00",
-  "manchete": "PF prende empresário ligado a Ibaneis Rocha",
-  "titulo": "Polícia Federal prende empresário ligado ao ex-governador Ibaneis Rocha",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-prende-empresario-apontado-como-intermediario-de-propina-de-vorcaro-para-ibaneis.shtml",
-   "https://revistaoeste.com/no-ponto/pf-prende-suspeito-de-intermediar-pagamentos-de-vorcaro-a-ibaneis/",
-   "https://www.cartacapital.com.br/sociedade/pf-prende-leonardo-valverde-apontado-como-elo-entre-ibaneis-e-vorcaro/",
-   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/leonardo-valverde-investigado-como-elo-entre-ibaneis-e-vorcaro-e-detido.ghtml"
-  ],
-  "tokens": [
-   "aponta",
-   "brasil",
-   "elo",
-   "empres",
-   "ibanei",
-   "interm",
-   "invest",
-   "leonar",
-   "pagame",
-   "prende",
-   "preso",
-   "propin",
-   "suspei",
-   "valver",
-   "vorcar"
-  ],
-  "video_id": "TVMbOrilID0",
-  "fotos": [
-   "File:YANOMAMI - Polícia Federal abre inquérito para apurar mortes de crianças da etnia.webm",
-   "File:Boneco Governador Ibaneis Rocha (52592014399).jpg",
-   "File:Brasília sedia a 17ª Semana Nacional de Ciência e Tecnologia.webm",
-   "File:Boneco Governador Ibaneis Rocha (52591268897).jpg",
-   "File:Sistema Eletrônico da Polícia Federal - Brasil.jpg",
-   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52115800635).jpg"
-  ]
- },
- {
   "data": "2026-12-18T11:12:31.682318+00:00",
   "manchete": "Motta propõe isolar PL com apoio do PSOL",
   "titulo": "Hugo Motta propõe isolar PL em troca de apoio do PSOL na Câmara dos Deputados",
@@ -11835,6 +11797,36 @@
    "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
    "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 003.jpg",
    "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 001.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T18:13:58.716479+00:00",
+  "manchete": "Mudanças nos ministérios de Lula",
+  "titulo": "Lula convida Luciana Santos para o Ministério do Empreendedorismo",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-convida-luciana-santos-atual-ministra-da-ciencia-e-tecnologia-para-assumir-ministerio-do-empreendedorismo.ghtml"
+  ],
+  "tokens": [
+   "assumi",
+   "atual",
+   "cienci",
+   "convid",
+   "empree",
+   "lucian",
+   "lula",
+   "minist",
+   "santos",
+   "tecnol"
+  ],
+  "video_id": "whRMMxS9R9M",
+  "fotos": [
+   "File:Discurso do presidente Lula durante os ataques de 8 de janeiro.webm",
+   "File:Luiz Inacio Lula da Silva and Juan Manuel Santos.jpg",
+   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
+   "File:Prefeito Renildo Calheiros e a Deputada Federal Luciana Santos (PCdoB) no Galo da Madrugada (6896852861).jpg",
+   "File:Luciana Santos Posse Presidencia PCdoB.jpg",
+   "File:Posse Ministro Paulo Pimenta.jpg"
   ]
  }
 ]
