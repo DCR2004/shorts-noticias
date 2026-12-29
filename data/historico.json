@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-17T23:39:26.358650+00:00",
-  "manchete": "Governo deve fechar 2026 com déficit",
-  "titulo": "Contas do governo devem fechar 2026 com déficit, diz Dario Durigan",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://revistaoeste.com/economia/contas-do-governo-federal-devem-fechar-2026-com-deficit-de-ate-r-55-bilhoes-diz-durigan/",
-   "https://www.gazetadopovo.com.br/republica/durigan-culpa-subsidios-aos-combustiveis-por-deficit-nas-contas-publicas-em-2026/",
-   "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml"
-  ],
-  "tokens": [
-   "2026",
-   "55",
-   "60",
-   "ate",
-   "bilhoe",
-   "combus",
-   "contas",
-   "culpa",
-   "defici",
-   "deve",
-   "devem",
-   "duriga",
-   "estima",
-   "fechar",
-   "federa",
-   "govern",
-   "public",
-   "subsid"
-  ],
-  "video_id": "0VcjrCZSquE",
-  "fotos": [
-   "File:Dario Durigan.jpg",
-   "File:Cachoeira de Brasília 1959-2.jpg",
-   "File:Construção de Brasília 1959-15.jpg"
-  ]
- },
- {
   "data": "2026-12-18T00:09:48.951257+00:00",
   "manchete": "STF mantém cronograma da reforma tributária",
   "titulo": "STF forma maioria para manter cronograma da reforma tributaria",
@@ -12002,5 +11965,29 @@
    "File:Luciana Santos 2025 - Cerimônia de Premiação da Edição Mulheres Inovadoras de 2024.jpg",
    "File:Luciana Santos (politician) and WIPO Director General Brazil's Minister of Science, Technology and Innovation.jpg"
   ]
+ },
+ {
+  "data": "2026-12-29T13:09:44.506040+00:00",
+  "manchete": "Congresso suspende norma sobre aborto",
+  "titulo": "Congresso Nacional suspende norma do Conanda sobre aborto",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/vida-e-cidadania/congresso-derruba-norma-conanda-aborto-meninas-de-14-anos-sem-pais-ate-9-meses/"
+  ],
+  "tokens": [
+   "14",
+   "9",
+   "aborto",
+   "ate",
+   "aval",
+   "congre",
+   "derrub",
+   "menina",
+   "meses",
+   "norma",
+   "pais"
+  ],
+  "video_id": "9FgcTYsbuhg",
+  "fotos": []
  }
 ]
