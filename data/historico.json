@@ -1,66 +1,5 @@
 [
  {
-  "data": "2026-12-18T01:09:48.096109+00:00",
-  "manchete": "Congresso derruba veto à Lei do Primeiro Emprego",
-  "titulo": "Congresso derruba veto e aprova lei do primeiro emprego com regras da CLT",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/congresso-derruba-veto-a-lei-que-flexibiliza-clt-para-contratacao-de-jovens/",
-   "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-sobre-lei-de-incentivo-ao-primeiro-emprego/",
-   "https://www.metropoles.com/brasil/congresso-derruba-veto-e-cria-contrato-de-primeiro-emprego-com-fgts-menor",
-   "https://www.cartacapital.com.br/politica/congresso-derruba-veto-de-lula-e-garante-novos-aumentos-salariais-a-servidores-do-judiciario/",
-   "https://www.cnnbrasil.com.br/politica/congresso-derruba-veto-de-lula-e-libera-repasses-a-municipios-inadimplentes/",
-   "https://www.cartacapital.com.br/mundo/congresso-dos-eua-derruba-veto-de-trump-a-lei-que-exige-mais-transparencia-no-caso-epstein/",
-   "https://www.gazetadopovo.com.br/mundo/trump-diz-que-nao-tem-nada-a-esconder-apos-congresso-derrubar-seu-veto-sobre-arquivos-de-epstein/"
-  ],
-  "tokens": [
-   "apos",
-   "arquiv",
-   "aument",
-   "caso",
-   "clt",
-   "congre",
-   "contra",
-   "cria",
-   "derrub",
-   "empreg",
-   "epstei",
-   "escond",
-   "eua",
-   "exige",
-   "fgts",
-   "flexib",
-   "garant",
-   "inadim",
-   "incent",
-   "jovens",
-   "judici",
-   "lei",
-   "libera",
-   "lula",
-   "menor",
-   "munici",
-   "nada",
-   "nao",
-   "novos",
-   "primei",
-   "repass",
-   "salari",
-   "servid",
-   "transp",
-   "trump",
-   "veto"
-  ],
-  "video_id": "YcsAyQKKJds",
-  "fotos": [
-   "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
-   "File:Congresso Nacional (29018779463).jpg",
-   "File:Congresso Nacional (29532229682).jpg",
-   "File:Bandeira do Brasil pendurada na fachada do Palácio do Planalto.jpg",
-   "File:Palácio do Planalto Breast Cancer Awareness Month Pink.jpg"
-  ]
- },
- {
   "data": "2026-12-18T01:40:35.671783+00:00",
   "manchete": "Governadores eleitos sao diplomados em MG e AC",
   "titulo": "Cleitinho Azevedo e Mailza Assis sao diplomados em Minas Gerais e no Acre",
@@ -11932,5 +11871,29 @@
    "File:Luiz Inácio Lula da Silva 03102008.jpg",
    "File:Donald Trump swearing in ceremony.jpg"
   ]
+ },
+ {
+  "data": "2026-12-29T14:41:12.191841+00:00",
+  "manchete": "Lula troca comando do Banco do Brasil",
+  "titulo": "Lula troca comando do Banco do Brasil e nomeia Rossano Maranhão",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-comunica-troca-no-banco-do-brasil-e-diz-querer-reorganizar-bancos-publicos.shtml"
+  ],
+  "tokens": [
+   "banco",
+   "bancos",
+   "brasil",
+   "comand",
+   "comuni",
+   "lula",
+   "public",
+   "querer",
+   "reorga",
+   "troca"
+  ],
+  "video_id": "fDbnXZrpJeI",
+  "fotos": []
  }
 ]
