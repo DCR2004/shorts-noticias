@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-17T20:43:49.717568+00:00",
-  "manchete": "Moraes autoriza domiciliar para Rodrigo Bacellar",
-  "titulo": "Moraes concede prisão domiciliar a Rodrigo Bacellar por motivo de saúde",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-da-aval-para-prisao-domiciliar-de-rodrigo-bacellar-ex-presidente-da-assembleia-do-rj.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-da-aval-para-prisao-domiciliar-de-rodrigo-bacellar-ex-presidente-da-assembleia-do-rj.shtml",
-   "https://revistaoeste.com/politica/moraes-autoriza-bacellar-a-cumprir-prisao-domiciliar/",
-   "https://www.cartacapital.com.br/politica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj/",
-   "https://www.cnnbrasil.com.br/politica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar-ex-presidente-da-alerj/"
-  ],
-  "tokens": [
-   "alerj",
-   "assemb",
-   "autori",
-   "aval",
-   "bacell",
-   "conced",
-   "cumpri",
-   "domici",
-   "moraes",
-   "presid",
-   "prisao",
-   "rodrig"
-  ],
-  "video_id": "y55vx-03vaM",
-  "fotos": [
-   "File:Eunício defende 'celeridade' na tramitação da indicação de Moraes ao STF.webm",
-   "File:Supremo Tribunal Federal (DF) (6147695337).jpg",
-   "File:Renan- decisão do Supremo 'fala por si'.webm"
-  ]
- },
- {
   "data": "2026-12-17T21:10:29.917134+00:00",
   "manchete": "Gilmar pede regras no STF contra liminares",
   "titulo": "Gilmar Mendes pede regras no STF após conflito de decisões entre ministros",
@@ -12041,5 +12008,28 @@
    "File:Congresso Nacional.jpg",
    "File:Congresso Nacional Brasil.jpg"
   ]
+ },
+ {
+  "data": "2026-12-29T10:13:44.047905+00:00",
+  "manchete": "Janones atuará como suporte político de Lula",
+  "titulo": "André Janones define seu papel como parlamentar no governo Lula em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/29/meu-mandato-sera-um-ministerio-da-governabilidade-diz-andre-janones-sobre-papel-no-governo-lula-em-2027.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "andre",
+   "govern",
+   "janone",
+   "lula",
+   "mandat",
+   "meu",
+   "minist",
+   "papel",
+   "sera"
+  ],
+  "video_id": "Z9VU92dRYd4",
+  "fotos": []
  }
 ]
