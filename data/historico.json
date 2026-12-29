@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-17T17:10:05.480735+00:00",
-  "manchete": "TSE forma maioria contra candidatura de Dallagnol",
-  "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol ao Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/parana/tse-julgamento-registro-candidatura-senado-deltan-dallagnol/",
-   "https://revistaoeste.com/politica/mendonca-pede-vista-e-suspende-julgamento-de-dallagnol-no-tse/",
-   "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml"
-  ],
-  "tokens": [
-   "candid",
-   "dallag",
-   "deltan",
-   "forma",
-   "julgam",
-   "maiori",
-   "mas",
-   "mendon",
-   "pedido",
-   "regist",
-   "rejeit",
-   "suspen",
-   "tse",
-   "vista"
-  ],
-  "video_id": "qUtYPMxDz1o",
-  "fotos": [
-   "File:Tribunal Superior Eleitoral in 04-09-2025 14.jpg",
-   "File:Estufa principal do Jardim Botânico de Curitiba 02.jpg",
-   "File:Tremarctos ornatus in Jardim Zoológico de Curitiba.jpg"
-  ]
- },
- {
   "data": "2026-12-17T17:40:10.846783+00:00",
   "manchete": "Dino suspende diplomação de suplente no MA",
   "titulo": "Dino suspende diplomação de suplente no Maranhão e questiona nova lei",
@@ -12111,6 +12078,34 @@
    "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53180974816).jpg",
    "File:Nelson Barbosa recebe cargo de ministro do Planejamento, Orçamento e Gestão.webm",
    "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181414830).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T00:10:52.301087+00:00",
+  "manchete": "Esplanada fechada para veiculos em Brasilia",
+  "titulo": "Esplanada dos Ministerios sera fechada para veiculos em Brasilia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/df/distrito-federal/noticia/2026/12/28/esplanada-dos-ministerios-em-brasilia-sera-fechada-para-veiculos-entre-30-de-dezembro-e-6-de-janeiro.ghtml"
+  ],
+  "tokens": [
+   "30",
+   "6",
+   "dezemb",
+   "esplan",
+   "fechad",
+   "janeir",
+   "minist",
+   "sera",
+   "veicul"
+  ],
+  "video_id": "pOnK-7AH3E8",
+  "fotos": [
+   "File:Segurança - Invasões na Esplanada dos Ministérios (DF).webm",
+   "File:Esplanada dos Ministerios a noite.jpg",
+   "File:BSB 02 2006 Esplanada dos Ministerios 41.JPG",
+   "File:Grades de proteção do Palácio do Buriti são retiradas (37501891671).jpg",
+   "File:Palácio do Buriti (2).jpg"
   ]
  }
 ]
