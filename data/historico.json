@@ -1,59 +1,5 @@
 [
  {
-  "data": "2026-12-17T18:43:05.934020+00:00",
-  "manchete": "Comissao aprova Orcamento de 2027",
-  "titulo": "Comissao aprova Orcamento de 2027 com quase 69 bilhoes em emendas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/comissao-aprova-projeto-do-orcamento-de-2027/",
-   "https://www.poder360.com.br/poder-congresso/comissao-aprova-orcamento-de-r-75-tri-com-cortes-fiscais-em-2027/",
-   "https://revistaoeste.com/politica/emendas-parlamentares-orcamento-2027/",
-   "https://www.metropoles.com/brasil/orcamento-2027-comissao-aprova-687-bilhoes-em-emendas",
-   "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputados-de-sp-quintuplicam-valor-das-emendas-pix-no-orcamento-de-2027.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml"
-  ],
-  "tokens": [
-   "2027",
-   "4",
-   "5",
-   "68",
-   "69",
-   "7",
-   "aprova",
-   "bilhoe",
-   "bolsa",
-   "comiss",
-   "congre",
-   "conten",
-   "cortes",
-   "deputa",
-   "emenda",
-   "famili",
-   "fiscai",
-   "gastos",
-   "lula",
-   "meio",
-   "orcame",
-   "parlam",
-   "pix",
-   "propoe",
-   "quase",
-   "quintu",
-   "record",
-   "reforc",
-   "relato",
-   "tri",
-   "valor",
-   "verbas"
-  ],
-  "video_id": "1MVAWj2aCoE",
-  "fotos": [
-   "File:Palácio do Planalto (14091328829).jpg",
-   "File:Palácio do Planalto (14091329059).jpg"
-  ]
- },
- {
   "data": "2026-12-17T19:11:35.599611+00:00",
   "manchete": "Moraes Recalcula Penas de 37 Condenados",
   "titulo": "STF Recalcula Penas de 37 Condenados pelo 8 de Janeiro com Lei da Dosimetria",
@@ -12096,6 +12042,31 @@
   "fotos": [
    "File:Homless selling flowers in São Paulo downtown.jpg",
    "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T02:09:31.861349+00:00",
+  "manchete": "STJ tem 78 desembargadores na disputa por vagas",
+  "titulo": "STJ tem 78 desembargadores na disputa por tres vagas de ministro",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.infomoney.com.br/politica/stj-tem-78-desembargadores-na-disputa-por-tres-vagas-de-ministro-sp-lidera-lista/"
+  ],
+  "tokens": [
+   "78",
+   "desemb",
+   "disput",
+   "lidera",
+   "lista",
+   "minist",
+   "stj",
+   "tres",
+   "vagas"
+  ],
+  "video_id": "77eu0p0Kb2c",
+  "fotos": [
+   "File:2025-11-06, Senado Federal do Brasil - 185.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 156.jpg"
   ]
  }
 ]
