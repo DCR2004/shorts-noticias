@@ -1,24 +1,5 @@
 [
  {
-  "data": "2026-12-18T13:09:46.672873+00:00",
-  "manchete": "Votação do Marco Legal da IA é adiada",
-  "titulo": "Câmara adia votação do Marco Legal da Inteligência Artificial para segunda-feira",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/camara-adia-votacao-do-marco-legal-da-ia-para-2a-feira/"
-  ],
-  "tokens": [
-   "adia",
-   "camara",
-   "feira",
-   "legal",
-   "marco",
-   "votaca"
-  ],
-  "video_id": "C5MJS95xc80",
-  "fotos": []
- },
- {
   "data": "2026-12-18T13:40:26.281790+00:00",
   "manchete": "Lula define novos chefes das Forças Armadas",
   "titulo": "Lula encaminha troca nos comandos das Forças Armadas e na Defesa",
@@ -11820,6 +11801,38 @@
   "fotos": [
    "File:2018-12-05 Luíza Brunet, Seminário Brasil-União Europeia 15.jpg",
    "File:2018-12-05 Luíza Brunet, Seminário Brasil-União Europeia 14.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T21:20:25.105315+00:00",
+  "manchete": "Kassab define equipe do Ministério das Cidades",
+  "titulo": "Gilberto Kassab anuncia equipe técnica para o Ministério das Cidades",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/kassab-chama-ex-prefeito-de-ribeirao-preto-e-tucano-historico-para-ser-numero-2-do-ministerio-das-cidades/",
+   "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml"
+  ],
+  "tokens": [
+   "2",
+   "chama",
+   "cidade",
+   "define",
+   "histor",
+   "interi",
+   "kassab",
+   "minist",
+   "nomes",
+   "numero",
+   "prefei",
+   "preto",
+   "ribeir",
+   "tucano"
+  ],
+  "video_id": "aWg3STjR_y8",
+  "fotos": [
+   "File:TUE Series 1000 train leaving Praça do Relógio metro station, Brasília, 29-03-2024.webm",
+   "File:PalaciodoplanaltoFR.jpg",
+   "File:Palácio do Planalto em 2020.jpg"
   ]
  }
 ]
