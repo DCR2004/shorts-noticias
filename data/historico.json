@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-18T11:12:31.682318+00:00",
-  "manchete": "Motta propõe isolar PL com apoio do PSOL",
-  "titulo": "Hugo Motta propõe isolar PL em troca de apoio do PSOL na Câmara dos Deputados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/hugo-motta-propoe-ao-psol-isolar-pl-em-troca-de-apoio-a-reeleicao-na-camara.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/hugo-motta-propoe-ao-psol-isolar-pl-em-troca-de-apoio-a-reeleicao-na-camara.shtml"
-  ],
-  "tokens": [
-   "apoio",
-   "camara",
-   "hugo",
-   "isolar",
-   "motta",
-   "propoe",
-   "psol",
-   "reelei",
-   "troca"
-  ],
-  "video_id": "EiRA3Dni5aY",
-  "fotos": [
-   "File:Pazuello vai ao Congresso para falar sobre o combate à pandemia.webm",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614489954.jpg",
-   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614685580.jpg"
-  ]
- },
- {
   "data": "2026-12-18T11:42:16.982436+00:00",
   "manchete": "Congresso derruba veto sobre emendas municipais",
   "titulo": "Congresso derruba veto e libera emendas para municípios inadimplentes",
@@ -11828,5 +11801,49 @@
    "File:Luciana Santos Posse Presidencia PCdoB.jpg",
    "File:Posse Ministro Paulo Pimenta.jpg"
   ]
+ },
+ {
+  "data": "2026-12-29T18:40:21.948996+00:00",
+  "manchete": "Governo registra déficit de R$ 9 bilhões em novembro",
+  "titulo": "Contas do governo registram déficit de mais de 9 bilhões em novembro",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/governo-central-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-secretario-do-tesouro.htm",
+   "https://www.infomoney.com.br/economia/governo-central-tem-deficit-primario-de-r-906-bilhoes-em-novembro/",
+   "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml",
+   "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/2026-retrospectiva-enfraquecimento-instituicoes/"
+  ],
+  "tokens": [
+   "0",
+   "06",
+   "2026",
+   "3",
+   "47",
+   "5",
+   "9",
+   "ate",
+   "bilhoe",
+   "centra",
+   "contas",
+   "defici",
+   "deve",
+   "dois",
+   "fechar",
+   "govern",
+   "lula",
+   "melhor",
+   "mes",
+   "novemb",
+   "pib",
+   "primar",
+   "public",
+   "result",
+   "saldo",
+   "secret",
+   "tesour"
+  ],
+  "video_id": "ZvSvff6MB58",
+  "fotos": []
  }
 ]
