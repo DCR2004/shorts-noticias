@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-17T22:39:49.656795+00:00",
-  "manchete": "Congresso derruba 17 vetos de Lula",
-  "titulo": "Congresso derruba 17 vetos de Lula sobre reajustes e porte de armas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
-   "https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu"
-  ],
-  "tokens": [
-   "17",
-   "armas",
-   "congre",
-   "derrub",
-   "inclui",
-   "judici",
-   "libera",
-   "lula",
-   "mpu",
-   "poder",
-   "polici",
-   "portes",
-   "reajus",
-   "regras",
-   "senado",
-   "tcu",
-   "vetos"
-  ],
-  "video_id": "AQpvgiPR22U",
-  "fotos": [
-   "File:Diário do Congresso Nacional (ANO LXXIV N° 1, QUARTA-FEIRA, 2 DE JANEIRO DE 2019).jpg"
-  ]
- },
- {
   "data": "2026-12-17T23:09:53.189115+00:00",
   "manchete": "Erika Hilton deixa o PSOL e se filia ao PT",
   "titulo": "Erika Hilton deixa o PSOL e anuncia filiação ao PT após reunião com Lula",
@@ -12009,6 +11976,38 @@
   "fotos": [
    "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
    "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
+  ]
+ },
+ {
+  "data": "2026-12-29T12:13:02.155843+00:00",
+  "manchete": "IGP-M fecha o ano com alta acumulada de 6,73%",
+  "titulo": "IGP-M sobe 0,43% em dezembro e fecha o ano com alta de 6,73%",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano.shtml",
+   "https://www.infomoney.com.br/economia/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano/",
+   "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml"
+  ],
+  "tokens": [
+   "2026",
+   "6",
+   "73",
+   "acumul",
+   "alta",
+   "alugue",
+   "desace",
+   "dezemb",
+   "espera",
+   "fecha",
+   "igp",
+   "subir",
+   "valor"
+  ],
+  "video_id": "xKdGtgWDbZ0",
+  "fotos": [
+   "File:Logo FGV - Fundação Getulio Vargas.png",
+   "File:Fundação FGV logo 1967.jpg"
   ]
  }
 ]
