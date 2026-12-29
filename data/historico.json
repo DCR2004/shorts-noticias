@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-18T00:09:48.951257+00:00",
-  "manchete": "STF mantém cronograma da reforma tributária",
-  "titulo": "STF forma maioria para manter cronograma da reforma tributaria",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-rejeitar-adiamento-da-reforma-tributaria/",
-   "https://www.poder360.com.br/poder-justica/stf-tem-maioria-para-manter-cronograma-da-reforma-tributaria/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/maioria-do-stf-rejeita-adiamento-da-reforma-tributaria.shtml"
-  ],
-  "tokens": [
-   "adiame",
-   "cronog",
-   "forma",
-   "maiori",
-   "manter",
-   "reform",
-   "rejeit",
-   "stf",
-   "tribut"
-  ],
-  "video_id": "7POtJn9mPqU",
-  "fotos": [
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 Antonio Dias Toffoli.jpg",
-   "File:Dias Toffoli 23set2010.jpg"
-  ]
- },
- {
   "data": "2026-12-18T00:41:28.898295+00:00",
   "manchete": "Fux restabelece diplomação de Deltan Dallagnol",
   "titulo": "Fux derruba decisão do TSE e restabelece diplomação de Deltan Dallagnol",
@@ -11988,6 +11961,28 @@
    "pais"
   ],
   "video_id": "9FgcTYsbuhg",
+  "fotos": []
+ },
+ {
+  "data": "2026-12-29T13:39:48.836517+00:00",
+  "manchete": "Gilmar cobra explicações sobre penduricalhos",
+  "titulo": "Gilmar Mendes cobra explicações do Tribunal de Contas do DF sobre penduricalhos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-esclarecer-pagamento-de-penduricalhos/",
+   "https://www.cnnbrasil.com.br/politica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-explicar-pagamento-de-penduricalhos/"
+  ],
+  "tokens": [
+   "15",
+   "contas",
+   "esclar",
+   "explic",
+   "gilmar",
+   "pagame",
+   "pendur",
+   "tribun"
+  ],
+  "video_id": "PfQ_oy5o0vQ",
   "fotos": []
  }
 ]
