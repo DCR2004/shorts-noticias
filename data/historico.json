@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-17T21:40:04.063527+00:00",
-  "manchete": "Michelle apoia Marinho no Senado",
-  "titulo": "Michelle Bolsonaro apoia Rogério Marinho para a presidência do Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/michelle-bolsonaro-declara-apoio-a-marinho-no-senado/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml",
-   "https://www.metropoles.com/brasil/michelle-declara-apoio-a-rogerio-marinho-para-a-presidencia-do-senado"
-  ],
-  "tokens": [
-   "apoio",
-   "bolson",
-   "declar",
-   "marinh",
-   "michel",
-   "presid",
-   "rogeri",
-   "senado"
-  ],
-  "video_id": "pNy_liNeI70",
-  "fotos": [
-   "File:Ministro do Desenvolvimento Regional, Rogério Marinho.webm",
-   "File:Os Crimes de Jair Bolsonaro (20.04.2021) - Encontros e Prosas da ABRAPSO - Associação Brasileira de Psicologia Social.webm"
-  ]
- },
- {
   "data": "2026-12-17T22:10:31.632577+00:00",
   "manchete": "Empresa ligada a amigo de Flávio é investigada",
   "titulo": "Empresa citada em fraudes no Rio Grande do Sul tem ligação com Flávio Bolsonaro",
@@ -12020,5 +11993,28 @@
    "File:Cavern in Arraial do Cabo.jpg",
    "File:VistaPraiadoFarol-Arraial do Cabo-feb2016.jpg"
   ]
+ },
+ {
+  "data": "2026-12-29T11:11:54.713137+00:00",
+  "manchete": "Moro anuncia nomes para o governo do Paraná",
+  "titulo": "Sergio Moro anuncia novos nomes para o governo do Parana",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://tnonline.uol.com.br/noticias/parana/moro-anuncia-12-nomes-para-oito-orgaos-e-avanca-na-montagem-do-governo-do-parana-1185724"
+  ],
+  "tokens": [
+   "12",
+   "anunci",
+   "avanca",
+   "govern",
+   "montag",
+   "moro",
+   "nomes",
+   "oito",
+   "orgaos",
+   "parana"
+  ],
+  "video_id": "uyi_OhApzQc",
+  "fotos": []
  }
 ]
