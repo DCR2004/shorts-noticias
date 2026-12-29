@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-17T22:10:31.632577+00:00",
-  "manchete": "Empresa ligada a amigo de Flávio é investigada",
-  "titulo": "Empresa citada em fraudes no Rio Grande do Sul tem ligação com Flávio Bolsonaro",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml"
-  ],
-  "tokens": [
-   "amigo",
-   "bolson",
-   "citada",
-   "desvio",
-   "dono",
-   "empres",
-   "flavio",
-   "invest"
-  ],
-  "video_id": "Kl2fMMRgjSM",
-  "fotos": [
-   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
-   "File:Entrevistas - Senador Flávio Bolsonaro (Republicanos-RJ) e advogado Frederick Wassef.jpg",
-   "File:Desde abril, 1,9 mil venezuelanos foram transferidos de Roraima para outros estados.webm",
-   "File:Donald Trump, Eduardo Bolsonaro, Flávio Bolsonaro, and Paulo Figueiredo.jpg",
-   "File:Canoas-RS Brazil (38924345904).jpg",
-   "File:Pub in Canoas, Brazil.jpg"
-  ]
- },
- {
   "data": "2026-12-17T22:39:49.656795+00:00",
   "manchete": "Congresso derruba 17 vetos de Lula",
   "titulo": "Congresso derruba 17 vetos de Lula sobre reajustes e porte de armas",
@@ -12016,5 +11986,29 @@
   ],
   "video_id": "uyi_OhApzQc",
   "fotos": []
+ },
+ {
+  "data": "2026-12-29T11:44:34.445960+00:00",
+  "manchete": "Posse presidencial marcada para 5 de janeiro",
+  "titulo": "Posse de Lula e Alckmin marcada para 5 de janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/publicado-ato-convocatorio-de-sessao-solene-do-congresso-para-a-posse-presidencial.htm"
+  ],
+  "tokens": [
+   "ato",
+   "congre",
+   "convoc",
+   "posse",
+   "presid",
+   "public",
+   "sessao",
+   "solene"
+  ],
+  "video_id": "TiAH3EobZGY",
+  "fotos": [
+   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
+   "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
+  ]
  }
 ]
