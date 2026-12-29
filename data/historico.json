@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-18T02:39:45.685647+00:00",
-  "manchete": "Partidos pedem cassação de Nikolas Ferreira",
-  "titulo": "Partidos pedem cassação de Nikolas Ferreira no TRE-MG por abuso nas redes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/partidos-pedem-cassacao-de-nikolas-ferreira-por-abuso-nas-redes-sociais-durante-campanha.shtml"
-  ],
-  "tokens": [
-   "abuso",
-   "campan",
-   "cassac",
-   "ferrei",
-   "nikola",
-   "partid",
-   "pedem",
-   "redes",
-   "sociai"
-  ],
-  "video_id": "uS4LVZ2pMfQ",
-  "fotos": [
-   "File:Projeto Anticrime é aprovado na Câmara.webm",
-   "File:Dr. Gonçalo na Câmara dos Deputados em 2024.jpg",
-   "File:Deputado Vermelho.jpg",
-   "File:Belo Horizonte, Brasil.jpg",
-   "File:Carnaval 2025 em Belo Horizonte 02.jpg"
-  ]
- },
- {
   "data": "2026-12-18T09:12:57.596656+00:00",
   "manchete": "Orçamento de 2027 aprovado pelo Congresso",
   "titulo": "Congresso aprova Orçamento de 2027 com recorde em emendas",
@@ -11878,6 +11850,31 @@
   "fotos": [
    "File:Tomás Ribeiro Paiva é o novo Comandante Militar do Sudeste.webm",
    "File:Tomás Ribeiro Paiva.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T16:10:03.691373+00:00",
+  "manchete": "Anielle Franco denuncia ameaça à PF",
+  "titulo": "Anielle Franco denuncia ameaca de morte e estupro a Policia Federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cartacapital.com.br/politica/anielle-franco-denuncia-ameaca-de-morte-a-policia-federal/",
+   "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/deputada-eleita-anielle-franco-denuncia-ameaca-de-morte-pf"
+  ],
+  "tokens": [
+   "ameaca",
+   "aniell",
+   "denunc",
+   "deputa",
+   "eleita",
+   "federa",
+   "franco",
+   "morte",
+   "polici"
+  ],
+  "video_id": "9CHJbDnwbTY",
+  "fotos": [
+   "File:Maré protesta contra morte de Marielle Franco.webm"
   ]
  }
 ]
