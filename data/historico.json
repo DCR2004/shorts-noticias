@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-17T19:41:43.682217+00:00",
-  "manchete": "Mendonça revoga medidas contra auditor da Receita",
-  "titulo": "STF: Mendonca revoga medidas de Moraes contra auditor da Receita",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-revoga-medidas-de-moraes-contra-auditor-da-receita-no-inquerito-das-fake-news.shtml",
-   "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/inquerito-das-fake-news-mendonca-revoga-medidas-cautelares-impostas-por-moraes-contra-auditor-da-receita.ghtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-revoga-medidas-de-moraes-contra-auditor-da-receita-no-inquerito-das-fake-news.shtml"
-  ],
-  "tokens": [
-   "audito",
-   "cautel",
-   "fake",
-   "impost",
-   "inquer",
-   "medida",
-   "mendon",
-   "moraes",
-   "news",
-   "receit",
-   "revoga"
-  ],
-  "video_id": "Crh6CZ4a-CQ",
-  "fotos": [
-   "File:Assinada a nomeação de André Mendonça para o STF.webm",
-   "File:Supremo Tribunal Federal building in Brasilia - DSC00286.JPG",
-   "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
-  ]
- },
- {
   "data": "2026-12-17T20:09:53.418887+00:00",
   "manchete": "STF avança em súmula contra pautas-bomba",
   "titulo": "STF forma maioria para aprovar regra contra pautas-bomba",
@@ -12053,6 +12023,30 @@
    "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
    "File:Fishermen - Tamandaré - Brasil pan.jpg",
    "File:Ato do Movimento Brasil Verde e Amarelo - 51181480168.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-29T09:12:13.537280+00:00",
+  "manchete": "Senado eleva auxílio-moradia e cotão",
+  "titulo": "Presidente do Senado autoriza reajuste de auxílio-moradia para senadores",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/alcolumbre-reajusta-cotao-e-eleva-auxilio-moradia-em-cerca-de-90"
+  ],
+  "tokens": [
+   "90",
+   "alcolu",
+   "auxili",
+   "cerca",
+   "cotao",
+   "eleva",
+   "moradi",
+   "reajus"
+  ],
+  "video_id": "wWcLFrbn0oU",
+  "fotos": [
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
+   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
   ]
  }
 ]
