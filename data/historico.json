@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-18T10:09:39.592707+00:00",
-  "manchete": "Dino cobra explicações do TRE-PR",
-  "titulo": "Dino cobra explicações do TRE do Paraná sobre diplomação de Deltan Dallagnol",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol",
-   "https://www.cartacapital.com.br/politica/dino-da-24-horas-para-tre-pr-explicar-diplomacao-de-deltan-dallagnol/",
-   "https://www.gazetadopovo.com.br/republica/dino-da-24-horas-para-presidente-do-tre-pr-explicar-diplomacao-de-deltan/",
-   "https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml"
-  ],
-  "tokens": [
-   "24",
-   "dallag",
-   "deltan",
-   "dino",
-   "diplom",
-   "docume",
-   "entreg",
-   "explic",
-   "horas",
-   "parana",
-   "pede",
-   "presid",
-   "tre"
-  ],
-  "video_id": "k6h5q4tEfLw",
-  "fotos": [
-   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 1.jpg",
-   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 3.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025.jpg",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 07.jpg"
-  ]
- },
- {
   "data": "2026-12-18T10:43:35.656310+00:00",
   "manchete": "PF prende empresário ligado a Ibaneis Rocha",
   "titulo": "Polícia Federal prende empresário ligado ao ex-governador Ibaneis Rocha",
@@ -11839,6 +11805,36 @@
   "video_id": "Skrks85RVK0",
   "fotos": [
    "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm"
+  ]
+ },
+ {
+  "data": "2026-12-29T17:40:44.796281+00:00",
+  "manchete": "Lula escolhe Marco Aurélio para Justiça",
+  "titulo": "Lula escolhe Marco Aurelio Carvalho para Ministerio da Justica",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml"
+  ],
+  "tokens": [
+   "atual",
+   "aureli",
+   "bate",
+   "comuni",
+   "decisa",
+   "escolh",
+   "justic",
+   "lula",
+   "marco",
+   "martel",
+   "minist"
+  ],
+  "video_id": "QPjPYHyEFks",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
+   "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 003.jpg",
+   "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 001.jpg"
   ]
  }
 ]
