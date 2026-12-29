@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-18T11:42:16.982436+00:00",
-  "manchete": "Congresso derruba veto sobre emendas municipais",
-  "titulo": "Congresso derruba veto e libera emendas para municípios inadimplentes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml"
-  ],
-  "tokens": [
-   "91",
-   "congre",
-   "contas",
-   "derrub",
-   "emenda",
-   "inadim",
-   "libera",
-   "mesmo",
-   "munici",
-   "pequen",
-   "permit",
-   "presta",
-   "recebe",
-   "veto"
-  ],
-  "video_id": "Zc5_frOufiU",
-  "fotos": []
- },
- {
   "data": "2026-12-18T12:13:55.741792+00:00",
   "manchete": "Câmara aprova bancada cristã com voto de líderes",
   "titulo": "Câmara aprova criação da bancada cristã com direito a voto",
@@ -11845,5 +11817,29 @@
   ],
   "video_id": "ZvSvff6MB58",
   "fotos": []
+ },
+ {
+  "data": "2026-12-29T19:14:04.049483+00:00",
+  "manchete": "Lula escolhe Jorge Viana para o Meio Ambiente",
+  "titulo": "Lula escolhe Jorge Viana para o Ministerio do Meio Ambiente",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-escolhe-jorge-viana-para-o-ministerio-do-meio-ambiente/"
+  ],
+  "tokens": [
+   "ambien",
+   "escolh",
+   "jorge",
+   "lula",
+   "meio",
+   "minist",
+   "viana"
+  ],
+  "video_id": "7uLdtMAegn8",
+  "fotos": [
+   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm",
+   "File:Jorge Viana- falta de água no Sudeste acordou o país para a crise da escassez de água.webm",
+   "File:Lula discursa na abertura da COP-28.webm"
+  ]
  }
 ]
