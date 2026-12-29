@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-18T14:42:08.624963+00:00",
-  "manchete": "Nikolas Ferreira quer presidir a Câmara",
-  "titulo": "Nikolas Ferreira se diz à disposição para presidir a Câmara dos Deputados",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/18/nikolas-diz-estar-a-disposicao-para-disputar-presidencia-da-camara-dos-deputados-e-comenta-relacao-com-familia-bolsonaro-durante-diplomacao-em-mg.ghtml"
-  ],
-  "tokens": [
-   "bolson",
-   "camara",
-   "coment",
-   "deputa",
-   "diplom",
-   "dispos",
-   "disput",
-   "estar",
-   "famili",
-   "nikola",
-   "presid",
-   "relaca"
-  ],
-  "video_id": "TeYdOVWAXIg",
-  "fotos": [
-   "File:Pronunciamento do presidente da República Jair Bolsonaro em 24-03-2020.webm",
-   "File:02.08.2023 - Nikolas Ferreira.jpg",
-   "File:Temer faz primeira reunião com líderes aliados do governo na Câmara.webm",
-   "File:Nikolas Ferreira in 2023 (cropped).jpg",
-   "File:2020-03-24 Pronunciamento do Presidente da República, Jair Bolsonaro em Rede Nacional de Rádio e Televisão - 49695919452 (cropped 2).jpg",
-   "File:Jair Bolsonaro by F. Rodrigues Pozzebom.jpg"
-  ]
- },
- {
   "data": "2026-12-18T15:11:55.002593+00:00",
   "manchete": "Alcolumbre adia fim da reeleicao",
   "titulo": "Senado adia votacao sobre fim da reeleicao e agencias reguladoras para 2027",
@@ -11833,5 +11801,27 @@
    "File:André Mendonça 2011.jpg",
    "File:André Mendonça em coletiva de imprensa durante as eleições (2020).jpg"
   ]
+ },
+ {
+  "data": "2026-12-29T22:39:28.176541+00:00",
+  "manchete": "Lula escolhe Tomás Paiva para chefiar o GSI",
+  "titulo": "Lula escolhe comandante do Exercito Tomas Paiva para chefiar o GSI",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml"
+  ],
+  "tokens": [
+   "comand",
+   "escolh",
+   "exerci",
+   "gabine",
+   "instit",
+   "lula",
+   "segura"
+  ],
+  "video_id": "PL1qJlw5ehc",
+  "fotos": []
  }
 ]
