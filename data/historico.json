@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-18T12:13:55.741792+00:00",
-  "manchete": "Câmara aprova bancada cristã com voto de líderes",
-  "titulo": "Câmara aprova criação da bancada cristã com direito a voto",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/camara-dos-deputados-aprova-criacao-de-bancada-crista/",
-   "https://g1.globo.com/politica/noticia/2026/12/18/camara-cria-bancada-crista-e-aumenta-participacao-de-liderancas-religiosas-com-voto-e-fala-em-reuniao-de-lideres.ghtml"
-  ],
-  "tokens": [
-   "aprova",
-   "aument",
-   "bancad",
-   "camara",
-   "cria",
-   "criaca",
-   "crista",
-   "deputa",
-   "fala",
-   "lidera",
-   "lidere",
-   "partic",
-   "religi",
-   "reunia",
-   "voto"
-  ],
-  "video_id": "-2UPcFOrGkI",
-  "fotos": [
-   "File:Deputado Federal Hugo Motta (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-18T12:40:21.361979+00:00",
   "manchete": "Governo confirma salário mínimo de R$ 1.743",
   "titulo": "Salário mínimo de 2027 é confirmado em mil setecentos e quarenta e três reais",
@@ -11840,6 +11809,30 @@
    "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm",
    "File:Jorge Viana- falta de água no Sudeste acordou o país para a crise da escassez de água.webm",
    "File:Lula discursa na abertura da COP-28.webm"
+  ]
+ },
+ {
+  "data": "2026-12-29T19:40:05.893469+00:00",
+  "manchete": "Kassab prevê base ampla para Lula",
+  "titulo": "Gilberto Kassab prevê base ampla para Lula no Congresso a partir de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/kassab-preve-maior-base-no-congresso-e-mais-tranquilidade-para-lula-governar/"
+  ],
+  "tokens": [
+   "base",
+   "congre",
+   "govern",
+   "kassab",
+   "lula",
+   "maior",
+   "preve",
+   "tranqu"
+  ],
+  "video_id": "5vVn1hyB3xo",
+  "fotos": [
+   "File:GloboNews no Congresso Nacional (54296939501).jpg",
+   "File:GloboNews no Congresso Nacional (54297193681).jpg"
   ]
  }
 ]
