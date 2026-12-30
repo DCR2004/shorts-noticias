@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-19T15:41:12.811391+00:00",
-  "manchete": "Bolsonaro pede ao STF para receber família no Natal",
-  "titulo": "Bolsonaro pede autorização ao STF para receber familiares no Natal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/justica/bolsonaro-pede-a-moares-para-receber-familia-de-michelle-e-jair-renan-na-ceia-de-natal/",
-   "https://www.poder360.com.br/poder-gente/bolsonaro-pede-para-receber-jair-renan-e-familia-de-michelle-no-natal/",
-   "https://revistaoeste.com/politica/bolsonaro-pede-a-moraes-que-libere-visita-de-9-familiares-na-noite-de-natal/"
-  ],
-  "tokens": [
-   "9",
-   "bolson",
-   "ceia",
-   "famili",
-   "jair",
-   "libere",
-   "michel",
-   "moares",
-   "moraes",
-   "natal",
-   "noite",
-   "pede",
-   "recebe",
-   "renan",
-   "visita"
-  ],
-  "video_id": "MDTqxPhBEMw",
-  "fotos": [
-   "File:Exclusiva de Jair Bolsonaro parcerias.webm",
-   "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm"
-  ]
- },
- {
   "data": "2026-12-19T16:09:45.312744+00:00",
   "manchete": "Moraes reduz penas de 107 condenados por atos golpistas",
   "titulo": "Moraes reduz penas de mais condenados por atos golpistas no STF",
@@ -11711,5 +11678,39 @@
    "File:Ciro Gomes, Marina Silva e Fernando Haddad apoiam Manu.webm",
    "File:Governo - Posse presidencial.webm"
   ]
+ },
+ {
+  "data": "2026-12-30T23:09:30.827917+00:00",
+  "manchete": "Lula anuncia novos ministros",
+  "titulo": "Lula anuncia Rafael Fonteles para a Educação e João Campos na Ciência",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/lula-confirma-escolha-de-rafael-fonteles-como-novo-ministro-da-educacao.shtml",
+   "https://www.cnnbrasil.com.br/politica/lula-confirma-fonteles-na-educacao-freixo-nos-direitos-humanos-e-joao-campos-na-ciencia-veja-todos-os-nomes/",
+   "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-como-futuro-ministro-da-ciencia-e-tecnologia.ghtml"
+  ],
+  "tokens": [
+   "anunci",
+   "campos",
+   "cienci",
+   "confir",
+   "direit",
+   "educac",
+   "escolh",
+   "fontel",
+   "freixo",
+   "futuro",
+   "humano",
+   "joao",
+   "lula",
+   "minist",
+   "nomes",
+   "novo",
+   "rafael",
+   "tecnol",
+   "todos"
+  ],
+  "video_id": "dMHsAzDnAnE",
+  "fotos": []
  }
 ]
