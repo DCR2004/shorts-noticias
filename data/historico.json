@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-19T10:13:37.926470+00:00",
-  "manchete": "Boulos e Erika Hilton se filiam ao PT",
-  "titulo": "Boulos e Erika Hilton deixam o PSOL e se filiam ao PT em ato com Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/boulos-erika-hilton-e-outras-liderancas-deixam-o-psol-e-se-filiam-ao-pt-em-ato-com-lula/",
-   "https://www.cartacapital.com.br/politica/em-ato-com-lula-boulos-e-erika-hilton-se-filiam-ao-pt/",
-   "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml"
-  ],
-  "tokens": [
-   "ato",
-   "bernar",
-   "boulos",
-   "campo",
-   "deixam",
-   "erika",
-   "evento",
-   "filiac",
-   "filiam",
-   "guilhe",
-   "hilton",
-   "lado",
-   "lidera",
-   "lula",
-   "oficia",
-   "outras",
-   "psol",
-   "sao"
-  ],
-  "video_id": "Sl_c1kl1JOE",
-  "fotos": [
-   "File:O que Marx, Lenin e Trotsky pensariam da nova esquerda- - Guilherme Boulos.webm",
-   "File:Erika Hilton em 2019.jpg",
-   "File:Erika Hilton - maio de 2022.jpg",
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.5.jpg",
-   "File:Processo de Eleição Direta (PED) do Partidos dos Trabalhadores (PT) em Botucatu.07.07.25.7.jpg"
-  ]
- },
- {
   "data": "2026-12-19T10:39:39.025224+00:00",
   "manchete": "Nova rede segura na posse de Lula",
   "titulo": "Governo usará nova rede de segurança na posse de Lula",
@@ -11698,5 +11659,29 @@
   ],
   "video_id": "6lPfDkOJEe8",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T17:39:49.658367+00:00",
+  "manchete": "Feliciano vai para Embratur",
+  "titulo": "Gustavo Feliciano vai comandar Embratur no governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/atual-ministro-do-turismo-vai-comandar-embratur-no-lula-4.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/atual-ministro-do-turismo-vai-comandar-embratur-no-lula-4.shtml"
+  ],
+  "tokens": [
+   "4",
+   "atual",
+   "comand",
+   "embrat",
+   "lula",
+   "minist",
+   "turism"
+  ],
+  "video_id": "Of1hC0G58UI",
+  "fotos": [
+   "File:Lula dá posse ao general Amaro no GSI.webm",
+   "File:BRASIL EM PAUTA - Roberto Alvim, secretário especial da Cultura do Ministério do Turismo.webm"
+  ]
  }
 ]
