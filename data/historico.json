@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-19T13:39:49.148022+00:00",
-  "manchete": "Jair Renan é diplomado deputado federal",
-  "titulo": "Jair Renan é diplomado deputado federal por Santa Catarina",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/jair-renan-e-diplomado-e-mostra-foto-de-flavio-com-faixa-presidencial/"
-  ],
-  "tokens": [
-   "diplom",
-   "faixa",
-   "flavio",
-   "foto",
-   "jair",
-   "mostra",
-   "presid",
-   "renan"
-  ],
-  "video_id": "HakY4sQx6RI",
-  "fotos": [
-   "File:2019 Final da Copa América 2019 - 48225221476.jpg",
-   "File:Ex-presidente Jair Bolsonaro visita o Congresso Nacional - 54670306799.jpg"
-  ]
- },
- {
   "data": "2026-12-19T14:12:08.454128+00:00",
   "manchete": "STF condena ex-assessor do TSE a 11 anos de prisão",
   "titulo": "STF condena ex-assessor do TSE Eduardo Tagliaferro a 11 anos de prisão",
@@ -11705,6 +11681,36 @@
   "video_id": "s3_Tao0PqQI",
   "fotos": [
    "File:Rose diz que 'vasculhou' biografia de Moraes e não tem 'restrição' à indicação ao STF.webm"
+  ]
+ },
+ {
+  "data": "2026-12-30T21:10:23.216624+00:00",
+  "manchete": "Futuro ministro da Justiça define equipe",
+  "titulo": "Futuro ministro da Justiça deve escolher advogado Bruno Salles para reforma",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/futuro-ministro-da-justica-deve-nomear-advogado-do-prerrogativas-para-discutir-reforma-do-judiciario.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/futuro-ministro-da-justica-deve-nomear-advogado-do-prerrogativas-para-discutir-reforma-do-judiciario.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/futuro-ministro-da-justica-deve-nomear-advogado-do-prerrogativas-para-discutir-reforma-do-judiciario.shtml"
+  ],
+  "tokens": [
+   "advoga",
+   "deve",
+   "discut",
+   "futuro",
+   "judici",
+   "justic",
+   "minist",
+   "nomear",
+   "prerro",
+   "reform"
+  ],
+  "video_id": "xFdZ5DP6l0c",
+  "fotos": [
+   "File:2025-11-05 Marco Aurélio de Carvalho recebe a medalha da Ordem do Mérito da DPU, 002.jpg",
+   "File:Rodovia Dona Genoveva Lima de Carvalho Dias - SP-373 - panoramio.jpg",
+   "File:Anuncio Rio2016.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
   ]
  }
 ]
