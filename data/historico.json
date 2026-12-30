@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-19T10:39:39.025224+00:00",
-  "manchete": "Nova rede segura na posse de Lula",
-  "titulo": "Governo usará nova rede de segurança na posse de Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/rede-privativa-do-governo-e-avaliada-para-posse-e-novo-ministerio/"
-  ],
-  "tokens": [
-   "avalia",
-   "govern",
-   "minist",
-   "novo",
-   "posse",
-   "privat",
-   "rede"
-  ],
-  "video_id": "R1PaujxtnGg",
-  "fotos": [
-   "File:Entrevista com Presidenciáveis- veja a sabatina com Geraldo Alckmin.webm",
-   "File:Geraldo Alckmin TV A Crítica.jpg",
-   "File:Dia das Comunicações - Marechal Rondon.webm",
-   "File:Geraldo Alckmin (8533456890).jpg"
-  ]
- },
- {
   "data": "2026-12-19T11:11:59.789945+00:00",
   "manchete": "Piso de R$ 6.500 para farmacêuticos avança",
   "titulo": "Câmara avança com piso de 6.500 reais para farmacêuticos",
@@ -11683,5 +11658,27 @@
    "File:Lula dá posse ao general Amaro no GSI.webm",
    "File:BRASIL EM PAUTA - Roberto Alvim, secretário especial da Cultura do Ministério do Turismo.webm"
   ]
+ },
+ {
+  "data": "2026-12-30T18:09:37.205869+00:00",
+  "manchete": "Lula mantém Fernanda Machiaveli no MDA",
+  "titulo": "Lula decide manter Fernanda Machiaveli no Desenvolvimento Agrario",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/agro/lula-decide-manter-fernanda-machiaveli-a-frente-do-ministerio-do-desenvolvimento-agrario/"
+  ],
+  "tokens": [
+   "agrari",
+   "decide",
+   "desenv",
+   "fernan",
+   "frente",
+   "lula",
+   "machia",
+   "manter",
+   "minist"
+  ],
+  "video_id": "yfd6m_yzLBU",
+  "fotos": []
  }
 ]
