@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-19T14:39:15.437274+00:00",
-  "manchete": "Movimentos buscam reorganizar oposição fora de partidos",
-  "titulo": "Movimentos articulam reorganização da oposição fora de partidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/brasil/cinco-movimentos-tentam-reorganizar-a-oposicao-a-lula-fora-dos-partidos/"
-  ],
-  "tokens": [
-   "cinco",
-   "fora",
-   "lula",
-   "movime",
-   "oposic",
-   "partid",
-   "reorga",
-   "tentam"
-  ],
-  "video_id": "0QQYXXdB21U",
-  "fotos": [
-   "File:Michel Temer fala sobre o cenário político no Brasil – MacroDay 2021.webm",
-   "File:Left to right- Helder Barbalho, Baleia Rossi, Alceu Moreira together in 2023 (52992242395).jpg",
-   "File:São Paulo em 1985.webm",
-   "File:CCJ Câmara dos Deputados (21466018090).jpg"
-  ]
- },
- {
   "data": "2026-12-19T15:09:39.425290+00:00",
   "manchete": "Eduardo critica Nikolas Ferreira",
   "titulo": "Eduardo Bolsonaro critica Nikolas Ferreira em video nas redes sociais",
@@ -11709,6 +11683,30 @@
    "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
    "File:Edifício Matarazzo (Viaduto do Chá), São Paulo (downtown).jpg",
    "File:Webysther 20190304120443 - Prefeitura da Cidade de São Paulo.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T22:10:57.621864+00:00",
+  "manchete": "Paulo Pimenta assume o Ministério da Previdência",
+  "titulo": "Lula anuncia Paulo Pimenta como novo ministro da Previdência Social",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-deputado-paulo-pimenta-como-futuro-ministro-da-previdencia-social.ghtml"
+  ],
+  "tokens": [
+   "anunci",
+   "deputa",
+   "futuro",
+   "lula",
+   "minist",
+   "paulo",
+   "piment",
+   "previd",
+   "social"
+  ],
+  "video_id": "b3KgkfQBaqE",
+  "fotos": [
+   "File:Polícia Federal tem novo diretor-geral.webm"
   ]
  }
 ]
