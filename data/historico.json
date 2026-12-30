@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-18T22:11:16.198489+00:00",
-  "manchete": "Lula chama Tarcísio de plagiador",
-  "titulo": "Lula chama Tarcisio de Freitas de plagiador em evento em Sao Paulo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/lula-alfineta-tarcisio-de-freitas-durante-evento-em-sao-paulo-plagiador/",
-   "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml"
-  ],
-  "tokens": [
-   "alfine",
-   "casas",
-   "chama",
-   "citar",
-   "entreg",
-   "evento",
-   "freita",
-   "govern",
-   "lula",
-   "paulo",
-   "plagia",
-   "projet",
-   "sao",
-   "tarcis"
-  ],
-  "video_id": "_AnKVlDcU-U",
-  "fotos": [
-   "File:Viaduto que liga ponte Rio-Niterói a Linha Vermelha fica pronto em fevereiro.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 11.jpg",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas 04.jpg"
-  ]
- },
- {
   "data": "2026-12-18T22:39:36.673046+00:00",
   "manchete": "Trabuco deixa Bradesco para assumir Fazenda",
   "titulo": "Luiz Carlos Trabuco renuncia ao Bradesco para assumir Ministério da Fazenda",
@@ -11744,5 +11712,26 @@
    "File:Geraldo Alckmin (8532349687).jpg",
    "File:Geraldo Alckmin in 2006.jpg"
   ]
+ },
+ {
+  "data": "2026-12-30T11:41:35.564952+00:00",
+  "manchete": "STF derruba auxílio escolar da Alerj",
+  "titulo": "STF declara inconstitucional auxílio-reforço escolar da Alerj",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.infomoney.com.br/politica/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio/"
+  ],
+  "tokens": [
+   "acaba",
+   "assemb",
+   "auxili",
+   "escola",
+   "reforc",
+   "rio",
+   "servid",
+   "stf"
+  ],
+  "video_id": "gFIjAwMoZAA",
+  "fotos": []
  }
 ]
