@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-18T23:39:39.926367+00:00",
-  "manchete": "Pena de Débora do Batom cai para 9 anos",
-  "titulo": "STF reduz pena de Débora do Batom com base na Lei da Dosimetria",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-aplica-dosimetria-e-reduz-pena-de-debora-do-batom-de-14-anos-para-9-anos-e-6-meses.shtml",
-   "https://www.cartacapital.com.br/justica/moraes-reduz-a-pena-de-debora-do-batom-condenada-pelo-8-de-janeiro/",
-   "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-reduz-pena-debora-do-batom-com-base-lei-dosimetria/",
-   "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml"
-  ],
-  "tokens": [
-   "14",
-   "6",
-   "8",
-   "9",
-   "aplica",
-   "base",
-   "batom",
-   "conden",
-   "debora",
-   "dosime",
-   "janeir",
-   "lei",
-   "meses",
-   "moraes",
-   "pena",
-   "prisao",
-   "reduz",
-   "seis"
-  ],
-  "video_id": "34EvdXnBssk",
-  "fotos": [
-   "File:Michel Temer prestigia cerimônia de posse de Alexandre de Moraes no STF.webm",
-   "File:Alexandre de Moraes 03.jpg",
-   "File:Brasília recebe Torneio Internacional de Futebol Feminino em dezembro.webm",
-   "File:Alexandre de Moraes 01.jpg"
-  ]
- },
- {
   "data": "2026-12-19T00:09:50.403886+00:00",
   "manchete": "Pomini barra no Planalto",
   "titulo": "Analise do Planalto barra indicacao de Anderson Pomini para ministerio",
@@ -11700,5 +11661,47 @@
    "File:Invasões na Esplanada dos Ministérios (DF).webm",
    "File:Um minuto de silêncio pelo Voepass 2283 (Presidente Lula).webm"
   ]
+ },
+ {
+  "data": "2026-12-30T13:10:16.960021+00:00",
+  "manchete": "Dívida bruta do Brasil sobe para 83,6% do PIB",
+  "titulo": "Dívida bruta do Brasil atinge 83,6 por cento do PIB em novembro",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/30/divida-bruta-brasileira-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-marco-de-2021.htm",
+   "https://www.infomoney.com.br/economia/divida-bruta-do-governo-geral-sobe-a-836-do-pib-em-novembro-mostra-bc/",
+   "https://revistaoeste.com/economia/divida-publica-vai-a-836-do-pib-governo-federal-tem-deficit-de-r-10-bilhoes/",
+   "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml"
+  ],
+  "tokens": [
+   "10",
+   "12",
+   "2021",
+   "4",
+   "6",
+   "83",
+   "bilhoe",
+   "brasil",
+   "bruta",
+   "contas",
+   "defici",
+   "desde",
+   "divida",
+   "federa",
+   "geral",
+   "govern",
+   "maior",
+   "marco",
+   "mostra",
+   "nivel",
+   "novemb",
+   "pib",
+   "public",
+   "quase",
+   "seis",
+   "sobe"
+  ],
+  "video_id": "LLRIVtWiVD8",
+  "fotos": []
  }
 ]
