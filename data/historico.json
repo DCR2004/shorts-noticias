@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-18T22:39:36.673046+00:00",
-  "manchete": "Trabuco deixa Bradesco para assumir Fazenda",
-  "titulo": "Luiz Carlos Trabuco renuncia ao Bradesco para assumir Ministério da Fazenda",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trabuco-renuncia-a-presidencia-do-conselho-do-bradesco-para-assumir-fazenda/",
-   "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/",
-   "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml"
-  ],
-  "tokens": [
-   "alexan",
-   "assume",
-   "assumi",
-   "brades",
-   "confir",
-   "consel",
-   "deixa",
-   "fazend",
-   "gluher",
-   "presid",
-   "renunc",
-   "rumo",
-   "substi",
-   "trabuc"
-  ],
-  "video_id": "_srnVZvo-wg",
-  "fotos": [
-   "File:Ministério da Fazenda regulamenta a renegociação da dívida dos Estados e Distrito Federal.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6107.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8735.jpg"
-  ]
- },
- {
   "data": "2026-12-18T23:09:48.545889+00:00",
   "manchete": "Fux homologa acordo para salvar o BRB",
   "titulo": "STF homologa acordo de R$ 3 bilhões para socorrer o Banco de Brasília",
@@ -11733,5 +11699,33 @@
   ],
   "video_id": "gFIjAwMoZAA",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T12:13:11.639440+00:00",
+  "manchete": "Cleitinho aciona TCU contra aumento no Senado",
+  "titulo": "Cleitinho aciona TCU contra aumento de auxilio-moradia no Senado",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/minas-gerais/cleitinho-aciona-tcu-contra-aumento-de-90-no-auxilio-moradia-do-senado"
+  ],
+  "tokens": [
+   "90",
+   "aciona",
+   "aument",
+   "auxili",
+   "cleiti",
+   "moradi",
+   "senado",
+   "tcu"
+  ],
+  "video_id": "FH5Mf07LgiA",
+  "fotos": [
+   "File:Energia - Capitalização da Eletrobras.webm",
+   "File:Cleiton Gontijo de Azevedo - 2019.jpg",
+   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
+   "File:Senadores da 57ª Legislatura (52689522963).jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 082.jpg",
+   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
+  ]
  }
 ]
