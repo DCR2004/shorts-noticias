@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-19T13:12:11.486700+00:00",
-  "manchete": "STF mantém gabinetes ativos durante o recesso",
-  "titulo": "STF manterá gabinetes ativos durante o recesso de fim de ano",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/stf-mantem-atividades-durante-recesso/",
-   "https://www.gazetadopovo.com.br/republica/ministros-do-stf-decidem-manter-plantao-coletivo-durante-o-recesso/"
-  ],
-  "tokens": [
-   "ativid",
-   "coleti",
-   "decide",
-   "mantem",
-   "manter",
-   "minist",
-   "planta",
-   "recess",
-   "stf"
-  ],
-  "video_id": "umnGJguodTo",
-  "fotos": [
-   "File:Fux fala sobre o papel dos 3 Poderes para a consolidação das instituições democráticas.webm",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE.jpg",
-   "File:TSE - Tribunal Superior Eleitoral Ministro Edson Fachin recebe indígenas no TSE - 51997705782.jpg"
-  ]
- },
- {
   "data": "2026-12-19T13:39:49.148022+00:00",
   "manchete": "Jair Renan é diplomado deputado federal",
   "titulo": "Jair Renan é diplomado deputado federal por Santa Catarina",
@@ -11677,6 +11650,61 @@
   "fotos": [
    "File:Evento de colecionadores apresenta selo comemorativo da TV Brasil Animada.webm",
    "File:Governo do Brasil fornece apoio para que o Rio de Janeiro supere crise na segurança pública.webm"
+  ]
+ },
+ {
+  "data": "2026-12-30T20:39:11.960495+00:00",
+  "manchete": "Aliados de Bolsonaro pressionam por impeachment",
+  "titulo": "Flavio Bolsonaro e aliados pressionam por impeachment de Moraes apos decisao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml",
+   "https://www.poder360.com.br/poder-justica/marinho-critica-moraes-por-manter-pena-de-bolsonaro/",
+   "https://www.infomoney.com.br/politica/moraes-desrespeitou-congresso-ao-manter-pena-de-bolsonaro-diz-rogerio-marinho/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml",
+   "https://www.cnnbrasil.com.br/politica/oposicao-acusa-moraes-de-imparcialidade-ao-negar-reducao-da-pena-de-bolsonaro-flerta-com-o-autoritarismo/",
+   "https://www.gazetadopovo.com.br/republica/aliados-de-bolsonaro-criticam-moraes-e-cobram-reacao-do-senado-apos-negativa-de-reducao-de-pena/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml"
+  ],
+  "tokens": [
+   "acusa",
+   "aliado",
+   "apos",
+   "autori",
+   "bolson",
+   "cobram",
+   "congre",
+   "critic",
+   "decisa",
+   "desres",
+   "flavio",
+   "flerta",
+   "imparc",
+   "impeac",
+   "irmao",
+   "mantem",
+   "manter",
+   "marinh",
+   "michel",
+   "moraes",
+   "nao",
+   "negar",
+   "negati",
+   "oposic",
+   "pena",
+   "pressi",
+   "reacao",
+   "reduca",
+   "reduzi",
+   "revolt",
+   "rogeri",
+   "senado"
+  ],
+  "video_id": "s3_Tao0PqQI",
+  "fotos": [
+   "File:Rose diz que 'vasculhou' biografia de Moraes e não tem 'restrição' à indicação ao STF.webm"
   ]
  }
 ]
