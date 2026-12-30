@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-19T00:09:50.403886+00:00",
-  "manchete": "Pomini barra no Planalto",
-  "titulo": "Analise do Planalto barra indicacao de Anderson Pomini para ministerio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/andreza-matais/cotado-para-ministro-pomini-nao-passa-em-analise-previa-do-planalto"
-  ],
-  "tokens": [
-   "analis",
-   "cotado",
-   "minist",
-   "nao",
-   "passa",
-   "planal",
-   "pomini",
-   "previa"
-  ],
-  "video_id": "dUGiVogigng",
-  "fotos": [
-   "File:Asari di rebḥar jar Madeira d Porto Santo, 2013.webm",
-   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15849283636).jpg",
-   "File:Polícia Rodoviária Federal faz blitz digital em Minas Gerais.webm",
-   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15689081659).jpg"
-  ]
- },
- {
   "data": "2026-12-19T00:39:35.869060+00:00",
   "manchete": "Alencar Santana é novo líder na Câmara",
   "titulo": "Lula anuncia Alencar Santana como líder do governo na Câmara",
@@ -11703,5 +11677,32 @@
   ],
   "video_id": "LLRIVtWiVD8",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T13:54:26.612761+00:00",
+  "manchete": "Lula sanciona lei do streaming com vetos",
+  "titulo": "Lula sanciona regulamentação do streaming com vetos e gera críticas do setor",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-do-streaming-com-vetos-a-cota-nacional-e-a-deducao-para-formacao-profissional/"
+  ],
+  "tokens": [
+   "cota",
+   "deduca",
+   "formac",
+   "lei",
+   "lula",
+   "nacion",
+   "profis",
+   "sancio",
+   "stream",
+   "vetos"
+  ],
+  "video_id": "fQtsjVfsk2E",
+  "fotos": [
+   "File:Discurso de Nikolas Ferreira (PL-MG) sobre mulheres trans no Dia Internacional da Mulher - Plenário da Câmara dos Deputados - 2023-03-08.webm",
+   "File:Manoel Rangel - ANCINE President (8601093693).jpg",
+   "File:2020-06 - Faucogney-et-la-Mer - 03.jpg"
+  ]
  }
 ]
