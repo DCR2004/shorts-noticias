@@ -1,48 +1,5 @@
 [
  {
-  "data": "2026-12-18T17:43:24.448805+00:00",
-  "manchete": "Moraes arquiva inquérito contra Bolsonaro",
-  "titulo": "STF arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/politica/moraes-arquiva-mais-um-inquerito-contra-bolsonaro/",
-   "https://www.gazetadopovo.com.br/republica/moraes-cobra-conclusao-da-pf-em-inquerito-contra-advogado-que-questionou-delacao-de-mauro-cid/",
-   "https://www.cnnbrasil.com.br/politica/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-arquiva-inquerito-sobre-suposta-interferencia-de-bolsonaro-na-pf-por-falta-de-provas.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/18/moraes-manda-arquivar-inquerito-sobre-suspeita-de-interferencia-de-bolsonaro-na-pf.ghtml"
-  ],
-  "tokens": [
-   "advoga",
-   "arquiv",
-   "bolson",
-   "cid",
-   "cobra",
-   "conclu",
-   "delaca",
-   "falta",
-   "federa",
-   "inquer",
-   "interf",
-   "manda",
-   "mauro",
-   "moraes",
-   "polici",
-   "provas",
-   "questi",
-   "supost",
-   "suspei"
-  ],
-  "video_id": "LcGA9Mt_pR0",
-  "fotos": [
-   "File:Pronunciamento oficial do Presidente Jair Bolsonaro sobre COVID-19.webm",
-   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15687774320).jpg",
-   "File:Hamilton Mourão e Sergio Moro visitam Pacaraima (RR).webm",
-   "File:Polícia Federal.png",
-   "File:Pronunciamento do presidente da República, Jair Bolsonaro (08-04-2020).webm"
-  ]
- },
- {
   "data": "2026-12-18T18:12:28.641330+00:00",
   "manchete": "Congresso amplia emendas no Orçamento de 2027",
   "titulo": "Congresso amplia emendas e aprova Orçamento de 2027",
@@ -11761,6 +11718,32 @@
   "video_id": "HvjEo0GnffM",
   "fotos": [
    "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm"
+  ]
+ },
+ {
+  "data": "2026-12-30T01:40:07.531078+00:00",
+  "manchete": "Alcolumbre articula manobra no Senado",
+  "titulo": "Alcolumbre estuda manobra para eleicao no Senado em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/davi-alcolumbre-estuda-manobra-regimental-para-vencer-eleicao-no-senado/"
+  ],
+  "tokens": [
+   "alcolu",
+   "davi",
+   "eleica",
+   "estuda",
+   "manobr",
+   "regime",
+   "senado",
+   "vencer"
+  ],
+  "video_id": "ES-bW_6YurM",
+  "fotos": [
+   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
+   "File:Deputado Federal Davi Alcolumbre.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 201.jpg",
+   "File:2025-11-06, Senado Federal do Brasil - 059.jpg"
   ]
  }
 ]
