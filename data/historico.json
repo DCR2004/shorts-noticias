@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-19T11:40:38.291883+00:00",
-  "manchete": "Senado aponta fome e questiona verba Yanomami",
-  "titulo": "Senado aponta relatos de fome Yanomami e cobra contas de 1,8 bilhão",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/relatorio-do-senado-aponta-volta-da-fome-na-terra-ianomami/",
-   "https://www.gazetadopovo.com.br/republica/relatorio-do-senado-aponta-volta-da-fome-em-territorio-yanomami-e-questiona-gastos-de-r-18-bilhao/"
-  ],
-  "tokens": [
-   "aponta",
-   "bilion",
-   "fome",
-   "gasto",
-   "ianoma",
-   "questi",
-   "relato",
-   "senado",
-   "terra",
-   "territ",
-   "volta",
-   "yanoma"
-  ],
-  "video_id": "pai8LOTNUWU",
-  "fotos": [
-   "File:Direitos Humanos - Ministra Damares Alves discursa na ONU (2022).webm",
-   "File:2025-11-06, Senado Federal do Brasil - 198.jpg",
-   "File:Terras indígenas (19-07-12).webm",
-   "File:2025-11-06, Senado Federal do Brasil - 008.jpg",
-   "File:Congresso Nacional (29532231602).jpg",
-   "File:Bandeira do Tribunal de Contas da União.png"
-  ]
- },
- {
   "data": "2026-12-19T12:12:17.759983+00:00",
   "manchete": "Lula diz que ministerio esta 99% definido",
   "titulo": "Lula afirma que ministerio esta quase pronto para o proximo mandato",
@@ -11680,6 +11647,32 @@
   "video_id": "fyPpG-sr4no",
   "fotos": [
    "File:Esquema de segurança dos Jogos Rio 2016 não será alterado após ataque à Força Nacional.webm"
+  ]
+ },
+ {
+  "data": "2026-12-30T19:09:47.949546+00:00",
+  "manchete": "Bolsonaristas mudam tom sobre Marco Aurélio",
+  "titulo": "Bolsonaristas mudam tom sobre Marco Aurélio Carvalho após críticas de Gilmar Mendes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-mudam-tom-sobre-escolhido-de-lula-para-justica-apos-critica-de-gilmar-mendes.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-mudam-tom-sobre-escolhido-de-lula-para-justica-apos-critica-de-gilmar-mendes.shtml"
+  ],
+  "tokens": [
+   "apos",
+   "bolson",
+   "critic",
+   "escolh",
+   "gilmar",
+   "justic",
+   "lula",
+   "mendes",
+   "mudam",
+   "tom"
+  ],
+  "video_id": "KmhMkk7Sh0w",
+  "fotos": [
+   "File:Comandante do Exército em Mensagem através de Vídeo Institucional responde a Gilmar Mendes.webm"
   ]
  }
 ]
