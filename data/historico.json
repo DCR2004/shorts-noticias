@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-18T16:40:18.693204+00:00",
-  "manchete": "Arrecadação bate recorde de R$ 253,9 bi em novembro",
-  "titulo": "Arrecadação federal bate recorde e chega a R$ 253,9 bilhões em novembro",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/arrecadacao-federal-cresce-68-em-novembro-e-bate-recorde-para-o-mes-diz-receita.shtml",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/arrecadacao-federal-bate-novo-recorde-e-alcanca-r-2539-bi-em-novembro/",
-   "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml"
-  ],
-  "tokens": [
-   "253",
-   "6",
-   "8",
-   "9",
-   "alcanc",
-   "arreca",
-   "bate",
-   "bilhoe",
-   "cresce",
-   "federa",
-   "mes",
-   "novemb",
-   "novo",
-   "receit",
-   "record",
-   "sobe"
-  ],
-  "video_id": "2yrKftKtvdg",
-  "fotos": [
-   "File:Imposto de Renda.webm",
-   "File:Agência da Receita Federal de Sousa (PB).jpg",
-   "File:Agência da Receita Federal de Campo Maior, Piauí, Brasil.JPG",
-   "File:Ministério da Fazenda 2017 03 15 1.jpg",
-   "File:Delegacia do Ministério da Fazenda de Aracaju.jpg"
-  ]
- },
- {
   "data": "2026-12-18T17:09:49.061640+00:00",
   "manchete": "STF bloqueia bens de Ibaneis e Rueda",
   "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
@@ -11788,6 +11750,36 @@
   "fotos": [
    "File:Itamaraty (47946683752).jpg",
    "File:Palácio Itamaraty- Local de Recepção.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T00:41:35.313850+00:00",
+  "manchete": "Bráulio Borges desiste de cargo na Fazenda",
+  "titulo": "Economista Bráulio Borges desiste de cargo na equipe de Trabuco na Fazenda",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.infomoney.com.br/politica/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco-na-fazenda-6-dias-apos-anuncio/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/braulio-borges-desiste-de-ocupar-cargo-na-equipe-de-trabuco-na-fazenda.shtml",
+   "https://www.poder360.com.br/poder-governo/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco/"
+  ],
+  "tokens": [
+   "6",
+   "anunci",
+   "apos",
+   "borges",
+   "brauli",
+   "cargo",
+   "desist",
+   "equipe",
+   "fazend",
+   "ocupar",
+   "trabuc"
+  ],
+  "video_id": "GKQ4-hr3BAs",
+  "fotos": [
+   "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
+   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6008.jpg"
   ]
  }
 ]
