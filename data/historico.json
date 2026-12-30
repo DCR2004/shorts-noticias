@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-19T02:41:10.874579+00:00",
-  "manchete": "Congresso aprova medidas e eleva despesas",
-  "titulo": "Congresso aprova medidas que elevam despesas e geram alerta fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml"
-  ],
-  "tokens": [
-   "aprova",
-   "beness",
-   "congre",
-   "contas",
-   "expect",
-   "pacote",
-   "piora",
-   "public"
-  ],
-  "video_id": "AFg45M67oIs",
-  "fotos": []
- },
- {
   "data": "2026-12-19T09:11:34.025232+00:00",
   "manchete": "CGU retira menções a ministro em relatório",
   "titulo": "CGU retira menções a Luiz Marinho de relatório sobre terra Yanomami",
@@ -11687,5 +11665,40 @@
   ],
   "video_id": "wAZdyY_ZQo4",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T16:10:19.896200+00:00",
+  "manchete": "EUA na posse de Lula",
+  "titulo": "EUA enviam representante para a posse de Lula em Brasilia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/posse-de-lula-representante-trump/",
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-envia-representante-especial-e-embaixador-para-a-posse-de-lula.shtml"
+  ],
+  "tokens": [
+   "americ",
+   "decide",
+   "embaix",
+   "envia",
+   "enviar",
+   "escolh",
+   "especi",
+   "eua",
+   "latina",
+   "lula",
+   "posse",
+   "repres",
+   "respon",
+   "trump"
+  ],
+  "video_id": "ls30DgUpRL0",
+  "fotos": [
+   "File:Donald Trump Swears In Pam Bondi as the U.S. Attorney General.webm",
+   "File:Planalto panorama.jpg",
+   "File:Palacio do Planalto.jpeg",
+   "File:Memorial J Kubitschek Brasilia 2009.jpg",
+   "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg"
+  ]
  }
 ]
