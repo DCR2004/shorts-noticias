@@ -1,57 +1,5 @@
 [
  {
-  "data": "2026-12-19T01:09:52.867799+00:00",
-  "manchete": "Lula critica emendas de R$ 68 bi e Boulos entra no PT",
-  "titulo": "Lula critica emendas parlamentares de 68 bilhões e filiação de Boulos ao PT",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/18/lula-critica-r-68-bi-em-emendas-do-congresso-um-assalto.ghtm",
-   "https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
-   "https://www.cnnbrasil.com.br/politica/lula-critica-fundo-partidario-emendas-e-diz-que-psol-tem-dado-uma-licao-em-nos-durante-filiacoes-ao-pt/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-associa-emendas-a-assalto-e-diz-que-boulos-e-erika-hilton-chegam-ao-pt-em-primeira-classe.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
-   "https://revistaoeste.com/videos/oeste-cultura/os-alienigenas-chegam-no-dia-d/"
-  ],
-  "tokens": [
-   "2027",
-   "68",
-   "alieni",
-   "assalt",
-   "associ",
-   "boulos",
-   "briga",
-   "chega",
-   "chegam",
-   "classe",
-   "congre",
-   "critic",
-   "dado",
-   "emenda",
-   "erika",
-   "filiac",
-   "fundo",
-   "hilton",
-   "licao",
-   "lula",
-   "orcame",
-   "parlam",
-   "partid",
-   "primei",
-   "promet",
-   "psol",
-   "quase",
-   "valor"
-  ],
-  "video_id": "CdmqO6tBwng",
-  "fotos": [
-   "File:Guilherme Boulos- \"Bolsonaro passa, temos que ir para o embate de ideias\".webm",
-   "File:Proposições Remanescentes do Dia Anterior. Dep. Guilherme Boulos (PSOL - SP).jpg",
-   "File:Exposição no Palácio do Planalto homenageia trajetória de Luiz Gonzaga.webm",
-   "File:Guilherme Boulos (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-19T01:41:06.032176+00:00",
   "manchete": "AGU processa Meta e TikTok por anúncios de bets",
   "titulo": "AGU processa Meta e TikTok por anúncios de bets",
@@ -11706,5 +11654,46 @@
   ],
   "video_id": "CUSr4PLpRZc",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T14:39:11.698705+00:00",
+  "manchete": "Bolívia explica rota de voo",
+  "titulo": "Bolívia explica rota de voo após rumor de veto do Brasil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-internacional/bolivia-explica-rota-de-voo-presidencial-apos-rumor-de-veto-do-brasil/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/mentiras-de-presidentes.shtml",
+   "https://www.cnnbrasil.com.br/agro/presidente-do-conselho-de-administracao-da-minerva-renuncia-ao-cargo/",
+   "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/30/reprise-a-virada-historica-de-lula-presidente-do-brasil-pela-quarta-vez-o-assunto-1875.ghtml"
+  ],
+  "tokens": [
+   "1875",
+   "admini",
+   "apos",
+   "assunt",
+   "bolivi",
+   "brasil",
+   "cargo",
+   "consel",
+   "explic",
+   "histor",
+   "lula",
+   "mentir",
+   "minerv",
+   "presid",
+   "quarta",
+   "renunc",
+   "repris",
+   "rota",
+   "rumor",
+   "veto",
+   "vez",
+   "virada",
+   "voo"
+  ],
+  "video_id": "cSCggujV0VU",
+  "fotos": [
+   "File:Forças Armadas realizam transporte de guerra- MANAUS - AM.webm"
+  ]
  }
 ]
