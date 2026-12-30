@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-19T01:41:06.032176+00:00",
-  "manchete": "AGU processa Meta e TikTok por anúncios de bets",
-  "titulo": "AGU processa Meta e TikTok por anúncios de bets",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/economia/agu-processa-meta-e-tiktok-por-anuncios-de-bets/",
-   "https://www.cartacapital.com.br/justica/agu-vai-a-justica-contra-meta-e-tiktok-por-lucros-com-anuncios-de-bets/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets"
-  ],
-  "tokens": [
-   "agu",
-   "anunci",
-   "bets",
-   "justic",
-   "lucros",
-   "meta",
-   "proces",
-   "tiktok"
-  ],
-  "video_id": "8kC1vPnH67k",
-  "fotos": [
-   "File:Ministro da Advocacia-Geral da União, José Levi.webm",
-   "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg",
-   "File:Quinta Turma suspende ação contra ex-governador José Roberto Arruda até definição sobre perícia 24.9.webm",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909316).jpg",
-   "File:Brasilia DF Brasil - Tribunal de Justiça DF - panoramio.jpg",
-   "File:Divisa entre Distrito Federal e Goiás - Movimento em estradas- placas de sinalização, movimento de caminhões e carros (14998782281).jpg"
-  ]
- },
- {
   "data": "2026-12-19T02:09:15.109215+00:00",
   "manchete": "STF aprova regra contra pautas-bomba",
   "titulo": "STF aprova súmula contra pautas-bomba no Congresso e em estados",
@@ -11694,6 +11664,30 @@
   "video_id": "cSCggujV0VU",
   "fotos": [
    "File:Forças Armadas realizam transporte de guerra- MANAUS - AM.webm"
+  ]
+ },
+ {
+  "data": "2026-12-30T15:09:34.207833+00:00",
+  "manchete": "Centrão avalia apoio a Rogério Marinho no Senado",
+  "titulo": "Eleição no Senado: Rogério Marinho busca apoio do Centrão contra Alcolumbre",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/parte-do-centrao-pode-se-aliar-a-marinho-no-senado-para-impor-barganhas-a-lula/"
+  ],
+  "tokens": [
+   "aliar",
+   "bargan",
+   "centra",
+   "impor",
+   "lula",
+   "marinh",
+   "parte",
+   "pode",
+   "senado"
+  ],
+  "video_id": "pYlR3j6TI5M",
+  "fotos": [
+   "File:Chuvas em Minas Gerais.webm"
   ]
  }
 ]
