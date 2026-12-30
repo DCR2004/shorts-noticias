@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-19T09:11:34.025232+00:00",
-  "manchete": "CGU retira menções a ministro em relatório",
-  "titulo": "CGU retira menções a Luiz Marinho de relatório sobre terra Yanomami",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml"
-  ],
-  "tokens": [
-   "cgu",
-   "govern",
-   "mencoe",
-   "minist",
-   "ong",
-   "parcer",
-   "pede",
-   "relato",
-   "retira",
-   "trabal"
-  ],
-  "video_id": "wfMh5kTy2Js",
-  "fotos": [
-   "File:Ministro defende diálogo para reduzir jornada de trabalho e avançar no fim da escala 6x1.webm",
-   "File:Luiz Marinho e Lula.jpg",
-   "File:Energia - Capitalização da Eletrobras.webm",
-   "File:Luiz Marinho e Manuela d'Ávila.jpg",
-   "File:Fachada Tribunal de Contas da União - TCU (40014115302).jpg",
-   "File:Tribunal de Contas da União.png"
-  ]
- },
- {
   "data": "2026-12-19T09:42:43.982741+00:00",
   "manchete": "TRE-PR justifica diplomação de Deltan a Dino",
   "titulo": "TRE-PR explica a Flávio Dino por que diplomou Deltan Dallagnol",
@@ -11699,6 +11668,48 @@
    "File:Palacio do Planalto.jpeg",
    "File:Memorial J Kubitschek Brasilia 2009.jpg",
    "File:Catedral Metropolitana de Brasília - Brasília - 20150603150521.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T16:41:18.291733+00:00",
+  "manchete": "Brasil fecha 12,7 mil vagas em novembro",
+  "titulo": "Brasil fecha 12,7 mil vagas de emprego formal em novembro",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://revistaoeste.com/economia/brasil-fecha-127-mil-vagas-de-emprego-em-novembro/",
+   "https://www.metropoles.com/brasil/brasil-fecha-127-mil-vagas-em-novembro-pior-resultado-do-mes-desde-2020",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-elimina-127-mil-vagas-com-carteira-assinada-em-novembro-aponta-caged.shtml",
+   "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml"
+  ],
+  "tokens": [
+   "12",
+   "2020",
+   "7",
+   "brasil",
+   "cartei",
+   "desde",
+   "elimin",
+   "empreg",
+   "fecha",
+   "formai",
+   "mes",
+   "mil",
+   "minist",
+   "novemb",
+   "perde",
+   "pior",
+   "positi",
+   "result",
+   "saldo",
+   "trabal",
+   "vagas"
+  ],
+  "video_id": "vg_7EBYEfdA",
+  "fotos": [
+   "File:Trabalho em Revista, edição 303.webm",
+   "File:Ministério do Trabalho e Emprego de Araripina.jpg",
+   "File:Ministries Esplanade Brasilia.jpg"
   ]
  }
 ]
