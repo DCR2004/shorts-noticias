@@ -1,49 +1,5 @@
 [
  {
-  "data": "2026-12-18T17:09:49.061640+00:00",
-  "manchete": "STF bloqueia bens de Ibaneis e Rueda",
-  "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/mendonca-bloqueia-bens-de-ibaneis-e-rueda-em-1-ato-apos-reassumir-relatoria-do-caso-master.htm",
-   "https://www.cartacapital.com.br/politica/stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rueda/",
-   "https://revistaoeste.com/politica/stf-determina-bloqueio-de-bens-de-ibaneis-e-rueda-no-caso-master/",
-   "https://www.gazetadopovo.com.br/republica/mendonca-bloqueia-bens-ibaneis-rueda-suspeita-ligacao-master/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-antonio-rueda.shtml"
-  ],
-  "tokens": [
-   "antoni",
-   "apos",
-   "ato",
-   "bens",
-   "bloque",
-   "brasil",
-   "caso",
-   "determ",
-   "ibanei",
-   "ligaca",
-   "master",
-   "mendon",
-   "presid",
-   "reassu",
-   "relato",
-   "rocha",
-   "rueda",
-   "stf",
-   "suspei",
-   "uniao"
-  ],
-  "video_id": "QvY5FD5z5VM",
-  "fotos": [
-   "File:Ministro da Justiça, André Mendonça.webm",
-   "File:Autoridades em visita à Polícia Federal - Operação Ágata 2022 (52114289357).jpg",
-   "File:Marcha das Mulheres Negras em Brasília 2015.webm",
-   "File:Polícia Federal prende agentes da Polícia Legislativa do Senado.jpg",
-   "File:Cachoeira de Brasília 1959-4.jpg",
-   "File:Construção de Brasília 1959-24.jpg"
-  ]
- },
- {
   "data": "2026-12-18T17:43:24.448805+00:00",
   "manchete": "Moraes arquiva inquérito contra Bolsonaro",
   "titulo": "STF arquiva inquérito sobre suposta interferência de Bolsonaro na Polícia Federal",
@@ -11780,6 +11736,31 @@
    "File:Ministro da Fazenda toma posse e fala em reequilibrio fiscal.webm",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6095.jpg",
    "File:Ministério da Fazenda Aracaju Sergipe 20220424-6008.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T01:09:01.193096+00:00",
+  "manchete": "Padre Paulo Marcelo visitará Bolsonaro",
+  "titulo": "Padre Paulo Marcelo é autorizado por Moraes a visitar Jair Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/29/quem-e-o-padre-de-goias-autorizado-a-visitar-bolsonaro-apos-veto-a-malafaia.htm",
+   "https://revistaoeste.com/videos/oeste-cultura/uma-visita-desesperada/"
+  ],
+  "tokens": [
+   "apos",
+   "autori",
+   "bolson",
+   "desesp",
+   "goias",
+   "malafa",
+   "padre",
+   "veto",
+   "visita"
+  ],
+  "video_id": "HvjEo0GnffM",
+  "fotos": [
+   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm"
   ]
  }
 ]
