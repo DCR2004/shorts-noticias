@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-18T19:10:13.576990+00:00",
-  "manchete": "Congresso blinda verbas de federais e Defesa Civil",
-  "titulo": "Congresso blinda recursos de universidades e Defesa Civil contra cortes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-blinda-recursos-de-universidades-federais-e-defesa-civil-contra-contingenciamento.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/congresso-blinda-recursos-de-universidades-federais-e-defesa-civil-contra-contingenciamento.shtml"
-  ],
-  "tokens": [
-   "blinda",
-   "civil",
-   "congre",
-   "contin",
-   "defesa",
-   "federa",
-   "recurs",
-   "univer"
-  ],
-  "video_id": "WSjF7p5qZk0",
-  "fotos": [
-   "File:Lula, Mississippi.jpg",
-   "File:LULA RESIDENTIAL HISTORIC DIST., HALL CTY.jpg"
-  ]
- },
- {
   "data": "2026-12-18T19:40:54.174593+00:00",
   "manchete": "Lula sanciona lei de incentivo aos catadores",
   "titulo": "Lula sanciona lei com incentivos fiscais para catadores de recicláveis",
@@ -11746,6 +11721,62 @@
   "fotos": [
    "File:Tesouro Nacional apresenta o resultado de dezembro de 2015 (24577030101).jpg",
    "File:Tesouro Nacional apresenta o resultado de dezembro de 2015 (24375026310).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T09:11:08.899791+00:00",
+  "manchete": "Lula liga para Cuba após ataque militar dos EUA",
+  "titulo": "Lula presta solidariedade a Cuba após ataque militar dos Estados Unidos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/cafe-com-a-gazeta/lula-telefona-para-ditador-cubano-e-governistas-pressionam-congresso-dos-eua/",
+   "https://www.gazetadopovo.com.br/republica/lula-liga-para-ditador-cubano-e-governistas-cobram-congresso-dos-eua-em-carta/",
+   "https://revistaoeste.com/politica/lula-telefona-para-o-ditador-de-cuba/",
+   "https://www.cartacapital.com.br/politica/lula-telefona-para-o-presidente-de-cuba-presta-solidariedade-e-critica-omissao-da-onu/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml",
+   "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+   "https://www.cnnbrasil.com.br/politica/lula-telefona-para-o-presidente-de-cuba-e-defende-zona-de-paz-e-cooperacao-na-regiao-e-na-america-latina/",
+   "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml"
+  ],
+  "tokens": [
+   "americ",
+   "apos",
+   "ataque",
+   "carta",
+   "cita",
+   "cobram",
+   "congre",
+   "cooper",
+   "critic",
+   "cuba",
+   "cubano",
+   "defend",
+   "ditado",
+   "eua",
+   "govern",
+   "interv",
+   "latina",
+   "lider",
+   "liga",
+   "lula",
+   "milita",
+   "omissa",
+   "onu",
+   "outras",
+   "paz",
+   "presid",
+   "pressi",
+   "presta",
+   "regiao",
+   "solida",
+   "telefo",
+   "tratar",
+   "zona"
+  ],
+  "video_id": "_fEjI49Lzek",
+  "fotos": [
+   "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
+   "File:CLARIDAD ENTREVISTA ESPECIAL CON EL PRESIDENTE DE CUBA MIGUEL DÍAZ CANEL.webm"
   ]
  }
 ]
