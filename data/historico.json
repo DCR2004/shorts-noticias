@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-19T14:12:08.454128+00:00",
-  "manchete": "STF condena ex-assessor do TSE a 11 anos de prisão",
-  "titulo": "STF condena ex-assessor do TSE Eduardo Tagliaferro a 11 anos de prisão",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml"
-  ],
-  "tokens": [
-   "11",
-   "4",
-   "assess",
-   "conden",
-   "meses",
-   "moraes",
-   "prisao",
-   "stf",
-   "tse"
-  ],
-  "video_id": "YLKYFmkVc_w",
-  "fotos": [
-   "File:Presidente Temer recebe com satisfação a aprovação de Alexandre de Moraes para o STF.webm"
-  ]
- },
- {
   "data": "2026-12-19T14:39:15.437274+00:00",
   "manchete": "Movimentos buscam reorganizar oposição fora de partidos",
   "titulo": "Movimentos articulam reorganização da oposição fora de partidos",
@@ -11711,6 +11686,29 @@
    "File:Rodovia Dona Genoveva Lima de Carvalho Dias - SP-373 - panoramio.jpg",
    "File:Anuncio Rio2016.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00012.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T21:39:45.592313+00:00",
+  "manchete": "IPTU de São Paulo terá reajuste de 5% em 2027",
+  "titulo": "Prefeitura de Sao Paulo atualiza calculo do IPTU para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027.htm"
+  ],
+  "tokens": [
+   "2027",
+   "5",
+   "calcul",
+   "iptu",
+   "prefei",
+   "reajus"
+  ],
+  "video_id": "8QOC4ENkFv8",
+  "fotos": [
+   "File:Visit of Ricardo Lagos, President of Chile, to Javier Solana, Secretary General of the Council and High Representative for CFSP, followed by a press point (I-037277).webm",
+   "File:Edifício Matarazzo (Viaduto do Chá), São Paulo (downtown).jpg",
+   "File:Webysther 20190304120443 - Prefeitura da Cidade de São Paulo.jpg"
   ]
  }
 ]
