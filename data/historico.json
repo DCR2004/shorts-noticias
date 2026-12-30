@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-19T16:09:45.312744+00:00",
-  "manchete": "Moraes reduz penas de 107 condenados por atos golpistas",
-  "titulo": "Moraes reduz penas de mais condenados por atos golpistas no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.infomoney.com.br/mercados/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107/",
-   "https://www.metropoles.com/brasil/moraes-penas-condenados-casos"
-  ],
-  "tokens": [
-   "1",
-   "107",
-   "40",
-   "8",
-   "atos",
-   "casos",
-   "chega",
-   "conden",
-   "golpis",
-   "moraes",
-   "penas",
-   "reduz",
-   "total"
-  ],
-  "video_id": "jZZ6RYu-c_4",
-  "fotos": []
- },
- {
   "data": "2026-12-19T16:39:14.255154+00:00",
   "manchete": "CNJ cria grupo para analisar precatórios",
   "titulo": "STF cria órgão no CNJ para analisar irregularidades em precatórios",
@@ -11712,5 +11685,35 @@
   ],
   "video_id": "dMHsAzDnAnE",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T23:39:21.849877+00:00",
+  "manchete": "Lula entrega 25% de ministérios ao centrão",
+  "titulo": "Lula entrega 25 por cento dos ministerios ao centrão no governo Lula 4",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml"
+  ],
+  "tokens": [
+   "25",
+   "4",
+   "apoiar",
+   "bate",
+   "centra",
+   "lula",
+   "minist",
+   "nao",
+   "partic",
+   "partid",
+   "record"
+  ],
+  "video_id": "GNig_-JnQ_Q",
+  "fotos": [
+   "File:Congresso celebra os 200 anos da Independência do Brasil.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
+  ]
  }
 ]
