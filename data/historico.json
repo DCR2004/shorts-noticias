@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-19T12:12:17.759983+00:00",
-  "manchete": "Lula diz que ministerio esta 99% definido",
-  "titulo": "Lula afirma que ministerio esta quase pronto para o proximo mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/com-99-do-ministerio-pronto-lula-ainda-precisa-resolver-indefinicoes"
-  ],
-  "tokens": [
-   "99",
-   "ainda",
-   "indefi",
-   "lula",
-   "minist",
-   "precis",
-   "pronto",
-   "resolv"
-  ],
-  "video_id": "RsJH-TGjS1s",
-  "fotos": []
- },
- {
   "data": "2026-12-19T12:41:19.131998+00:00",
   "manchete": "Alckmin cobra atuação firme contra o crime",
   "titulo": "Alckmin defende retomada de territórios dominados pelo crime organizado",
@@ -11673,6 +11652,30 @@
   "video_id": "KmhMkk7Sh0w",
   "fotos": [
    "File:Comandante do Exército em Mensagem através de Vídeo Institucional responde a Gilmar Mendes.webm"
+  ]
+ },
+ {
+  "data": "2026-12-30T19:39:44.823678+00:00",
+  "manchete": "STJ mantém processo contra Zema",
+  "titulo": "STJ mantém processo contra Romeu Zema por denúncia de calúnia contra Gilmar Mendes",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/stj-nega-recurso-de-zema-em-caso-de-suposta-calunia-contra-gilmar-mendes/"
+  ],
+  "tokens": [
+   "caluni",
+   "caso",
+   "gilmar",
+   "mendes",
+   "nega",
+   "recurs",
+   "stj",
+   "supost",
+   "zema"
+  ],
+  "video_id": "eCXwg6AcgHI",
+  "fotos": [
+   "File:Gilmar Mendes confia em diálogo para resolver a questão do financiamento.webm"
   ]
  }
 ]
