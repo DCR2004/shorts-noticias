@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-18T18:12:28.641330+00:00",
-  "manchete": "Congresso amplia emendas no Orçamento de 2027",
-  "titulo": "Congresso amplia emendas e aprova Orçamento de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/vozes/guilherme-macalossi/congresso-amplia-farra-das-emendas-e-dribla-ajuste-fiscal/",
-   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/18/congresso-joga-contra-o-mesmo-ajuste-fiscal-que-aprovou.ghtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "amplia",
-   "aprovo",
-   "congre",
-   "dribla",
-   "emenda",
-   "farra",
-   "fiscal",
-   "joga",
-   "mesmo"
-  ],
-  "video_id": "HjaQ0RtuaZo",
-  "fotos": [
-   "File:EBC tem central de videodifusão no Planalto.webm",
-   "File:Estrelinha-ametista-APA do Planalto Central-Guinancio.wildlife(001).jpg",
-   "File:Colibri serrirostris-APA do Planalto Central-Guinancio.wildlife(001).jpg",
-   "File:Lula diz que vai trabalhar com o Congresso eleito e regular plataformas digitais.webm"
-  ]
- },
- {
   "data": "2026-12-18T18:40:08.861446+00:00",
   "manchete": "Lula defende ajuste fiscal e nega cortes",
   "titulo": "Lula defende ajuste fiscal em evento em Sao Paulo",
@@ -11744,6 +11715,35 @@
    "File:Deputado Federal Davi Alcolumbre.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 201.jpg",
    "File:2025-11-06, Senado Federal do Brasil - 059.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T02:09:56.453025+00:00",
+  "manchete": "STF travado deixa 43 vagas em agências",
+  "titulo": "Adiamento no STF deixa 43 vagas abertas em agências reguladoras federais",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-43-vagas-abertas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-43-vagas-abertas.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-43-vagas-abertas.shtml"
+  ],
+  "tokens": [
+   "16",
+   "43",
+   "aberta",
+   "adiame",
+   "agenci",
+   "deixa",
+   "indica",
+   "nomeac",
+   "stf",
+   "trava",
+   "vagas"
+  ],
+  "video_id": "CPiT3kTgPZQ",
+  "fotos": [
+   "File:Foto oficial de Davi Alcolumbre (v. Flickr; recorte).jpg",
+   "File:Foto oficial 2 de Davi Alcolumbre (recorte).jpg"
   ]
  }
 ]
