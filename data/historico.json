@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-18T21:39:50.728130+00:00",
-  "manchete": "Erika Hilton e Boulos se filiam ao PT",
-  "titulo": "Erika Hilton e Guilherme Boulos se filiam ao PT em Sao Bernardo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula/",
-   "https://www.poder360.com.br/poder-partidos-politicos/ao-vivo-lula-vai-a-ato-de-filiacao-de-boulos-e-erika-hilton-ao-pt/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-recebe-erika-hilton-e-diz-que-pt-sabera-lidar-com-tamanho-dela.shtml"
-  ],
-  "tokens": [
-   "apoio",
-   "ato",
-   "boulos",
-   "buscar",
-   "dela",
-   "disput",
-   "erika",
-   "filiac",
-   "hilton",
-   "lidar",
-   "lula",
-   "prefei",
-   "previa",
-   "recebe",
-   "sabera",
-   "tamanh"
-  ],
-  "video_id": "qRUul7aGo1U",
-  "fotos": [
-   "File:O Jaraguá é Guarani! -GeografizandonaRua.webm",
-   "File:Conversatorio con Erika Hilton 07.jpg",
-   "File:Monorail switch moving (São Paulo Metro).webm",
-   "File:Conversatorio con Erika Hilton 01.jpg",
-   "File:Mural com referências a Lisboa e São Paulo no empório Arte Nata na Rua Frei Caneca, 1380 - bem perto da Avenida Paulista.jpg",
-   "File:Embutidos en una carniceria del Mercado Municipal de Sao Paulo.jpg"
-  ]
- },
- {
   "data": "2026-12-18T22:11:16.198489+00:00",
   "manchete": "Lula chama Tarcísio de plagiador",
   "titulo": "Lula chama Tarcisio de Freitas de plagiador em evento em Sao Paulo",
@@ -11759,5 +11721,28 @@
   ],
   "video_id": "Ba6SuNhvF_E",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T11:17:52.242740+00:00",
+  "manchete": "Lula define comandantes das Forças Armadas",
+  "titulo": "Lula escolhe novos comandantes das Forças Armadas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-escolhe-os-3-comandantes-das-forcas-armadas-saiba-quem-sao/"
+  ],
+  "tokens": [
+   "3",
+   "armada",
+   "comand",
+   "escolh",
+   "forcas",
+   "lula",
+   "sao"
+  ],
+  "video_id": "xeLCYpThKII",
+  "fotos": [
+   "File:Geraldo Alckmin (8532349687).jpg",
+   "File:Geraldo Alckmin in 2006.jpg"
+  ]
  }
 ]
