@@ -1,54 +1,5 @@
 [
  {
-  "data": "2026-12-18T23:09:48.545889+00:00",
-  "manchete": "Fux homologa acordo para salvar o BRB",
-  "titulo": "STF homologa acordo de R$ 3 bilhões para socorrer o Banco de Brasília",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://revistaoeste.com/economia/fux-homologa-acordo-para-socorrer-brb/",
-   "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-homologa-acordo-para-salvar-o-brb-e-manter-banco-publico",
-   "https://www.cartacapital.com.br/economia/fux-homologa-acordo-que-preve-emprestimo-de-r-3-bilhoes-da-caixa-para-socorrer-o-brb/",
-   "https://www.poder360.com.br/poder-justica/fux-homologa-acordo-e-brb-sobrevive-sob-comando-do-governo-de-brasilia/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/fux-valida-acordo-entre-df-e-governo-federal-para-salvar-brb.shtml",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fux-homologa-acordo-entre-uniao-e-gdf-para-socorrer-o-brb/",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/caixa-concedera-linha-de-credito-de-r-3-bilhoes-ao-brb/"
-  ],
-  "tokens": [
-   "3",
-   "acordo",
-   "banco",
-   "bilhoe",
-   "brasil",
-   "brb",
-   "caixa",
-   "comand",
-   "credit",
-   "empres",
-   "federa",
-   "fux",
-   "gdf",
-   "govern",
-   "homolo",
-   "linha",
-   "manter",
-   "preve",
-   "public",
-   "salvar",
-   "sobrev",
-   "socorr",
-   "uniao",
-   "valida"
-  ],
-  "video_id": "pyyu90ihf9E",
-  "fotos": [
-   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, dezembro de 2022 (1).jpg",
-   "File:Agência da Caixa Econômica Federal na Universidade Federal de Goiás, Goiânia, julho de 2021.jpg",
-   "File:Agência do BRB (48991028416).jpg",
-   "File:Banco de Brasília - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-18T23:39:39.926367+00:00",
   "manchete": "Pena de Débora do Batom cai para 9 anos",
   "titulo": "STF reduz pena de Débora do Batom com base na Lei da Dosimetria",
@@ -11726,6 +11677,28 @@
    "File:Senadores da 57ª Legislatura (52689522963).jpg",
    "File:2025-11-06, Senado Federal do Brasil - 082.jpg",
    "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-30T12:43:36.871422+00:00",
+  "manchete": "Esplanada é fechada por 7 dias em Brasília",
+  "titulo": "Esplanada dos Ministérios é fechada por 7 dias para Réveillon e posses",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-seguranca-publica/esplanada-dos-ministerios-ficara-fechada-por-7-dias-entenda/"
+  ],
+  "tokens": [
+   "7",
+   "entend",
+   "esplan",
+   "fechad",
+   "ficara",
+   "minist"
+  ],
+  "video_id": "6sFEDQU7wlQ",
+  "fotos": [
+   "File:Invasões na Esplanada dos Ministérios (DF).webm",
+   "File:Um minuto de silêncio pelo Voepass 2283 (Presidente Lula).webm"
   ]
  }
 ]
