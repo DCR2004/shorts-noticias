@@ -1,44 +1,5 @@
 [
  {
-  "data": "2026-12-18T20:40:59.909944+00:00",
-  "manchete": "Lula substitui chanceler Mauro Vieira",
-  "titulo": "Lula escolhe Audo Faleiro para substituir Mauro Vieira no Itamaraty",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mundo/2026/12/lula-decide-substituir-mauro-vieira-e-escolhe-diplomata-assessor-da-presidencia-para-itamaraty.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-decide-substituir-mauro-vieira-e-escolhe-diplomata-assessor-da-presidencia-para-itamaraty.shtml",
-   "https://www.infomoney.com.br/politica/conheca-audo-faleiro-diplomata-de-carreira-escolhido-por-lula-para-o-itamaraty/",
-   "https://www.infomoney.com.br/politica/itamaraty-lula-escolhe-assessor-da-presidencia-para-ser-seu-chanceler/",
-   "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml"
-  ],
-  "tokens": [
-   "assess",
-   "assumi",
-   "audo",
-   "carrei",
-   "chance",
-   "comand",
-   "conhec",
-   "decide",
-   "diplom",
-   "escolh",
-   "faleir",
-   "itamar",
-   "lugar",
-   "lula",
-   "mauro",
-   "presid",
-   "substi",
-   "vieira"
-  ],
-  "video_id": "41HB6vj4dxI",
-  "fotos": [
-   "File:Documentos do gabinete de João Goulart, retirados do Palácio do Planalto em 1964, podem virar livro.webm",
-   "File:Palácio do Itamaraty 6.jpg",
-   "File:Palácio do Itamaraty - iluminado - LGBTQIA+.jpg"
-  ]
- },
- {
   "data": "2026-12-18T21:10:31.011359+00:00",
   "manchete": "Michelle Bolsonaro é diplomada senadora",
   "titulo": "Michelle Bolsonaro recebe diploma de senadora no Distrito Federal",
@@ -11774,5 +11735,30 @@
   ],
   "video_id": "RonCDI7MEkU",
   "fotos": []
+ },
+ {
+  "data": "2026-12-30T10:09:32.571160+00:00",
+  "manchete": "Disputa pelo comando da Câmara e do Senado",
+  "titulo": "Eleições no Congresso em 2027 definem rumos do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/quem-vai-comandar-camara-e-senado-em-2027-e-por-que-essa-escolha-importa/"
+  ],
+  "tokens": [
+   "2027",
+   "camara",
+   "comand",
+   "jogo",
+   "lula",
+   "pode",
+   "senado"
+  ],
+  "video_id": "jz4zcU2-LcI",
+  "fotos": [
+   "File:Auxílio Brasil 05.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614272131.jpg",
+   "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm",
+   "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg"
+  ]
  }
 ]
