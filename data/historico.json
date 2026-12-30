@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-18T21:10:31.011359+00:00",
-  "manchete": "Michelle Bolsonaro é diplomada senadora",
-  "titulo": "Michelle Bolsonaro recebe diploma de senadora no Distrito Federal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/colunas/grande-angular/michelle-bolsonaro-e-diplomada-senadora-com-foto-do-ex-presidente",
-   "https://www.metropoles.com/colunas/grande-angular/deputada-de-nikolas-e-diplomada-com-foto-de-bolsonaro-e-plateia-reage",
-   "https://www.gazetadopovo.com.br/republica/bolsonaro-e-michelle-redefinem-estrategia-para-enfrentar-alcolumbre-na-disputa-pelo-senado/"
-  ],
-  "tokens": [
-   "alcolu",
-   "bolson",
-   "deputa",
-   "diplom",
-   "disput",
-   "enfren",
-   "estrat",
-   "foto",
-   "michel",
-   "nikola",
-   "platei",
-   "presid",
-   "reage",
-   "redefi",
-   "senado"
-  ],
-  "video_id": "LWrgPw_fMJA",
-  "fotos": [
-   "File:Michelle Bolsonaro - 24 de abril é Dia Nacional da Libras (2022).webm",
-   "File:A primeira-dama, Michelle Bolsonaro, fez discurso em Libras.jpg",
-   "File:Pronunciamento do presidente da República Jair Bolsonaro (06-03-2020).webm",
-   "File:Michelle Bolsonaro em 8 de março de 2019.jpg",
-   "File:Jair Bolsonaro (cropped).jpg",
-   "File:Sede do Tribunal Regional Eleitoral do Distrito Federal 2.jpg"
-  ]
- },
- {
   "data": "2026-12-18T21:39:50.728130+00:00",
   "manchete": "Erika Hilton e Boulos se filiam ao PT",
   "titulo": "Erika Hilton e Guilherme Boulos se filiam ao PT em Sao Bernardo",
@@ -11760,5 +11723,41 @@
    "File:Eleições 2022 - Lula da Silva foi eleito presidente do Brasil.webm",
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55614414333.jpg"
   ]
+ },
+ {
+  "data": "2026-12-30T10:39:53.627716+00:00",
+  "manchete": "PT abre processo contra Pedro Rousseff",
+  "titulo": "PT abre processo de etica contra deputado eleito Pedro Rousseff",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/pt-instaura-procedimento-contra-pedro-rousseff/",
+   "https://www.cnnbrasil.com.br/politica/pt-leva-pedro-rousseff-para-conselho-de-etica-por-falas-sobre-maioridade-penal-deputado-eleito-diz-para-tambem-intimarem-lula/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/que-levem-junto-o-presidente-diz-pedro-rousseff-sobre-processo-disciplinar-aberto-pelo-pt.shtml"
+  ],
+  "tokens": [
+   "aberto",
+   "chamar",
+   "consel",
+   "deputa",
+   "discip",
+   "eleito",
+   "etica",
+   "falas",
+   "instau",
+   "junto",
+   "leva",
+   "levem",
+   "lula",
+   "maiori",
+   "pedro",
+   "penal",
+   "presid",
+   "proced",
+   "proces",
+   "rousse",
+   "tambem"
+  ],
+  "video_id": "Ba6SuNhvF_E",
+  "fotos": []
  }
 ]
