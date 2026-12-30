@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-19T02:09:15.109215+00:00",
-  "manchete": "STF aprova regra contra pautas-bomba",
-  "titulo": "STF aprova súmula contra pautas-bomba no Congresso e em estados",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
-   "https://www.cartacapital.com.br/justica/stf-forma-maioria-para-barrar-pautas-bomba-do-congresso/"
-  ],
-  "tokens": [
-   "aprova",
-   "barrar",
-   "bomba",
-   "congre",
-   "forma",
-   "maiori",
-   "orcame",
-   "pautas",
-   "previs",
-   "proibe",
-   "regra",
-   "stf"
-  ],
-  "video_id": "cMT30Jqe10g",
-  "fotos": [
-   "File:Juiz Gilmar Mendes diz que Brasil viveu um momento muito surreal em 08 de janeiro (1080p).webm",
-   "File:Gilmar Mendes.jpg",
-   "File:Julgamento de demarcação contínua da Terra Indígena Raposa Serra do Sol, 19-03-2009 - Gilmar Mendes e Marco Aurélio.jpg"
-  ]
- },
- {
   "data": "2026-12-19T02:41:10.874579+00:00",
   "manchete": "Congresso aprova medidas e eleva despesas",
   "titulo": "Congresso aprova medidas que elevam despesas e geram alerta fiscal",
@@ -11689,5 +11659,33 @@
   "fotos": [
    "File:Chuvas em Minas Gerais.webm"
   ]
+ },
+ {
+  "data": "2026-12-30T15:41:01.602403+00:00",
+  "manchete": "Sancionado Alerta Pri para pessoas desaparecidas",
+  "titulo": "Lula sanciona lei que cria sistema de alerta de desaparecidos no celular",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/alerta-pri-lula-sanciona-lei-que-preve-aviso-imediato-em-celulares-sobre-pessoas-desaparecidas/",
+   "https://g1.globo.com/politica/noticia/2026/12/30/lula-sanciona-lei-que-cria-alerta-no-celular-para-ajudar-a-localizar-pessoas-desaparecidas.ghtml"
+  ],
+  "tokens": [
+   "ajudar",
+   "alerta",
+   "aviso",
+   "celula",
+   "cria",
+   "desapa",
+   "imedia",
+   "lei",
+   "locali",
+   "lula",
+   "pessoa",
+   "preve",
+   "pri",
+   "sancio"
+  ],
+  "video_id": "wAZdyY_ZQo4",
+  "fotos": []
  }
 ]
