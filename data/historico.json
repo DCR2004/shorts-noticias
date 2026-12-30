@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-18T19:40:54.174593+00:00",
-  "manchete": "Lula sanciona lei de incentivo aos catadores",
-  "titulo": "Lula sanciona lei com incentivos fiscais para catadores de recicláveis",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-com-beneficios-fiscais-para-catadores-de-reciclaveis/",
-   "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml"
-  ],
-  "tokens": [
-   "amplia",
-   "benefi",
-   "catado",
-   "fiscai",
-   "incent",
-   "lei",
-   "lula",
-   "recicl",
-   "sancio"
-  ],
-  "video_id": "d4CLshiJosI",
-  "fotos": [
-   "File:Homless selling flowers in São Paulo downtown.jpg",
-   "File:Jamones y bacalao en el Mercado Municipal de Sao Paulo.jpg"
-  ]
- },
- {
   "data": "2026-12-18T20:40:59.909944+00:00",
   "manchete": "Lula substitui chanceler Mauro Vieira",
   "titulo": "Lula escolhe Audo Faleiro para substituir Mauro Vieira no Itamaraty",
@@ -11778,5 +11752,27 @@
    "File:Acompanhe a fala do presidente eleito Luiz Inácio Lula da Silva.webm",
    "File:CLARIDAD ENTREVISTA ESPECIAL CON EL PRESIDENTE DE CUBA MIGUEL DÍAZ CANEL.webm"
   ]
+ },
+ {
+  "data": "2026-12-30T09:41:35.703494+00:00",
+  "manchete": "Lula define nomes da equipe ministerial",
+  "titulo": "Lula avança na formação de equipe ministerial para o próximo mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-define-ministros-palacianos-e-prepara-nova-rodada-de-anuncios-da-esplanada/"
+  ],
+  "tokens": [
+   "anunci",
+   "define",
+   "esplan",
+   "lula",
+   "minist",
+   "nova",
+   "palaci",
+   "prepar",
+   "rodada"
+  ],
+  "video_id": "RonCDI7MEkU",
+  "fotos": []
  }
 ]
