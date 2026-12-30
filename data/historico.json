@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-19T00:39:35.869060+00:00",
-  "manchete": "Alencar Santana é novo líder na Câmara",
-  "titulo": "Lula anuncia Alencar Santana como líder do governo na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-anuncia-alencar-santana-como-lider-do-governo-na-camara/",
-   "https://www.cnnbrasil.com.br/politica/lula-anuncia-deputado-alencar-santana-como-lider-do-governo/"
-  ],
-  "tokens": [
-   "alenca",
-   "anunci",
-   "camara",
-   "deputa",
-   "govern",
-   "lider",
-   "lula",
-   "santan"
-  ],
-  "video_id": "kbsCxE1hSOY",
-  "fotos": []
- },
- {
   "data": "2026-12-19T01:09:52.867799+00:00",
   "manchete": "Lula critica emendas de R$ 68 bi e Boulos entra no PT",
   "titulo": "Lula critica emendas parlamentares de 68 bilhões e filiação de Boulos ao PT",
@@ -11704,5 +11682,29 @@
    "File:Manoel Rangel - ANCINE President (8601093693).jpg",
    "File:2020-06 - Faucogney-et-la-Mer - 03.jpg"
   ]
+ },
+ {
+  "data": "2026-12-30T14:09:17.376546+00:00",
+  "manchete": "Governo cassa aposentadoria de Silvinei Vasques",
+  "titulo": "Governo cassa aposentadoria de Silvinei Vasques, ex-diretor da PRF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml"
+  ],
+  "tokens": [
+   "23",
+   "aposen",
+   "cassa",
+   "conden",
+   "direto",
+   "govern",
+   "mil",
+   "prf",
+   "silvin",
+   "stf",
+   "vasque"
+  ],
+  "video_id": "CUSr4PLpRZc",
+  "fotos": []
  }
 ]
