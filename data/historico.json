@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-20T00:40:37.406639+00:00",
-  "manchete": "Lula destaca nova escala de trabalho",
-  "titulo": "Lula comemora primeira semana de escala de trabalho 5 por 2",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-posta-video-de-trabalhadores-celebrando-escala-5-x-2-ao-som-de-anitta/"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "anitta",
-   "celebr",
-   "escala",
-   "lula",
-   "posta",
-   "som",
-   "trabal"
-  ],
-  "video_id": "rMXK_vq9C6k",
-  "fotos": [
-   "File:Expanded Bilateral Meeting between Brazil President Luiz Inácio Lula da Silva and Philippines President Bongbong Marcos - 14 November 2026.webm",
-   "File:27th Annual Latin GRAMMY Awards - Press room - Anitta - JJxFile 0095.jpg",
-   "File:27th Latin GRAMMY Awards - Red Carpet 0164 -Anitta (cropped 2).jpg",
-   "File:Pronunciamento de Lula para o Dia do Trabalhador.webm"
-  ]
- },
- {
   "data": "2026-12-20T01:10:08.677095+00:00",
   "manchete": "TSE aceita ação contra Flávio Bolsonaro",
   "titulo": "TSE admite ação contra Flávio Bolsonaro e prefeito de Salvador",
@@ -11817,6 +11790,37 @@
   "fotos": [
    "File:Fachada do Ministério da Educação (MEC) (15837724253).jpg",
    "File:Fachada do Ministério da Educação (MEC) (15835268074).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T14:10:24.232707+00:00",
+  "manchete": "Moraes mantém pena de 21 anos de Filipe Martins",
+  "titulo": "Moraes mantém pena de 21 anos de prisão de Filipe Martins",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/moraes-mantem-pena-de-21-anos-de-filipe-martins/",
+   "https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/"
+  ],
+  "tokens": [
+   "21",
+   "aplica",
+   "benefi",
+   "defesa",
+   "dosime",
+   "filipe",
+   "lei",
+   "mantem",
+   "martin",
+   "moraes",
+   "nao",
+   "nega",
+   "pena",
+   "solici"
+  ],
+  "video_id": "9nwVKii6Jd4",
+  "fotos": [
+   "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm",
+   "File:Negacionismo eleitoral no Alvorada em 2022.webm"
   ]
  }
 ]
