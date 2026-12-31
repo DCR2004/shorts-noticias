@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-20T11:10:44.718949+00:00",
-  "manchete": "STF entra em recesso em meio a racha interno",
-  "titulo": "STF entra em recesso com ministros trabalhando e racha por liminares",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-em-meio-a-guerra-de-liminares-e-sem-revezamento-na-presidencia/"
-  ],
-  "tokens": [
-   "entra",
-   "guerra",
-   "limina",
-   "meio",
-   "presid",
-   "recess",
-   "reveza",
-   "stf"
-  ],
-  "video_id": "I5T52KF2e2o",
-  "fotos": [
-   "File:África Agora- \"O Tribunal Supremo parece uma casa de gangsters\", diz Rafael Marques.webm",
-   "File:Supremo Tribunal Federal por Henrique Goldenstein (01).jpg",
-   "File:Sociedade ganha muito com Grace Mendonça na AGU, diz Alexandre de Moraes.webm",
-   "File:Supreme Federal Court - Statue.jpg",
-   "File:Ministro Alexandre de Moraes como presidente do TSE.jpg",
-   "File:20250731 091348 pagenumber-3.png"
-  ]
- },
- {
   "data": "2026-12-20T11:39:58.758061+00:00",
   "manchete": "Lula chama emendas de quase um assalto",
   "titulo": "Lula critica emendas parlamentares e aponta tensão com o Congresso",
@@ -11800,6 +11772,42 @@
    "File:26.10.2026 - Davi Alcolumbre e Hugo Motta - 55613262137.jpg",
    "File:Ministério da Justiça, Guiné-Bissau.jpg",
    "File:Ministério da justiça (47946741981).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T18:42:48.140048+00:00",
+  "manchete": "Omar Aziz anuncia auditoria em dívida de R$ 14 bi",
+  "titulo": "Omar Aziz anuncia auditoria em dívida de 14 bilhões no Amazonas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/am/amazonas/noticia/2026/12/31/omar-aziz-anuncia-auditoria-em-divida-de-r-14-bilhoes-concursos-e-combate-as-queimadas-antes-da-posse-no-amazonas.ghtml",
+   "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-anuncia-r-100-milhoes-para-combate-incendios-florestais-no-para"
+  ],
+  "tokens": [
+   "100",
+   "14",
+   "amazon",
+   "antes",
+   "anunci",
+   "audito",
+   "aziz",
+   "bilhoe",
+   "combat",
+   "concur",
+   "divida",
+   "govern",
+   "milhoe",
+   "omar",
+   "posse",
+   "queima"
+  ],
+  "video_id": "heOtP4UZBz4",
+  "fotos": [
+   "File:Manaus tem ala exclusiva para tratar a comunidade indígena.webm",
+   "File:Mosque omar bin abdul aziz (Cebalet Ouled Asker) 04.jpg",
+   "File:Mosque omar bin abdul aziz (Cebalet Ouled Asker) 01.jpg",
+   "File:Sede do Governo do Amazonas - panoramio.jpg",
+   "File:Mapa das eleições para o governo do Amazonas em 1962.png"
   ]
  }
 ]
