@@ -1,46 +1,5 @@
 [
  {
-  "data": "2026-12-20T16:13:47.824911+00:00",
-  "manchete": "Lula defende ter ficado sentado ao ver Trump no G20",
-  "titulo": "Lula defende ter ficado sentado ao ver Donald Trump na cúpula do G20",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/ninguem-precisa-se-levantar-para-ninguem-diz-lula-sobre-trump/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/somos-um-bando-de-iguais-nao-gosto-de-lambecao-diz-lula-sobre-nao-ter-levantado-para-cumprimentar-trump.shtml",
-   "https://www.cnnbrasil.com.br/politica/nao-preciso-levantar-para-ninguem-ali-somos-um-bando-de-iguais-diz-lula-sobre-ignorar-chegada-de-trump-no-g20/",
-   "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml"
-  ],
-  "tokens": [
-   "ali",
-   "bando",
-   "chegad",
-   "critic",
-   "cumpri",
-   "g20",
-   "gosto",
-   "ignora",
-   "iguais",
-   "lambec",
-   "levant",
-   "lula",
-   "mas",
-   "nada",
-   "nao",
-   "ningue",
-   "precis",
-   "presid",
-   "somos",
-   "trump"
-  ],
-  "video_id": "UfhnhCkDA7o",
-  "fotos": [
-   "File:Donald Trump signs executive orders on February 4, 2025.webm",
-   "File:Kim Jong-un and Donald Trump impersonators.jpg",
-   "File:Olympic sprinter Fredrick Kerley tased by Miami Beach Police.webm",
-   "File:President Trump Visits St. John's Episcopal Church (49963649028).jpg"
-  ]
- },
- {
   "data": "2026-12-20T16:40:00.384546+00:00",
   "manchete": "Governo vai propor ao STF adiamento da reforma",
   "titulo": "Governo vai propor ao STF adiamento da reforma tributária para março de 2027",
@@ -11846,5 +11805,27 @@
   ],
   "video_id": "PtrY2R0KtDM",
   "fotos": []
+ },
+ {
+  "data": "2026-12-31T23:38:57.826565+00:00",
+  "manchete": "Alckmin define numero dois da Seguranca Publica",
+  "titulo": "Alckmin escolhe ex-delegado da PF como numero dois da Seguranca Publica",
+  "categoria": "SEGURANÇA",
+  "links": [
+   "https://revistaoeste.com/politica/alckmin-escolhe-ex-delegado-da-pf-como-numero-2-da-seguranca-publica/"
+  ],
+  "tokens": [
+   "2",
+   "alckmi",
+   "delega",
+   "escolh",
+   "numero",
+   "public",
+   "segura"
+  ],
+  "video_id": "3U2bF-indxY",
+  "fotos": [
+   "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm"
+  ]
  }
 ]
