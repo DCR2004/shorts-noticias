@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-19T20:39:46.260382+00:00",
-  "manchete": "Dallagnol sem gabinete no Senado",
-  "titulo": "Deltan Dallagnol sem gabinete no Senado após pedidos formais",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/"
-  ],
-  "tokens": [
-   "alcolu",
-   "busca",
-   "dallag",
-   "deixa",
-   "enquan",
-   "gabine",
-   "reelei",
-   "votos"
-  ],
-  "video_id": "bUKpWKcC3FQ",
-  "fotos": [
-   "File:Ouvintes da Rádio Senado contam como é a situação das calçadas em suas cidades.webm",
-   "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165226925.jpg",
-   "File:Coletiva do dep. Deltan Dallagnol (PODE - PR) no salão verde.img20230517165245081.jpg",
-   "File:Senador Davi Alcolumbre (52757382146).jpg",
-   "File:Senador Davi Alcolumbre (52756845272).jpg"
-  ]
- },
- {
   "data": "2026-12-19T21:09:38.548885+00:00",
   "manchete": "PDT fora do primeiro escalao de Lula",
   "titulo": "PDT deve perder espaco no governo Lula no novo mandato",
@@ -11781,6 +11754,52 @@
    "File:20250731 091348 pagenumber-1.png",
    "File:Supremo Tribunal Federal - Brazil's Supreme Court (3492208700).jpg",
    "File:Prédio do Supremo Tribunal Federal (Brasilia).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T10:12:27.270444+00:00",
+  "manchete": "Governo mantém regras da Mega da Virada",
+  "titulo": "Mega da Virada: Governo mantém regras e prêmio de R$ 1 bilhão",
+  "categoria": "BRASIL",
+  "links": [
+   "https://revistaoeste.com/economia/mega-da-virada-governo-descarta-mudanca-nas-regras-do-premio-de-r-1-bilhao/",
+   "https://g1.globo.com/ac/acre/noticia/2026/12/31/grupo-aposta-na-mega-da-virada-ha-mais-de-5-anos-e-sonha-com-premio-de-r-1-bilhao-no-acre.ghtml",
+   "https://www.metropoles.com/brasil/ainda-da-tempo-saiba-como-apostar-na-mega-da-virada-de-r-1-bilhao",
+   "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026/",
+   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao"
+  ],
+  "tokens": [
+   "1",
+   "2026",
+   "5",
+   "acre",
+   "ainda",
+   "aposta",
+   "bilhao",
+   "contin",
+   "descar",
+   "feira",
+   "govern",
+   "grupo",
+   "mega",
+   "mudanc",
+   "nao",
+   "nova",
+   "premio",
+   "promet",
+   "regras",
+   "sexta",
+   "sonha",
+   "sortei",
+   "tempo",
+   "vale",
+   "virada"
+  ],
+  "video_id": "S5QAqDTx7xQ",
+  "fotos": [
+   "File:Ministro da Advocacia-Geral da União, José Levi.webm",
+   "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg",
+   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909316).jpg"
   ]
  }
 ]
