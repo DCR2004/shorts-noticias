@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-20T12:09:52.085351+00:00",
-  "manchete": "Congresso estende prazo para votar marco da IA",
-  "titulo": "Congresso estende prazo para votar marco da inteligência artificial",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/pra-comecar-a-semana/2026/12/20/congresso-estende-trabalhos-ate-2-para-votar-marco-da-ia-antes-do-recesso.htm"
-  ],
-  "tokens": [
-   "antes",
-   "ate",
-   "congre",
-   "estend",
-   "marco",
-   "recess",
-   "trabal",
-   "votar"
-  ],
-  "video_id": "G4L_opD6nLY",
-  "fotos": [
-   "File:Lobbe Neto - Camara dos Deputados 01.jpg",
-   "File:ImgNoticia-1541105351563-SergioMoro-Portal-Camara-dos-Deputados-2018.jpg"
-  ]
- },
- {
   "data": "2026-12-20T12:41:07.605734+00:00",
   "manchete": "Tereza Cristina na disputa do Senado",
   "titulo": "Tereza Cristina se lança à presidência do Senado e divide a direita",
@@ -11815,6 +11791,43 @@
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
    "File:Secretaria de Comunicação Social do Senado Federal (Secom) (52651265283).jpg",
    "File:Secretaria de Comunicação Social do Senado Federal (Secom) (52650290857).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T19:41:08.223043+00:00",
+  "manchete": "Jorge Viana garante rumo ambiental",
+  "titulo": "Jorge Viana assume Meio Ambiente e promete manter legado de Marina Silva",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/jorge-viana-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-contara-com-conselhos-de-marina-silva/",
+   "https://www.metropoles.com/brasil/jorge-viana-nega-retrocesso-ambiental-e-diz-que-buscara-conselhos-de-marina",
+   "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml"
+  ],
+  "tokens": [
+   "ambien",
+   "buscar",
+   "consel",
+   "contar",
+   "espera",
+   "havera",
+   "jorge",
+   "marina",
+   "minist",
+   "nao",
+   "nega",
+   "politi",
+   "retroc",
+   "silva",
+   "substi",
+   "viana"
+  ],
+  "video_id": "TSlXovKWqCI",
+  "fotos": [
+   "File:Marina Silva 2024.jpg",
+   "File:Marina Silva em Xapuri 01.jpg",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181167929).jpg",
+   "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53180385102).jpg",
+   "File:Entrevista com Marina Silva no debate De Chernobyl a Fukushima.mov.webm"
   ]
  }
 ]
