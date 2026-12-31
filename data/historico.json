@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-20T14:42:08.318425+00:00",
-  "manchete": "Tereza Cristina de olho no Senado",
-  "titulo": "Tereza Cristina busca apoio na esquerda para presidência do Senado",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/tereza-cristina-aposta-em-votos-da-esquerda-para-superar-direita-raiz-na-disputa-pelo-senado/"
-  ],
-  "tokens": [
-   "aposta",
-   "cristi",
-   "direit",
-   "disput",
-   "esquer",
-   "raiz",
-   "senado",
-   "supera",
-   "tereza",
-   "votos"
-  ],
-  "video_id": "x0gNIhTLhNg",
-  "fotos": [
-   "File:Chuvas em Minas Gerais.webm",
-   "File:2022 Cerimônia alusiva a Regularização Fundiária.jpg",
-   "File:PSD-Congresso- Reações dos partidos.webm",
-   "File:Tereza Cristina - 2019.jpg",
-   "File:Foto oficial 2 de Davi Alcolumbre (v. AgSen).jpg",
-   "File:Deputado Federal Davi Alcolumbre.jpg"
-  ]
- },
- {
   "data": "2026-12-20T15:11:37.596988+00:00",
   "manchete": "Lula critica empresários por ação sobre escala 6 por 1",
   "titulo": "Lula lamenta ação de empresários no STF contra o fim da escala 6 por 1",
@@ -11858,6 +11828,32 @@
   "video_id": "-nSSOePnBW8",
   "fotos": [
    "File:Presidente Bolsonaro anuncia retomada de obras paralisadas no Ceará.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T22:09:48.429646+00:00",
+  "manchete": "Orçamento de São Paulo para 2027 é sancionado",
+  "titulo": "Governo de SP sanciona orçamento recorde de 411 bilhões de reais para 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-de-sp-sanciona-orcamento-de-r-4112-bi-para-2027/",
+   "https://www.infomoney.com.br/politica/governo-de-sao-paulo-sanciona-orcamento-de-r-4112-bilhoes-para-2027/"
+  ],
+  "tokens": [
+   "2",
+   "2027",
+   "411",
+   "bilhoe",
+   "govern",
+   "orcame",
+   "paulo",
+   "sancio",
+   "sao"
+  ],
+  "video_id": "gkhmFBQL3Hg",
+  "fotos": [
+   "File:\"É gravíssimo eu ser a única deputada trans negra do mundo\", diz Erica Malunguinho.webm",
+   "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 14.webm"
   ]
  }
 ]
