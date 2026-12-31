@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-19T22:09:13.654352+00:00",
-  "manchete": "Dino vota para manter norma do TSE sobre redes",
-  "titulo": "Dino vota para manter proibição de redes recomendarem perfis de campanha",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/dino-vota-para-manter-norma-do-tse-que-proibe-redes-sociais-de-recomendar-por-algoritmo-perfis-oficiais-de-campanha/"
-  ],
-  "tokens": [
-   "algori",
-   "campan",
-   "dino",
-   "manter",
-   "norma",
-   "oficia",
-   "perfis",
-   "proibe",
-   "recome",
-   "redes",
-   "sociai",
-   "tse",
-   "vota"
-  ],
-  "video_id": "V3NwoZhTjLM",
-  "fotos": [
-   "File:Dino no STF e criminalização do bullying são destaques - Senado Aprova (11-12 a 15-12).webm"
-  ]
- },
- {
   "data": "2026-12-19T22:41:12.709343+00:00",
   "manchete": "Justiça cobra detalhes sobre show de Roger Waters",
   "titulo": "Justiça cobra detalhes do governo sobre show de Roger Waters na posse de Lula",
@@ -11782,6 +11754,51 @@
    "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
    "File:BRASIL EM PAUTA - Adriano Marcos Furtado, Diretor-Geral da Polícia Rodoviária Federal.webm",
    "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T11:39:36.070294+00:00",
+  "manchete": "Marina rebate Lula sobre estar cansada",
+  "titulo": "Marina Silva rebate Lula após ficar fora do Ministério do Meio Ambiente",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/preterida-para-o-meio-ambiente-marina-contesta-lula-e-nega-estar-cansada/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
+   "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-so-teve-certeza-de-que-ficaria-de-fora-do-governo-apos-anuncio-e-nega-a-aliados-que-esteja-cansada.shtml"
+  ],
+  "tokens": [
+   "aliado",
+   "ambien",
+   "anunci",
+   "apos",
+   "cansad",
+   "cansei",
+   "certez",
+   "concor",
+   "contes",
+   "estar",
+   "esteja",
+   "estou",
+   "ficar",
+   "ficari",
+   "fora",
+   "govern",
+   "lula",
+   "marina",
+   "meio",
+   "nega",
+   "novo",
+   "preter",
+   "rebate",
+   "seria",
+   "teve",
+   "viver"
+  ],
+  "video_id": "tcD8aXiH_RE",
+  "fotos": [
+   "File:Em Porto Alegre, Marina Silva é Manu 65.webm"
   ]
  }
 ]
