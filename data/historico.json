@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-20T01:40:01.902479+00:00",
-  "manchete": "STF cria colegiado para suspender precatórios",
-  "titulo": "STF cria colegiado para suspender precatórios e OAB contesta medida",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios/",
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios"
-  ],
-  "tokens": [
-   "colegi",
-   "cria",
-   "fachin",
-   "pagame",
-   "poder",
-   "precat",
-   "suspen"
-  ],
-  "video_id": "bgYYCMNrDns",
-  "fotos": [
-   "File:Vista lateral do Antigo Prédio da Ordem dos Advogados do Brasil.jpg",
-   "File:Ordem dos Advogados do Brasil - Natal - 20230921131351.jpg"
-  ]
- },
- {
   "data": "2026-12-20T02:09:37.129587+00:00",
   "manchete": "Mega da Virada sorteada em 1 de janeiro de 2027",
   "titulo": "Mega da Virada 2026 tera sorteio inédito em 1 de janeiro de 2027",
@@ -11814,6 +11790,31 @@
   "fotos": [
    "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
    "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T15:13:35.673413+00:00",
+  "manchete": "Impasse no PL adia definição da liderança",
+  "titulo": "Impasse no PL adia definição sobre liderança da minoria na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml"
+  ],
+  "tokens": [
+   "camara",
+   "deputa",
+   "gera",
+   "impass",
+   "lidera",
+   "minori"
+  ],
+  "video_id": "yfw38-KAERo",
+  "fotos": [
+   "File:Para Alberto Fraga, Estatuto do Desarmamento não cumpriu seu papel.webm",
+   "File:Alberto Fraga.jpg",
+   "File:Alberto fraga.jpg"
   ]
  }
 ]
