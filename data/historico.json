@@ -1,42 +1,5 @@
 [
  {
-  "data": "2026-12-20T15:40:22.798358+00:00",
-  "manchete": "Lula define nomes do novo ministério",
-  "titulo": "Lula confirma novos nomes para o governo em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
-   "https://www.metropoles.com/brasil/lula-confirma-faleiro-no-itamaraty-marinho-esther-e-margareth-permanecem",
-   "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml"
-  ],
-  "tokens": [
-   "3",
-   "audo",
-   "confir",
-   "cultur",
-   "dweck",
-   "esther",
-   "faleir",
-   "gestao",
-   "itamar",
-   "luiz",
-   "lula",
-   "margar",
-   "marinh",
-   "meneze",
-   "minist",
-   "perman",
-   "trabal",
-   "troca"
-  ],
-  "video_id": "HX8zsBOTchw",
-  "fotos": [
-   "File:Itamaraty.jpg",
-   "File:Itamaraty (47946683752).jpg"
-  ]
- },
- {
   "data": "2026-12-20T16:13:47.824911+00:00",
   "manchete": "Lula defende ter ficado sentado ao ver Trump no G20",
   "titulo": "Lula defende ter ficado sentado ao ver Donald Trump na cúpula do G20",
@@ -11855,5 +11818,33 @@
    "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
    "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm"
   ]
+ },
+ {
+  "data": "2026-12-31T23:09:53.911047+00:00",
+  "manchete": "Fachin defende reforma do Judiciário com diálogo",
+  "titulo": "Fachin defende diálogo entre Poderes para reforma do Judiciário",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/fachin-prega-dialogo-entre-poderes-e-diz-que-reforma-do-judiciario-deve-ser-feita-com-a-instituicao-nao-contra-ela/",
+   "https://revistaoeste.com/politica/judiciario-fachin-pede-modernizacao-colegialidade-e-dialogo-com-demais-poderes/"
+  ],
+  "tokens": [
+   "colegi",
+   "demais",
+   "deve",
+   "dialog",
+   "fachin",
+   "feita",
+   "instit",
+   "judici",
+   "modern",
+   "nao",
+   "pede",
+   "podere",
+   "prega",
+   "reform"
+  ],
+  "video_id": "PtrY2R0KtDM",
+  "fotos": []
  }
 ]
