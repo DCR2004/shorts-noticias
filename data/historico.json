@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-20T09:14:43.753570+00:00",
-  "manchete": "Governo prevê 8 anos para asfaltar BR-319",
-  "titulo": "Governo prevê 8 anos para asfaltar BR-319 e cita danos na Amazônia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/ambiente/2026/12/governo-lula-preve-8-anos-para-pavimentar-br-319-e-reconhece-danos-irreversiveis-ao-ambiente.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/governo-lula-preve-8-anos-para-pavimentar-br-319-e-reconhece-danos-irreversiveis-ao-ambiente.shtml"
-  ],
-  "tokens": [
-   "319",
-   "8",
-   "ambien",
-   "danos",
-   "govern",
-   "irreve",
-   "lula",
-   "pavime",
-   "preve",
-   "reconh"
-  ],
-  "video_id": "k01EnZsO_rY",
-  "fotos": [
-   "File:Manaus tem ala exclusiva para tratar a comunidade indígena.webm",
-   "File:Porto Velho, Rondônia, Brasil.jpg",
-   "File:'Metrobus' do Porto levanta velhos carris e uniformiza Avenida da Boavista.webm",
-   "File:50 - ESTAÇÃO TURISMO 2ª EDIÇÃO - PORTO VELHO SHOPPING 2023.jpg"
-  ]
- },
- {
   "data": "2026-12-20T09:42:05.737656+00:00",
   "manchete": "Regras do indulto de Natal do governo Lula",
   "titulo": "Lula deve manter exclusão de Bolsonaro e 8 de janeiro em indulto de Natal",
@@ -11784,6 +11755,40 @@
   "fotos": [
    "File:Filho do governador de São Paulo é sepultado em Pindamonhangaba.webm",
    "File:Congresso Nacional (29532230922).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T16:39:46.737664+00:00",
+  "manchete": "STF prepara reforma do Judiciário para 2027",
+  "titulo": "STF prepara ampla reforma do Judiciário para 2027 anunciada por Edson Fachin",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/no-ponto/como-sera-a-reforma-do-judiciario-que-fachin-prepara-para-2027/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
+   "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/lewandowski-sera-convidado-para-presidir-comissao-sobre-reforma-do-judiciario.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "centra",
+   "choque",
+   "comiss",
+   "convid",
+   "etica",
+   "fachin",
+   "fala",
+   "judici",
+   "lewand",
+   "prepar",
+   "presid",
+   "reform",
+   "republ",
+   "sera",
+   "stf"
+  ],
+  "video_id": "3NFTJKj23ok",
+  "fotos": [
+   "File:Supremo racionaliza rito para julgamento do mensalão em Questão de Ordem.webm"
   ]
  }
 ]
