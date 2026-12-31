@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-19T23:42:07.142522+00:00",
-  "manchete": "Lula se irrita com pressão sobre ministérios",
-  "titulo": "Lula demonstra irritação com pressões para formação de ministério",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-se-irrita-com-pressao-para-indicar-ministros-de-novo-governo/"
-  ],
-  "tokens": [
-   "govern",
-   "indica",
-   "irrita",
-   "lula",
-   "minist",
-   "novo",
-   "pressa"
-  ],
-  "video_id": "ydc8Yn7mCGw",
-  "fotos": [
-   "File:Arrival of Luiz Inácio Lula Da Silva, President of the Federative Republic of Brazil to the Philippines - 13 November 2026.webm",
-   "File:Rosângela Simões, Nayara Fernandes da Silva Leite, Criola.webm",
-   "File:Governo - Posse presidencial.webm"
-  ]
- },
- {
   "data": "2026-12-20T00:09:23.133325+00:00",
   "manchete": "Ex-governador do DF é alvo da Polícia Federal",
   "titulo": "PF investiga ex-governador Ibaneis Rocha em fraude no BRB e Banco Master",
@@ -11803,6 +11779,39 @@
   "video_id": "Y1Cvl8eOXYE",
   "fotos": [
    "File:-AoVivo- Declaração no Palácio do Planalto.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T13:19:45.269550+00:00",
+  "manchete": "Fachin suspende R$ 1,2 bi em precatórios",
+  "titulo": "STF suspende pagamento de R$ 1,2 bilhão em precatórios",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
+   "https://revistaoeste.com/politica/fachin-suspende-pagamento-de-r-12-bilhao-em-precatorios-da-funai/"
+  ],
+  "tokens": [
+   "1",
+   "2",
+   "acolhe",
+   "bilhao",
+   "fachin",
+   "funai",
+   "govern",
+   "lula",
+   "pagame",
+   "pedido",
+   "precat",
+   "suspen"
+  ],
+  "video_id": "Sbyx8JNmbB0",
+  "fotos": [
+   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
+   "File:Aécio Neves, Aécio, Conselho Nacional de Justiça, Comissão de Constituição e Justiça, Senado Federal, Senado, Brasília, Brasil (19538848948).jpg",
+   "File:Desenvolvimento dos indígenas é meta da Funai.webm",
+   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg",
+   "File:Memorial dos Povos Indígenas abrigará programa de trocas culturais (21837871443).jpg",
+   "File:Memorial dos Povos Indígenas abrigará programa de trocas culturais (22272203459).jpg"
   ]
  }
 ]
