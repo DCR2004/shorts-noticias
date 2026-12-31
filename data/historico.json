@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-20T10:09:59.952708+00:00",
-  "manchete": "MCMV terá obras industrializadas",
-  "titulo": "Governo planeja industrializar obras do Minha Casa, Minha Vida",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/governo-lula-quer-industrializar-obras-do-minha-casa-minha-vida/"
-  ],
-  "tokens": [
-   "casa",
-   "govern",
-   "indust",
-   "lula",
-   "minha",
-   "obras",
-   "quer",
-   "vida"
-  ],
-  "video_id": "meDsdLy3E0g",
-  "fotos": [
-   "File:Em Bangladesh, ONU realiza uma das maiores operações de sua história contra o cólera.webm"
-  ]
- },
- {
   "data": "2026-12-20T10:42:41.730536+00:00",
   "manchete": "Haddad avalia relação com Lula e futuro político",
   "titulo": "Haddad diz que superou expectativas de Lula e fala sobre futuro político",
@@ -11791,6 +11768,35 @@
    "File:20250731 091348 pagenumber-2.png",
    "File:Reunião entre o presidente Jair Bolsonaro e seu gabinete em 5 de julho de 2022.webm",
    "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T17:39:19.455182+00:00",
+  "manchete": "Murilo Galdino assume Ministério da Pesca",
+  "titulo": "Murilo Galdino é o novo ministro da Pesca e Aquicultura do governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/agro/quem-e-murilo-galdino-novo-ministro-da-pesca-e-aquicultura/",
+   "https://www.infomoney.com.br/politica/murilo-galdino-meta-e-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento/"
+  ],
+  "tokens": [
+   "aquicu",
+   "brasil",
+   "desenv",
+   "galdin",
+   "meta",
+   "minist",
+   "murilo",
+   "novo",
+   "pesca",
+   "transf",
+   "vocaca"
+  ],
+  "video_id": "AStCXgOr_rs",
+  "fotos": [
+   "File:Papeleta Republicanos congr 2011 VLC.jpeg",
+   "File:Recebe em audiência o ministro da Pesca e Aquicultura, Helder Barbalho. (16470193064).jpg",
+   "File:09.01.2023 - Reunião com Governadores, presidente da Câmara, vice do Senado, STF, ministros do STF, Casa Civil, Secretaria de Relações Institucionais, e ministro da Justiça (52650972501).jpg"
   ]
  }
 ]
