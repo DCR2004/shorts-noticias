@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-19T17:09:45.029011+00:00",
-  "manchete": "Congresso derruba veto e cria cadastro de torcedores",
-  "titulo": "Congresso derruba veto e cria Cadastro Nacional de Torcedores",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/congresso-derruba-veto-e-torna-obrigatorio-cadastro-nacional-de-torcedores/"
-  ],
-  "tokens": [
-   "cadast",
-   "congre",
-   "derrub",
-   "nacion",
-   "obriga",
-   "torced",
-   "torna",
-   "veto"
-  ],
-  "video_id": "2gX-KQ838-g",
-  "fotos": []
- },
- {
   "data": "2026-12-19T17:39:29.797974+00:00",
   "manchete": "STF discutirá auxílio de Brumadinho em janeiro",
   "titulo": "STF marca audiência sobre Brumadinho no dia em que tragédia completa 8 anos",
@@ -11721,6 +11700,59 @@
    "File:Erika Hilton 20 anos PSOL 2019 2.jpg",
    "File:Esplanada dos Ministérios - 50494787276.jpg",
    "File:Esplanada dos Ministérios (48205132557).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T00:39:41.808369+00:00",
+  "manchete": "Lula acusa EUA de mentir sobre ataque a Cuba",
+  "titulo": "Lula acusa EUA de inventarem mentira para justificar ataque a Cuba",
+  "categoria": "MUNDO",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/lula-diz-que-eua-inventaram-mentira-para-justificar-ofensiva-a-cuba/",
+   "https://www.metropoles.com/brasil/lula-acusa-eua-de-inventar-historia-para-justificar-ataque-a-cuba",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml",
+   "https://www.cnnbrasil.com.br/politica/lula-diz-que-ficou-muito-nervoso-com-ataque-dos-eua-a-cuba-e-critica-atuacao-do-conselho-de-seguranca-da-onu-cade-a-paz/",
+   "https://www.gazetadopovo.com.br/republica/lula-propoe-acordo-a-trump-para-evitar-acao-militar-dos-eua-em-cuba-revela-jornal-espanhol/"
+  ],
+  "tokens": [
+   "acao",
+   "acordo",
+   "acusa",
+   "ataque",
+   "atuaca",
+   "cade",
+   "consel",
+   "critic",
+   "cuba",
+   "espanh",
+   "eua",
+   "evitar",
+   "ficou",
+   "histor",
+   "invent",
+   "jornal",
+   "justif",
+   "lula",
+   "mente",
+   "mentir",
+   "milita",
+   "nervos",
+   "ofensi",
+   "onu",
+   "paz",
+   "propoe",
+   "revela",
+   "segura",
+   "trump"
+  ],
+  "video_id": "DCeiIDHhCpU",
+  "fotos": [
+   "File:President Donald J. Trump Departure Ceremony.webm",
+   "File:Donald Trump RNC July 2016.jpg",
+   "File:CUBA -- Díaz-Canel- \"Jamás vamos a renunciar al derecho soberano de defendernos\".webm",
+   "File:Donald Trump by Gage Skidmore 12.jpg",
+   "File:Miguel Díaz-Canel (2018-11-02).jpg",
+   "File:Vladimir Putin and Miguel Díaz-Canel, 2016.jpg"
   ]
  }
 ]
