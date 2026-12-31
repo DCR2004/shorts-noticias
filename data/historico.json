@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-19T19:40:45.787959+00:00",
-  "manchete": "Moraes solta ex-chefe da Polícia Civil do Rio",
-  "titulo": "Moraes revoga prisão preventiva de ex-chefe da Polícia Civil do Rio",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio/",
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio"
-  ],
-  "tokens": [
-   "chefe",
-   "civil",
-   "moraes",
-   "polici",
-   "prisao",
-   "revoga",
-   "rio"
-  ],
-  "video_id": "k6nFrh4sXec",
-  "fotos": [
-   "File:Polícia do Senado Federal (6309360776).jpg",
-   "File:Polícia do Senado Federal (6478897123).jpg"
-  ]
- },
- {
   "data": "2026-12-19T20:09:15.768030+00:00",
   "manchete": "Tarcísio explica lentidão em alagamentos",
   "titulo": "Tarcisio explica demora para agua baixar em alagamentos no Alto Tiete",
@@ -11785,6 +11761,31 @@
    "File:Rodovia Dona Genoveva Lima de Carvalho Dias SP-373 em Jaborandi - panoramio.jpg",
    "File:Ministerio da Justiça, Bissau.jpg",
    "File:DSCI2814 Ministerio da Justica.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T09:09:55.156822+00:00",
+  "manchete": "Novo Ministério da Segurança terá 5 secretarias",
+  "titulo": "Novo Ministerio da Seguranca Publica tera cinco secretarias e Alckmin no comando",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/cotidiano/2026/12/ministerio-da-seguranca-deve-ter-cinco-secretarias-e-dividir-espaco-com-justica.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/ministerio-da-seguranca-deve-ter-cinco-secretarias-e-dividir-espaco-com-justica.shtml"
+  ],
+  "tokens": [
+   "cinco",
+   "deve",
+   "dividi",
+   "espaco",
+   "justic",
+   "minist",
+   "secret",
+   "segura"
+  ],
+  "video_id": "Nr4LrhUknmc",
+  "fotos": [
+   "File:Entrevista com vice-presidente- Senadora Ana Amélia.webm",
+   "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm"
   ]
  }
 ]
