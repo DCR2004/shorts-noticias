@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-19T21:09:38.548885+00:00",
-  "manchete": "PDT fora do primeiro escalao de Lula",
-  "titulo": "PDT deve perder espaco no governo Lula no novo mandato",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/desempenho-nas-eleicoes-e-escandalo-do-inss-fazem-pdt-perder-espaco-no-governo.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/desempenho-nas-eleicoes-e-escandalo-do-inss-fazem-pdt-perder-espaco-no-governo.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/desempenho-nas-eleicoes-e-escandalo-do-inss-fazem-pdt-perder-espaco-no-governo.shtml"
-  ],
-  "tokens": [
-   "desemp",
-   "eleico",
-   "escand",
-   "espaco",
-   "fazem",
-   "govern",
-   "inss",
-   "pdt",
-   "perder"
-  ],
-  "video_id": "kkZi5gG6DEo",
-  "fotos": [
-   "File:Presidente Lula participa de coroação do rei Charles III.webm",
-   "File:Posse Ministro Paulo Pimenta.jpg",
-   "File:Capsicum baccatum in Saúde flea market, São Paulo, Brazil.jpg",
-   "File:Eleição estadual Rio Grande do Sul 2014 Senado.png"
-  ]
- },
- {
   "data": "2026-12-19T21:39:51.401367+00:00",
   "manchete": "Governo publica MP para socorrer o BRB",
   "titulo": "Governo publica MP com regras para acordo que busca salvar o BRB",
@@ -11800,6 +11771,31 @@
    "File:Ministro da Advocacia-Geral da União, José Levi.webm",
    "File:Líderes de povos e organizações indígenas vão à sede da Advocacia Geral da União.jpg",
    "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761909316).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T10:43:27.446306+00:00",
+  "manchete": "Procuradores do MPF recebem mais de 100 mil reais",
+  "titulo": "Procuradores do MPF recebem salários acima de 100 mil reais",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.metropoles.com/colunas/bruno-luiz/apos-decisao-do-stf-171-procuradores-do-mpf-receberam-mais-de-r-100-mil"
+  ],
+  "tokens": [
+   "100",
+   "171",
+   "apos",
+   "decisa",
+   "mil",
+   "mpf",
+   "procur",
+   "recebe",
+   "stf"
+  ],
+  "video_id": "Q3lbc5wZnCQ",
+  "fotos": [
+   "File:Supremo Tribunal Federal (5944394217).jpg",
+   "File:Supremo Tribunal Federal 1104.jpg"
   ]
  }
 ]
