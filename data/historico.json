@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-20T13:38:58.471177+00:00",
-  "manchete": "Flávio arrecada R$ 30 mil em lives nos EUA",
-  "titulo": "Flávio Bolsonaro arrecada mais de 30 mil reais em lives nos Estados Unidos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/flavio-recebe-r-30-mil-em-doacoes-de-apoiadores-desde-ida-aos-eua/"
-  ],
-  "tokens": [
-   "30",
-   "apoiad",
-   "desde",
-   "doacoe",
-   "eua",
-   "flavio",
-   "ida",
-   "mil",
-   "recebe"
-  ],
-  "video_id": "CbIKMvycV4U",
-  "fotos": [
-   "File:Flávio Bolsonaro cita ministro ao aventar possibilidade de anulação do resultado das eleições.webm",
-   "File:Bolsonaro e seus filhos Eduardo e Flávio.jpg",
-   "File:FINALISTA DO PRÊMIO VLADIMIR HERZOG- Parou por quê? A reforma agrária no governo Bolsonaro.webm",
-   "File:Eduardo Bolsonaro Green Card.jpg"
-  ]
- },
- {
   "data": "2026-12-20T14:09:52.442364+00:00",
   "manchete": "Senado pode votar marco legal da IA nesta terça",
   "titulo": "Senado marca sessão e pode votar marco da inteligência artificial",
@@ -11859,6 +11832,32 @@
    "File:COP31 - Marina Silva 01.jpg",
    "File:Jorge Viana 2013.JPG",
    "File:Jorge Viana 1992.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T21:12:40.356382+00:00",
+  "manchete": "Kassab prevê ampliação do PSD no Senado",
+  "titulo": "Kassab prevê ampliação do PSD no Senado apesar de negativas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml"
+  ],
+  "tokens": [
+   "amplia",
+   "bancad",
+   "certa",
+   "filiac",
+   "kassab",
+   "preve",
+   "senado",
+   "trata"
+  ],
+  "video_id": "45JyRg8eGw8",
+  "fotos": [
+   "File:Gilberto Kassab (38973112205).jpg",
+   "File:Marta Suplicy x Gilberto Kassab.jpg"
   ]
  }
 ]
