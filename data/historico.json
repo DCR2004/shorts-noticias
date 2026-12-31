@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-19T23:10:00.521353+00:00",
-  "manchete": "Aliadas de Janja são cotadas para cargos",
-  "titulo": "Aliadas de Janja sao cotadas para cargos no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/aliadas-de-janja-sao-cotadas-para-ocupar-cargos-no-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "aliada",
-   "cargos",
-   "cotada",
-   "janja",
-   "lula",
-   "ocupar",
-   "sao"
-  ],
-  "video_id": "RIeko15fh-k",
-  "fotos": [
-   "File:Presidente Lula votou na manhã de domingo (6) em São Bernardo do Campo (SP).webm",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859197040).jpg",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145434).jpg",
-   "File:Margareth Menezes - Show de Cidadania 2000.jpg",
-   "File:Margareth Menezes at 2025 Cannes Red Carpet for O Agente Secreto.jpg"
-  ]
- },
- {
   "data": "2026-12-19T23:42:07.142522+00:00",
   "manchete": "Lula se irrita com pressão sobre ministérios",
   "titulo": "Lula demonstra irritação com pressões para formação de ministério",
@@ -11804,5 +11777,32 @@
   ],
   "video_id": "_jn0WGIo2vo",
   "fotos": []
+ },
+ {
+  "data": "2026-12-31T12:44:41.164719+00:00",
+  "manchete": "Lei taxa streamings e exige cota nacional",
+  "titulo": "Lula sanciona lei que taxa streamings e exige cota nacional",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lula-sanciona-lei-que-cria-taxa-de-ate-3-para-servicos-de-streaming/",
+   "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings"
+  ],
+  "tokens": [
+   "3",
+   "ate",
+   "cota",
+   "cria",
+   "lei",
+   "lula",
+   "nacion",
+   "sancio",
+   "servic",
+   "stream",
+   "taxa"
+  ],
+  "video_id": "Y1Cvl8eOXYE",
+  "fotos": [
+   "File:-AoVivo- Declaração no Palácio do Planalto.webm"
+  ]
  }
 ]
