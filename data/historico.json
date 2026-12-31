@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-20T14:09:52.442364+00:00",
-  "manchete": "Senado pode votar marco legal da IA nesta terça",
-  "titulo": "Senado marca sessão e pode votar marco da inteligência artificial",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/no-ponto/senado-marca-sessao-na-semana-do-natal-e-pode-voltar-a-votar-marco-da-ia/"
-  ],
-  "tokens": [
-   "marca",
-   "marco",
-   "natal",
-   "pode",
-   "semana",
-   "senado",
-   "sessao",
-   "voltar",
-   "votar"
-  ],
-  "video_id": "mkVz5ERfOqg",
-  "fotos": [
-   "File:2025-11-06, Senado Federal do Brasil - 112.jpg",
-   "File:2025-11-06, Senado Federal do Brasil - 039.jpg"
-  ]
- },
- {
   "data": "2026-12-20T14:42:08.318425+00:00",
   "manchete": "Tereza Cristina de olho no Senado",
   "titulo": "Tereza Cristina busca apoio na esquerda para presidência do Senado",
@@ -11858,6 +11833,31 @@
   "fotos": [
    "File:Gilberto Kassab (38973112205).jpg",
    "File:Marta Suplicy x Gilberto Kassab.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T21:38:41.579544+00:00",
+  "manchete": "Governo renova concessão da Enel Ceará por 30 anos",
+  "titulo": "Governo renova concessão da Enel Ceará por 30 anos com novos investimentos",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://revistaoeste.com/brasil/governo-renova-concessao-da-enel-no-ceara-por-30-anos/",
+   "https://www.cnnbrasil.com.br/infra/ministerio-de-minas-e-energia-renova-concessao-da-enel-ceara-por-30-anos/"
+  ],
+  "tokens": [
+   "30",
+   "ceara",
+   "conces",
+   "enel",
+   "energi",
+   "govern",
+   "minas",
+   "minist",
+   "renova"
+  ],
+  "video_id": "-nSSOePnBW8",
+  "fotos": [
+   "File:Presidente Bolsonaro anuncia retomada de obras paralisadas no Ceará.webm"
   ]
  }
 ]
