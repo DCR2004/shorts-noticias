@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-20T01:10:08.677095+00:00",
-  "manchete": "TSE aceita ação contra Flávio Bolsonaro",
-  "titulo": "TSE admite ação contra Flávio Bolsonaro e prefeito de Salvador",
-  "categoria": "POLITICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/"
-  ],
-  "tokens": [
-   "acao",
-   "admite",
-   "bolson",
-   "flavio",
-   "onibus",
-   "prefei",
-   "reduca",
-   "salvad",
-   "tse",
-   "turno"
-  ],
-  "video_id": "2VYnUr-XtSg",
-  "fotos": [
-   "File:Fuga de Flávio Bolsonaro desorganiza ala bolsonarista.webm",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
-   "File:CONOCE DEL ARTE EN EL SALVADOR - Historia y actualidad del Arte Salvadoreño.webm",
-   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg",
-   "File:João Carlos Bacelar e o deputado Bruno Reis na Lavagem do Bonfim 2012 (6714094133).jpg",
-   "File:Bruno Reis (foto oficial para o TSE).png"
-  ]
- },
- {
   "data": "2026-12-20T01:40:01.902479+00:00",
   "manchete": "STF cria colegiado para suspender precatórios",
   "titulo": "STF cria colegiado para suspender precatórios e OAB contesta medida",
@@ -11821,6 +11791,29 @@
   "fotos": [
    "File:Para Aloysio Nunes, indicação de Alexandre de Moraes para o STF foi acertada.webm",
    "File:Negacionismo eleitoral no Alvorada em 2022.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T14:42:56.846628+00:00",
+  "manchete": "Governo define socorro de 3 bilhões para aéreas",
+  "titulo": "Governo aprova regras para socorro de 3 bilhões de reais a companhias aéreas",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://revistaoeste.com/economia/governo-define-socorro-de-r-3-bilhoes-a-companhias-aereas/"
+  ],
+  "tokens": [
+   "3",
+   "aereas",
+   "bilhoe",
+   "compan",
+   "define",
+   "govern",
+   "socorr"
+  ],
+  "video_id": "XYkvIfk5yOI",
+  "fotos": [
+   "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
+   "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
   ]
  }
 ]
