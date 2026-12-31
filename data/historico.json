@@ -1,25 +1,5 @@
 [
  {
-  "data": "2026-12-20T11:39:58.758061+00:00",
-  "manchete": "Lula chama emendas de quase um assalto",
-  "titulo": "Lula critica emendas parlamentares e aponta tensão com o Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/analise-emendas-podem-criar-tensao-lula-congresso/"
-  ],
-  "tokens": [
-   "analis",
-   "congre",
-   "criar",
-   "emenda",
-   "lula",
-   "podem",
-   "tensao"
-  ],
-  "video_id": "8TVI8ePQv9g",
-  "fotos": []
- },
- {
   "data": "2026-12-20T12:09:52.085351+00:00",
   "manchete": "Congresso estende prazo para votar marco da IA",
   "titulo": "Congresso estende prazo para votar marco da inteligência artificial",
@@ -11808,6 +11788,33 @@
    "File:Mosque omar bin abdul aziz (Cebalet Ouled Asker) 01.jpg",
    "File:Sede do Governo do Amazonas - panoramio.jpg",
    "File:Mapa das eleições para o governo do Amazonas em 1962.png"
+  ]
+ },
+ {
+  "data": "2026-12-31T19:11:55.834798+00:00",
+  "manchete": "Lula deve indicar João Brant para a ANPD",
+  "titulo": "Lula pretende indicar João Brant para chefiar a ANPD",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-pretende-indicar-secretario-da-secom-para-chefiar-anpd/"
+  ],
+  "tokens": [
+   "anpd",
+   "chefia",
+   "indica",
+   "lula",
+   "preten",
+   "secom",
+   "secret"
+  ],
+  "video_id": "SeXMlWEHwog",
+  "fotos": [
+   "File:Ministros falam sobre a situação do Rio Grande do Sul.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00002.jpg",
+   "File:Presidente do parlamento português visita Senado para tratar do bicentenário da Independência.webm",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00011 (1).jpg",
+   "File:Secretaria de Comunicação Social do Senado Federal (Secom) (52651265283).jpg",
+   "File:Secretaria de Comunicação Social do Senado Federal (Secom) (52650290857).jpg"
   ]
  }
 ]
