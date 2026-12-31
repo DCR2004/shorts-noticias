@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-20T13:12:46.203570+00:00",
-  "manchete": "Sâmia Bomfim diz que Psol não vai morrer",
-  "titulo": "Samia Bomfim diz que Psol nao vai morrer apos saida de Boulos e Erika Hilton",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/apos-saida-de-boulos-e-erika-hilton-samia-diz-que-psol-nao-vai-morrer/"
-  ],
-  "tokens": [
-   "apos",
-   "boulos",
-   "erika",
-   "hilton",
-   "morrer",
-   "nao",
-   "psol",
-   "saida",
-   "samia"
-  ],
-  "video_id": "yPqWAjkmdRc",
-  "fotos": [
-   "File:Visão Panorâmica de São Bernardo do Campo.jpg",
-   "File:São Bernardo do Campo (São Paulo).jpg"
-  ]
- },
- {
   "data": "2026-12-20T13:38:58.471177+00:00",
   "manchete": "Flávio arrecada R$ 30 mil em lives nos EUA",
   "titulo": "Flávio Bolsonaro arrecada mais de 30 mil reais em lives nos Estados Unidos",
@@ -11845,6 +11820,45 @@
    "File:Gleisi Hoffmann in 2024.jpg",
    "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
    "File:Gleisi Hoffmann na 10 ª edição do Congresso Internacional Brasil Competitivo.JPG"
+  ]
+ },
+ {
+  "data": "2026-12-31T20:39:25.498499+00:00",
+  "manchete": "Marina Silva rebate Lula sobre cansaço",
+  "titulo": "Marina Silva rebate Lula após ficar de fora do governo e negar cansaço",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://mais.uol.com.br/v/17436105",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/alegar-que-marina-esta-cansada-e-injustificavel-diz-leitora-sobre-ministerio-de-lula.shtml",
+   "https://www.cartacapital.com.br/politica/fora-do-governo-marina-rebate-fala-de-lula-sobre-cansaco-nao-posso-concordar/"
+  ],
+  "tokens": [
+   "alegar",
+   "cansac",
+   "cansad",
+   "concor",
+   "estar",
+   "fala",
+   "fora",
+   "govern",
+   "injust",
+   "leitor",
+   "lula",
+   "marina",
+   "minist",
+   "nao",
+   "posso",
+   "rebate",
+   "silva"
+  ],
+  "video_id": "3YRnoBjg3pk",
+  "fotos": [
+   "File:Marina Silva relembra sua amizade com Chico Mendes.webm",
+   "File:COP31 - Marina Silva 02.jpg",
+   "File:Viana rebate críticas sobre indicação de Jucá para relatoria na CCJ.webm",
+   "File:COP31 - Marina Silva 01.jpg",
+   "File:Jorge Viana 2013.JPG",
+   "File:Jorge Viana 1992.jpg"
   ]
  }
 ]
