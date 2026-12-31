@@ -1,45 +1,5 @@
 [
  {
-  "data": "2026-12-19T21:39:51.401367+00:00",
-  "manchete": "Governo publica MP para socorrer o BRB",
-  "titulo": "Governo publica MP com regras para acordo que busca salvar o BRB",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
-   "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
-   "https://www.metropoles.com/colunas/grande-angular/lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf"
-  ],
-  "tokens": [
-   "acordo",
-   "apos",
-   "assina",
-   "brb",
-   "busca",
-   "fux",
-   "garant",
-   "govern",
-   "homolo",
-   "juridi",
-   "lula",
-   "medida",
-   "provis",
-   "public",
-   "regula",
-   "salvar",
-   "socorr",
-   "stf"
-  ],
-  "video_id": "sy8ly973-dE",
-  "fotos": [
-   "File:Economia - nova presidência na Caixa.webm",
-   "File:Eleição 1994 - Apuração na 25a Zona Eleitoral - 5.jpg",
-   "File:I Jornada de Direito Processual Civil.jpg",
-   "File:Caixa Econômica Federal do SCS.jpg",
-   "File:Caixa Econômica Araçatuba.jpg"
-  ]
- },
- {
   "data": "2026-12-19T22:09:13.654352+00:00",
   "manchete": "Dino vota para manter norma do TSE sobre redes",
   "titulo": "Dino vota para manter proibição de redes recomendarem perfis de campanha",
@@ -11796,6 +11756,32 @@
   "fotos": [
    "File:Supremo Tribunal Federal (5944394217).jpg",
    "File:Supremo Tribunal Federal 1104.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T11:13:55.312594+00:00",
+  "manchete": "Brasília inicia preparativos para posse de Lula",
+  "titulo": "Brasília inicia preparativos e segurança para a posse de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/veja-fotos-dos-preparativos-para-posse-de-lula-em-brasilia/",
+   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prepara-esquema-de-seguranca-para-posse-de-lula"
+  ],
+  "tokens": [
+   "brasil",
+   "esquem",
+   "fotos",
+   "lula",
+   "posse",
+   "prepar",
+   "segura"
+  ],
+  "video_id": "so2f6p_GRcA",
+  "fotos": [
+   "File:Governo - Segurança reforçada em Brasília.webm",
+   "File:Polícia Federal na sede da Construtora Odebrecht 2.jpg",
+   "File:BRASIL EM PAUTA - Adriano Marcos Furtado, Diretor-Geral da Polícia Rodoviária Federal.webm",
+   "File:Operacoes-especiais-da-policia-federal-do-brasil-de-2003-a-2021.jpg"
   ]
  }
 ]
