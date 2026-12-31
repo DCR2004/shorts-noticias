@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-20T00:09:23.133325+00:00",
-  "manchete": "Ex-governador do DF é alvo da Polícia Federal",
-  "titulo": "PF investiga ex-governador Ibaneis Rocha em fraude no BRB e Banco Master",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml"
-  ],
-  "tokens": [
-   "brb",
-   "empres",
-   "fraude",
-   "govern",
-   "preso",
-   "queria",
-   "suplen"
-  ],
-  "video_id": "0226YNwP5Fo",
-  "fotos": []
- },
- {
   "data": "2026-12-20T00:40:37.406639+00:00",
   "manchete": "Lula destaca nova escala de trabalho",
   "titulo": "Lula comemora primeira semana de escala de trabalho 5 por 2",
@@ -11812,6 +11790,33 @@
    "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg",
    "File:Memorial dos Povos Indígenas abrigará programa de trocas culturais (21837871443).jpg",
    "File:Memorial dos Povos Indígenas abrigará programa de trocas culturais (22272203459).jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T13:39:50.873761+00:00",
+  "manchete": "Rafael Fonteles no MEC",
+  "titulo": "Rafael Fonteles e anunciado por Lula para comandar o Ministerio da Educacao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml"
+  ],
+  "tokens": [
+   "anunci",
+   "apos",
+   "discur",
+   "emocio",
+   "fontel",
+   "lula",
+   "mec",
+   "palavr",
+   "presid",
+   "rafael",
+   "relemb"
+  ],
+  "video_id": "dPLbnvXTqfQ",
+  "fotos": [
+   "File:Fachada do Ministério da Educação (MEC) (15837724253).jpg",
+   "File:Fachada do Ministério da Educação (MEC) (15835268074).jpg"
   ]
  }
 ]
