@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-20T12:41:07.605734+00:00",
-  "manchete": "Tereza Cristina na disputa do Senado",
-  "titulo": "Tereza Cristina se lança à presidência do Senado e divide a direita",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/tereza-diz-que-pode-ter-votos-que-marinho-nao-tera-no-senado.ghtm",
-   "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml"
-  ],
-  "tokens": [
-   "atrair",
-   "comand",
-   "cristi",
-   "disput",
-   "entrev",
-   "leia",
-   "marinh",
-   "nao",
-   "pode",
-   "senado",
-   "tera",
-   "tereza",
-   "votari",
-   "votos"
-  ],
-  "video_id": "ZTL6W6C7AEY",
-  "fotos": [
-   "File:Ministra da Agricultura, Tereza Cristina.webm",
-   "File:Tereza Cristina (politician) in 2025 Plenário do Senado.jpg",
-   "File:Zenaide Maia, Izalci Lucas and Tereza Cristina Plenário do Senado.jpg",
-   "File:2021-04-30 Leilão de Concessão dos Serviços de Saneamento em 35 Municípios do estado do Rio de Janeiro - 45.jpg",
-   "File:Senadores da 57ª Legislatura (52689302344).jpg"
-  ]
- },
- {
   "data": "2026-12-20T13:12:46.203570+00:00",
   "manchete": "Sâmia Bomfim diz que Psol não vai morrer",
   "titulo": "Samia Bomfim diz que Psol nao vai morrer apos saida de Boulos e Erika Hilton",
@@ -11828,6 +11794,57 @@
    "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53181167929).jpg",
    "File:11 09 2023 - Ministra da Gestão e da Inovação, Esther Dweck, em reunião com as ministras do Meio Ambiente e Mudança do Clima e; Planejamento e Orçamento. (53180385102).jpg",
    "File:Entrevista com Marina Silva no debate De Chernobyl a Fukushima.mov.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T20:10:00.648284+00:00",
+  "manchete": "Gleisi revela tumor e quimioterapia",
+  "titulo": "Gleisi Hoffmann revela cirurgia para retirar tumor do intestino e quimioterapia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/gleisi-hoffmann-revela-cirurgia-para-retirar-tumor-e-quimioterapia-volto-a-ativa.htm",
+   "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+   "https://www.gazetadopovo.com.br/republica/gleisi-revela-que-retirou-tumor-do-intestino-e-passou-por-quimioterapia/",
+   "https://www.infomoney.com.br/politica/gleisi-hoffmann-revela-cirurgia-para-retirar-tumor-e-quimioterapia-volto-a-ativa/",
+   "https://www.poder360.com.br/poder-gente/gleisi-revela-que-retirou-tumor-do-intestino/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
+   "https://www.cnnbrasil.com.br/politica/gleisi-anuncia-que-passou-por-uma-cirurgia-de-emergencia-para-retirada-de-tumor-no-intestino-correu-tudo-bem/",
+   "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml"
+  ],
+  "tokens": [
+   "agora",
+   "alguns",
+   "anunci",
+   "apos",
+   "ativa",
+   "bem",
+   "cirurg",
+   "correu",
+   "emerge",
+   "encerr",
+   "gleisi",
+   "hoffma",
+   "intest",
+   "mesmo",
+   "pacien",
+   "passou",
+   "precis",
+   "quimio",
+   "retira",
+   "retiro",
+   "revela",
+   "tirou",
+   "tudo",
+   "tumor",
+   "volto"
+  ],
+  "video_id": "QawYvxSbVEg",
+  "fotos": [
+   "File:O Ambiente Político e Eleições de 2022 - ACM Neto, Bruno Araújo, Gilberto Kassab e Gleisi Hoffmann.webm",
+   "File:Gleisi Hoffmann in 2024.jpg",
+   "File:Bicentenário da Independência - Relíquia de Dom Pedro no Palácio do Planalto.webm",
+   "File:Gleisi Hoffmann na 10 ª edição do Congresso Internacional Brasil Competitivo.JPG"
   ]
  }
 ]
