@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-19T19:09:35.264796+00:00",
-  "manchete": "Neymar chama Nikolas de futuro presidente",
-  "titulo": "Neymar chama Nikolas Ferreira de futuro presidente em evento de póquer",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/neymar-chama-nikolas-ferreira-de-futuro-presidente-em-festa-de-poquer",
-   "https://www.poder360.com.br/poder-gente/neymar-chama-nikolas-ferreira-de-futuro-presidente/"
-  ],
-  "tokens": [
-   "chama",
-   "ferrei",
-   "festa",
-   "futuro",
-   "neymar",
-   "nikola",
-   "poquer",
-   "presid"
-  ],
-  "video_id": "bdOoud1gsmc",
-  "fotos": [
-   "File:“Nunca ganhei 1 centavo do Neymar”, revela David Brazil.webm",
-   "File:Nikole Ferreira (cropped).jpg",
-   "File:Nikolas Ferreira, vereador (cropped).jpg"
-  ]
- },
- {
   "data": "2026-12-19T19:40:45.787959+00:00",
   "manchete": "Moraes solta ex-chefe da Polícia Civil do Rio",
   "titulo": "Moraes revoga prisão preventiva de ex-chefe da Polícia Civil do Rio",
@@ -11777,6 +11751,40 @@
   "video_id": "ukPuFKlVvp4",
   "fotos": [
    "File:Governo - População na posse.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T02:39:27.332398+00:00",
+  "manchete": "Novo ministro da Justica enfrenta desconfiancas",
+  "titulo": "Marco Aurelio de Carvalho e o novo cenario no Ministerio da Justica",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml"
+  ],
+  "tokens": [
+   "amigo",
+   "apos",
+   "descon",
+   "fundad",
+   "jato",
+   "justic",
+   "lava",
+   "lula",
+   "minist",
+   "oposic",
+   "prerro",
+   "sera",
+   "stf"
+  ],
+  "video_id": "2mFjWi2vM30",
+  "fotos": [
+   "File:Conheça as ações do Ministério da Justiça no enfrentamento à -Covid19.webm",
+   "File:Rodovia Dona Genoveva Lima de Carvalho Dias - SP-373 - panoramio (3).jpg",
+   "File:Rodovia Dona Genoveva Lima de Carvalho Dias SP-373 em Jaborandi - panoramio.jpg",
+   "File:Ministerio da Justiça, Bissau.jpg",
+   "File:DSCI2814 Ministerio da Justica.jpg"
   ]
  }
 ]
