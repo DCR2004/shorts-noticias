@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-19T22:41:12.709343+00:00",
-  "manchete": "Justiça cobra detalhes sobre show de Roger Waters",
-  "titulo": "Justiça cobra detalhes do governo sobre show de Roger Waters na posse de Lula",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/",
-   "https://www.gazetadopovo.com.br/republica/vereador-aciona-justica-para-que-uniao-de-detalhes-sobre-show-de-rogers-waters/"
-  ],
-  "tokens": [
-   "aciona",
-   "detalh",
-   "govern",
-   "justic",
-   "lula",
-   "manda",
-   "posse",
-   "roger",
-   "rogers",
-   "show",
-   "uniao",
-   "veread",
-   "waters"
-  ],
-  "video_id": "4tn4EDHLt8o",
-  "fotos": [
-   "File:Let's Talk It Over with Frank Barat, Yanis Varoufakis, Roger Waters, Noura Erakat - DiEM25.webm",
-   "File:Roger Waters, May 18 2008.jpg",
-   "File:20 anos de Visibilidade Trans - limitações, mudanças e possibilidades.webm",
-   "File:180505 Roger Waters Gdansk Konstytucja KOD.jpg",
-   "File:Edifício do Centro Cultural da Justiça Federal - Rio de Janeiro - 20220911114940.jpg",
-   "File:Edifício do Centro Cultural da Justiça Federal - Rio de Janeiro - 20220911112938.jpg"
-  ]
- },
- {
   "data": "2026-12-19T23:10:00.521353+00:00",
   "manchete": "Aliadas de Janja são cotadas para cargos",
   "titulo": "Aliadas de Janja sao cotadas para cargos no governo Lula",
@@ -11800,5 +11766,43 @@
   "fotos": [
    "File:Em Porto Alegre, Marina Silva é Manu 65.webm"
   ]
+ },
+ {
+  "data": "2026-12-31T12:12:23.961872+00:00",
+  "manchete": "Governo prorroga desoneração até 31 de janeiro",
+  "titulo": "Governo prorroga desoneracao da gasolina e etanol ate 31 de janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
+   "https://www.poder360.com.br/poder-economia/desoneracao-da-gasolina-vai-ate-31-de-janeiro-com-novo-corte/",
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/",
+   "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml"
+  ],
+  "tokens": [
+   "0",
+   "1",
+   "10",
+   "31",
+   "8",
+   "ate",
+   "benefi",
+   "corte",
+   "custo",
+   "desone",
+   "etanol",
+   "fim",
+   "gasoli",
+   "govern",
+   "janeir",
+   "litro",
+   "mantem",
+   "mas",
+   "novo",
+   "prorro",
+   "reduz"
+  ],
+  "video_id": "_jn0WGIo2vo",
+  "fotos": []
  }
 ]
