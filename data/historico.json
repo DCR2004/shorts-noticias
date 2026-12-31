@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-19T18:41:37.758362+00:00",
-  "manchete": "Governo quer adiar novos impostos para março",
-  "titulo": "Reforma tributária: governo quer adiar novos impostos para março de 2027",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml"
-  ],
-  "tokens": [
-   "acolhe",
-   "comece",
-   "confed",
-   "consum",
-   "federa",
-   "govern",
-   "impost",
-   "marco",
-   "novo",
-   "pedido",
-   "propor",
-   "reform",
-   "tribut"
-  ],
-  "video_id": "FCeAG-BvGUI",
-  "fotos": [
-   "File:BOLETIM REPÓRTER NBR 12h - 8 de novembro de 2017.webm",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762231320).jpg",
-   "File:Ministros visitam o Ceará para verificar a situação da Segurança Pública.webm",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762221690).jpg"
-  ]
- },
- {
   "data": "2026-12-19T19:09:35.264796+00:00",
   "manchete": "Neymar chama Nikolas de futuro presidente",
   "titulo": "Neymar chama Nikolas Ferreira de futuro presidente em evento de póquer",
@@ -11782,6 +11751,32 @@
   "fotos": [
    "File:Esplanada dos Ministérios (52232498374).jpg",
    "File:Esplanada dos Ministérios - 50494031418.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T02:09:49.227992+00:00",
+  "manchete": "Governo quer levar ColaboraGov aos estados",
+  "titulo": "Governo federal quer levar modelo administrativo do ColaboraGov para os estados",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mercado/2026/12/governo-quer-levar-a-estados-modelo-de-nucleo-que-unifica-area-administrativa-de-ministerios.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-quer-levar-a-estados-modelo-de-nucleo-que-unifica-area-administrativa-de-ministerios.shtml"
+  ],
+  "tokens": [
+   "admini",
+   "area",
+   "estado",
+   "govern",
+   "levar",
+   "minist",
+   "modelo",
+   "nucleo",
+   "quer",
+   "unific"
+  ],
+  "video_id": "ukPuFKlVvp4",
+  "fotos": [
+   "File:Governo - População na posse.webm"
   ]
  }
 ]
