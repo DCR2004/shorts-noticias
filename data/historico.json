@@ -1,53 +1,5 @@
 [
  {
-  "data": "2026-12-20T02:09:37.129587+00:00",
-  "manchete": "Mega da Virada sorteada em 1 de janeiro de 2027",
-  "titulo": "Mega da Virada 2026 tera sorteio inédito em 1 de janeiro de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/flavio-critica-orcamento-de-2027-e-alerta-para-alta-de-impostos/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/o-barquinho-em-2027.shtml",
-   "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-sera-sorteada-em-1o-de-janeiro-de-2027-entenda/",
-   "https://www.cartacapital.com.br/esporte/flamengo-renova-com-tres-pecas-importantes-do-elenco-para-2027/",
-   "https://www.gazetadopovo.com.br/vozes/tubo-de-ensaio/eventos-ciencia-religiao-2027/"
-  ],
-  "tokens": [
-   "2026",
-   "2027",
-   "agenda",
-   "alerta",
-   "alta",
-   "barqui",
-   "cienci",
-   "critic",
-   "elenco",
-   "entend",
-   "evento",
-   "flamen",
-   "flavio",
-   "import",
-   "impost",
-   "janeir",
-   "mega",
-   "orcame",
-   "pecas",
-   "renova",
-   "sera",
-   "sortea",
-   "tres",
-   "virada"
-  ],
-  "video_id": "ZOZ8QbL57gQ",
-  "fotos": [
-   "File:Divulgado calendário do Bolsa Família para 2021.webm",
-   "File:Caixa Economica Federal, Camaquã.JPG",
-   "File:Vitória de Lula 02.webm",
-   "File:Senado Federal do Brasil Fotos produzidas pelo Senado (16633140182).jpg",
-   "File:Facade of the Edifício Banco Sul Americano, Avenida Paulista, São Paulo.jpg",
-   "File:Avenida Paulista 1902 restored version.jpg"
-  ]
- },
- {
   "data": "2026-12-20T02:39:15.533444+00:00",
   "manchete": "Emendas Pix financiam festas de fim de ano",
   "titulo": "Congressistas destinam R$ 8,1 milhões em emendas Pix para festas de fim de ano",
@@ -11816,5 +11768,24 @@
    "File:Alberto Fraga.jpg",
    "File:Alberto fraga.jpg"
   ]
+ },
+ {
+  "data": "2026-12-31T15:47:40.791639+00:00",
+  "manchete": "Novo ministro da Agricultura",
+  "titulo": "Domingos Neto assumira o Ministerio da Agricultura em janeiro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/31/produtor-rural-e-deputado-veja-quem-e-o-futuro-ministro-da-agricultura.htm"
+  ],
+  "tokens": [
+   "agricu",
+   "deputa",
+   "futuro",
+   "minist",
+   "produt",
+   "rural"
+  ],
+  "video_id": "UZNXhQMyDFM",
+  "fotos": []
  }
 ]
