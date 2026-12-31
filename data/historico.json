@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-19T16:39:14.255154+00:00",
-  "manchete": "CNJ cria grupo para analisar precatórios",
-  "titulo": "STF cria órgão no CNJ para analisar irregularidades em precatórios",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/"
-  ],
-  "tokens": [
-   "analis",
-   "cnj",
-   "cria",
-   "dentro",
-   "fachin",
-   "irregu",
-   "orgao",
-   "possiv",
-   "precat"
-  ],
-  "video_id": "8bXouAIIt48",
-  "fotos": [
-   "File:Vozes ancestrais- justiça e povos originários.webm",
-   "File:Aécio Neves, Aécio, Conselho Nacional de Justiça, Comissão de Constituição e Justiça, Senado Federal, Senado, Brasília, Brasil (19538848948).jpg",
-   "File:Assinatura de termo de cooperação técnica entre o Conselho Nacional de Justiça (CNJ) e o Senado Federal (39976107922).jpg"
-  ]
- },
- {
   "data": "2026-12-19T17:09:45.029011+00:00",
   "manchete": "Congresso derruba veto e cria cadastro de torcedores",
   "titulo": "Congresso derruba veto e cria Cadastro Nacional de Torcedores",
@@ -11714,6 +11688,39 @@
    "File:Congresso celebra os 200 anos da Independência do Brasil.webm",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008g00011.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00006.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-31T00:10:52.676321+00:00",
+  "manchete": "PSOL e Rede ficam fora do primeiro escalao de Lula",
+  "titulo": "PSOL e Rede ficam fora do governo Lula e alertam sobre desgaste na relacao",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2026/12/de-fora-do-lula-4-dirigentes-do-psol-e-rede-dizem-que-relacao-com-o-governo-pode-ficar-desgastada.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/de-fora-do-lula-4-dirigentes-do-psol-e-rede-dizem-que-relacao-com-o-governo-pode-ficar-desgastada.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/de-fora-do-lula-4-dirigentes-do-psol-e-rede-dizem-que-relacao-com-o-governo-pode-ficar-desgastada.shtml"
+  ],
+  "tokens": [
+   "4",
+   "desgas",
+   "dirige",
+   "ficar",
+   "fora",
+   "govern",
+   "lula",
+   "pode",
+   "psol",
+   "rede",
+   "relaca"
+  ],
+  "video_id": "rj94DeZhxLU",
+  "fotos": [
+   "File:O Jaraguá é Guarani! -GeografizandonaRua.webm",
+   "File:Caminhada na praia de Copacabana - PSOL (14611053534).jpg",
+   "File:MarinaWeek 2021 - Episódio 1 Oceano Sustentável- perspectivas do Brasil e dos países Nórdicos.webm",
+   "File:Erika Hilton 20 anos PSOL 2019 2.jpg",
+   "File:Esplanada dos Ministérios - 50494787276.jpg",
+   "File:Esplanada dos Ministérios (48205132557).jpg"
   ]
  }
 ]
