@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-19T18:10:23.222315+00:00",
-  "manchete": "Lula blinda Lei Rouanet de ajuste fiscal",
-  "titulo": "Lula sanciona lei e blinda Lei Rouanet de cortes do ajuste fiscal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml"
-  ],
-  "tokens": [
-   "ajuste",
-   "blinda",
-   "comple",
-   "lei",
-   "lula",
-   "morett",
-   "plano",
-   "rouane",
-   "sancao"
-  ],
-  "video_id": "Z8I-iiudMc0",
-  "fotos": [
-   "File:Lei Rouanet - Verba de R$ 968 milhões para espetáculos foi desbloqueada pelo Ministério da Cultura.webm",
-   "File:Ministério da Cultura - Arena Brasil (1).jpg",
-   "File:Ministério da Cultura - FUNDO NACIONAL DA CULTURA.jpg"
-  ]
- },
- {
   "data": "2026-12-19T18:41:37.758362+00:00",
   "manchete": "Governo quer adiar novos impostos para março",
   "titulo": "Reforma tributária: governo quer adiar novos impostos para março de 2027",
@@ -11759,6 +11733,55 @@
   "video_id": "plEh2Hoem0A",
   "fotos": [
    "File:Bicentenário da Independência - Solenidade no Palácio do Planalto.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T01:39:26.611649+00:00",
+  "manchete": "Lula amplia ministérios e reduz mulheres na Esplanada",
+  "titulo": "Lula amplia Esplanada para 41 ministérios, mas reduz número de mulheres",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml",
+   "https://www.poder360.com.br/poder-governo/lula-amplia-esplanada-mas-reduz-numero-de-ministras-no-4o-mandato/",
+   "https://revistaoeste.com/politica/aliados-de-lula-ficam-de-fora-da-esplanada-dos-ministerios/",
+   "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
+   "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml"
+  ],
+  "tokens": [
+   "18",
+   "aliado",
+   "amplia",
+   "autori",
+   "climat",
+   "conver",
+   "criar",
+   "deixa",
+   "esplan",
+   "falar",
+   "ficam",
+   "fora",
+   "govern",
+   "lula",
+   "mandat",
+   "marina",
+   "mas",
+   "minist",
+   "mulher",
+   "nao",
+   "novo",
+   "numero",
+   "presen",
+   "quarto",
+   "reduz",
+   "silva",
+   "volta"
+  ],
+  "video_id": "_mNeZGQFg0Q",
+  "fotos": [
+   "File:Esplanada dos Ministérios (52232498374).jpg",
+   "File:Esplanada dos Ministérios - 50494031418.jpg"
   ]
  }
 ]
