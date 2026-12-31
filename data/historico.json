@@ -1,30 +1,5 @@
 [
  {
-  "data": "2026-12-20T15:11:37.596988+00:00",
-  "manchete": "Lula critica empresários por ação sobre escala 6 por 1",
-  "titulo": "Lula lamenta ação de empresários no STF contra o fim da escala 6 por 1",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/lula-diz-lamentar-acoes-de-empresarios-para-adiar-o-fim-da-6-x-1/"
-  ],
-  "tokens": [
-   "1",
-   "6",
-   "acoes",
-   "adiar",
-   "empres",
-   "fim",
-   "lament",
-   "lula"
-  ],
-  "video_id": "24N7bpCHmtE",
-  "fotos": [
-   "File:PM Modi holds bilateral meeting with President Luiz Inácio Lula da Silva of Brazil.webm",
-   "File:Emblem of the Society Auxiliadora da Indústria Nacional (Brazil) 1831.jpg",
-   "File:Emblema da Sociedade Auxiliadora da Industria Nacional 1831.png"
-  ]
- },
- {
   "data": "2026-12-20T15:40:22.798358+00:00",
   "manchete": "Lula define nomes do novo ministério",
   "titulo": "Lula confirma novos nomes para o governo em 2027",
@@ -11854,6 +11829,31 @@
   "fotos": [
    "File:\"É gravíssimo eu ser a única deputada trans negra do mundo\", diz Erica Malunguinho.webm",
    "File:Wiki Encontros 2024 - Biblioteca do Goethe-Institut São Paulo - 14.webm"
+  ]
+ },
+ {
+  "data": "2026-12-31T22:39:43.818011+00:00",
+  "manchete": "Lula entrega 11 ministérios ao centrão",
+  "titulo": "Lula entrega 11 ministerios ao centrão no inicio do quarto mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-empodera-centrao-no-quarto-mandato-e-entrega-comando-de-11-ministerios/"
+  ],
+  "tokens": [
+   "11",
+   "centra",
+   "comand",
+   "empode",
+   "entreg",
+   "lula",
+   "mandat",
+   "minist",
+   "quarto"
+  ],
+  "video_id": "tm-zLQOCdWs",
+  "fotos": [
+   "File:Cerimônia no Palácio do Planalto marca os 400 dias de governo.webm",
+   "File:Congresso Nacional recebe projeto de lei que possibilita desestatização dos Correios.webm"
   ]
  }
 ]
