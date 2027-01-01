@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-21T11:39:22.319591+00:00",
-  "manchete": "Lula retoma reuniões com o Centrão",
-  "titulo": "Lula retoma reuniões com o Centrão para definir Esplanada",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/"
-  ],
-  "tokens": [
-   "antes",
-   "centra",
-   "desenh",
-   "deve",
-   "esplan",
-   "fechar",
-   "lula",
-   "natal",
-   "retoma",
-   "reunio",
-   "tenta"
-  ],
-  "video_id": "dsJy8bC5fAM",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (1).webm"
-  ]
- },
- {
   "data": "2026-12-21T12:11:39.207148+00:00",
   "manchete": "Câmara pode votar marco legal da IA nesta segunda",
   "titulo": "Câmara dos Deputados pode votar nesta segunda-feira o marco legal da IA",
@@ -11758,5 +11732,28 @@
   ],
   "video_id": "JXZHjfjdiMQ",
   "fotos": []
+ },
+ {
+  "data": "2027-01-01T19:10:17.026842+00:00",
+  "manchete": "Moraes assume a presidência do STF em 2027",
+  "titulo": "Alexandre de Moraes assume a presidência do STF em 2027",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-4-ministros-deixam-tribunais-em-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "4",
+   "assume",
+   "deixam",
+   "minist",
+   "moraes",
+   "stf",
+   "tribun"
+  ],
+  "video_id": "8q_HdC9jSkg",
+  "fotos": [
+   "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm"
+  ]
  }
 ]
