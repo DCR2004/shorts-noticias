@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-21T01:40:43.116640+00:00",
-  "manchete": "Adiamento da pauta do Simples para 2027",
-  "titulo": "Governo adia votação do teto do Simples Nacional para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/governo-consegue-adiar-pauta-bomba-de-aumento-do-teto-do-simples-para-2027"
-  ],
-  "tokens": [
-   "2027",
-   "adiar",
-   "aument",
-   "bomba",
-   "conseg",
-   "govern",
-   "pauta",
-   "simple",
-   "teto"
-  ],
-  "video_id": "kf8hkp6WTd0",
-  "fotos": []
- },
- {
   "data": "2026-12-21T02:09:37.091066+00:00",
   "manchete": "Arthur Lira busca novo espaço no Senado",
   "titulo": "Arthur Lira busca novo espaco no Senado apos deixar presidencia da Camara",
@@ -11750,5 +11728,36 @@
   ],
   "video_id": "95m1HNhjP9Y",
   "fotos": []
+ },
+ {
+  "data": "2027-01-01T15:19:52.821787+00:00",
+  "manchete": "Chefe da PRF articula permanência no cargo",
+  "titulo": "Chefe da PRF articula permanência no cargo e discute nomes para equipe",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/colunas/painel/2027/01/chefe-da-prf-ja-discute-nomes-para-equipe-e-articula-permanencia-no-cargo-no-lula-4.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/chefe-da-prf-ja-discute-nomes-para-equipe-e-articula-permanencia-no-cargo-no-lula-4.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/chefe-da-prf-ja-discute-nomes-para-equipe-e-articula-permanencia-no-cargo-no-lula-4.shtml"
+  ],
+  "tokens": [
+   "4",
+   "articu",
+   "cargo",
+   "chefe",
+   "discut",
+   "equipe",
+   "lula",
+   "nomes",
+   "perman",
+   "prf"
+  ],
+  "video_id": "9I6EriO93SQ",
+  "fotos": [
+   "File:Governador anuncia investimentos de R$ 23,5 milhões para a Cidade.webm",
+   "File:Geraldo Alckmin (8533452842).jpg",
+   "File:Geraldo Alckmin novos Trens.jpg",
+   "File:Bandeira da Polícia Rodoviária Federal.png",
+   "File:Academia Nacional da Polícia Rodoviária Federal.jpg"
+  ]
  }
 ]
