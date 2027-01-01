@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-20T23:10:33.605586+00:00",
-  "manchete": "TSE investiga Flávio Bolsonaro e Bruno Reis",
-  "titulo": "TSE abre investigação contra Flavio Bolsonaro e Bruno Reis",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-eleicoes-2026/tse-abre-acao-contra-flavio-e-bruno-reis-por-falta-de-onibus-no-2o-turno/"
-  ],
-  "tokens": [
-   "abre",
-   "acao",
-   "bruno",
-   "falta",
-   "flavio",
-   "onibus",
-   "reis",
-   "tse",
-   "turno"
-  ],
-  "video_id": "i2SVVcX-tDw",
-  "fotos": [
-   "File:Eleições 2026 - Amazonas organiza transporte gratuito para eleitores com deficiência.webm",
-   "File:Reis van de Heilige Bruno en zijn metgezellen naar la Chartreuse, RP-P-OB-42.694.jpg",
-   "File:San Salvador -.webm",
-   "File:Reis van de Heilige Bruno en zijn metgezellen naar la Chartreuse, RP-P-OB-42.695.jpg",
-   "File:Tomada da cidade de São Salvador século XVIII (panorâmico).jpg",
-   "File:China El Salvador Locator.jpg"
-  ]
- },
- {
   "data": "2026-12-20T23:39:21.797194+00:00",
   "manchete": "Frigorífico fecha e economista alerta sobre 2027",
   "titulo": "Frigorifico fecha em SC e economista alerta sobre economia",
@@ -11770,5 +11741,30 @@
    "File:Brasília Memorial dos Povos Indígenas 2009.jpg",
    "File:Souvenir de Brasília- Barco.jpg"
   ]
+ },
+ {
+  "data": "2027-01-01T12:41:22.562868+00:00",
+  "manchete": "Lula discute indicações para bancos e agências",
+  "titulo": "Lula articula indicações para bancos públicos e agências reguladoras",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/com-esplanada-definida-lula-deve-reunir-aliados-para-discutir-indicacoes-a-bancos-publicos-e-agencias-reguladoras/"
+  ],
+  "tokens": [
+   "agenci",
+   "aliado",
+   "bancos",
+   "defini",
+   "deve",
+   "discut",
+   "esplan",
+   "indica",
+   "lula",
+   "public",
+   "regula",
+   "reunir"
+  ],
+  "video_id": "p4bhvtpO7QQ",
+  "fotos": []
  }
 ]
