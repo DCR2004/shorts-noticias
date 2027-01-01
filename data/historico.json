@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-21T02:09:37.091066+00:00",
-  "manchete": "Arthur Lira busca novo espaço no Senado",
-  "titulo": "Arthur Lira busca novo espaco no Senado apos deixar presidencia da Camara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml"
-  ],
-  "tokens": [
-   "apos",
-   "camara",
-   "candid",
-   "cortej",
-   "lira",
-   "protag",
-   "reposi",
-   "senado",
-   "tenta"
-  ],
-  "video_id": "GHzVj1kZ2e8",
-  "fotos": []
- },
- {
   "data": "2026-12-21T02:39:24.972963+00:00",
   "manchete": "Carro de prefeita de Aracaju é alvo de tiros",
   "titulo": "Carro da prefeita de Aracaju Emília Corrêa é alvo de tiros",
@@ -11758,6 +11735,30 @@
    "File:Geraldo Alckmin novos Trens.jpg",
    "File:Bandeira da Polícia Rodoviária Federal.png",
    "File:Academia Nacional da Polícia Rodoviária Federal.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T15:43:29.689598+00:00",
+  "manchete": "Partido Novo é o que menos vota com o governo",
+  "titulo": "Partido Novo foi o que menos votou com o governo Lula na Câmara",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/andreza-matais/partido-novo-foi-o-que-menos-votou-com-lula-3-na-camara"
+  ],
+  "tokens": [
+   "3",
+   "camara",
+   "lula",
+   "novo",
+   "partid",
+   "votou"
+  ],
+  "video_id": "xRti6IMqLE0",
+  "fotos": [
+   "File:Moro entrega Projetos de Lei Anticrime à Câmara dos Deputados; entenda como vai ser a tramitação.webm",
+   "File:Brasilia, Brazil.jpg",
+   "File:Washington Fora d’Horas- Moçambique - Guebuza faz duras críticas aos “camaradas” do partido.webm",
+   "File:Memorial J Kubitschek Brasilia statue.jpg"
   ]
  }
 ]
