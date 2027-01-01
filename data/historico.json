@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-20T20:39:53.566386+00:00",
-  "manchete": "Governo pede votação do PL da Misoginia",
-  "titulo": "Governo pede votação do PL da Misoginia na Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/apos-critica-lider-do-governo-pede-votacao-de-projeto-sobre-misoginia.ghtm"
-  ],
-  "tokens": [
-   "apos",
-   "critic",
-   "govern",
-   "lider",
-   "misogi",
-   "pede",
-   "tabata",
-   "votaca"
-  ],
-  "video_id": "lXcb_5_0Rg4",
-  "fotos": []
- },
- {
   "data": "2026-12-20T21:09:52.370751+00:00",
   "manchete": "Lula critica empresários por tentativa de adiar 5x2",
   "titulo": "Lula critica empresários por tentativa de adiar nova escala de trabalho 5x2",
@@ -11783,6 +11762,31 @@
    "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
    "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa.jpg",
    "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa (52736606737).jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T10:10:02.346357+00:00",
+  "manchete": "PF apreende dinheiro de crimes eleitorais no Norte",
+  "titulo": "Norte concentra 58% do dinheiro apreendido pela PF em apurações eleitorais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/artur-rodrigues/2027/01/01/norte-concentra-58-do-dinheiro-apreendido-pela-pf-em-casos-eleitorais.htm"
+  ],
+  "tokens": [
+   "58",
+   "apreen",
+   "casos",
+   "concen",
+   "dinhei",
+   "eleito",
+   "norte"
+  ],
+  "video_id": "aIcVBh9-u6w",
+  "fotos": [
+   "File:Polícia Rodoviária Federal faz operação no feriado de Páscoa.webm",
+   "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15687774320).jpg",
+   "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm",
+   "File:Polícia Federal.png"
   ]
  }
 ]
