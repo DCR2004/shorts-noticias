@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-21T02:39:24.972963+00:00",
-  "manchete": "Carro de prefeita de Aracaju é alvo de tiros",
-  "titulo": "Carro da prefeita de Aracaju Emília Corrêa é alvo de tiros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/prefeita-de-aracaju-diz-que-seu-carro-foi-alvo-de-tiros-nao-houve-feridos/",
-   "https://g1.globo.com/se/sergipe/noticia/2026/12/20/carro-em-que-estava-a-prefeita-de-aracaju-e-alvo-de-tiros.ghtml"
-  ],
-  "tokens": [
-   "alvo",
-   "aracaj",
-   "carro",
-   "estava",
-   "ferido",
-   "houve",
-   "nao",
-   "prefei",
-   "tiros"
-  ],
-  "video_id": "J_P28AJ0luE",
-  "fotos": [
-   "File:Presidente Juscelino Kubitschek recebe a Miss Brasil Emília Barreto 03.jpg",
-   "File:Presidente Café Filho recebe a Miss Brasil Emília Barreto 01.jpg",
-   "File:Apr2024. Terminal Rodoviário Gov. José Rollemberg Leite, Aracaju, Sergipe 03.jpg",
-   "File:Cinemark Riomar Aracaju - 03.jpg"
-  ]
- },
- {
   "data": "2026-12-21T09:09:40.216330+00:00",
   "manchete": "Gestão Tarcisio escolhe OS para contrato de R$ 632 mi",
   "titulo": "Gestao Tarcisio escolhe OS sem experiencia para contrato de R$ 632 milhoes",
@@ -11759,6 +11731,29 @@
    "File:Brasilia, Brazil.jpg",
    "File:Washington Fora d’Horas- Moçambique - Guebuza faz duras críticas aos “camaradas” do partido.webm",
    "File:Memorial J Kubitschek Brasilia statue.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T16:10:39.592514+00:00",
+  "manchete": "Lula sanciona LDO de 2027 com vetos a gastos",
+  "titulo": "Lula sanciona diretrizes do Orçamento de 2027 com meta de superávit",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/brasil/lula-sanciona-diretrizes-do-orcamento-de-2027-meta-e-superavit-de-r-73-bi"
+  ],
+  "tokens": [
+   "2027",
+   "73",
+   "diretr",
+   "lula",
+   "meta",
+   "orcame",
+   "sancio",
+   "supera"
+  ],
+  "video_id": "lGL6djuy8m4",
+  "fotos": [
+   "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm"
   ]
  }
 ]
