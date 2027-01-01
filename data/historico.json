@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-21T15:10:32.898307+00:00",
-  "manchete": "STF discute regras para decisões monocráticas",
-  "titulo": "STF inicia julgamento para definir limites de decisões individuais dos ministros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
-   "https://g1.globo.com/politica/noticia/2026/12/21/guerra-de-liminares-stf-comeca-a-discutir-nesta-segunda-regras-que-evitem-decisoes-individuais-conflitantes.ghtml"
-  ],
-  "tokens": [
-   "comeca",
-   "confli",
-   "deciso",
-   "discut",
-   "evitem",
-   "guerra",
-   "indivi",
-   "julgam",
-   "limina",
-   "monocr",
-   "regras",
-   "segund",
-   "stf"
-  ],
-  "video_id": "QVAmkpRreUs",
-  "fotos": [
-   "File:Presidência do Senado - Gilmar Mendes, presidente do TSE, e senador Romero Jucá, 2016 (27386543423).jpg",
-   "File:Gilmar Mendes e Celso de Mello.jpg"
-  ]
- },
- {
   "data": "2026-12-21T15:39:37.466170+00:00",
   "manchete": "Casos de Flávio Bolsonaro e Lulinha ficam para 2027",
   "titulo": "Inqueritos de Flavio Bolsonaro e Lulinha chegam a 2027 pendentes no STF",
@@ -11745,6 +11715,26 @@
    "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
    "File:Policia Rodoviaria Federal.jpg",
    "File:Policia-federal-arg.JPG"
+  ]
+ },
+ {
+  "data": "2027-01-01T22:41:00.817395+00:00",
+  "manchete": "PCdoB é mais fiel a Lula do que o PT",
+  "titulo": "PCdoB supera o PT em fidelidade ao governo Lula na Câmara dos Deputados",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/pcdob-e-mais-fiel-ao-governo-lula-na-camara-do-que-o-pt/"
+  ],
+  "tokens": [
+   "camara",
+   "fiel",
+   "govern",
+   "lula",
+   "pcdob"
+  ],
+  "video_id": "AM_qvRqHwlY",
+  "fotos": [
+   "File:Projeto Anticrime é aprovado na Câmara.webm"
   ]
  }
 ]
