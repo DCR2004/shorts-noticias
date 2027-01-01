@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-21T13:40:33.521296+00:00",
-  "manchete": "STF avalia limite de decisões monocráticas",
-  "titulo": "STF discute limites para decisoes individuais de ministros apos impasse",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml",
-   "https://www.poder360.com.br/poder-justica/fachin-convoca-stf-para-definir-se-ministros-podem-anular-atos-de-colegas/"
-  ],
-  "tokens": [
-   "anular",
-   "atos",
-   "colega",
-   "convoc",
-   "decidi",
-   "decisa",
-   "defini",
-   "extrao",
-   "fachin",
-   "minist",
-   "pode",
-   "podem",
-   "sessao",
-   "stf"
-  ],
-  "video_id": "jMK54fdsZY8",
-  "fotos": [
-   "File:Mensagem do presidente do STF, Luiz Fux - 9º Prêmio AMAERJ Patrícia Acioli de Direitos Humanos.webm",
-   "File:Supremo Tribunal Federal (1091707775).jpg",
-   "File:Supremo Tribunal Federal (1).jpg",
-   "File:Entrevistas Diversas (15427640734).jpg",
-   "File:Entrevistas Diversas (29096756427).jpg",
-   "File:Para Renan, decisão de Fux é incompatível com a separação dos Poderes.webm"
-  ]
- },
- {
   "data": "2026-12-21T14:10:43.411986+00:00",
   "manchete": "Camara analisa marco da IA nesta segunda-feira",
   "titulo": "Camara analisa marco legal da inteligencia artificial nesta segunda",
@@ -11739,6 +11703,37 @@
    "File:Legislative Assembly, Boa Vista, Roraima, Brazil.jpg",
    "File:Coast at northwestern Boa Vista, 2010 12.jpg",
    "File:Coconut trees in Boa Vista, Cape Verde, December 2010.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T21:09:31.654615+00:00",
+  "manchete": "Posse de Lula tem 170 delegações internacionais",
+  "titulo": "Posse de Lula tem confirmação de cento e setenta delegações internacionais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+   "https://www.poder360.com.br/poder-governo/170-delegacoes-internacionais-confirmam-presenca-na-posse-de-lula/"
+  ],
+  "tokens": [
+   "133",
+   "170",
+   "37",
+   "comple",
+   "confir",
+   "delega",
+   "intern",
+   "lista",
+   "lula",
+   "organi",
+   "paises",
+   "posse",
+   "presen"
+  ],
+  "video_id": "2j0obvekUDM",
+  "fotos": [
+   "File:Presidente Lula votou na manhã de domingo (6) em São Bernardo do Campo (SP).webm",
+   "File:Aeroporto de Brasília 1959-1.jpg",
+   "File:Cachoeira de Brasília 1959-3.jpg"
   ]
  }
 ]
