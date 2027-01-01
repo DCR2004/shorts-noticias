@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-20T21:40:13.598586+00:00",
-  "manchete": "Mauro Vieira deixa o comando do Itamaraty",
-  "titulo": "Mauro Vieira deixa o Itamaraty e diz que Brasil saiu do isolamento",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
-   "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml"
-  ],
-  "tokens": [
-   "agrade",
-   "brasil",
-   "deseja",
-   "desped",
-   "intern",
-   "isolam",
-   "itamar",
-   "lula",
-   "mauro",
-   "minist",
-   "saida",
-   "saiu",
-   "sorte",
-   "sucess",
-   "vieira"
-  ],
-  "video_id": "Fgf_vxtGo7k",
-  "fotos": [
-   "File:Discurso do Ministro Mauro Vieira durante almoço com Embaixadores do Grupo Africano.webm",
-   "File:Επίσκεψη ΥΠΕΞ Ν. Δένδια στη Βραζιλία - Συνάντηση με ΥΠΕΞ Βραζιλίας Mauro Vieira (06.02.2023) - 52673610198.jpg",
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (2).webm",
-   "File:Secretary Blinken Meets with Brazilian Foreign Minister Mauro Vieira (52721863288).jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros).jpg",
-   "File:Luiz Inácio Lula da Silva transparent.png"
-  ]
- },
- {
   "data": "2026-12-20T22:09:25.700948+00:00",
   "manchete": "STF vai julgar emendas parlamentares",
   "titulo": "STF prepara julgamento sobre emendas parlamentares e poder do Congresso",
@@ -11772,6 +11736,30 @@
   "video_id": "THoIP-rZRqQ",
   "fotos": [
    "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm"
+  ]
+ },
+ {
+  "data": "2027-01-01T11:11:24.067431+00:00",
+  "manchete": "Estadão critica mais de 40 ministérios de Lula",
+  "titulo": "Editorial do Estadão critica criação de mais de 40 ministérios por Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/imprensa/profusao-de-ministerios-sob-lula-compromete-capacidade-de-governar-diz-iestadao-i/"
+  ],
+  "tokens": [
+   "capaci",
+   "compro",
+   "estada",
+   "govern",
+   "lula",
+   "minist",
+   "profus"
+  ],
+  "video_id": "o0yEVFgO4b8",
+  "fotos": [
+   "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg",
+   "File:Palácio do Planalto reflexcao em Rosa.jpg",
+   "File:Palácio do Planalto (14091328829).jpg"
   ]
  }
 ]
