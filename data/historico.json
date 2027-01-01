@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-21T09:42:09.893709+00:00",
-  "manchete": "Crise na PF e articulação no STF",
-  "titulo": "Delegados da PF denunciam articulação para manter Andrei Rodrigues no cargo",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/delegados-denunciam-articulacao-entre-o-governo-e-stf-para-proteger-diretor-da-pf/"
-  ],
-  "tokens": [
-   "articu",
-   "delega",
-   "denunc",
-   "direto",
-   "govern",
-   "proteg",
-   "stf"
-  ],
-  "video_id": "7nf2L4_o9V8",
-  "fotos": [
-   "File:Diretor-geral da PF fala com Datena sobre cooperação internacional no combate ao crime.webm",
-   "File:Polícia Federal tem novo diretor-geral.webm"
-  ]
- },
- {
   "data": "2026-12-21T10:09:29.779714+00:00",
   "manchete": "Mendonça relaxa medidas de alvos do INSS",
   "titulo": "Ministro do STF relaxa medidas cautelares de alvos da Operação Sem Desconto",
@@ -11752,6 +11729,35 @@
    "vodkas"
   ],
   "video_id": "x_SDb6I4Xbs",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-01T17:09:38.705038+00:00",
+  "manchete": "Lula veta regra da LDO e inclui Judiciário em cortes",
+  "titulo": "Lula veta regra da LDO que pouparia Congresso e Judiciário de cortes",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/01/lula-sanciona-ldo-e-veta-poupar-judiciario-e-congresso-de-ajuste-extra.ghtm",
+   "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml"
+  ],
+  "tokens": [
+   "ajuste",
+   "atingi",
+   "congre",
+   "cortar",
+   "extra",
+   "fiscal",
+   "gastos",
+   "judici",
+   "ldo",
+   "lula",
+   "meta",
+   "poupar",
+   "regra",
+   "sancio",
+   "veta"
+  ],
+  "video_id": "aWxZWIPeTTs",
   "fotos": []
  }
 ]
