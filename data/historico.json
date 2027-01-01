@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-21T01:11:22.237008+00:00",
-  "manchete": "Lula deve manter restrições em indulto de Natal",
-  "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
-   "https://www.gazetadopovo.com.br/republica/lula-deve-excluir-condenados-pelo-8-de-janeiro-do-indulto-de-natal/"
-  ],
-  "tokens": [
-   "8",
-   "bolson",
-   "conden",
-   "deve",
-   "exclui",
-   "fora",
-   "indult",
-   "janeir",
-   "lula",
-   "manter",
-   "natal"
-  ],
-  "video_id": "5tKf4bFWtJ8",
-  "fotos": [
-   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
-   "File:Maduro acude al Tribunal Supremo.webm"
-  ]
- },
- {
   "data": "2026-12-21T01:40:43.116640+00:00",
   "manchete": "Adiamento da pauta do Simples para 2027",
   "titulo": "Governo adia votação do teto do Simples Nacional para 2027",
@@ -11754,6 +11726,29 @@
    "votos"
   ],
   "video_id": "UxLUUIiFyJ0",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-01T14:39:26.105149+00:00",
+  "manchete": "Associação de prefeitos aciona o STF",
+  "titulo": "Prefeitos pedem ao STF mudanças em decreto de indulto de Natal de Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/associacao-de-prefeitos-pede-ao-stf-que-inclua-chefes-de-faccoes-no-indulto-de-natal-de-lula/"
+  ],
+  "tokens": [
+   "associ",
+   "chefes",
+   "faccoe",
+   "inclua",
+   "indult",
+   "lula",
+   "natal",
+   "pede",
+   "prefei",
+   "stf"
+  ],
+  "video_id": "95m1HNhjP9Y",
   "fotos": []
  }
 ]
