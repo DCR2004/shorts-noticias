@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-21T00:09:26.289884+00:00",
-  "manchete": "Governo diz ampliar recursos para deficiência",
-  "titulo": "Governo Lula amplia recursos para rede de cuidados à pessoa com deficiência",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml"
-  ],
-  "tokens": [
-   "60",
-   "amplia",
-   "cuidad",
-   "defici",
-   "govern",
-   "lula",
-   "pessoa",
-   "recurs",
-   "rede"
-  ],
-  "video_id": "1RNKmMYFxI4",
-  "fotos": []
- },
- {
   "data": "2026-12-21T00:39:49.414609+00:00",
   "manchete": "Entidades pedem taxação de ultraprocessados",
   "titulo": "Entidades pedem a Lula taxação de ultraprocessados e apoio à agroecologia",
@@ -11752,6 +11728,31 @@
    "reform"
   ],
   "video_id": "Cte-TNokZTc",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-01T13:40:17.108760+00:00",
+  "manchete": "Celina Leão exonera comissionados no DF",
+  "titulo": "Celina Leão exonera servidores comissionados no Distrito Federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-brasil/celina-leao-exonera-todos-os-trabalhadores-comissionados-do-df/",
+   "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/celina-leao-anuncia-exoneracao-de-todos-os-comissionados-do-gdf.ghtml",
+   "https://www.metropoles.com/distrito-federal/celina-leao-publica-decretao-para-exonerar-todos-comissionados-do-gdf"
+  ],
+  "tokens": [
+   "anunci",
+   "celina",
+   "comiss",
+   "decret",
+   "exoner",
+   "gdf",
+   "leao",
+   "public",
+   "todos",
+   "trabal"
+  ],
+  "video_id": "LZwv1CnwwaI",
   "fotos": []
  }
 ]
