@@ -1,39 +1,5 @@
 [
  {
-  "data": "2026-12-20T23:39:21.797194+00:00",
-  "manchete": "Frigorífico fecha e economista alerta sobre 2027",
-  "titulo": "Frigorifico fecha em SC e economista alerta sobre economia",
-  "categoria": "ECONOMIA",
-  "links": [
-   "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
-   "https://revistaoeste.com/economia/vai-ser-um-desastre-diz-sachsida-sobre-escala-5x2-e-reforma-tributaria/",
-   "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/"
-  ],
-  "tokens": [
-   "2",
-   "2027",
-   "5",
-   "anunci",
-   "ativid",
-   "cita",
-   "desast",
-   "encerr",
-   "escala",
-   "frigor",
-   "reform",
-   "sachsi",
-   "sera",
-   "tribut"
-  ],
-  "video_id": "seceL59WPgo",
-  "fotos": [
-   "File:-AoVivo- A Voz do Brasil – 07-10-2022.webm",
-   "File:Rua de Santa Catarina (Porto).jpg",
-   "File:Avistamiento de aves en el Río Santa Catarina 03.webm",
-   "File:Cyclone Catarina from the ISS on March 26 2004.JPG"
-  ]
- },
- {
   "data": "2026-12-21T00:09:26.289884+00:00",
   "manchete": "Governo diz ampliar recursos para deficiência",
   "titulo": "Governo Lula amplia recursos para rede de cuidados à pessoa com deficiência",
@@ -11765,6 +11731,27 @@
    "reunir"
   ],
   "video_id": "p4bhvtpO7QQ",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-01T13:13:17.894972+00:00",
+  "manchete": "Lewandowski pode presidir comissão do Judiciário",
+  "titulo": "Governo Lula quer Lewandowski em comissão para reformar o Judiciário",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-lula-quer-lewandowski-a-frente-de-comissao-para-reformar-o-judiciario/"
+  ],
+  "tokens": [
+   "comiss",
+   "frente",
+   "govern",
+   "judici",
+   "lewand",
+   "lula",
+   "quer",
+   "reform"
+  ],
+  "video_id": "Cte-TNokZTc",
   "fotos": []
  }
 ]
