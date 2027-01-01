@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-20T21:09:52.370751+00:00",
-  "manchete": "Lula critica empresários por tentativa de adiar 5x2",
-  "titulo": "Lula critica empresários por tentativa de adiar nova escala de trabalho 5x2",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/lula-ataca-empresarios-por-tentarem-adiar-escala-5x2-no-stf/",
-   "https://www.cartacapital.com.br/politica/lula-comemora-escala-5x2-e-lamenta-tentativa-de-empresarios-de-retardar-a-mudanca/",
-   "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml"
-  ],
-  "tokens": [
-   "2",
-   "5",
-   "5x2",
-   "adiar",
-   "ataca",
-   "atrapa",
-   "comemo",
-   "critic",
-   "empres",
-   "escala",
-   "lament",
-   "lula",
-   "mudanc",
-   "retard",
-   "stf",
-   "tentar",
-   "tentat"
-  ],
-  "video_id": "xiEeNbV41aY",
-  "fotos": [
-   "File:Cuestionan peritaje electoral del Tribunal Supremo venezolano.webm",
-   "File:Supremo Tribunal Federal2.jpg",
-   "File:Trabalho em Revista, edição 303.webm",
-   "File:Ministério do Trabalho e Emprego de Araripina.jpg",
-   "File:Ministries Esplanade Brasilia.jpg"
-  ]
- },
- {
   "data": "2026-12-20T21:40:13.598586+00:00",
   "manchete": "Mauro Vieira deixa o comando do Itamaraty",
   "titulo": "Mauro Vieira deixa o Itamaraty e diz que Brasil saiu do isolamento",
@@ -11787,6 +11749,29 @@
    "File:Convênio entre Polícia do Senado e Policia Civil do Distrito Federal. (15687774320).jpg",
    "File:Mensagem do Presidente, Jair Bolsonaro, ao Congresso Nacional.webm",
    "File:Polícia Federal.png"
+  ]
+ },
+ {
+  "data": "2027-01-01T10:41:32.382815+00:00",
+  "manchete": "Direita mira anistia e regras do STF",
+  "titulo": "Direita articula no Congresso pautas sobre anistia e mudanças no STF",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/bancada-da-direita-projeta-ofensiva-legislativa-sobre-anistia-e-regras-do-stf/"
+  ],
+  "tokens": [
+   "anisti",
+   "bancad",
+   "direit",
+   "legisl",
+   "ofensi",
+   "projet",
+   "regras",
+   "stf"
+  ],
+  "video_id": "THoIP-rZRqQ",
+  "fotos": [
+   "File:Rogério Marinho é nomeado novo ministro do Desenvolvimento Regional.webm"
   ]
  }
 ]
