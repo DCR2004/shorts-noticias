@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-20T22:39:15.240336+00:00",
-  "manchete": "Mauro Mendes vira réu por contrabando",
-  "titulo": "Mauro Mendes e filho viram réus por contrabando de mercúrio",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/20/mauro-mendes-e-filho-se-tornam-reus-contrabando-de-mercurio-em-rotas-internacionais.ghtml"
-  ],
-  "tokens": [
-   "contra",
-   "filho",
-   "govern",
-   "intern",
-   "mauro",
-   "mendes",
-   "mercur",
-   "reus",
-   "rotas",
-   "tornam"
-  ],
-  "video_id": "x0BviGC0ceI",
-  "fotos": [
-   "File:Canção de outro mundo - Ganga Bruta (1933, Humberto Mauro).webm",
-   "File:Ibama 35 anos (53582106355).jpg",
-   "File:Ibama 32 Anos (50969768191).jpg"
-  ]
- },
- {
   "data": "2026-12-20T23:10:33.605586+00:00",
   "manchete": "TSE investiga Flávio Bolsonaro e Bruno Reis",
   "titulo": "TSE abre investigação contra Flavio Bolsonaro e Bruno Reis",
@@ -11767,6 +11740,35 @@
    "File:Supremo Tribunal Federal (5596638711).jpg",
    "File:Agencia3 - Fundação Getulio Vargas (3954169946).jpg",
    "File:RightsCon Rio 2012 Marília Monteiro, Fundação Getulio Vargas Direito Rio (Law School) (7177989683).jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T12:09:07.673442+00:00",
+  "manchete": "Salário mínimo sobe para R$ 1.743",
+  "titulo": "Salario minimo sobe para 1.743 reais em 2027",
+  "categoria": "ECONOMIA",
+  "links": [
+   "https://www.poder360.com.br/poder-economia/salario-minimo-de-r-1-743-entra-em-vigor-nesta-6a-feira/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml"
+  ],
+  "tokens": [
+   "1",
+   "743",
+   "aposen",
+   "entra",
+   "feira",
+   "inss",
+   "minimo",
+   "muda",
+   "salari",
+   "sexta",
+   "sobe",
+   "vigor"
+  ],
+  "video_id": "VNyWcB8tZGI",
+  "fotos": [
+   "File:Brasília Memorial dos Povos Indígenas 2009.jpg",
+   "File:Souvenir de Brasília- Barco.jpg"
   ]
  }
 ]
