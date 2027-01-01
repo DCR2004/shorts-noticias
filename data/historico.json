@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-21T14:41:26.868742+00:00",
-  "manchete": "Adiamento da reforma tributária pode custar R$ 11 bi",
-  "titulo": "Adiamento da reforma tributaria pode ter impacto de ate 11 bilhoes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiar-reforma-tributaria-pode-ter-impacto-de-ate-r-113-bi-segundo-governo/",
-   "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml"
-  ],
-  "tokens": [
-   "11",
-   "3",
-   "adiame",
-   "adiar",
-   "ate",
-   "fiscal",
-   "govern",
-   "impact",
-   "pode",
-   "reform",
-   "segund",
-   "tribut"
-  ],
-  "video_id": "O7wVZv7W1uE",
-  "fotos": [
-   "File:Vândalos andam livremente por áreas internas do Supremo Tribunal Federal.webm",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54761893276).jpg",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762123663).jpg"
-  ]
- },
- {
   "data": "2026-12-21T15:10:32.898307+00:00",
   "manchete": "STF discute regras para decisões monocráticas",
   "titulo": "STF inicia julgamento para definir limites de decisões individuais dos ministros",
@@ -11743,6 +11713,38 @@
    "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
    "File:Supremo Tribunal Federal building in Brasilia - DSC00286.JPG",
    "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
+  ]
+ },
+ {
+  "data": "2027-01-01T22:09:28.209758+00:00",
+  "manchete": "Trabalhador cai em estrutura para posse de Lula",
+  "titulo": "Trabalhador cai em estrutura da posse de Lula e vai para o hospital",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2027/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-e-e-hospitalizado.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/trabalhador-cai-durante-montagem-de-estrutura-para-a-posse-e-e-hospitalizado.shtml",
+   "https://revistaoeste.com/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+   "https://www.infomoney.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+   "https://www.cnnbrasil.com.br/politica/trabalhador-e-internado-apos-sofrer-queda-durante-montagem-de-estrutura-para-a-posse-de-lula/"
+  ],
+  "tokens": [
+   "apos",
+   "cai",
+   "estrut",
+   "hospit",
+   "intern",
+   "lula",
+   "montag",
+   "posse",
+   "queda",
+   "sofrer",
+   "trabal"
+  ],
+  "video_id": "OVxJnQaH9TM",
+  "fotos": [
+   "File:Policia Nacional atrasa homenagem a Jonas Savimbi acusa UNITA em Malanje.webm",
+   "File:Policia Rodoviaria Federal.jpg",
+   "File:Policia-federal-arg.JPG"
   ]
  }
 ]
