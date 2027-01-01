@@ -1,64 +1,5 @@
 [
  {
-  "data": "2026-12-20T17:39:45.663556+00:00",
-  "manchete": "Posse de Lula terá mais de 70 artistas",
-  "titulo": "Festival da posse de Lula terá mais de setenta artistas em Brasília",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/posse-de-lula-em-2027-tera-mais-de-70-artistas-em-festival/",
-   "https://www.cartacapital.com.br/cartaexpressa/pablo-vittar-zeca-baleiro-manu-chao-a-lista-de-artistas-que-estarao-na-posse-de-lula/",
-   "https://www.cnnbrasil.com.br/politica/planalto-anuncia-lista-final-de-artistas-que-se-apresentarao-na-posse-de-lula-saiba-quais/",
-   "https://www.infomoney.com.br/politica/janja-anuncia-que-posse-de-lula-tera-shows-de-ney-pablo-vittar-e-alceu-valenca/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml",
-   "https://www.metropoles.com/brasil/janja-anuncia-ney-matogrosso-pabllo-vittar-e-mais-nomes-na-posse-de-lula",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml",
-   "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml"
-  ],
-  "tokens": [
-   "alceu",
-   "anunci",
-   "aprese",
-   "artist",
-   "baiana",
-   "baleir",
-   "chao",
-   "comple",
-   "divulg",
-   "estara",
-   "fara",
-   "festiv",
-   "govern",
-   "janja",
-   "lista",
-   "lula",
-   "manu",
-   "matogr",
-   "nando",
-   "ney",
-   "nomes",
-   "pabllo",
-   "pablo",
-   "planal",
-   "posse",
-   "reis",
-   "shows",
-   "system",
-   "tera",
-   "valenc",
-   "vittar",
-   "zeca"
-  ],
-  "video_id": "JT3Eq0Vgy0k",
-  "fotos": [
-   "File:Janja e Ministério das Mulheres- Campanha Ligue 180.webm",
-   "File:Janja da Silva.jpg",
-   "File:Segurança - Invasões na Esplanada dos Ministérios (DF).webm",
-   "File:15.07.2024 - Almoço oferecido pelo Presidente Lula e pela senhora Janja Lula da Silva ao Presidente da República Italiana, Sergio Mattarella (53859145454).jpg",
-   "File:Esplanada dos Ministérios - 50494787276.jpg",
-   "File:Esplanada dos Ministerios a noite.jpg"
-  ]
- },
- {
   "data": "2026-12-20T18:10:11.355960+00:00",
   "manchete": "Lula diz por que faltou a jantar de Trump",
   "titulo": "Lula explica por que faltou a jantar de Donald Trump",
@@ -11824,6 +11765,34 @@
    "File:Supremo Tribunal Federal em Brasília.JPG",
    "File:Brasilia 58 Anos.webm",
    "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG"
+  ]
+ },
+ {
+  "data": "2027-01-01T01:08:58.721985+00:00",
+  "manchete": "Propostas buscam reformar o regimento do STF",
+  "titulo": "Ministros do STF apresentam propostas para reformar regimento interno",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/jornal-nacional/noticia/2026/12/31/fachin-defende-choque-republicano-no-judiciario-fux-propoe-limitar-decisoes-monocraticas-no-stf.ghtml"
+  ],
+  "tokens": [
+   "aprese",
+   "choque",
+   "defend",
+   "fachin",
+   "fux",
+   "intern",
+   "judici",
+   "luiz",
+   "propos",
+   "reform",
+   "regime",
+   "republ",
+   "stf"
+  ],
+  "video_id": "IPYrCt1y9j0",
+  "fotos": [
+   "File:Brasília foi inaugurada em 21 de abril de 1960.webm"
   ]
  }
 ]
