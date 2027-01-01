@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-20T22:09:25.700948+00:00",
-  "manchete": "STF vai julgar emendas parlamentares",
-  "titulo": "STF prepara julgamento sobre emendas parlamentares e poder do Congresso",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/20/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento.htm"
-  ],
-  "tokens": [
-   "coloca",
-   "congre",
-   "discus",
-   "julgam",
-   "orcame",
-   "poder",
-   "prepar",
-   "stf"
-  ],
-  "video_id": "wICoaIp_e1M",
-  "fotos": [
-   "File:É a reta final da campanha- novo programa na TV mostra muitas razões para votar em Flávio Dino.webm",
-   "File:Tribunal Supremo de Venezuela inicia revisión de resultados electorales.webm"
-  ]
- },
- {
   "data": "2026-12-20T22:39:15.240336+00:00",
   "manchete": "Mauro Mendes vira réu por contrabando",
   "titulo": "Mauro Mendes e filho viram réus por contrabando de mercúrio",
@@ -11760,6 +11736,37 @@
    "File:Foto oficial de Luiz Inácio Lula da Silva (ombros) denoise.jpg",
    "File:Palácio do Planalto reflexcao em Rosa.jpg",
    "File:Palácio do Planalto (14091328829).jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T11:40:20.131800+00:00",
+  "manchete": "Moraes nega redução de pena de Jair Bolsonaro",
+  "titulo": "STF mantem pena de Bolsonaro e professora da FGV analisa decisao",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lei-da-dosimetria-permite-diferentes-interpretacoes-diz-professora-da-fgv-a-respeito-da-decisao-de-moraes-sobre-bolsonaro/"
+  ],
+  "tokens": [
+   "bolson",
+   "decisa",
+   "difere",
+   "dosime",
+   "fgv",
+   "interp",
+   "lei",
+   "moraes",
+   "permit",
+   "profes",
+   "respei"
+  ],
+  "video_id": "vhTNbCIaue8",
+  "fotos": [
+   "File:Diário Oficial publica indicação de Alexandre de Moraes para ministro do STF.webm",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00288.JPG",
+   "File:Conheça Jair Bolsonaro, candidato à reeleição no Brasil.webm",
+   "File:Supremo Tribunal Federal (5596638711).jpg",
+   "File:Agencia3 - Fundação Getulio Vargas (3954169946).jpg",
+   "File:RightsCon Rio 2012 Marília Monteiro, Fundação Getulio Vargas Direito Rio (Law School) (7177989683).jpg"
   ]
  }
 ]
