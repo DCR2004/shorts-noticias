@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-21T13:09:28.545038+00:00",
-  "manchete": "STF debate limites de decisões monocráticas",
-  "titulo": "STF convoca sessão para debater limites de decisões monocráticas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/fachin-marca-sessao-para-analisar-decisoes-monocraticas.htm",
-   "https://www.gazetadopovo.com.br/republica/guerra-decisoes-monocraticas-fachin-convocar-sessao-extraordinaria-stf/",
-   "https://www.poder360.com.br/poder-integras/leia-a-integra-do-despacho-de-fachin-sobre-decisoes-monocraticas/"
-  ],
-  "tokens": [
-   "apos",
-   "convoc",
-   "deciso",
-   "despac",
-   "extrao",
-   "fachin",
-   "guerra",
-   "integr",
-   "leia",
-   "leva",
-   "limina",
-   "monocr",
-   "pauta",
-   "sessao",
-   "stf"
-  ],
-  "video_id": "M1aSmmnQ5ac",
-  "fotos": []
- },
- {
   "data": "2026-12-21T13:40:33.521296+00:00",
   "manchete": "STF avalia limite de decisões monocráticas",
   "titulo": "STF discute limites para decisoes individuais de ministros apos impasse",
@@ -11745,6 +11715,30 @@
   "video_id": "iD-6B6i7ynQ",
   "fotos": [
    "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm"
+  ]
+ },
+ {
+  "data": "2027-01-01T20:40:53.718809+00:00",
+  "manchete": "Tribunal assume Governo de Roraima",
+  "titulo": "Presidente do Tribunal de Justiça assume o Governo de Roraima interinamente",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/presidente-do-tribunal-de-justica-assume-o-governo-de-roraima/"
+  ],
+  "tokens": [
+   "assume",
+   "govern",
+   "justic",
+   "presid",
+   "roraim",
+   "tribun"
+  ],
+  "video_id": "vtY_w_qNFdw",
+  "fotos": [
+   "File:Logo do Palácio Antonio Martins (Assembleia Legislativa de Roraima).png",
+   "File:Legislative Assembly, Boa Vista, Roraima, Brazil.jpg",
+   "File:Coast at northwestern Boa Vista, 2010 12.jpg",
+   "File:Coconut trees in Boa Vista, Cape Verde, December 2010.jpg"
   ]
  }
 ]
