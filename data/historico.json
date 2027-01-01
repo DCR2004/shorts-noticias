@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-20T18:10:11.355960+00:00",
-  "manchete": "Lula diz por que faltou a jantar de Trump",
-  "titulo": "Lula explica por que faltou a jantar de Donald Trump",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/lula-diz-que-nao-quis-se-misturar-com-donos-de-big-techs-em-jantar-de-trump/",
-   "https://www.poder360.com.br/poder-governo/lula-diz-que-nao-queria-se-misturar-com-convidados-do-jantar-de-trump/"
-  ],
-  "tokens": [
-   "big",
-   "convid",
-   "donos",
-   "jantar",
-   "lula",
-   "mistur",
-   "nao",
-   "queria",
-   "quis",
-   "techs",
-   "trump"
-  ],
-  "video_id": "vfl4xFoAS10",
-  "fotos": [
-   "File:Donald Trump swearing in ceremony.jpg",
-   "File:Donald Trump RNC July 2016.jpg"
-  ]
- },
- {
   "data": "2026-12-20T18:40:16.415587+00:00",
   "manchete": "Mauro Vieira deixa o Itamaraty e Faleiro assume",
   "titulo": "Mauro Vieira se despede do Itamaraty e Audo Faleiro assume em 2027",
@@ -11793,6 +11765,39 @@
   "video_id": "IPYrCt1y9j0",
   "fotos": [
    "File:Brasília foi inaugurada em 21 de abril de 1960.webm"
+  ]
+ },
+ {
+  "data": "2027-01-01T01:39:36.819543+00:00",
+  "manchete": "Fonteles assume o MEC no governo Lula",
+  "titulo": "Rafael Fonteles aceita convite de Lula e assume o Ministério da Educação",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml"
+  ],
+  "tokens": [
+   "atende",
+   "chamad",
+   "confia",
+   "dizend",
+   "fontel",
+   "govern",
+   "justif",
+   "lula",
+   "mec",
+   "minist",
+   "pede",
+   "piaui",
+   "recebe",
+   "renunc",
+   "troca"
+  ],
+  "video_id": "JcadzZPdkIw",
+  "fotos": [
+   "File:Fachada do Ministério da Educação (MEC) (16271551659).jpg",
+   "File:Palacio do Planalto - Brasilia.jpg",
+   "File:Palácio do Planalto (8721928846).jpg"
   ]
  }
 ]
