@@ -1,41 +1,5 @@
 [
  {
-  "data": "2026-12-20T18:40:16.415587+00:00",
-  "manchete": "Mauro Vieira deixa o Itamaraty e Faleiro assume",
-  "titulo": "Mauro Vieira se despede do Itamaraty e Audo Faleiro assume em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula-em-post.ghtm",
-   "https://www.metropoles.com/brasil/mauro-vieira-fala-em-gratidao-a-lula-apos-anuncio-de-troca-no-itamaraty",
-   "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/",
-   "https://www.poder360.com.br/poder-governo/mauro-vieira-se-despede-do-itamaraty-e-agradece-a-lula/"
-  ],
-  "tokens": [
-   "agrade",
-   "anunci",
-   "apos",
-   "desped",
-   "fala",
-   "faleir",
-   "gratid",
-   "honra",
-   "itamar",
-   "lula",
-   "mauro",
-   "profun",
-   "troca",
-   "vieira"
-  ],
-  "video_id": "1Fraa1-_50o",
-  "fotos": [
-   "File:Discurso de posse do novo Secretário-Geral das Relações Exteriores, Emb. Fernando Simas Magalhães.webm",
-   "File:Mauro Vieira e Julie Bishop.jpg",
-   "File:Mauro Vieira, Minister of External Relations, Brazil at the Supporting Syria conference (24189260243).jpg",
-   "File:Foto oficial de Luiz Inácio Lula da Silva (estreita).jpg",
-   "File:Ministério das Relações Exteriores - 50494988356.jpg"
-  ]
- },
- {
   "data": "2026-12-20T19:09:45.835435+00:00",
   "manchete": "Lula defende indicação de Trabuco para Fazenda",
   "titulo": "Lula defende indicação de Luiz Carlos Trabuco para o Ministério da Fazenda",
@@ -11798,6 +11762,33 @@
    "File:Fachada do Ministério da Educação (MEC) (16271551659).jpg",
    "File:Palacio do Planalto - Brasilia.jpg",
    "File:Palácio do Planalto (8721928846).jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T02:09:42.255397+00:00",
+  "manchete": "Tarcísio tem 216 promessas para novo mandato",
+  "titulo": "Tarcísio de Freitas tem 216 promessas para cumprir no novo mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-2-tem-de-investir-r-342-mi-por-dia-e-cumprir-uma-promessa-por-semana-para-atender-plano-eleitoral.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-2-tem-de-investir-r-342-mi-por-dia-e-cumprir-uma-promessa-por-semana-para-atender-plano-eleitoral.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-2-tem-de-investir-r-342-mi-por-dia-e-cumprir-uma-promessa-por-semana-para-atender-plano-eleitoral.shtml"
+  ],
+  "tokens": [
+   "2",
+   "342",
+   "atende",
+   "cumpri",
+   "eleito",
+   "invest",
+   "plano",
+   "promes",
+   "semana",
+   "tarcis"
+  ],
+  "video_id": "-OupwvFPYGk",
+  "fotos": [
+   "File:Famílias de Aparecida, em São Paulo, recebem alimentos.webm"
   ]
  }
 ]
