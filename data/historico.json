@@ -1,29 +1,5 @@
 [
  {
-  "data": "2026-12-21T12:11:39.207148+00:00",
-  "manchete": "Câmara pode votar marco legal da IA nesta segunda",
-  "titulo": "Câmara dos Deputados pode votar nesta segunda-feira o marco legal da IA",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/camara-pode-votar-nesta-segunda-a-regulamentacao-da-inteligencia-artificial/"
-  ],
-  "tokens": [
-   "artifi",
-   "camara",
-   "inteli",
-   "pode",
-   "regula",
-   "segund",
-   "votar"
-  ],
-  "video_id": "2Ff98CK9fig",
-  "fotos": [
-   "File:Confira destaques do Alô Alô Brasil sobre depoimentos de Vorcaro nas CPIs do Congresso Nacional.webm",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá.jpg",
-   "File:Reunião de Davi Alcolumbre com bancada do Amapá - 2.jpg"
-  ]
- },
- {
   "data": "2026-12-21T12:40:07.731486+00:00",
   "manchete": "STF vota proposta para limitar decisões individuais",
   "titulo": "STF pauta proposta para proibir ministros de derrubar decisões de colegas",
@@ -11754,6 +11730,31 @@
   "video_id": "8q_HdC9jSkg",
   "fotos": [
    "File:Ministro da Justiça e Cidadania afirma que Brasil está preparado para garantir a segurança dos Jogos.webm"
+  ]
+ },
+ {
+  "data": "2027-01-01T19:39:49.089792+00:00",
+  "manchete": "Lula escolhe Jorge Viana e gera críticas",
+  "titulo": "Lula escolhe Jorge Viana para o Meio Ambiente e sofre críticas de ambientalistas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lula-ignora-apelo-de-artistas-por-marina-silva-e-vira-alvo-de-criticas/"
+  ],
+  "tokens": [
+   "alvo",
+   "apelo",
+   "artist",
+   "critic",
+   "ignora",
+   "lula",
+   "marina",
+   "silva",
+   "vira"
+  ],
+  "video_id": "xd6kfdmpagQ",
+  "fotos": [
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00019.jpg",
+   "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00013V.jpg"
   ]
  }
 ]
