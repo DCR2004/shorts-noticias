@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-21T11:12:15.023469+00:00",
-  "manchete": "Lula confirma oito ministros para novo governo",
-  "titulo": "Lula confirma oito ministros para o quarto mandato e define nova equipe",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.infomoney.com.br/politica/quem-tera-poder-no-governo-lula-4-veja-os-ministros-confirmados-e-cotados/",
-   "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/"
-  ],
-  "tokens": [
-   "4",
-   "confir",
-   "cotado",
-   "govern",
-   "lula",
-   "minist",
-   "poder",
-   "tera"
-  ],
-  "video_id": "0Pab-VPnXhQ",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (4).webm",
-   "File:Geraldo Alckmin (8532349687).jpg",
-   "File:Geraldo Alckmin in 2006.jpg",
-   "File:Lula é reeleito presidente da República.webm"
-  ]
- },
- {
   "data": "2026-12-21T11:39:22.319591+00:00",
   "manchete": "Lula retoma reuniões com o Centrão",
   "titulo": "Lula retoma reuniões com o Centrão para definir Esplanada",
@@ -11763,5 +11736,27 @@
    "File:Ministério do Meio Ambiente (51069772157).jpg",
    "File:Anpfiscal.jpg"
   ]
+ },
+ {
+  "data": "2027-01-01T18:39:35.286513+00:00",
+  "manchete": "Lula veta trechos da LDO de 2027",
+  "titulo": "Lula veta trechos da LDO de 2027 e barra controle de emendas por ex-parlamentares",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/"
+  ],
+  "tokens": [
+   "contro",
+   "emenda",
+   "ldo",
+   "lula",
+   "manter",
+   "parlam",
+   "permit",
+   "trecho",
+   "veta"
+  ],
+  "video_id": "JXZHjfjdiMQ",
+  "fotos": []
  }
 ]
