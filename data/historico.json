@@ -1,26 +1,5 @@
 [
  {
-  "data": "2026-12-20T17:09:03.591826+00:00",
-  "manchete": "Lula anuncia novos nomes para o governo",
-  "titulo": "Lula anuncia novos ministros e promete afastamento por corrupção",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/vou-anunciar-todo-mundo-de-uma-vez-diz-lula-sobre-novos-ministros/"
-  ],
-  "tokens": [
-   "anunci",
-   "lula",
-   "minist",
-   "mundo",
-   "novos",
-   "todo",
-   "vez",
-   "vou"
-  ],
-  "video_id": "jLnckgN2NIs",
-  "fotos": []
- },
- {
   "data": "2026-12-20T17:39:45.663556+00:00",
   "manchete": "Posse de Lula terá mais de 70 artistas",
   "titulo": "Festival da posse de Lula terá mais de setenta artistas em Brasília",
@@ -11820,5 +11799,31 @@
   ],
   "video_id": "R70txCaD7kc",
   "fotos": []
+ },
+ {
+  "data": "2027-01-01T00:40:20.014881+00:00",
+  "manchete": "Lula nomeia advogado do filho para a Justiça",
+  "titulo": "Lula nomeia advogado do filho para o Ministério da Justiça",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/"
+  ],
+  "tokens": [
+   "advoga",
+   "chefia",
+   "filho",
+   "justic",
+   "lula",
+   "minist",
+   "nomeia",
+   "propri"
+  ],
+  "video_id": "zVTxFDzzF7k",
+  "fotos": [
+   "File:STF garante a gestantes de anencéfalos direito de interromper gravidez (5-5).webm",
+   "File:Supremo Tribunal Federal em Brasília.JPG",
+   "File:Brasilia 58 Anos.webm",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00283.JPG"
+  ]
  }
 ]
