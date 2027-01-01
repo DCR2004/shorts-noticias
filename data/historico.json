@@ -1,27 +1,5 @@
 [
  {
-  "data": "2026-12-21T14:10:43.411986+00:00",
-  "manchete": "Camara analisa marco da IA nesta segunda-feira",
-  "titulo": "Camara analisa marco legal da inteligencia artificial nesta segunda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-congresso/ao-vivo-camara-analisa-marco-da-ia/",
-   "https://www.gazetadopovo.com.br/republica/sob-pressao-camara-pode-votar-marco-ia-ultima-sessao-ano/"
-  ],
-  "tokens": [
-   "analis",
-   "camara",
-   "marco",
-   "pode",
-   "pressa",
-   "sessao",
-   "ultima",
-   "votar"
-  ],
-  "video_id": "MVuBWP8U4co",
-  "fotos": []
- },
- {
   "data": "2026-12-21T14:41:26.868742+00:00",
   "manchete": "Adiamento da reforma tributária pode custar R$ 11 bi",
   "titulo": "Adiamento da reforma tributaria pode ter impacto de ate 11 bilhoes",
@@ -11734,6 +11712,37 @@
    "File:Presidente Lula votou na manhã de domingo (6) em São Bernardo do Campo (SP).webm",
    "File:Aeroporto de Brasília 1959-1.jpg",
    "File:Cachoeira de Brasília 1959-3.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T21:39:52.361274+00:00",
+  "manchete": "Lula sanciona LDO de 2027 e veta regras de gastos",
+  "titulo": "Lula sanciona LDO de 2027 com vetos a regras de Legislativo e Judiciario",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-sanciona-ldo-de-2027-e-veta-regras-que-ampliavam-despesas-no-judiciario-e-legislativo/",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml"
+  ],
+  "tokens": [
+   "2027",
+   "amplia",
+   "corte",
+   "despes",
+   "gastos",
+   "judici",
+   "ldo",
+   "legisl",
+   "lula",
+   "protec",
+   "regras",
+   "sancio",
+   "veta"
+  ],
+  "video_id": "RwtLH8BauvY",
+  "fotos": [
+   "File:Chefes de estado e de governo são recebidos no Palácio do Planalto durante Fórum Mundial da Água.webm",
+   "File:Supremo Tribunal Federal building in Brasilia - DSC00286.JPG",
+   "File:Regimento Interno do Supremo Tribunal Federal (Exposição).JPG"
   ]
  }
 ]
