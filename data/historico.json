@@ -1,37 +1,5 @@
 [
  {
-  "data": "2026-12-20T16:40:00.384546+00:00",
-  "manchete": "Governo vai propor ao STF adiamento da reforma",
-  "titulo": "Governo vai propor ao STF adiamento da reforma tributária para março de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
-   "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
-  ],
-  "tokens": [
-   "adapta",
-   "adiame",
-   "ajuda",
-   "aponta",
-   "empres",
-   "entida",
-   "medias",
-   "pais",
-   "pequen",
-   "possiv",
-   "princi",
-   "reform",
-   "sabe",
-   "tribut"
-  ],
-  "video_id": "F311bNL76mM",
-  "fotos": [
-   "File:Em reunião no Planalto, senadores do PMDB reafirmam apoio a Temer.webm",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220411-8739.jpg",
-   "File:Ministério da Fazenda Aracaju Sergipe 20220424-6110.jpg"
-  ]
- },
- {
   "data": "2026-12-20T17:09:03.591826+00:00",
   "manchete": "Lula anuncia novos nomes para o governo",
   "titulo": "Lula anuncia novos ministros e promete afastamento por corrupção",
@@ -11827,5 +11795,30 @@
   "fotos": [
    "File:Cerimônia no Palácio do Planalto marcou o Dia Nacional do Voluntariado.webm"
   ]
+ },
+ {
+  "data": "2027-01-01T00:09:28.733204+00:00",
+  "manchete": "Fux propõe mudanças nas regras do STF",
+  "titulo": "Fux propõe fim das Turmas do STF e novas regras para decisões",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml"
+  ],
+  "tokens": [
+   "acabar",
+   "deciso",
+   "fux",
+   "indivi",
+   "julgam",
+   "limita",
+   "minist",
+   "mudanc",
+   "propoe",
+   "regras",
+   "stf",
+   "turmas"
+  ],
+  "video_id": "R70txCaD7kc",
+  "fotos": []
  }
 ]
