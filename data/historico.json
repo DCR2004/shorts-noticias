@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-21T12:40:07.731486+00:00",
-  "manchete": "STF vota proposta para limitar decisões individuais",
-  "titulo": "STF pauta proposta para proibir ministros de derrubar decisões de colegas",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/fachin-pauta-proposta-de-gilmar-que-pode-impedir-que-ministros-derrubem-decisoes-de-colegas/",
-   "https://www.cnnbrasil.com.br/politica/fachin-marca-sessao-extraordinaria-para-analisar-proposta-que-impede-ministros-do-stf-de-derrubar-decisoes-de-colegas/"
-  ],
-  "tokens": [
-   "analis",
-   "colega",
-   "deciso",
-   "derrub",
-   "extrao",
-   "fachin",
-   "gilmar",
-   "impede",
-   "impedi",
-   "marca",
-   "minist",
-   "pauta",
-   "propos",
-   "sessao",
-   "stf"
-  ],
-  "video_id": "Urdqze_r3G8",
-  "fotos": [
-   "File:Comandante do Exército em Mensagem através de Vídeo Institucional responde a Gilmar Mendes.webm",
-   "File:STF - Julgamento das algemas, 7-8-2008 - Marco Aurélio e Gilmar Mendes.jpg",
-   "File:Presidência do Senado - Gilmar Mendes, Romero Jucá e Renan Calheiros, junho de 2016 (27386542773).jpg"
-  ]
- },
- {
   "data": "2026-12-21T13:09:28.545038+00:00",
   "manchete": "STF debate limites de decisões monocráticas",
   "titulo": "STF convoca sessão para debater limites de decisões monocráticas",
@@ -11755,6 +11722,29 @@
   "fotos": [
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00019.jpg",
    "File:Luiz Inácio Lula da Silva visit to Antarctica, February 2008 17022008G00013V.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-01T20:18:17.350647+00:00",
+  "manchete": "Celina Leão nomeia secretários no DF",
+  "titulo": "Celina Leão nomeia novos secretários do governo do Distrito Federal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/celina-leao-nomeia-secretarios-do-governo-do-distrito-federal-veja-nomes/"
+  ],
+  "tokens": [
+   "celina",
+   "distri",
+   "federa",
+   "govern",
+   "leao",
+   "nomeia",
+   "nomes",
+   "secret"
+  ],
+  "video_id": "iD-6B6i7ynQ",
+  "fotos": [
+   "File:Mostra “Brasílis a Brasília” será exibida no Palácio do Planalto.webm"
   ]
  }
 ]
