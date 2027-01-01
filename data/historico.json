@@ -1,24 +1,5 @@
 [
  {
-  "data": "2026-12-20T19:09:45.835435+00:00",
-  "manchete": "Lula defende indicação de Trabuco para Fazenda",
-  "titulo": "Lula defende indicação de Luiz Carlos Trabuco para o Ministério da Fazenda",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/economia/lula-reafirma-confianca-em-trabuco-vai-ser-uma-surpresa-extraordinaria/"
-  ],
-  "tokens": [
-   "confia",
-   "extrao",
-   "lula",
-   "reafir",
-   "surpre",
-   "trabuc"
-  ],
-  "video_id": "4USfQNELIl4",
-  "fotos": []
- },
- {
   "data": "2026-12-20T19:39:13.869837+00:00",
   "manchete": "Projeto restringe dinheiro em espécie na Câmara",
   "titulo": "Projeto que restringe uso de dinheiro em espécie avança na Câmara",
@@ -11789,6 +11770,28 @@
   "video_id": "-OupwvFPYGk",
   "fotos": [
    "File:Famílias de Aparecida, em São Paulo, recebem alimentos.webm"
+  ]
+ },
+ {
+  "data": "2027-01-01T02:38:56.042303+00:00",
+  "manchete": "Lula diz que continuará cuidando de Wolney Queiroz",
+  "titulo": "Lula elogia Wolney Queiroz em audio e confirma Paulo Pimenta na Previdencia",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/em-audio-lula-diz-que-continuara-cuidando-de-wolney-queiroz/"
+  ],
+  "tokens": [
+   "audio",
+   "contin",
+   "cuidan",
+   "lula",
+   "queiro",
+   "wolney"
+  ],
+  "video_id": "10-hh5JS5OI",
+  "fotos": [
+   "File:Palácio do Planalto - 2 (8726935114).jpg",
+   "File:Guarda Presidencial no Palácio do Planalto (35906623615).jpg"
   ]
  }
 ]
