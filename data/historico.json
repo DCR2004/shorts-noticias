@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-20T20:10:09.644877+00:00",
-  "manchete": "Lula indica Audo Faleiro para o Itamaraty",
-  "titulo": "Lula anuncia Audo Faleiro para o Itamaraty e confirma três ministros",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/cartaexpressa/quem-e-audo-faleiro-o-escolhido-por-lula-para-chefiar-o-itamaraty/",
-   "https://www.metropoles.com/brasil/quem-e-audo-faleiro-escolhido-por-lula-para-chefiar-o-itamaraty-em-2027",
-   "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-   "https://revistaoeste.com/politica/lula-escolhe-audo-faleiro-para-comandar-o-itamaraty/"
-  ],
-  "tokens": [
-   "4",
-   "anunci",
-   "audo",
-   "chefia",
-   "comand",
-   "escolh",
-   "faleir",
-   "govern",
-   "itamar",
-   "lula",
-   "minist",
-   "mre",
-   "perman",
-   "tres"
-  ],
-  "video_id": "HteYyTS48wE",
-  "fotos": [
-   "File:Briefing sobre a participação do presidente Luiz Inácio Lula da Silva na cúpula do G7.webm",
-   "File:Ministério das Relações Exteriores.jpg",
-   "File:Centenário das Relações Diplomáticas Brasil-Polônia. 27.05.2020..webm",
-   "File:Brasília DF Brasil - Ministério das Relações Exteriores, Palácio do Itamaraty - panoramio.jpg"
-  ]
- },
- {
   "data": "2026-12-20T20:39:53.566386+00:00",
   "manchete": "Governo pede votação do PL da Misoginia",
   "titulo": "Governo pede votação do PL da Misoginia na Câmara",
@@ -11790,6 +11755,34 @@
    "File:Hugo Motta em fevereiro de 2015.jpg",
    "File:Logo nuevo Partido Liberal de Chile.png",
    "File:Logo alternativo Partido Liberal de Chile 01.png"
+  ]
+ },
+ {
+  "data": "2027-01-01T09:41:55.436493+00:00",
+  "manchete": "Governo cria ministério para minerais e transição",
+  "titulo": "Governo cria novo ministério e mantém PAC na Casa Civil",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/infra/casa-civil-mantem-pac-e-novo-ministerio-cuidara-de-minerais-criticos-e-transicao-energetica/"
+  ],
+  "tokens": [
+   "casa",
+   "civil",
+   "critic",
+   "cuidar",
+   "energe",
+   "mantem",
+   "minera",
+   "minist",
+   "novo",
+   "pac",
+   "transi"
+  ],
+  "video_id": "I_lbqB1JrzQ",
+  "fotos": [
+   "File:Exposição de fotos no Palácio do Planalto mostra cotidiano na Esplanada dos Ministérios.webm",
+   "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa.jpg",
+   "File:09.03.2023 - Reunião com Ministro da Educação, Camilo Santana e Casa Civil da Presidência da República, Rui Costa (52736606737).jpg"
   ]
  }
 ]
