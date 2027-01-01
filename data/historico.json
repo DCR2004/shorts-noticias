@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-21T00:39:49.414609+00:00",
-  "manchete": "Entidades pedem taxação de ultraprocessados",
-  "titulo": "Entidades pedem a Lula taxação de ultraprocessados e apoio à agroecologia",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/colunas/monicabergamo/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-pedem-a-lula-taxacao-de-ultraprocessados-e-mais-verba-para-agroecologia.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/entidades-pedem-a-lula-taxacao-de-ultraprocessados-e-mais-verba-para-agroecologia.shtml"
-  ],
-  "tokens": [
-   "agroec",
-   "entida",
-   "lula",
-   "pedem",
-   "taxaca",
-   "ultrap",
-   "verba"
-  ],
-  "video_id": "DlkwpH0BMcs",
-  "fotos": [
-   "File:Vídeo institucional da 4ª Conferência Nacional de Segurança Alimentar e Nutricional.webm",
-   "File:Foto oficial do Presidente da República Luiz Inácio Lula da Silva.jpg",
-   "File:Luiz Inácio Lula da Silva 03102008.jpg",
-   "File:05.08.2025 - Reunião Plenária Ordinária do Conselho Nacional de Segurança Alimentar e Nutricional (Consea) - 54702681048.jpg",
-   "File:28.02.2023 - Cerimônia de reinstalação do Conselho Nacional de Segurança Alimentar e Nutricional – CONSEA (52717645161).jpg"
-  ]
- },
- {
   "data": "2026-12-21T01:11:22.237008+00:00",
   "manchete": "Lula deve manter restrições em indulto de Natal",
   "titulo": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
@@ -11753,6 +11726,34 @@
    "trabal"
   ],
   "video_id": "LZwv1CnwwaI",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-01T14:11:02.019905+00:00",
+  "manchete": "Fux propõe fim das Turmas e mudanças no STF",
+  "titulo": "Ministro Luiz Fux propõe fim das Turmas e novas regras para liminares no STF",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://revistaoeste.com/politica/fux-propoe-acabar-com-as-turmas-do-stf-e-limitar-decisoes-monocraticas/",
+   "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/"
+  ],
+  "tokens": [
+   "acabar",
+   "aprova",
+   "deciso",
+   "exigen",
+   "fim",
+   "fux",
+   "limina",
+   "limita",
+   "monocr",
+   "oito",
+   "propoe",
+   "stf",
+   "turmas",
+   "votos"
+  ],
+  "video_id": "UxLUUIiFyJ0",
   "fotos": []
  }
 ]
