@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-21T15:39:37.466170+00:00",
-  "manchete": "Casos de Flávio Bolsonaro e Lulinha ficam para 2027",
-  "titulo": "Inqueritos de Flavio Bolsonaro e Lulinha chegam a 2027 pendentes no STF",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-com-inqueritos-de-flavio-e-lulinha-pendentes-para-2027-relembre-casos/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/inqueritos-de-lulinha-e-flavio-no-stf-chegam-a-2027-com-pendencias-e-conclusao-indefinida.shtml"
-  ],
-  "tokens": [
-   "2027",
-   "casos",
-   "chegam",
-   "conclu",
-   "entra",
-   "flavio",
-   "indefi",
-   "inquer",
-   "lulinh",
-   "penden",
-   "recess",
-   "relemb",
-   "stf"
-  ],
-  "video_id": "AP6fr_soEl0",
-  "fotos": []
- },
- {
   "data": "2026-12-21T16:09:40.220568+00:00",
   "manchete": "Fabio Mitidieri lidera o Consorcio Nordeste",
   "titulo": "Fabio Mitidieri e eleito presidente do Consorcio Nordeste",
@@ -11736,5 +11709,28 @@
   "fotos": [
    "File:Projeto Anticrime é aprovado na Câmara.webm"
   ]
+ },
+ {
+  "data": "2027-01-01T23:09:35.547957+00:00",
+  "manchete": "Governo do DF anula nomeação de delegado",
+  "titulo": "Governo do DF anula nomeação de delegado investigado por ameaças",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/df/distrito-federal/noticia/2027/01/01/governo-do-df-renomeia-delegado-afastado-apos-ameacas-graves-a-ex-companheira.ghtml"
+  ],
+  "tokens": [
+   "afasta",
+   "ameaca",
+   "anular",
+   "apos",
+   "ato",
+   "compan",
+   "delega",
+   "govern",
+   "graves",
+   "renome"
+  ],
+  "video_id": "rYe4ZwWqmnA",
+  "fotos": []
  }
 ]
