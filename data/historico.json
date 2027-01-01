@@ -1,28 +1,5 @@
 [
  {
-  "data": "2026-12-21T16:09:40.220568+00:00",
-  "manchete": "Fabio Mitidieri lidera o Consorcio Nordeste",
-  "titulo": "Fabio Mitidieri e eleito presidente do Consorcio Nordeste",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/governador-de-sergipe-e-eleito-presidente-do-consorcio-nordeste",
-   "https://www.cartacapital.com.br/politica/governador-de-sergipe-e-eleito-presidente-do-consorcio-nordeste/"
-  ],
-  "tokens": [
-   "consor",
-   "eleito",
-   "govern",
-   "nordes",
-   "presid",
-   "sergip"
-  ],
-  "video_id": "IeKbnjqtf4Y",
-  "fotos": [
-   "File:Banco do Brasil SA name plate on a granite facade, São Paulo.jpg",
-   "File:Banco do Brasil (Sapucaia do Sul, Brasil).jpg"
-  ]
- },
- {
   "data": "2026-12-21T16:39:57.505348+00:00",
   "manchete": "Votação do Marco Legal da IA é adiada",
   "titulo": "Câmara dos Deputados adia votação do Marco Legal da Inteligência Artificial",
@@ -11731,6 +11708,26 @@
    "renome"
   ],
   "video_id": "rYe4ZwWqmnA",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-01T23:39:55.371720+00:00",
+  "manchete": "Jorge Everton assume presidencia da Assembleia de RR",
+  "titulo": "Jorge Everton e eleito presidente da Assembleia de Roraima",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/rr/roraima/noticia/2027/01/01/jorge-everton-e-eleito-presidente-da-assembleia-legislativa-de-roraima.ghtml"
+  ],
+  "tokens": [
+   "assemb",
+   "eleito",
+   "everto",
+   "jorge",
+   "legisl",
+   "presid",
+   "roraim"
+  ],
+  "video_id": "T-qQdv6w0U0",
   "fotos": []
  }
 ]
