@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-21T09:09:40.216330+00:00",
-  "manchete": "Gestão Tarcisio escolhe OS para contrato de R$ 632 mi",
-  "titulo": "Gestao Tarcisio escolhe OS sem experiencia para contrato de R$ 632 milhoes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/colunas/artur-rodrigues/2026/12/21/gestao-tarcisio-escolhe-os-com-endereco-de-imobiliaria-para-gerir-r-632-mi.htm"
-  ],
-  "tokens": [
-   "632",
-   "endere",
-   "escolh",
-   "gerir",
-   "gestao",
-   "imobil",
-   "tarcis"
-  ],
-  "video_id": "dexQbTkjt7I",
-  "fotos": [
-   "File:Governo não vai aceitar obras em estradas com baixa qualidade.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 06.jpg",
-   "File:A luta dos Guarani contra o Palácio dos Bandeirantes.webm",
-   "File:Sessão solene de posse do novo governador do estado de São Paulo Tarcísio de Freitas, Local - Assembleia Legislativa de São Paulo 13.jpg",
-   "File:Troféu Palácio dos Bandeirantes do Campeonato Paulista.jpg",
-   "File:Palácio dos Bandeirantes Fotos gerais e detalhes do Palácio dos Bandeirantes. (47515671421).jpg"
-  ]
- },
- {
   "data": "2026-12-21T09:42:09.893709+00:00",
   "manchete": "Crise na PF e articulação no STF",
   "titulo": "Delegados da PF denunciam articulação para manter Andrei Rodrigues no cargo",
@@ -11755,5 +11728,30 @@
   "fotos": [
    "File:Palácio do Planalto tem exposição em homenagem ao Dia internacional da Síndrome de Down.webm"
   ]
+ },
+ {
+  "data": "2027-01-01T16:39:41.392544+00:00",
+  "manchete": "China lidera presentes a Lula",
+  "titulo": "China foi o pais que mais deu presentes a Lula neste mandato",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www1.folha.uol.com.br/mundo/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml"
+  ],
+  "tokens": [
+   "china",
+   "dar",
+   "deu",
+   "lula",
+   "mandat",
+   "pais",
+   "presen",
+   "russia",
+   "unica",
+   "vodkas"
+  ],
+  "video_id": "x_SDb6I4Xbs",
+  "fotos": []
  }
 ]
