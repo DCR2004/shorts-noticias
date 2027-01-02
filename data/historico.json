@@ -1,33 +1,5 @@
 [
  {
-  "data": "2026-12-22T02:10:44.176809+00:00",
-  "manchete": "Economia piorou para 43 por cento, diz Datafolha",
-  "titulo": "Pesquisa Datafolha aponta menor indice de melhora economica no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/so-16-dizem-que-economia-melhorou-nos-ultimos-meses-pior-marca-do-lula-3-diz-datafolha.shtml"
-  ],
-  "tokens": [
-   "16",
-   "3",
-   "datafo",
-   "econom",
-   "lula",
-   "marca",
-   "melhor",
-   "meses",
-   "pior",
-   "ultimo"
-  ],
-  "video_id": "3-BLLJpYZu0",
-  "fotos": [
-   "File:Luiz Inácio Lula da Silva and George W. Bush 20080709.jpg",
-   "File:President Tarja Halonen and President Luiz Inácio Lula da Silva in 2003.jpg",
-   "File:NA ITÁLIA, LULA VOLTA A COBRAR REDUÇÃO DOS JUROS.webm"
-  ]
- },
- {
   "data": "2026-12-22T02:40:26.648624+00:00",
   "manchete": "Quarto mandato de Lula nao e saudavel, diz Leite",
   "titulo": "Eduardo Leite afirma que quarto mandato de Lula nao e saudavel",
@@ -11704,6 +11676,38 @@
   "video_id": "PA1s8H7f8WI",
   "fotos": [
    "File:Surfing in Tel Aviv MVI 3675.webm"
+  ]
+ },
+ {
+  "data": "2027-01-02T15:41:26.373354+00:00",
+  "manchete": "Risco real de guerra mundial, diz Amorim",
+  "titulo": "Assessor de Lula vê risco de guerra mundial após ataques ao Irã",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/ultimas-noticias/reuters/2027/01/02/assessor-de-lula-para-politica-externa-ve-risco-real-de-guerra-mundial-apos-ataques-dos-eua-ao-ira.htm",
+   "https://www.poder360.com.br/poder-integras/leia-os-documentos-dos-eua-justificando-ataque-ao-ira/"
+  ],
+  "tokens": [
+   "apos",
+   "assess",
+   "ataque",
+   "docume",
+   "eua",
+   "extern",
+   "guerra",
+   "ira",
+   "justif",
+   "leia",
+   "lula",
+   "mundia",
+   "politi",
+   "real",
+   "risco"
+  ],
+  "video_id": "VsSySLpVS3U",
+  "fotos": [
+   "File:Lago Pippin, Copper Center, Alaska, Estados Unidos, 2017-08-22, DD 115-118 PAN.jpg",
+   "File:Glaciar Lamplugh, Parque Nacional Bahía del Glaciar, Alaska, Estados Unidos, 2017-08-19, DD 05-07 PAN.jpg"
   ]
  }
 ]
