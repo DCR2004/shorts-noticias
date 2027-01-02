@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-21T20:40:38.088497+00:00",
-  "manchete": "Guimarães assumirá secretaria no Ceará",
-  "titulo": "Ministro José Guimarães vai assumir secretaria no Ceará em 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/sem-ministerio-e-mandato-em-2027-guimaraes-assumira-secretaria-no-ceara",
-   "https://www.poder360.com.br/poder-governo/com-mdb-na-sri-guimaraes-assumira-secretaria-no-ceara/"
-  ],
-  "tokens": [
-   "2027",
-   "assumi",
-   "ceara",
-   "guimar",
-   "mandat",
-   "mdb",
-   "minist",
-   "secret",
-   "sri"
-  ],
-  "video_id": "v_ujJdTOnkc",
-  "fotos": [
-   "File:Moreno quer ganhar alento para o resto do campeonato frente ao Sporting.webm",
-   "File:CearaInter2016.jpg",
-   "File:Bandeira de Varjota – Ceará.png"
-  ]
- },
- {
   "data": "2026-12-21T21:13:06.089931+00:00",
   "manchete": "Congresso aprova criação de vagas na Justiça Federal",
   "titulo": "Congresso aprova criação de vagas de juiz federal e postos técnicos",
@@ -11767,6 +11740,28 @@
    "sinais"
   ],
   "video_id": "5XsHQrYRlPE",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-02T10:11:35.397727+00:00",
+  "manchete": "MDB planeja convenção nacional em março",
+  "titulo": "MDB marca convenção em março após racha sobre apoio a Lula e Flávio",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/colunas/milena-teixeira/mdb-planeja-convencao-em-marco-apos-racha-sobre-apoio-a-lula-e-flavio"
+  ],
+  "tokens": [
+   "apoio",
+   "apos",
+   "conven",
+   "flavio",
+   "lula",
+   "marco",
+   "mdb",
+   "planej",
+   "racha"
+  ],
+  "video_id": "NIV3PWzWEWE",
   "fotos": []
  }
 ]
