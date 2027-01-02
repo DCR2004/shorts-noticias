@@ -1,38 +1,5 @@
 [
  {
-  "data": "2026-12-21T18:09:42.752021+00:00",
-  "manchete": "MDB tera tres ministerios com Lula",
-  "titulo": "MDB tera tres ministerios no governo Lula",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-governo/renan-filho-jader-e-isnaldo-bulhoes-serao-ministros-do-lula-4/",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/um-acordo-sem-constituicao.shtml"
-  ],
-  "tokens": [
-   "4",
-   "acordo",
-   "bulhoe",
-   "consti",
-   "convid",
-   "fecha",
-   "filho",
-   "isnald",
-   "jader",
-   "lula",
-   "mdb",
-   "minist",
-   "renan",
-   "serao"
-  ],
-  "video_id": "3rKwhaMi6g4",
-  "fotos": [
-   "File:Palacio da Alvorada Exterior.JPG",
-   "File:Palacio da Alvorada Restoration.JPG"
-  ]
- },
- {
   "data": "2026-12-21T18:40:09.213127+00:00",
   "manchete": "STF adia reforma tributária para março de 2027",
   "titulo": "STF adia início da cobrança da reforma tributária para março de 2027",
@@ -11813,6 +11780,31 @@
    "File:Hakeem Jeffries and Janno Lieber at a groundbreaking ceremony (August 5, 2024).jpg",
    "File:Senate Minority Leader Chuck Schumer on State of U.S. Economy.webm",
    "File:Representative Hakeem Jeffries 2012.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-02T01:39:10.125918+00:00",
+  "manchete": "Flávio Bolsonaro projeta 2027 para a direita",
+  "titulo": "Flávio Bolsonaro projeta 2027 como ano da reconstrução da direita",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/nao-vou-desistir-do-brasil-diz-flavio-em-mensagem-de-ano-novo/"
+  ],
+  "tokens": [
+   "brasil",
+   "desist",
+   "flavio",
+   "mensag",
+   "nao",
+   "novo",
+   "vou"
+  ],
+  "video_id": "YoEDChDwZ0A",
+  "fotos": [
+   "File:Entrevista com Flávio Bolsonaro - CEO Conference 2026.webm",
+   "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
+   "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
+   "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg"
   ]
  }
 ]
