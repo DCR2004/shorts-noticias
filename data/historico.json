@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-21T17:39:18.317924+00:00",
-  "manchete": "Moraes reduz penas de 134 condenados",
-  "titulo": "STF reduz penas de condenados por atos golpistas com base em nova lei",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
-   "https://g1.globo.com/politica/noticia/2026/12/21/dosimetria-moraes-assinou-reducao-de-pena-de-134-condenados-por-atos-golpistas.ghtml"
-  ],
-  "tokens": [
-   "134",
-   "27",
-   "assino",
-   "atos",
-   "conden",
-   "dosime",
-   "golpis",
-   "moraes",
-   "pena",
-   "penas",
-   "reduca",
-   "reduz"
-  ],
-  "video_id": "STaspVZtmxs",
-  "fotos": [
-   "File:20250731 091348 pagenumber-1.png",
-   "File:20250731 091348 pagenumber-2.png"
-  ]
- },
- {
   "data": "2026-12-21T18:09:42.752021+00:00",
   "manchete": "MDB tera tres ministerios com Lula",
   "titulo": "MDB tera tres ministerios no governo Lula",
@@ -11802,6 +11773,46 @@
    "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
    "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
    "File:Alexandre de Moraes, 2017 (cropped).jpg"
+  ]
+ },
+ {
+  "data": "2027-01-02T01:09:00.375520+00:00",
+  "manchete": "Democratas querem fim da guerra no Irã",
+  "titulo": "Líderes democratas dos EUA preparam lei para encerrar guerra no Irã",
+  "categoria": "MUNDO",
+  "links": [
+   "https://revistaoeste.com/mundo/lider-democrata-na-camara-prepara-lei-para-encerrar-guerra-no-ira/",
+   "https://www.infomoney.com.br/mundo/democratas-buscarao-fim-a-guerra-no-ira-diz-futuro-presidente-da-camara-dos-eua/",
+   "https://www.cnnbrasil.com.br/internacional/schumer-promete-que-democratas-do-senado-usarao-todos-os-instrumentos-constitucionais-para-acabar-com-a-guerra-com-o-ira/"
+  ],
+  "tokens": [
+   "acabar",
+   "buscar",
+   "camara",
+   "consti",
+   "democr",
+   "encerr",
+   "eua",
+   "fim",
+   "futuro",
+   "guerra",
+   "instru",
+   "ira",
+   "lei",
+   "lider",
+   "prepar",
+   "presid",
+   "promet",
+   "senado",
+   "todos",
+   "usar"
+  ],
+  "video_id": "E0Zet-tMAGk",
+  "fotos": [
+   "File:Hakeem Jeffries speech 2025-03-26 10-28-59 1.webm",
+   "File:Hakeem Jeffries and Janno Lieber at a groundbreaking ceremony (August 5, 2024).jpg",
+   "File:Senate Minority Leader Chuck Schumer on State of U.S. Economy.webm",
+   "File:Representative Hakeem Jeffries 2012.jpg"
   ]
  }
 ]
