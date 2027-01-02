@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-22T00:39:43.423205+00:00",
-  "manchete": "Fachin barra comando de Moraes no STF",
-  "titulo": "Fachin fica na presidência do STF no recesso e impede Moraes",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/cartaexpressa/fachin-segue-na-presidencia-do-stf-no-recesso-e-barra-comando-temporario-de-moraes/",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fachin-afasta-moraes-da-presidencia-e-salva-stf-do-vexame.shtml"
-  ],
-  "tokens": [
-   "afasta",
-   "barra",
-   "comand",
-   "fachin",
-   "moraes",
-   "presid",
-   "recess",
-   "salva",
-   "segue",
-   "stf",
-   "tempor",
-   "vexame"
-  ],
-  "video_id": "sV2RGizeiL4",
-  "fotos": [
-   "File:Alexandre de Moraes toma posse no Supremo Tribunal Federal.webm",
-   "File:29.09.2025 – Sessão Solene de Posse do Ministro Edson Fachin no cargo de Presidente e do Ministro Alexandre de Moraes no cargo de Vice-Presidente do Supremo Tribunal Federal e do Conselho Nacional de Justiça 07.jpg",
-   "File:Protesto pelo Impeachment de Alexandre de Moraes 1.jpg"
-  ]
- },
- {
   "data": "2026-12-22T01:11:37.762106+00:00",
   "manchete": "Alcolumbre cobra retaliação à UE",
   "titulo": "Alcolumbre cobra retaliação do governo contra restrições da UE à carne",
@@ -11728,6 +11698,29 @@
   "video_id": "q81sHYgvUvc",
   "fotos": [
    "File:Simone Tebet é a nona candidata mulher à Presidência no Brasil.webm"
+  ]
+ },
+ {
+  "data": "2027-01-02T14:09:23.771473+00:00",
+  "manchete": "PRF reforça segurança nas estradas para a posse",
+  "titulo": "PRF reforça segurança nas estradas para caravanas da posse",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/distrito-federal/posse-de-lula-prf-reforca-seguranca-nas-estradas-para-acompanhar-caravanas"
+  ],
+  "tokens": [
+   "acompa",
+   "carava",
+   "estrad",
+   "lula",
+   "posse",
+   "prf",
+   "reforc",
+   "segura"
+  ],
+  "video_id": "oeQrnBj9emI",
+  "fotos": [
+   "File:Casa da Mulher Brasileira é inaugurada no Distrito Federal.webm"
   ]
  }
 ]
