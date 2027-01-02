@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-21T21:39:50.199805+00:00",
-  "manchete": "Rafael Fonteles lidera aprovação de governadores",
-  "titulo": "Rafael Fonteles lidera ranking de aprovação de governadores no Brasil",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-brasil/rafael-fonteles-pt-lidera-ranking-de-aprovacao-de-governadores/",
-   "https://www.cartacapital.com.br/politica/atlas-rafael-fonteles-do-piaui-registra-a-maior-aprovacao-entre-governadores-no-brasil/"
-  ],
-  "tokens": [
-   "aprova",
-   "atlas",
-   "brasil",
-   "fontel",
-   "govern",
-   "lidera",
-   "maior",
-   "piaui",
-   "rafael",
-   "rankin",
-   "regist"
-  ],
-  "video_id": "ucK6x0-gxTc",
-  "fotos": [
-   "File:Daniel Vilela na UFG.jpg",
-   "File:Daniel Vilela na Praça Cívica.jpg",
-   "File:Governo do Piauí - Logotipo.jpg",
-   "File:Parque Nacional de Sete Cidades - Piauí.jpg"
-  ]
- },
- {
   "data": "2026-12-21T22:09:10.621211+00:00",
   "manchete": "STF autoriza inquérito contra Hugo Motta",
   "titulo": "STF autoriza inquérito contra Hugo Motta na investigação do Banco Master",
@@ -11752,5 +11722,33 @@
   ],
   "video_id": "CVy4MXZ6kDI",
   "fotos": []
+ },
+ {
+  "data": "2027-01-02T11:17:39.010953+00:00",
+  "manchete": "Governo paga recorde em emendas em 2026",
+  "titulo": "Governo paga recorde de R$ 46 bilhões em emendas parlamentares",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml"
+  ],
+  "tokens": [
+   "1",
+   "2026",
+   "46",
+   "bilhoe",
+   "emenda",
+   "govern",
+   "nomina",
+   "paga",
+   "parlam",
+   "record",
+   "valor"
+  ],
+  "video_id": "AtqfA3jGcQQ",
+  "fotos": [
+   "File:Brasil em Dia - 05 de março de 2020.webm",
+   "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
+   "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg"
+  ]
  }
 ]
