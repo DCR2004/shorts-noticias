@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-21T19:39:55.875359+00:00",
-  "manchete": "Adiada votação do PL da Misoginia e IA para 2027",
-  "titulo": "Camara adia votacao do PL da Misoginia e do marco da IA para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://revistaoeste.com/politica/governo-amarga-derrota-ao-ter-votacao-do-pl-da-misoginia-adiada-para-2027/",
-   "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml"
-  ],
-  "tokens": [
-   "2027",
-   "adiada",
-   "amarga",
-   "camara",
-   "derrot",
-   "fevere",
-   "govern",
-   "misogi",
-   "regula",
-   "votaca"
-  ],
-  "video_id": "4P4Z5b-AKwU",
-  "fotos": [
-   "File:Hugo Motta em fevereiro de 2015.jpg",
-   "File:Hugo Motta - PEC da Segurança Pública 2025 (3x4).jpg",
-   "File:26-04-2023 Ministro Chefe da Secretaria de Comunicação do Governo Paulo Pimenta.jpg",
-   "File:Entrevistas Diversas (15951862226).jpg"
-  ]
- },
- {
   "data": "2026-12-21T20:12:02.667741+00:00",
   "manchete": "Projeto limita poder do governo sobre biodiesel",
   "titulo": "Projeto de lei na Camara limita poder do governo sobre mistura de biodiesel",
@@ -11775,6 +11746,34 @@
   "fotos": [
    "File:Brazil Belém Las Docas 02.jpg",
    "File:Torre Belém April 2009-4a.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-02T09:13:03.818139+00:00",
+  "manchete": "Governo estima R$ 495,6 bi para programas sociais",
+  "titulo": "Governo prevê quase R$ 500 bilhões para programas sociais em 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-economia/governo-estima-r-4956-bilhoes-para-programas-sociais-em-2027/",
+   "https://www.poder360.com.br/poder-economia/governo-mira-superavit-de-r-73-bilhoes-em-2027/"
+  ],
+  "tokens": [
+   "2027",
+   "495",
+   "6",
+   "73",
+   "bilhoe",
+   "estima",
+   "govern",
+   "mira",
+   "progra",
+   "sociai",
+   "supera"
+  ],
+  "video_id": "nfM41_ztIWM",
+  "fotos": [
+   "File:Exposição leva a história do Brasil ao Palácio do Planalto.webm",
+   "File:Auxílio Brasil 11.webm"
   ]
  }
 ]
