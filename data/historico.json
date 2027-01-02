@@ -1,47 +1,5 @@
 [
  {
-  "data": "2026-12-21T18:40:09.213127+00:00",
-  "manchete": "STF adia reforma tributária para março de 2027",
-  "titulo": "STF adia início da cobrança da reforma tributária para março de 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-   "https://revistaoeste.com/politica/reforma-tributaria-toffoli-adia-cobranca-de-novos-impostos-e-fachin-marca-sessao-no-stf/",
-   "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/",
-   "https://www.cnnbrasil.com.br/economia/money/macroeconomia/stf-homologa-acordo-e-reforma-tributaria-e-adiada-para-marco-de-2027/"
-  ],
-  "tokens": [
-   "2027",
-   "acordo",
-   "adia",
-   "adiada",
-   "cbs",
-   "cobran",
-   "dois",
-   "fachin",
-   "homolo",
-   "ibs",
-   "impost",
-   "marca",
-   "marco",
-   "meses",
-   "novos",
-   "reform",
-   "sessao",
-   "toffol",
-   "tribut",
-   "valida"
-  ],
-  "video_id": "-DGxPJNN2Tg",
-  "fotos": [
-   "File:AGU cria grupo para combater latifundiários que desmatam ilegalmente a Floresta Amazônica.webm",
-   "File:Dias Toffoli em outubro de 2019.jpg",
-   "File:Dias Toffoli em setembro de 2018 (recorte).jpg",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762139283).jpg",
-   "File:Solenidade de Apresentação do Conselho Nacional da Advocacia Pública Fiscal ao Congresso Nacional (54762109909).jpg"
-  ]
- },
- {
   "data": "2026-12-21T19:10:05.053283+00:00",
   "manchete": "Câmara aprova divisão de emendas para assistência social",
   "titulo": "Camara aprova divisao de emendas para assistencia social",
@@ -11805,6 +11763,31 @@
    "File:Tribunal Superior Eleitoral in 04-09-2025 03.jpg",
    "File:-AoVivo- Visita oficial do presidente Jair Bolsonaro ao Suriname.webm",
    "File:Tribunal Superior Eleitoral in 11-09-2025 26.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-02T02:09:10.029617+00:00",
+  "manchete": "Governadores enfrentam crise fiscal e Lula",
+  "titulo": "Governadores tomam posse com desafio fiscal e relacao com o governo Lula",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2027/01/governadores-eleitos-e-reeleitos-terao-que-enfrentar-desafios-nas-financas-e-na-relacao-com-lula.shtml",
+   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/governadores-eleitos-e-reeleitos-terao-que-enfrentar-desafios-nas-financas-e-na-relacao-com-lula.shtml"
+  ],
+  "tokens": [
+   "desafi",
+   "eleito",
+   "enfren",
+   "financ",
+   "govern",
+   "lula",
+   "reelei",
+   "relaca",
+   "terao"
+  ],
+  "video_id": "3JW6G7nAdUE",
+  "fotos": [
+   "File:Presidente Lula participa de coroação do rei Charles III.webm"
   ]
  }
 ]
