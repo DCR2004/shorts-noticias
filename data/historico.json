@@ -1,40 +1,5 @@
 [
  {
-  "data": "2026-12-21T22:41:43.004128+00:00",
-  "manchete": "Câmara aprova fim da obsolescência programada",
-  "titulo": "Câmara aprova projeto contra obsolescência programada",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/camara-aprova-proposta-contra-reducao-planejada-da-vida-util-de-produtos.ghtm",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-para-impedir-reducao-proposital-da-vida-util-de-eletronicos/",
-   "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml"
-  ],
-  "tokens": [
-   "aparel",
-   "aprova",
-   "camara",
-   "combat",
-   "eletro",
-   "impedi",
-   "pratic",
-   "produt",
-   "projet",
-   "propos",
-   "reduca",
-   "reduz",
-   "regras",
-   "util",
-   "vida"
-  ],
-  "video_id": "Hw1ejj9Pvko",
-  "fotos": [
-   "File:Chuvas no Piauí.webm",
-   "File:Senado Federal do Brasil Entrevistas Diversas (15006005087).jpg",
-   "File:Discurso do presidente Lula durante os ataques de 8 de janeiro.webm",
-   "File:Ciro Nogueira Filho 2013.jpg"
-  ]
- },
- {
   "data": "2026-12-21T23:15:54.784097+00:00",
   "manchete": "Senado aprova negociação coletiva de servidores",
   "titulo": "Senado aprova negociação coletiva para servidores públicos e texto volta à Câmara",
@@ -11747,6 +11712,34 @@
   "video_id": "IKmU7p31mgI",
   "fotos": [
    "File:Presidente Michel Temer se reuniu com líderes da base aliada da Câmara dos Deputados.webm"
+  ]
+ },
+ {
+  "data": "2027-01-02T12:12:09.048415+00:00",
+  "manchete": "Aldo Clemente assume Câmara de Natal",
+  "titulo": "Aldo Clemente toma posse como presidente da Câmara de Natal",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2027/01/02/aldo-clemente-toma-posse-como-presidente-da-camara-de-natal-para-o-bienio-2027-2028.ghtml"
+  ],
+  "tokens": [
+   "2027",
+   "2028",
+   "aldo",
+   "bienio",
+   "camara",
+   "clemen",
+   "natal",
+   "posse",
+   "presid",
+   "toma"
+  ],
+  "video_id": "RIW6aCxaQX4",
+  "fotos": [
+   "File:Castione, chiesa di San Clemente post-guerra.jpg",
+   "File:Clemens VIII. Clemente VIII, papa. Aldobrandini Ippolito.jpg",
+   "File:Paulinho Freire img20230503151435024.jpg",
+   "File:Paulinho Freire img20230523191716880 (1).jpg"
   ]
  }
 ]
