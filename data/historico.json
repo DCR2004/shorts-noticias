@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-22T01:39:26.254198+00:00",
-  "manchete": "MDB pede cassação de Arthur Lira",
-  "titulo": "MDB pede cassacao de Arthur Lira por fraude em autodeclaracao racial",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml"
-  ],
-  "tokens": [
-   "camara",
-   "cassac",
-   "cota",
-   "lira",
-   "negros",
-   "pede",
-   "presid",
-   "renan",
-   "ridicu",
-   "tentat",
-   "uso"
-  ],
-  "video_id": "vUbIIX7Zx9o",
-  "fotos": [
-   "File:Eduardo Cunha, Renan Calheiros e Rodrigo Rollemberg.jpg",
-   "File:Renan Calheiros, Randolfe Rodrigues & Rodrigo Pacheco (52780553038).jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 28.jpg",
-   "File:Tribunal Superior Eleitoral in 04-09-2025 13.jpg"
-  ]
- },
- {
   "data": "2026-12-22T02:10:44.176809+00:00",
   "manchete": "Economia piorou para 43 por cento, diz Datafolha",
   "titulo": "Pesquisa Datafolha aponta menor indice de melhora economica no governo Lula",
@@ -11713,6 +11682,28 @@
   "fotos": [
    "File:200 anos do Senado Federal (53454234104).jpg",
    "File:Senado2006.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-02T15:09:23.311164+00:00",
+  "manchete": "Governo brasileiro analisa ataques ao Irã",
+  "titulo": "Governo Lula analisa ofensiva de EUA e Israel contra o Irã",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://revistaoeste.com/politica/governo-lula-reune-diplomatas-para-analisar-ofensiva-contra-o-ira/"
+  ],
+  "tokens": [
+   "analis",
+   "diplom",
+   "govern",
+   "ira",
+   "lula",
+   "ofensi",
+   "reune"
+  ],
+  "video_id": "PA1s8H7f8WI",
+  "fotos": [
+   "File:Surfing in Tel Aviv MVI 3675.webm"
   ]
  }
 ]
