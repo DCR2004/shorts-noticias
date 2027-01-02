@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-21T23:40:10.011097+00:00",
-  "manchete": "Prefeita de São Luís lidera ranking da AtlasIntel",
-  "titulo": "Esmênia Miranda lidera ranking de aprovação de prefeitos da AtlasIntel",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.poder360.com.br/poder-brasil/prefeita-de-sao-luis-e-a-mais-aprovada-das-capitais-diz-atlasintel/",
-   "https://www.cartacapital.com.br/cartaexpressa/atlasintel-esmenia-miranda-de-sao-luis-lidera-ranking-de-aprovacao-de-prefeitos-veja-a-lista/"
-  ],
-  "tokens": [
-   "aprova",
-   "atlasi",
-   "capita",
-   "esmeni",
-   "lidera",
-   "lista",
-   "luis",
-   "mirand",
-   "prefei",
-   "rankin",
-   "sao"
-  ],
-  "video_id": "KgaL7y64w2E",
-  "fotos": [
-   "File:Mandingas voltam a arrastar multidões em São Vicente.webm",
-   "File:Travessa Couto Fernandes 60 Centro São Luís 2025-6016 (pcorr, crop).jpg",
-   "File:São Luís Cathedral, interior.jpg"
-  ]
- },
- {
   "data": "2026-12-22T00:10:31.041780+00:00",
   "manchete": "Câmara aprova regras para segurança em academias",
   "titulo": "Câmara aprova projeto que exige educador físico e desfibrilador em academias",
@@ -11730,5 +11701,35 @@
   ],
   "video_id": "TOj0yEnlNI8",
   "fotos": []
+ },
+ {
+  "data": "2027-01-02T13:13:39.006794+00:00",
+  "manchete": "Fachin propõe consenso sobre regimento do STF",
+  "titulo": "STF discute mudança no regimento para evitar conflitos entre ministros",
+  "categoria": "JUSTIÇA",
+  "links": [
+   "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml"
+  ],
+  "tokens": [
+   "comiss",
+   "consen",
+   "fachin",
+   "guerra",
+   "limina",
+   "mudanc",
+   "quer",
+   "regime",
+   "reunia",
+   "stf",
+   "tentar"
+  ],
+  "video_id": "4aYNoKaS-yY",
+  "fotos": [
+   "File:Luiz Edson Fachin-12-05.2015.jpg",
+   "File:Edson Fachin.jpg",
+   "File:Construção de Brasília 1959-27.jpg",
+   "File:Lembranças de Brasília 2023.jpg",
+   "File:Novo Código de Processo Civil pode reduzir tempo de processos em 50%, diz Fux.webm"
+  ]
  }
 ]
