@@ -1,31 +1,5 @@
 [
  {
-  "data": "2026-12-21T22:09:10.621211+00:00",
-  "manchete": "STF autoriza inquérito contra Hugo Motta",
-  "titulo": "STF autoriza inquérito contra Hugo Motta na investigação do Banco Master",
-  "categoria": "JUSTIÇA",
-  "links": [
-   "https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-atende-a-pedido-da-pf-e-autoriza-inquerito-contra-motta-no-caso-master.shtml"
-  ],
-  "tokens": [
-   "atende",
-   "autori",
-   "caso",
-   "inquer",
-   "master",
-   "mendon",
-   "motta",
-   "pedido"
-  ],
-  "video_id": "PbZ7mSsnzng",
-  "fotos": [
-   "File:Justiça e Segurança Pública tem novo ministro.webm",
-   "File:Polícia Rodoviária Federal vai fiscalizar estradas durante feriado de Páscoa.webm"
-  ]
- },
- {
   "data": "2026-12-21T22:41:43.004128+00:00",
   "manchete": "Câmara aprova fim da obsolescência programada",
   "titulo": "Câmara aprova projeto contra obsolescência programada",
@@ -11749,6 +11723,30 @@
    "File:Brasil em Dia - 05 de março de 2020.webm",
    "File:Regimento Interno da Câmara dos Deputados do Brasil 1832.png",
    "File:Yudi Tamashiro na Câmara dos Deputados 2.jpg"
+  ]
+ },
+ {
+  "data": "2027-01-02T11:40:24.001647+00:00",
+  "manchete": "Lula busca maioria no Congresso com ministérios",
+  "titulo": "Lula distribui ministérios para buscar maioria no Congresso a partir de 2027",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.cnnbrasil.com.br/politica/lula-mira-apoio-da-maioria-na-camara-e-no-senado-ao-distribuir-ministerios-entre-partidos/"
+  ],
+  "tokens": [
+   "apoio",
+   "camara",
+   "distri",
+   "lula",
+   "maiori",
+   "minist",
+   "mira",
+   "partid",
+   "senado"
+  ],
+  "video_id": "IKmU7p31mgI",
+  "fotos": [
+   "File:Presidente Michel Temer se reuniu com líderes da base aliada da Câmara dos Deputados.webm"
   ]
  }
 ]
