@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-22T01:11:37.762106+00:00",
-  "manchete": "Alcolumbre cobra retaliação à UE",
-  "titulo": "Alcolumbre cobra retaliação do governo contra restrições da UE à carne",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/alcolumbre-cobra-reacao-de-lula-a-restricoes-da-ue-a-carne-brasileira",
-   "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml"
-  ],
-  "tokens": [
-   "alcolu",
-   "brasil",
-   "carne",
-   "chama",
-   "cobra",
-   "defend",
-   "injust",
-   "lula",
-   "presid",
-   "reacao",
-   "restri",
-   "senado"
-  ],
-  "video_id": "V0DLEc3UHhQ",
-  "fotos": [
-   "File:Davi Alcolumbre aponta prioridades para o Amapá.webm",
-   "File:2025-11-06, Senado Federal do Brasil - 081.jpg",
-   "File:Tumulto após o Senado do Brasil aprovar a quebra de sigilo de Fabio Luis Lula da Silva.webm",
-   "File:Lara de Castro numa sessão conjunta no Plenário do Senado Federal do Brasil.jpg"
-  ]
- },
- {
   "data": "2026-12-22T01:39:26.254198+00:00",
   "manchete": "MDB pede cassação de Arthur Lira",
   "titulo": "MDB pede cassacao de Arthur Lira por fraude em autodeclaracao racial",
@@ -11721,6 +11690,29 @@
   "video_id": "oeQrnBj9emI",
   "fotos": [
    "File:Casa da Mulher Brasileira é inaugurada no Distrito Federal.webm"
+  ]
+ },
+ {
+  "data": "2027-01-02T14:38:59.452763+00:00",
+  "manchete": "Congresso esvazia ajuste de Lula e amplia emendas",
+  "titulo": "Congresso esvazia ajuste fiscal de Lula e amplia emendas",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.gazetadopovo.com.br/republica/congresso-esvazia-ajuste-de-lula-e-amplia-controle-sobre-o-orcamento/"
+  ],
+  "tokens": [
+   "ajuste",
+   "amplia",
+   "congre",
+   "contro",
+   "esvazi",
+   "lula",
+   "orcame"
+  ],
+  "video_id": "rQuWuD60j5U",
+  "fotos": [
+   "File:200 anos do Senado Federal (53454234104).jpg",
+   "File:Senado2006.jpg"
   ]
  }
 ]
