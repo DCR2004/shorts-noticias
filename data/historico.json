@@ -1,35 +1,5 @@
 [
  {
-  "data": "2026-12-21T17:10:04.378662+00:00",
-  "manchete": "MDB terá três ministérios e liderança no Congresso",
-  "titulo": "Lula define cargos do MDB na Esplanada dos Ministérios para 2027",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.metropoles.com/brasil/lula-da-3-ministerios-e-lideranca-do-governo-no-congresso-para-o-mdb",
-   "https://www.poder360.com.br/poder-governo/lula-discute-ministerios-com-cotados-do-mdb-e-republicanos/"
-  ],
-  "tokens": [
-   "3",
-   "congre",
-   "cotado",
-   "discut",
-   "govern",
-   "lidera",
-   "lula",
-   "mdb",
-   "minist",
-   "republ"
-  ],
-  "video_id": "I5fcZ3_AUWo",
-  "fotos": [
-   "File:Brasília - Posse de Luís Inácio Lula da Silva 2023 (6).webm",
-   "File:Convenção MDB Nacional 2022.jpg",
-   "File:Logo MDB 2022.png",
-   "File:Brasília Palacio da Alvorada from Paranoá Lake.jpg",
-   "File:Palácio da Alvorada brasilia.jpg"
-  ]
- },
- {
   "data": "2026-12-21T17:39:18.317924+00:00",
   "manchete": "Moraes reduz penas de 134 condenados",
   "titulo": "STF reduz penas de condenados por atos golpistas com base em nova lei",
@@ -11808,5 +11778,30 @@
   ],
   "video_id": "-_X530JGD8Y",
   "fotos": []
+ },
+ {
+  "data": "2027-01-02T00:39:29.719679+00:00",
+  "manchete": "Vereador pede a Moraes para visitar Bolsonaro",
+  "titulo": "Vereador pede autorização a Moraes para visitar Jair Bolsonaro",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.metropoles.com/minas-gerais/aliado-de-cleitinho-pede-autorizacao-a-moraes-para-visitar-bolsonaro"
+  ],
+  "tokens": [
+   "aliado",
+   "autori",
+   "bolson",
+   "cleiti",
+   "moraes",
+   "pede",
+   "visita"
+  ],
+  "video_id": "mfcJZsRulwE",
+  "fotos": [
+   "File:Vanessa Grazziotin afirma que indicação de Moraes para o STF foi política.webm",
+   "File:Joseli Camelo e Alexandre de Moraes (14.02.2023).jpg",
+   "File:-AoVivo- Discurso do presidente Jair Bolsonaro na Cúpula das Américas.webm",
+   "File:Alexandre de Moraes, 2017 (cropped).jpg"
+  ]
  }
 ]
