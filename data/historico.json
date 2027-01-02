@@ -1,32 +1,5 @@
 [
  {
-  "data": "2026-12-22T00:10:31.041780+00:00",
-  "manchete": "Câmara aprova regras para segurança em academias",
-  "titulo": "Câmara aprova projeto que exige educador físico e desfibrilador em academias",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www.cartacapital.com.br/politica/camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-e-desfibrilador-em-academias/",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-obriga-presenca-de-educador-fisico-e-desfibrilador-em-academias/"
-  ],
-  "tokens": [
-   "academ",
-   "aprova",
-   "camara",
-   "desfib",
-   "educac",
-   "educad",
-   "exige",
-   "fisica",
-   "fisico",
-   "obriga",
-   "presen",
-   "profis",
-   "projet"
-  ],
-  "video_id": "ifk2igd0MEI",
-  "fotos": []
- },
- {
   "data": "2026-12-22T00:39:43.423205+00:00",
   "manchete": "Fachin barra comando de Moraes no STF",
   "titulo": "Fachin fica na presidência do STF no recesso e impede Moraes",
@@ -11730,6 +11703,31 @@
    "File:Construção de Brasília 1959-27.jpg",
    "File:Lembranças de Brasília 2023.jpg",
    "File:Novo Código de Processo Civil pode reduzir tempo de processos em 50%, diz Fux.webm"
+  ]
+ },
+ {
+  "data": "2027-01-02T13:41:21.486190+00:00",
+  "manchete": "Governo retoma pente-fino em benefícios",
+  "titulo": "Governo aposta em pente-fino de benefícios para conter gastos",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/"
+  ],
+  "tokens": [
+   "2023",
+   "anteri",
+   "desde",
+   "fala",
+   "falhar",
+   "fino",
+   "govern",
+   "inicia",
+   "lula",
+   "pente"
+  ],
+  "video_id": "q81sHYgvUvc",
+  "fotos": [
+   "File:Simone Tebet é a nona candidata mulher à Presidência no Brasil.webm"
   ]
  }
 ]
