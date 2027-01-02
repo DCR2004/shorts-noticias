@@ -1,34 +1,5 @@
 [
  {
-  "data": "2026-12-21T21:13:06.089931+00:00",
-  "manchete": "Congresso aprova criação de vagas na Justiça Federal",
-  "titulo": "Congresso aprova criação de vagas de juiz federal e postos técnicos",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-aprova-criacao-de-48-cargos-de-juiz-federal-em-cinco-dos-seis-tribunais-regionais-federais.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-aprova-criacao-de-48-cargos-de-juiz-federal-em-cinco-dos-seis-tribunais-regionais-federais.shtml",
-   "https://www.poder360.com.br/poder-congresso/camara-aprova-proposta-que-cria-48-cargos-de-juiz-em-tribunal-federal/"
-  ],
-  "tokens": [
-   "48",
-   "aprova",
-   "camara",
-   "cargos",
-   "cinco",
-   "congre",
-   "cria",
-   "criaca",
-   "federa",
-   "juiz",
-   "propos",
-   "region",
-   "seis",
-   "tribun"
-  ],
-  "video_id": "iyGcA_nv5cg",
-  "fotos": []
- },
- {
   "data": "2026-12-21T21:39:50.199805+00:00",
   "manchete": "Rafael Fonteles lidera aprovação de governadores",
   "titulo": "Rafael Fonteles lidera ranking de aprovação de governadores no Brasil",
@@ -11762,6 +11733,24 @@
    "racha"
   ],
   "video_id": "NIV3PWzWEWE",
+  "fotos": []
+ },
+ {
+  "data": "2027-01-02T10:43:18.189481+00:00",
+  "manchete": "SP libera climatizadores em hospitais",
+  "titulo": "Governo de SP libera climatizadores portáteis em hospitais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://www.poder360.com.br/poder-saude/governo-de-sp-libera-climatizadores-portateis-em-hospitais/"
+  ],
+  "tokens": [
+   "climat",
+   "govern",
+   "hospit",
+   "libera",
+   "portat"
+  ],
+  "video_id": "CVy4MXZ6kDI",
   "fotos": []
  }
 ]
