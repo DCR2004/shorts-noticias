@@ -1,36 +1,5 @@
 [
  {
-  "data": "2026-12-21T23:15:54.784097+00:00",
-  "manchete": "Senado aprova negociação coletiva de servidores",
-  "titulo": "Senado aprova negociação coletiva para servidores públicos e texto volta à Câmara",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://www1.folha.uol.com.br/mercado/2026/12/senado-amplia-papel-de-associacoes-em-negociacao-coletiva-de-servidores-e-texto-volta-a-camara.shtml",
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/senado-aprova-negociacao-coletiva-para-servidores-projeto-volta-a-camara.ghtm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-amplia-papel-de-associacoes-em-negociacao-coletiva-de-servidores-e-texto-volta-a-camara.shtml"
-  ],
-  "tokens": [
-   "amplia",
-   "aprova",
-   "associ",
-   "camara",
-   "coleti",
-   "negoci",
-   "papel",
-   "projet",
-   "senado",
-   "servid",
-   "texto",
-   "volta"
-  ],
-  "video_id": "eTZEpXKGAT0",
-  "fotos": [
-   "File:Pronunciamento de Natal do Presidente Lula em 2023.webm",
-   "File:Eunício Oliveira, Valdir Raupp e Magno Malta.jpg",
-   "File:Magno Malta.jpg"
-  ]
- },
- {
   "data": "2026-12-21T23:40:10.011097+00:00",
   "manchete": "Prefeita de São Luís lidera ranking da AtlasIntel",
   "titulo": "Esmênia Miranda lidera ranking de aprovação de prefeitos da AtlasIntel",
@@ -11741,5 +11710,25 @@
    "File:Paulinho Freire img20230503151435024.jpg",
    "File:Paulinho Freire img20230523191716880 (1).jpg"
   ]
+ },
+ {
+  "data": "2027-01-02T12:43:14.767187+00:00",
+  "manchete": "Planalto convoca embaixadores",
+  "titulo": "Governo convoca embaixadores para discutir conflito no Irã",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://noticias.uol.com.br/colunas/daniela-lima/2027/01/02/planalto-chama-reuniao-com-embaixadores-para-analisar-conflito-no-ira.htm"
+  ],
+  "tokens": [
+   "analis",
+   "chama",
+   "confli",
+   "embaix",
+   "ira",
+   "planal",
+   "reunia"
+  ],
+  "video_id": "TOj0yEnlNI8",
+  "fotos": []
  }
 ]
