@@ -1,43 +1,5 @@
 [
  {
-  "data": "2026-12-21T19:10:05.053283+00:00",
-  "manchete": "Câmara aprova divisão de emendas para assistência social",
-  "titulo": "Camara aprova divisao de emendas para assistencia social",
-  "categoria": "POLÍTICA",
-  "links": [
-   "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/camara-libera-divisao-de-emenda-para-mais-fundos-de-assistencia-social.ghtm",
-   "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/camara-aprova-projeto-que-permite-fatiar-emendas-a-assistencia-social-e-envia-las-a-mais-de-um-municipio.shtml",
-   "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/camara-aprova-projeto-que-permite-fatiar-emendas-a-assistencia-social-e-envia-las-a-mais-de-um-municipio.shtml",
-   "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-que-permite-dividir-emendas-de-bancada-entre-fundos-municipais/"
-  ],
-  "tokens": [
-   "aprova",
-   "assist",
-   "bancad",
-   "camara",
-   "dividi",
-   "divisa",
-   "emenda",
-   "envia",
-   "fatiar",
-   "fundos",
-   "las",
-   "libera",
-   "munici",
-   "permit",
-   "projet",
-   "social"
-  ],
-  "video_id": "M12sk2Fvr8Y",
-  "fotos": [
-   "File:PSD-Congresso- Moedas lidera lista da direção ao Conselho Nacional – Montenegro.webm",
-   "File:Flávia Morais (3).jpg",
-   "File:Flávia Morais (11).jpg",
-   "File:Congresso Nacional.jpg",
-   "File:Congresso Nacional Brasil.jpg"
-  ]
- },
- {
   "data": "2026-12-21T19:39:55.875359+00:00",
   "manchete": "Adiada votação do PL da Misoginia e IA para 2027",
   "titulo": "Camara adia votacao do PL da Misoginia e do marco da IA para 2027",
@@ -11788,6 +11750,31 @@
   "video_id": "3JW6G7nAdUE",
   "fotos": [
    "File:Presidente Lula participa de coroação do rei Charles III.webm"
+  ]
+ },
+ {
+  "data": "2027-01-02T02:39:36.530022+00:00",
+  "manchete": "Novos secretários no Pará",
+  "titulo": "Governo do Pará anuncia novos secretários estaduais",
+  "categoria": "POLÍTICA",
+  "links": [
+   "https://g1.globo.com/pa/para/noticia/2027/01/01/quem-sao-alice-viana-e-renan-farias-novos-secretarios-anunciados-para-o-governo-do-para.ghtml"
+  ],
+  "tokens": [
+   "alice",
+   "anunci",
+   "farias",
+   "govern",
+   "novos",
+   "renan",
+   "sao",
+   "secret",
+   "viana"
+  ],
+  "video_id": "SMlgkT_rtDA",
+  "fotos": [
+   "File:Brazil Belém Las Docas 02.jpg",
+   "File:Torre Belém April 2009-4a.jpg"
   ]
  }
 ]
